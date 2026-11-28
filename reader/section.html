@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Reading Time – Pioneers</title>
+<style>
+@font-face{font-family:Andika;src:url(../fonts/Andika-Regular.ttf)}
+@font-face{font-family:Andika;font-weight:700;src:url(../fonts/Andika-Bold.ttf)}
+:root{--o:#f47817;--t:#68ccd1;--ink:#222230;--ok:#3a9d3a;--v:#e8231f;--p:#7c4dff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Andika,"Segoe UI",sans-serif;color:var(--ink);background:#fff8f0;text-align:center}
+.wrap{max-width:1000px;margin:0 auto;padding:12px}
+.banner{background:linear-gradient(135deg,#7c4dff,#68ccd1);border-radius:26px;padding:14px 20px;color:#fff;box-shadow:0 5px 0 #5a33c9}
+.banner small{display:block;font-size:18px;font-weight:700;letter-spacing:1px}
+.banner h1{margin:2px 0 0;font-size:min(32px,6vw)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:16px 0}
+.step{background:#fff;border-radius:22px;padding:14px;box-shadow:0 4px 12px rgba(0,0,0,.07);cursor:pointer;transition:transform .2s;border:0;font:inherit;color:inherit}
+.step:hover{transform:translateY(-4px)}
+.step .n{display:inline-flex;width:44px;height:44px;border-radius:50%;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:24px}
+.step .e{font-size:56px;line-height:1.1;margin:4px 0}
+.step h2{margin:2px 0 4px;font-size:22px}
+.step p{margin:0;font-size:16px;color:#555}
+.step .more{display:none;margin-top:8px;text-align:left;font-size:15px;background:#f8f6ff;border-radius:12px;padding:8px 10px}
+.step.open .more{display:block}
+.shelf{background:#fff;border-radius:24px;padding:12px 14px 6px;box-shadow:0 4px 12px rgba(0,0,0,.07)}
+.shelf h2{margin:0 0 4px;font-size:24px}
+.shelf .sub{font-size:15px;color:#666;margin:0 0 8px}
+.lv{display:flex;align-items:flex-end;gap:12px;justify-content:center;flex-wrap:wrap;padding:10px 6px 0;border-bottom:12px solid #c98a4b;border-radius:0 0 6px 6px;margin-bottom:14px;position:relative}
+.lv .tag{position:absolute;left:8px;top:-4px;color:#fff;font-weight:700;font-size:14px;border-radius:999px;padding:3px 12px}
+.bk{width:min(200px,42vw);border:0;background:none;padding:0;cursor:pointer;font:inherit;text-decoration:none;color:inherit;margin-top:26px}
+.bk img{width:100%;border-radius:8px 14px 14px 8px;box-shadow:4px 6px 10px rgba(0,0,0,.18);border-left:6px solid rgba(0,0,0,.18);transition:transform .25s}
+.bk:hover img{transform:translateY(-8px) rotate(-2deg)}
+.bk div{font-weight:700;font-size:15px;margin:4px 0 8px;min-height:3.2em;line-height:1.4;display:flex;align-items:center;justify-content:center}
+.rule{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:6px 0 4px}
+.rule span{border-radius:14px;padding:6px 12px;font-size:15px;font-weight:700}
+.tutor{background:#fff;border-left:6px solid var(--t);border-radius:16px;padding:12px 16px;margin-top:14px;text-align:left;font-size:15px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.tutor h3{margin:0 0 6px;font-size:17px}
+.tutor ul{margin:0;padding-left:20px}.tutor li{margin:4px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="banner"><small>📚 READING TIME 📚</small><h1>Let's read a <span class="snd">short a</span> story!</h1></div>
+  <div class="steps">
+    <button class="step"><span class="n" style="background:var(--o)">1</span><div class="e">📖</div><h2>Pick a book</h2><p>Choose 1 or 2 books from the shelf.</p>
+      <div class="more">Start at the level that matches the child. The right book is one they read with <b>90–95% accuracy</b>: a little challenge, not a struggle.</div></button>
+    <button class="step"><span class="n" style="background:var(--p)">2</span><div class="e">🗣️</div><h2>Read 1: read it smoothly</h2><p>The child reads the whole book to you.</p>
+      <div class="more">This read is for <b>fluency</b>. Tap any word they misread (pink), tap again if they fix it themselves (green). The reader works out their accuracy for you.</div></button>
+    <button class="step"><span class="n" style="background:var(--ok)">3</span><div class="e">🔍</div><h2>Read 2: sound detective</h2><p>Read it again and find every <span class="snd">short a</span> word!</p>
+      <div class="more">Go sentence by sentence. The child taps each word with the <b><span class="snd">short a</span></b> sound. If they miss one, prompt them to look again. If they tap a wrong word, ask: <i>"Can you hear the <span class="snd">short a</span> sound in that word?"</i></div></button>
+  </div>
+  <div class="shelf">
+    <h2>🪵 Our <span class="snd">short a</span> bookshelf</h2>
+    <p class="sub">Tap a book to open its reader.</p>
+    <div class="rule"><span style="background:#e9f9ea;color:#2a772a">95%+ ➜ move up a level 🚀</span><span style="background:#fff3c4;color:#8a5a00">90–95% ➜ just right 👍</span><span style="background:#ffe4ec;color:#b02a5a">under 90% ➜ go back a level 💛</span></div>
+    <div id="shelf"></div>
+  </div>
+  <div class="tutor"><h3>Tutor notes</h3><ul>
+    <li>Start reading in a <b>new lesson</b>, after the child has learnt the sound.</li>
+    <li>Choose <b>1–2 decodable readers</b> each session, at the right level.</li>
+    <li>Do <b>both reads</b> of a book (Read 1 then Read 2) before starting a second book.</li>
+    <li>At the end of each book, copy the reading note into TutorBird.</li>
+  </ul></div>
+</div>
+<script>
+const P=new URLSearchParams(location.search);const LID=P.get('l')||'short-a';
+fetch('https://pioneers-training-quiz.vercel.app/lessons/'+LID+'.json',{cache:'no-store'}).then(r=>r.json()).then(J=>{
+document.querySelectorAll('.snd').forEach(e=>e.textContent=J.sound);
+
+const B=J.books;
+const L=[['Emerging','#3a9d3a','AB',`${J.sound} in red`],['Consolidating','#f47817','CD','red in warm-up words only'],['Extending','#7c4dff','EF','no colour help']];
+document.getElementById('shelf').innerHTML=L.map(([n,c,ls,h])=>`<div class="lv"><span class="tag" style="background:${c}">${n}: ${h}</span>${B.filter(b=>ls.includes(b[0])).map(b=>`<a class="bk" href="./?b=${b[1]}" target="_blank" rel="noopener"><img src="books/${b[1]}/p1.jpg" alt="${b[2]}"><div>${b[0]}. ${b[2]}</div></a>`).join('')}</div>`).join('');
+document.querySelectorAll('.step').forEach(s=>s.onclick=()=>s.classList.toggle('open'));
+
+});
+</script>
+</body>
+</html>
