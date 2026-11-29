@@ -146,7 +146,7 @@ $('again').onclick=()=>{$('setup').style.display='block';$('game').style.display
 $('kid').onclick=()=>{[0,1,2].forEach(i=>$('f'+i).value='');$('f0').placeholder="Child's fact 1";$('f1').placeholder="Child's fact 2";$('f2').placeholder="Child's fact 3";$('f0').focus()};
 // ---- per-lesson ice breaker (?l=<lesson id>): memory chain + themed wheel questions
 const LQ=new URLSearchParams(location.search).get('l');
-const FIXW=new Set(['bat','hat','hammer','ladder','van','cat','pan','ham','hen']);const WA=w=>FIXW.has(w)?'https://caligal91.github.io/pioneers-quiz/games/audio/w/'+w+'.mp3?v=1129':'../games/audio/w/'+w+'.mp3';
+const FIXW=new Set(['bat','hat','hammer','ladder','van','cat','pan','ham','hen','sun']);const WA=w=>FIXW.has(w)?'https://caligal91.github.io/pioneers-quiz/games/audio/w/'+w+'.mp3?v=1129':'../games/audio/w/'+w+'.mp3';
 if(LQ)fetch('../lessons/'+LQ+'.json',{cache:'no-store'}).then(r=>r.json()).then(async J=>{const I=J.icebreaker;if(!I)return;
  if(I.wheel){Q=I.wheel;draw()}
  if(I.truths){I.truths.forEach((t,i)=>{$('f'+i).value=t});const r=document.querySelectorAll('input[name=lie]');r.forEach(x=>x.checked=(+x.value===I.lie))}
