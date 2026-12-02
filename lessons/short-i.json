@@ -1,0 +1,279 @@
+{
+ "sound": "short i",
+ "letter": "i",
+ "words": [
+  "six",
+  "hit",
+  "lid",
+  "pig",
+  "tip",
+  "bin"
+ ],
+ "sentences": [
+  "My little sister is six years old.",
+  "Sam hit the ball over the fence for six!",
+  "Put the lid back on the jar.",
+  "The pig rolled in the mud.",
+  "The tip of my pencil is sharp.",
+  "Put your rubbish in the bin."
+ ],
+ "example": "pig",
+ "hunt": {
+  "yes": [
+   "pig",
+   "fish",
+   "pin",
+   "bin",
+   "gift",
+   "zip",
+   "milk",
+   "six",
+   "lid",
+   "kitten"
+  ],
+  "no": {
+   "cat": "short a",
+   "bed": "short e",
+   "dog": "short o",
+   "sun": "short u",
+   "kite": "long i: it says its name!",
+   "bike": "long i: it says its name!",
+   "egg": "short e",
+   "duck": "short u",
+   "hat": "short a",
+   "box": "short o"
+  }
+ },
+ "homehunt": [
+  "bin",
+  "lid",
+  "fish",
+  "milk",
+  "gift"
+ ],
+ "learnt": [
+  "the short i sound",
+  "i says /i/ like in insect",
+  "six, hit, lid, pig, tip, bin",
+  "short e or short i?"
+ ],
+ "contrast": {
+  "a": "e",
+  "b": "i",
+  "amouth": "jaw half open and a little smile",
+  "bmouth": "jaw nearly closed, the smallest mouth",
+  "pairs": [
+   [
+    "pen",
+    "pin"
+   ],
+   [
+    "peg",
+    "pig"
+   ],
+   [
+    "ten",
+    "tin"
+   ],
+   [
+    "bed",
+    "bid"
+   ],
+   [
+    "set",
+    "sit"
+   ]
+  ],
+  "listen": [
+   "pin",
+   "pen",
+   "big",
+   "beg",
+   "tin",
+   "ten",
+   "lid",
+   "led",
+   "sit",
+   "set"
+  ],
+  "read": [
+   [
+    "set",
+    "sit"
+   ],
+   [
+    "peck",
+    "pick"
+   ],
+   [
+    "peg",
+    "pig"
+   ],
+   [
+    "fell",
+    "fill"
+   ],
+   [
+    "left",
+    "lift"
+   ]
+  ]
+ },
+ "books": [
+  [
+   "A",
+   "tim-and-the-big-pig",
+   "Tim and the Big Pig",
+   "Emerging"
+  ],
+  [
+   "B",
+   "kit-can-hit-it",
+   "Kit Can Hit It!",
+   "Emerging"
+  ],
+  [
+   "C",
+   "pip-and-the-big-hill",
+   "Pip and the Big Hill",
+   "Consolidating"
+  ],
+  [
+   "D",
+   "liz-and-the-big-swim",
+   "Liz and the Big Swim",
+   "Consolidating"
+  ],
+  [
+   "E",
+   "the-missing-kitten",
+   "The Missing Kitten",
+   "Extending"
+  ],
+  [
+   "F",
+   "sid-and-the-big-hit",
+   "Sid and the Big Hit",
+   "Extending"
+  ]
+ ],
+ "id": "short-i",
+ "prev": "short-e",
+ "next": "short-o",
+ "nextStory": "Tim and the Big Pig",
+ "icebreaker": {
+  "picks": [
+   {
+    "tab": "🏰 Pick a character",
+    "title": "Who would you pick?",
+    "intro": "Tap a character, or let me choose for you!",
+    "cards": [
+     {
+      "img": "ib-lion.png",
+      "name": "Simba",
+      "q": "Which animal would you love to have as your best friend?"
+     },
+     {
+      "img": "ib-snowman.png",
+      "name": "Olaf",
+      "q": "If you could build a snowman that came alive, what would you call him?"
+     },
+     {
+      "img": "ib-cowboy.png",
+      "name": "Woody",
+      "q": "Which of your toys would you bring to life for a day?"
+     },
+     {
+      "img": "ib-mermaid.png",
+      "name": "Ariel",
+      "q": "Would you rather live under the sea or on land? Why?"
+     },
+     {
+      "img": "ib-genie.png",
+      "name": "Magic lamp",
+      "q": "If a magic lamp gave you three wishes, what would you wish for first?"
+     },
+     {
+      "img": "ib-island.png",
+      "name": "Princess",
+      "q": "If you were a princess or a prince for a day, what is the first thing you would do?"
+     }
+    ]
+   },
+   {
+    "tab": "🦸 Pick a superpower",
+    "title": "Which superpower would you choose?",
+    "intro": "Tap a power, or let me choose for you!",
+    "cards": [
+     {
+      "img": "sp-fly.png",
+      "name": "Flying",
+      "q": "Where would you fly to first?"
+     },
+     {
+      "img": "sp-invisible.png",
+      "name": "Invisible",
+      "q": "What would you do if you were invisible for one hour?"
+     },
+     {
+      "img": "sp-speed.png",
+      "name": "Super speed",
+      "q": "What would you race against?"
+     },
+     {
+      "img": "sp-animals.png",
+      "name": "Talk to animals",
+      "q": "Which animal would you talk to first? What would you ask?"
+     },
+     {
+      "img": "sp-freeze.png",
+      "name": "Freeze time",
+      "q": "What would you do while everyone else was frozen?"
+     },
+     {
+      "img": "sp-strong.png",
+      "name": "Super strong",
+      "q": "What would you lift or build with your super strength?"
+     }
+    ]
+   },
+   {
+    "tab": "🏖️ Dream holiday",
+    "title": "Where is your dream holiday?",
+    "intro": "Tap a place, or let me choose for you!",
+    "cards": [
+     {
+      "img": "hol-beach.png",
+      "name": "Tropical beach",
+      "q": "What is the first thing you would do on the sand?"
+     },
+     {
+      "img": "hol-snow.png",
+      "name": "Snow trip",
+      "q": "Would you build a snowman, go sledding or have a snowball fight?"
+     },
+     {
+      "img": "hol-park.png",
+      "name": "Theme park",
+      "q": "Which ride would you go on first?"
+     },
+     {
+      "img": "hol-safari.png",
+      "name": "Safari",
+      "q": "Which animal would you most love to see?"
+     },
+     {
+      "img": "hol-space.png",
+      "name": "Space trip",
+      "q": "Which planet would you visit, and what would you pack?"
+     },
+     {
+      "img": "hol-camping.png",
+      "name": "Camping",
+      "q": "What would you cook over the campfire?"
+     }
+    ]
+   }
+  ]
+ }
+}
