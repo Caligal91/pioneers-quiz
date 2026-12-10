@@ -37,6 +37,12 @@ body{margin:0;font-family:Nunito,"Segoe UI",system-ui,sans-serif;color:var(--ink
 .game .gh span{background:var(--teal);color:#fff;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border-radius:8px;padding:5px 12px}
 .game .gf{background:linear-gradient(135deg,#fff6ec,#eaf5f5);border-radius:18px;padding:14px;display:flex;justify-content:center}
 .game iframe{width:100%!important;max-width:880px!important;height:min(62vh,560px)!important;min-height:380px}
+.intro{display:flex;align-items:center;justify-content:center;gap:34px;min-height:340px;flex-wrap:wrap}
+.intro .jy{flex:none;height:320px;width:auto;border-radius:0!important;transform-origin:50% 100%;animation:jb 2.8s ease-in-out infinite;filter:drop-shadow(0 10px 14px rgba(120,70,20,.18))}
+.intro .tx{flex:1 1 320px;min-width:0}
+.intro .tx h1{font-size:38px}
+@keyframes jb{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2deg) translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.intro .jy{animation:none}}
 /* nav */
 .nav{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);padding:8px;border-radius:16px;display:flex;gap:8px;z-index:20;box-shadow:0 8px 30px rgba(31,42,68,.18)}
 .btn{font-family:inherit;font-weight:800;font-size:15px;border:0;border-radius:11px;padding:11px 26px;cursor:pointer}
@@ -62,6 +68,7 @@ function show(n){i=Math.max(0,Math.min(S.length-1,n));const s=S[i];const c=$('cd
 let body=s.html,cls='';
 if(/wordwall/.test(s.html)){cls='game';body=s.html.replace(/(<iframe[\s\S]*?<\/iframe>)/,'<div class="gh"><span>Game time</span></div><div class="gf">$1</div>')}
 if(/vowel|Letter A/i.test(s.title)){body='<div class="vow"><b>a</b><b>e</b><b>i</b><b>o</b><b>u</b></div>'+body}
+if(s.title==='Introduction'){body='<div class="intro"><img class="jy" src="joey/joey-wave.webp" alt="Joey the kangaroo waving"><div class="tx">'+body+'</div></div>'}
 c.className='card '+cls;
 c.innerHTML='<span class="tt">'+s.title.replace(/</g,'&lt;')+'</span>'+body;
 if(/vowel|Letter A/i.test(s.title)){const bs=c.querySelectorAll('.vow b');bs[0].classList.add('on')}
