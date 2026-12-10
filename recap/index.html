@@ -74,7 +74,7 @@ else{const GI=w=>'../games/img/'+(IMAP[w]||w+'.svg'),GA=w=>'../games/audio/w/'+w
   {q:`Which picture has the ${J.sound} sound?`,o:pick(y[0],0),good:`Yes! ${sp(y[0])}, ${y[0]}!`,snd:GA(y[0])},
   {q:`Which picture has the ${J.sound} sound?`,o:pick(y[1],1),good:`Yes! ${sp(y[1])}, ${y[1]}!`,snd:GA(y[1])},
   {q:`Which word has the ${J.sound}?`,o:[{L:pr[0],g:1,a:GA(pr[0])},{L:pr[1],g:1,ok:1,a:GA(pr[1])}],good:`Yes! ${pr[1]} has the ${J.sound}!`,snd:GA(pr[1])}]}
-document.getElementById('big').textContent=BIG;if(BIG.length>1)document.getElementById('big').style.fontSize='min(52px,10vw)';document.getElementById('ttl').textContent=`Today we learnt the ${J.sound} sound!`;
+document.getElementById('big').textContent=BIG;if(BIG.length>1)document.getElementById('big').style.fontSize=BIG.length>8?'min(26px,6vw)':BIG.length>5?'min(36px,8vw)':'min(52px,10vw)';document.getElementById('ttl').textContent=`Today we learnt the ${J.sound} sound!`;
 document.getElementById('rp').innerHTML=J.recapText?J.recapText:J.exampleHtml?`We spell the <b>${J.sound}</b> sound with <b>${BIG}</b>: a bossy e at the end, like in ${J.exampleHtml}. Tap me to hear it!`:`We spell the <b>${J.sound}</b> sound with the letter <b>${S}</b>, like in ${J.example.replace(S,'<b>'+S+'</b>')}. Tap me to hear it!`;
 document.getElementById('medal').innerHTML=`${J.sound[0].toUpperCase()+J.sound.slice(1)} Star!<small>You know your ${J.sound} sound!</small>`;
 const mi=document.querySelector('.medal img');mi.onerror=()=>{mi.src='https://pioneers-training-quiz.vercel.app/letter/img/a-small.png'};mi.src=`https://pioneers-training-quiz.vercel.app/letter/img/${J.mon||S}-small.png`;
