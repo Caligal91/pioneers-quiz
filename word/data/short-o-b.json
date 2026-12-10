@@ -1,0 +1,144 @@
+{
+ "target": {
+  "letter": "o",
+  "name": "short o",
+  "sound": "../vowels/g-short-o.mp3",
+  "letters": [
+   "o"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "job",
+   "segs": [
+    "j",
+    "o",
+    "b"
+   ],
+   "def": "A job is the work that someone does.",
+   "ask": [
+    "What job would you like to do one day?"
+   ],
+   "sentence": "My uncle has a job at the bakery.",
+   "hasWriteImg": true,
+   "adultDef": "A job is the work a person does, often to earn money. Some people work in shops, schools or hospitals. A job can also be a task, like 'my job is to feed the dog'.",
+   "emoji": "👷"
+  },
+  {
+   "word": "lot",
+   "segs": [
+    "l",
+    "o",
+    "t"
+   ],
+   "def": "A lot means plenty, a big amount of something.",
+   "ask": [
+    "What is there a lot of in your garden?"
+   ],
+   "sentence": "There is a lot of food on the table.",
+   "hasWriteImg": true,
+   "adultDef": "A lot means a large amount of something, like 'a lot of food' or 'a lot of friends'. It is written as two words, a and lot. The opposite is a little.",
+   "emoji": "➕"
+  },
+  {
+   "word": "box",
+   "segs": [
+    "b",
+    "o",
+    "x"
+   ],
+   "def": "A box is a container with flat sides that you can put things in.",
+   "ask": [
+    "What is in the biggest box you have seen?"
+   ],
+   "sentence": "We put the toys in the box.",
+   "hasWriteImg": true,
+   "adultDef": "A box is a container with flat sides, and it often has a lid. Boxes can be made of cardboard, wood or plastic. We use them to store things or to post parcels.",
+   "emoji": "📦"
+  },
+  {
+   "word": "not",
+   "segs": [
+    "n",
+    "o",
+    "t"
+   ],
+   "def": "Not is a word we use to say something is no or is false.",
+   "ask": [
+    "What is something you are not scared of?"
+   ],
+   "sentence": "I am not as tall as my sister.",
+   "hasWriteImg": true,
+   "adultDef": "Not is a small word that makes a sentence mean the opposite, like 'I am not tired'. We use it to say no. It is often joined to other words, like don't or can't.",
+   "emoji": "🚫"
+  },
+  {
+   "word": "top",
+   "segs": [
+    "t",
+    "o",
+    "p"
+   ],
+   "def": "The top is the highest part of something.",
+   "ask": [
+    "What is at the top of your street?"
+   ],
+   "sentence": "We got to the top of the hill.",
+   "hasWriteImg": true,
+   "adultDef": "The top is the highest point or part of something, like the top of a hill or the top of a tree. The opposite of top is bottom. We also spin a toy called a top!",
+   "emoji": "🔝"
+  },
+  {
+   "word": "drop",
+   "segs": [
+    "d",
+    "r",
+    "o",
+    "p"
+   ],
+   "def": "To drop is to let something fall.",
+   "ask": [
+    "What happens when you drop a ball?"
+   ],
+   "sentence": "Please do not drop the tray of food.",
+   "hasWriteImg": true,
+   "adultDef": "Drop means to let something fall to the ground. You might drop a spoon by accident. Rain also falls in small drops.",
+   "emoji": "💧"
+  },
+  {
+   "word": "stop",
+   "segs": [
+    "s",
+    "t",
+    "o",
+    "p"
+   ],
+   "def": "To stop is to not move or go any more.",
+   "ask": [
+    "What do you do at a red light?"
+   ],
+   "sentence": "Cars stop at the red light.",
+   "hasWriteImg": true,
+   "adultDef": "To stop means to not move any more. Cars stop at red lights and we stop to look both ways before we cross the road. The opposite of stop is go.",
+   "emoji": "🛑"
+  },
+  {
+   "word": "spot",
+   "segs": [
+    "s",
+    "p",
+    "o",
+    "t"
+   ],
+   "def": "A spot is a small round mark.",
+   "ask": [
+    "What animal has spots?"
+   ],
+   "sentence": "My puppy has a black spot on his ear.",
+   "hasWriteImg": true,
+   "adultDef": "A spot is a small round mark on something, like the dots on a ladybird. Some animals have spots on their fur or skin. A spot can also mean a place, like a quiet spot.",
+   "emoji": "🔴"
+  }
+ ]
+}

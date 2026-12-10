@@ -1,0 +1,103 @@
+{
+ "target": {
+  "letter": "ay",
+  "name": "long a",
+  "sound": "../vowels/g-long-a.mp3",
+  "letters": [
+   "ay"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "day",
+   "segs": [
+    "d",
+    "ay"
+   ],
+   "def": "A day is the time when the sun is up and we are awake.",
+   "ask": [
+    "What is your favourite day of the week?"
+   ],
+   "sentence": "It was a hot day, so we went to the beach.",
+   "hasWriteImg": true,
+   "adultDef": "A day is one whole turn of the Earth, from one sunrise to the next. There are seven days in a week, like Monday and Saturday. We also say day for the bright part of the day, when the sun is up.",
+   "emoji": "☀️"
+  },
+  {
+   "word": "tray",
+   "segs": [
+    "tr",
+    "ay"
+   ],
+   "def": "A tray is a flat board with a small edge that you use to carry things.",
+   "ask": [
+    "What could you carry on a tray?"
+   ],
+   "sentence": "Mum put the cups on the tray.",
+   "hasWriteImg": true,
+   "adultDef": "A tray is a flat, shallow board with a raised edge. It helps you carry cups, plates and snacks without spilling. You might pick up a tray at the canteen at school.",
+   "emoji": "🍽️"
+  },
+  {
+   "word": "hay",
+   "segs": [
+    "h",
+    "ay"
+   ],
+   "def": "Hay is dry grass that farm animals eat.",
+   "ask": [
+    "Which animals like to eat hay?"
+   ],
+   "sentence": "The horse ate hay in the paddock.",
+   "hasWriteImg": true,
+   "adultDef": "Hay is grass that a farmer cuts and dries in the sun. It is kept in the shed and fed to horses, cows and sheep when there is not much fresh grass. Hay is often packed into big, tight bundles called bales.",
+   "emoji": "🌾"
+  },
+  {
+   "word": "sway",
+   "segs": [
+    "sw",
+    "ay"
+   ],
+   "def": "To sway is to move slowly from side to side.",
+   "ask": [
+    "What do trees do on a windy day?"
+   ],
+   "sentence": "The tall trees sway in the wind.",
+   "hasWriteImg": true,
+   "adultDef": "To sway means to move gently from one side to the other, like a tree in the wind. People sway when they dance to slow music. It is a smooth, slow movement, not a fast one.",
+   "emoji": "🌴"
+  },
+  {
+   "word": "play",
+   "segs": [
+    "pl",
+    "ay"
+   ],
+   "def": "To play is to have fun with games or toys.",
+   "ask": [
+    "What is your favourite game to play?"
+   ],
+   "sentence": "We play cricket at the park after school.",
+   "hasWriteImg": true,
+   "adultDef": "To play means to do something just for fun, like a game, a sport or a pretend story. Children learn a lot when they play. Play can be alone or with other people.",
+   "emoji": "⚽"
+  },
+  {
+   "word": "say",
+   "segs": [
+    "s",
+    "ay"
+   ],
+   "def": "To say is to speak words out loud.",
+   "ask": [
+    "What would you say to a new friend?"
+   ],
+   "sentence": "Can you say your name for me?",
+   "hasWriteImg": true,
+   "adultDef": "To say means to speak words with your voice. We say hello when we meet someone and thank you when we are given something. Say is the word for now, and said is the word for before.",
+   "emoji": "🗣️"
+  }
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "id": "mb-silent-consonant-digraph-b",
+ "sound": "mb (silent b)",
+ "letter": "",
+ "big": "mb",
+ "pure": "../word/audio/lamb.mp3",
+ "akey": "mb",
+ "split": false,
+ "words": [
+  "lamb",
+  "thumb",
+  "climb",
+  "limb",
+  "comb",
+  "crumb"
+ ],
+ "sentences": [
+  "The little lamb ran across the green paddock.",
+  "I hit my thumb with the hammer.",
+  "We like to climb the big tree in the park.",
+  "A strong limb fell from the old tree.",
+  "I use a comb to fix my hair.",
+  "The bird ate every crumb of bread."
+ ],
+ "example": "lamb",
+ "exampleHtml": "la<b>mb</b>",
+ "hunt": {
+  "yes": [
+   "lamb",
+   "thumb",
+   "climb",
+   "limb",
+   "comb",
+   "crumb",
+   "bomb",
+   "plumber",
+   "tomb",
+   "numb"
+  ],
+  "no": {
+   "lab": "no mb",
+   "tub": "no mb",
+   "crab": "no mb",
+   "cab": "no mb",
+   "bat": "no mb",
+   "lump": "no mb",
+   "jam": "no mb",
+   "chimp": "no mb"
+  },
+  "graphemes": [
+   "mb"
+  ]
+ },
+ "homehunt": [
+  "comb",
+  "thumb",
+  "crumb",
+  "lamb",
+  "limb"
+ ],
+ "learnt": [
+  "the silent b in mb: we only say m",
+  "the letters m and b work together to say m: mb",
+  "lamb, thumb, climb, limb, comb, crumb",
+  "b or mb? (lab → lamb)"
+ ],
+ "contrast": {
+  "split": false,
+  "a": "b",
+  "b": "mb",
+  "aLabel": "b",
+  "bLabel": "mb",
+  "aName": "b says b",
+  "bName": "mb says m",
+  "aSound": "../word/audio/tub.mp3",
+  "bSound": "../word/audio/lamb.mp3",
+  "amouth": "lips pop open: b",
+  "bmouth": "the b is silent! Lips stay closed and hum: mmm",
+  "note": "Tap a word to hear it. In mb the b is silent, so we only say m. Lab ends with the b sound, but lamb ends with just m!",
+  "pairs": [
+   [
+    "lab",
+    "lamb"
+   ],
+   [
+    "tub",
+    "thumb"
+   ],
+   [
+    "cab",
+    "comb"
+   ],
+   [
+    "crib",
+    "climb"
+   ]
+  ],
+  "listen": [
+   "lab",
+   "lamb",
+   "tub",
+   "thumb",
+   "cab",
+   "comb",
+   "crib",
+   "climb"
+  ],
+  "read": [
+   [
+    "lab",
+    "lamb"
+   ],
+   [
+    "tub",
+    "thumb"
+   ],
+   [
+    "cab",
+    "comb"
+   ]
+  ],
+  "bset": [
+   "lamb",
+   "thumb",
+   "comb",
+   "climb"
+  ],
+  "hlA": "b$",
+  "hlB": "mb",
+  "lq": "Listen to the word. Does it have a b sound, or is the b silent (mb)?",
+  "rq": "Which word has a silent b (mb)?",
+  "wrongListen": "Listen again… do you hear a b sound, or just m? 👂",
+  "wrongRead": "Look at the end of the word. Is there an m before the b?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the farm…",
+   "stem": "I'm going to the farm and I'm seeing",
+   "tip": "Tutor starts: \"I'm going to the farm and I'm seeing a lamb.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "lamb",
+     "say": "a lamb"
+    },
+    {
+     "w": "sheep",
+     "say": "a sheep"
+    },
+    {
+     "w": "cow",
+     "say": "a cow"
+    },
+    {
+     "w": "horse",
+     "say": "a horse"
+    },
+    {
+     "w": "hen",
+     "say": "a hen"
+    },
+    {
+     "w": "pig",
+     "say": "a pig"
+    },
+    {
+     "w": "goat",
+     "say": "a goat"
+    },
+    {
+     "w": "tractor",
+     "say": "a tractor"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🐑",
+     "What do you think a lamb says?"
+    ],
+    [
+     "🐑",
+     "What would you call a pet lamb?"
+    ],
+    [
+     "🐑",
+     "What do you like about baby animals?"
+    ]
+   ],
+   [
+    [
+     "👍",
+     "What do you give a thumbs up for?"
+    ],
+    [
+     "👍",
+     "What can you do with your thumb?"
+    ],
+    [
+     "👍",
+     "How would you do things with no thumbs?"
+    ]
+   ],
+   [
+    [
+     "🧗",
+     "What is the tallest thing you have climbed?"
+    ],
+    [
+     "🧗",
+     "Would you like to climb a mountain? Why?"
+    ],
+    [
+     "🧗",
+     "What do you like to climb at the park?"
+    ]
+   ],
+   [
+    [
+     "🌳",
+     "What is your favourite tree?"
+    ],
+    [
+     "🌳",
+     "Would you like to sit on a big tree limb?"
+    ],
+    [
+     "🌳",
+     "What animal would you find on a tree limb?"
+    ]
+   ],
+   [
+    [
+     "🪮",
+     "How do you fix your hair in the morning?"
+    ],
+    [
+     "🪮",
+     "What would a really big comb look like?"
+    ],
+    [
+     "🪮",
+     "Who helps you comb your hair?"
+    ]
+   ],
+   [
+    [
+     "🍞",
+     "What do you like to eat on toast?"
+    ],
+    [
+     "🍞",
+     "What animal would eat bread crumbs?"
+    ],
+    [
+     "🍞",
+     "What is your favourite kind of bread?"
+    ]
+   ],
+   [
+    [
+     "🚜",
+     "What would you do on a farm?"
+    ],
+    [
+     "🚜",
+     "Which farm animal would you like to meet?"
+    ],
+    [
+     "🚜",
+     "What do you think a farmer does each day?"
+    ]
+   ],
+   [
+    [
+     "🌾",
+     "What grows on a farm?"
+    ],
+    [
+     "🌾",
+     "What would you plant on a farm?"
+    ],
+    [
+     "🌾",
+     "What is your favourite food from a farm?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I can climb a tree.",
+   "I once combed a lamb to make it look fancy!",
+   "I like to give a thumbs up."
+  ],
+  "lie": 1
+ },
+ "prev": "kn-silent-consonant-digraph-b",
+ "next": "gn-silent-consonant-digraph-b",
+ "nextStory": null,
+ "letterOpts": [
+  "mb",
+  "m",
+  "mn"
+ ],
+ "guide": {
+  "nonwords": [
+   "bamb",
+   "wumb",
+   "domb"
+  ],
+  "dictWords": [
+   "lamb",
+   "comb",
+   "crumb"
+  ],
+  "dictSentence": "The lamb has a crumb.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/l/ /a/ /m/ → lamb",
+   "/c/ /o/ /m/ → comb",
+   "/c/ /r/ /u/ /m/ → crumb"
+  ],
+  "mouth": "the b is silent! Lips stay closed and hum: mmm",
+  "keyword": "lamb",
+  "common": "Saying a b at the end, like in lab (lamb said like lam-b). In mb the b is silent, so only the m is said.",
+  "endResult": [
+   "read and spell the 6 mb words (lamb, thumb, climb, limb, comb, crumb)",
+   "find mb in any decodable reader",
+   "tell b says b from mb says m (lab/lamb)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:lamb",
+     "wordlab:thumb",
+     "wordlab:climb"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the mb (silent b) sound and the keyword lamb",
+     "Child finds mb words and says the b is silent, so we only say m",
+     "Done the 6 small steps on lamb, thumb and climb"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (limb, comb and crumb are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:limb",
+     "wordlab:comb",
+     "wordlab:crumb",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell lab from lamb by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the mb words and you highlight them. (From Level 2 up. Level 1 prints the mb in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:crumb",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "bomb",
+   "numb",
+   "bamb",
+   "wumb"
+  ]
+ },
+ "recapText": "In <b>mb</b> the <b>b</b> is silent, so we only say <b>m</b>, like in la<b>mb</b> and thu<b>mb</b>. Tap me to hear it!",
+ "title": "mb (silent b)",
+ "warm": [
+  "knock",
+  "knife",
+  "knee",
+  "knit",
+  "knob",
+  "knot"
+ ],
+ "warmNote": "kn words from the lesson before",
+ "wotd": "thumb",
+ "purpose": {
+  "mission": "Learn the silent letter in mb!",
+  "hands": "Today you will learn a silent b at the end of words.",
+  "cards": [
+   [
+    "🐑",
+    "It is hiding in farm words: a baby sheep is a <b>lamb</b>!"
+   ],
+   [
+    "👍",
+    "You can write <b>thumb</b> in your body and health lessons and give a thumbs up."
+   ],
+   [
+    "🧗",
+    "You can read <b>climb</b> on playground and rock wall signs."
+   ],
+   [
+    "🪮",
+    "You can spell <b>comb</b> and <b>crumb</b> in your daily-life stories, and <b>limb</b> for tree and body words."
+   ]
+  ]
+ },
+ "emoji": {
+  "bat": "🦇",
+  "bomb": "💣",
+  "cab": "🚕",
+  "chimp": "🐒",
+  "climb": "🧗",
+  "comb": "🪮",
+  "cow": "🐄",
+  "crab": "🦀",
+  "crumb": "🍞",
+  "hen": "🐔",
+  "horse": "🐴",
+  "jam": "🍓",
+  "knee": "🦵",
+  "knife": "🔪",
+  "knit": "🧶",
+  "knob": "🚪",
+  "knock": "✊",
+  "knot": "🪢",
+  "lab": "🔬",
+  "lamb": "🐑",
+  "limb": "🌳",
+  "lump": "🪨",
+  "numb": "🧊",
+  "plumber": "🔧",
+  "sheep": "🐑",
+  "thumb": "👍",
+  "tomb": "⚰️",
+  "tractor": "🚜",
+  "tub": "🛁"
+ },
+ "contrastTitle": null
+}

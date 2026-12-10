@@ -1,0 +1,496 @@
+{
+ "id": "bl-fl-cr-br-consonant-blends-b",
+ "sound": "bl, fl, cr, br",
+ "letter": "",
+ "big": "bl fl cr br",
+ "pure": "../word/audio/blow.mp3",
+ "akey": "blends",
+ "split": false,
+ "words": [
+  "creep",
+  "blow",
+  "float",
+  "brave"
+ ],
+ "sentences": [
+  "I creep past the baby so she can sleep.",
+  "I can blow a big bubble with my wand.",
+  "My toy boat can float on the pond.",
+  "She was brave when she went on the tall slide."
+ ],
+ "example": "blow",
+ "exampleHtml": "<b>bl</b>ow",
+ "hunt": {
+  "yes": [
+   "creep",
+   "blow",
+   "float",
+   "brave",
+   "crab",
+   "brush",
+   "flag",
+   "brick",
+   "block",
+   "fly"
+  ],
+  "no": {
+   "cat": "no blend",
+   "dog": "no blend",
+   "sun": "no blend",
+   "bed": "no blend",
+   "bus": "no blend",
+   "map": "no blend",
+   "pen": "no blend",
+   "cup": "no blend"
+  }
+ },
+ "graphemes": [
+  "bl",
+  "fl",
+  "cr",
+  "br"
+ ],
+ "homehunt": [
+  "brush",
+  "crayon",
+  "flag",
+  "blanket",
+  "broom"
+ ],
+ "learnt": [
+  "blends: two letters side by side that each say their own sound",
+  "the blends bl, fl, cr and br",
+  "creep, blow, float, brave",
+  "one letter or a blend? (lap, flap)"
+ ],
+ "contrast": {
+  "a": "single",
+  "b": "blend",
+  "aLabel": "one letter",
+  "bLabel": "blend",
+  "aName": "one letter",
+  "bName": "blend",
+  "aSound": "../word/audio/lap.mp3",
+  "bSound": "../word/audio/flap.mp3",
+  "amouth": "just one sound at the start: l",
+  "bmouth": "two sounds squished together: f-l",
+  "note": "Tap a word to hear it. A blend squishes two sounds together. You can still hear both of them: f-l, c-r, b-l, b-r!",
+  "pairs": [
+   [
+    "lap",
+    "flap"
+   ],
+   [
+    "cab",
+    "crab"
+   ],
+   [
+    "back",
+    "black"
+   ],
+   [
+    "rush",
+    "brush"
+   ]
+  ],
+  "listen": [
+   "lap",
+   "flap",
+   "cab",
+   "crab",
+   "back",
+   "black",
+   "rush",
+   "brush"
+  ],
+  "bset": [
+   "flap",
+   "crab",
+   "black",
+   "brush"
+  ],
+  "read": [
+   [
+    "lap",
+    "flap"
+   ],
+   [
+    "cab",
+    "crab"
+   ],
+   [
+    "back",
+    "black"
+   ]
+  ],
+  "hlA": "",
+  "hlB": "bl|fl|cr|br",
+  "lq": "Listen to the word. Does it start with one letter or a blend?",
+  "rq": "Which word starts with a blend?",
+  "wrongListen": "Listen again… can you hear two sounds squished together at the start? 👂",
+  "wrongRead": "Look at the first letters. Are there two letters that make a blend?",
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the beach…",
+   "stem": "I'm going to the beach and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the beach and I'm taking a flag.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "flag",
+     "say": "a flag"
+    },
+    {
+     "w": "bucket",
+     "say": "a bucket"
+    },
+    {
+     "w": "ball",
+     "say": "a ball"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "brush",
+     "say": "a brush"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "box",
+     "say": "a box of snacks"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🐛",
+     "What would you do if you saw a caterpillar creep along a leaf?"
+    ],
+    [
+     "🐛",
+     "Do you like to creep up on your family for a surprise? Why?"
+    ],
+    [
+     "🐛",
+     "What animal do you think creeps the best?"
+    ]
+   ],
+   [
+    [
+     "💨",
+     "How big a bubble can you blow?"
+    ],
+    [
+     "💨",
+     "What is something you can blow out?"
+    ],
+    [
+     "💨",
+     "What would you wish for if you could blow out a candle?"
+    ]
+   ],
+   [
+    [
+     "🛟",
+     "What is your favourite thing to float on at the pool?"
+    ],
+    [
+     "🛟",
+     "Why do you think a boat can float?"
+    ],
+    [
+     "🛟",
+     "Would you like to float in a boat on the sea? Where would you go?"
+    ]
+   ],
+   [
+    [
+     "🦸",
+     "Who is the bravest person you know?"
+    ],
+    [
+     "🦸",
+     "What is a brave thing you did this year?"
+    ],
+    [
+     "🦸",
+     "If you were a superhero, what would your name be?"
+    ]
+   ],
+   [
+    [
+     "🦀",
+     "Have you ever seen a crab at the beach?"
+    ],
+    [
+     "🦀",
+     "Why do you think a crab walks sideways?"
+    ],
+    [
+     "🦀",
+     "What would you say to a crab if it could talk?"
+    ]
+   ],
+   [
+    [
+     "🏁",
+     "What flag do you like best? Why?"
+    ],
+    [
+     "🏁",
+     "If you made your own flag, what colours would it have?"
+    ],
+    [
+     "🏁",
+     "Where would you wave a flag?"
+    ]
+   ],
+   [
+    [
+     "🪥",
+     "How many times a day do you brush your teeth?"
+    ],
+    [
+     "🪥",
+     "What do you use a brush for, besides your teeth?"
+    ],
+    [
+     "🪥",
+     "If you could paint with a giant brush, what would you paint?"
+    ]
+   ],
+   [
+    [
+     "🧱",
+     "What would you build with a pile of blocks?"
+    ],
+    [
+     "🧱",
+     "What is the tallest tower you ever built?"
+    ],
+    [
+     "🧱",
+     "Do you like building with friends or on your own?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I can blow a really big bubble.",
+   "I once saw a crab walk sideways on the beach.",
+   "I have a pet dinosaur called Brush who lives under my bed."
+  ],
+  "lie": 2
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": "",
+ "letterOpts": [
+  "bl fl cr br",
+  "sh ch th",
+  "ai ee oa"
+ ],
+ "guide": {
+  "nonwords": [
+   "blep",
+   "flud",
+   "crim"
+  ],
+  "dictWords": [
+   "blow",
+   "float",
+   "creep"
+  ],
+  "dictSentence": "The brave crab can float.",
+  "tricky": [
+   "said",
+   "they",
+   "come"
+  ],
+  "pa": [
+   "/c/ /r/ /ee/ /p/ → creep",
+   "/b/ /l/ /ow/ → blow",
+   "/f/ /l/ /oa/ /t/ → float"
+  ],
+  "mouth": "say the first sound, then slide straight into the next one: b-l, f-l, c-r, b-r",
+  "keyword": "blow",
+  "common": "Leaving out one sound of the blend, like bow for blow or cab for crab. Tap each sound with a finger (b, l, ow) and say them quickly together.",
+  "endResult": [
+   "read and spell the 4 words (creep, blow, float, brave)",
+   "find bl fl cr br in any decodable reader",
+   "tell the words apart and spell them with the right pattern",
+   "All 4 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:creep",
+     "wordlab:blow",
+     "wordlab:float"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the blend sounds and the keyword blow",
+     "Child finds bl, fl, cr and br at the start of words and says both sounds",
+     "Done the 6 small steps on creep, blow and float"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (brave linked below).",
+    "open": [
+     "warmup",
+     "wordlab:brave",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 4 words done with the 6 small steps",
+     "Child can tell lap from flap by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the blends (bl, fl, cr, br) and you highlight them. (From Level 2 up. Level 1 prints the bl fl cr br in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 4 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 4 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:brave",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 4 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "crab",
+   "brush",
+   "blep",
+   "flud"
+  ]
+ },
+ "recapText": "A blend is two letters that squish together, like <b>bl</b> in <b>bl</b>ow and <b>cr</b> in <b>cr</b>eep. Say both sounds! Tap me to hear it!",
+ "title": "Blends (bl, fl, cr, br)",
+ "warm": [
+  "leak",
+  "cheek",
+  "drink",
+  "speak",
+  "shrink",
+  "thank"
+ ],
+ "warmNote": "the k-ending words from earlier lessons",
+ "wotd": "float",
+ "purpose": {
+  "mission": "Learn to read and spell blends: bl, fl, cr and br!",
+  "hands": "Today you will learn how two letters can squish together at the start of a word.",
+  "cards": [
+   [
+    "🫧",
+    "You can read and spell <b>blow</b> when you make bubbles or blow out candles."
+   ],
+   [
+    "🛶",
+    "You can write <b>float</b> in a story about boats, ducks and swimming."
+   ],
+   [
+    "🐛",
+    "You can spell <b>creep</b> when you write about bugs, cats and sneaky games."
+   ],
+   [
+    "🦸",
+    "You can read <b>brave</b> in storybooks about heroes and adventures."
+   ]
+  ]
+ },
+ "emoji": {
+  "creep": "🐛",
+  "blow": "💨",
+  "float": "🛟",
+  "brave": "🦸",
+  "fly": "🪰",
+  "block": "🧱"
+ },
+ "contrastTitle": null
+}

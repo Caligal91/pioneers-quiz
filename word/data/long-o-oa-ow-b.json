@@ -1,0 +1,139 @@
+{
+ "target": {
+  "letter": "oa/ow",
+  "name": "long o",
+  "sound": "../vowels/g-long-o.mp3",
+  "letters": [
+   "oa",
+   "ow"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "foam",
+   "segs": [
+    "f",
+    "oa",
+    "m"
+   ],
+   "def": "Foam is a lot of tiny bubbles that sit together.",
+   "ask": [
+    "Where have you seen foam?"
+   ],
+   "sentence": "The waves left white foam on the sand.",
+   "hasWriteImg": true,
+   "adultDef": "Foam is made of lots of tiny bubbles stuck together. You might see foam in the bath, in soap or on the top of waves at the beach. It is light and soft.",
+   "emoji": "🫧"
+  },
+  {
+   "word": "goat",
+   "segs": [
+    "g",
+    "oa",
+    "t"
+   ],
+   "def": "A goat is a farm animal that eats grass and plants.",
+   "ask": [
+    "What would you call a pet goat?"
+   ],
+   "sentence": "The goat ate grass in the paddock.",
+   "hasWriteImg": true,
+   "adultDef": "A goat is a farm animal with four legs that eats grass and plants. Goats are good at climbing. We get milk from some goats.",
+   "emoji": "🐐"
+  },
+  {
+   "word": "mow",
+   "segs": [
+    "m",
+    "ow"
+   ],
+   "def": "To mow is to cut the grass with a machine.",
+   "ask": [
+    "Who mows the lawn at your house?"
+   ],
+   "sentence": "Dad will mow the lawn on Saturday.",
+   "hasWriteImg": true,
+   "adultDef": "To mow means to cut grass short with a lawn mower. We mow the lawn to keep it neat. Mow rhymes with go and snow.",
+   "emoji": "🌱"
+  },
+  {
+   "word": "bow",
+   "segs": [
+    "b",
+    "ow"
+   ],
+   "def": "A bow is a ribbon tied in a loop with two ends. This bow rhymes with go.",
+   "ask": [
+    "What would you put a bow on?"
+   ],
+   "sentence": "She tied a red bow in her hair.",
+   "hasWriteImg": true,
+   "adultDef": "In this lesson a bow is a ribbon or string tied in a loop, like on a present or in your hair. It rhymes with go. There is another word spelt bow, said to rhyme with cow, which means to bend forward.",
+   "emoji": "🎀"
+  },
+  {
+   "word": "coat",
+   "segs": [
+    "c",
+    "oa",
+    "t"
+   ],
+   "def": "A coat is a warm top you wear over your clothes.",
+   "ask": [
+    "When do you put on your coat?"
+   ],
+   "sentence": "Put on your coat, it is cold.",
+   "hasWriteImg": true,
+   "adultDef": "A coat is a piece of clothing that you wear over your other clothes to keep warm or dry. You might wear a coat in the rain or in winter. A coat can also be a layer of paint.",
+   "emoji": "🧥"
+  },
+  {
+   "word": "boat",
+   "segs": [
+    "b",
+    "oa",
+    "t"
+   ],
+   "def": "A boat is a small vehicle that floats and carries people on water.",
+   "ask": [
+    "Where would you go in a boat?"
+   ],
+   "sentence": "We sailed across the bay in a boat.",
+   "hasWriteImg": true,
+   "adultDef": "A boat is a vehicle that floats on water. Some boats have sails and some have motors. We use boats to fish, to travel and to have fun.",
+   "emoji": "⛵"
+  },
+  {
+   "word": "low",
+   "segs": [
+    "l",
+    "ow"
+   ],
+   "def": "Low means not high, close to the ground.",
+   "ask": [
+    "What is something low in your room?"
+   ],
+   "sentence": "The sun was low in the sky.",
+   "hasWriteImg": true,
+   "adultDef": "Low means not far above the ground. A low shelf is easy to reach. The opposite of low is high.",
+   "emoji": "⬇️"
+  },
+  {
+   "word": "snow",
+   "segs": [
+    "s",
+    "n",
+    "ow"
+   ],
+   "def": "Snow is soft white flakes of frozen water that fall from the sky.",
+   "ask": [
+    "What would you do in the snow?"
+   ],
+   "sentence": "We made a snowman in the deep snow.",
+   "hasWriteImg": true,
+   "adultDef": "Snow is made of tiny frozen drops of water that fall as soft white flakes when it is very cold. You can make a snowman or snowballs with it. Not every place has snow.",
+   "emoji": "❄️"
+  }
+ ]
+}

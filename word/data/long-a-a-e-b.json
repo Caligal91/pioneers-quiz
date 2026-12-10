@@ -1,0 +1,118 @@
+{
+ "target": {
+  "letter": "a_e",
+  "name": "long a",
+  "sound": "../vowels/g-long-a.mp3",
+  "letters": [
+   "a",
+   "e"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "made",
+   "segs": [
+    "m",
+    "a",
+    "d",
+    "e"
+   ],
+   "def": "Made means you built or created something.",
+   "ask": [
+    "What have you made at school this week?"
+   ],
+   "sentence": "Mum made a big pot of soup for dinner.",
+   "hasWriteImg": true,
+   "adultDef": "Made is the word for something that someone has already built, cooked or created. It comes from make. For example, 'Mum made a cake' means the cake is finished.",
+   "emoji": "🛠️"
+  },
+  {
+   "word": "tape",
+   "segs": [
+    "t",
+    "a",
+    "p",
+    "e"
+   ],
+   "def": "Tape is a sticky strip that holds things together.",
+   "ask": [
+    "What would you stick together with tape?"
+   ],
+   "sentence": "I used sticky tape to wrap the present.",
+   "hasWriteImg": true,
+   "adultDef": "Tape is a thin, sticky strip that holds paper and other things together. We use it to wrap presents and to fix a torn page. It usually comes in a roll that you tear into pieces.",
+   "emoji": "📼"
+  },
+  {
+   "word": "plate",
+   "segs": [
+    "p",
+    "l",
+    "a",
+    "t",
+    "e"
+   ],
+   "def": "A plate is a flat dish that you put your food on.",
+   "ask": [
+    "What is your favourite food to put on a plate?"
+   ],
+   "sentence": "Put the sandwich on the plate, please.",
+   "hasWriteImg": true,
+   "adultDef": "A plate is a flat, round dish that we eat our meals from. Plates are made of china, plastic or metal. We carry them to the table and wash them after the meal.",
+   "emoji": "🍽️"
+  },
+  {
+   "word": "flame",
+   "segs": [
+    "f",
+    "l",
+    "a",
+    "m",
+    "e"
+   ],
+   "def": "A flame is the bright, hot part of a fire.",
+   "ask": [
+    "Where have you seen a flame, like on a candle?"
+   ],
+   "sentence": "The candle flame was hot and bright.",
+   "hasWriteImg": true,
+   "adultDef": "A flame is the glowing, moving part of a fire that you can see, like on a candle. Flames are very hot, so we keep our hands away from them. A grown-up should always be there when there is a flame.",
+   "emoji": "🔥"
+  },
+  {
+   "word": "shake",
+   "segs": [
+    "sh",
+    "a",
+    "k",
+    "e"
+   ],
+   "def": "To shake is to move something up and down or side to side, quickly.",
+   "ask": [
+    "What do you like to shake, like a bottle or a rattle?"
+   ],
+   "sentence": "Please shake the bottle before you pour.",
+   "hasWriteImg": true,
+   "adultDef": "To shake means to move something quickly backwards and forwards or up and down. We shake a bottle to mix what is inside it. We also shake hands when we meet someone.",
+   "emoji": "🥛"
+  },
+  {
+   "word": "cake",
+   "segs": [
+    "c",
+    "a",
+    "k",
+    "e"
+   ],
+   "def": "A cake is a sweet food that is baked in the oven.",
+   "ask": [
+    "What is your favourite kind of cake?"
+   ],
+   "sentence": "We ate chocolate cake at the party.",
+   "hasWriteImg": true,
+   "adultDef": "A cake is a soft, sweet food made from flour, eggs, butter and sugar and baked in the oven. People often have a cake on their birthday, with candles on top. A cake can have icing and lots of tasty toppings.",
+   "emoji": "🎂"
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "id": "cont-r-are-b",
+ "sound": "air",
+ "letter": "",
+ "big": "are",
+ "pure": "../word/audio/care.mp3",
+ "akey": "air",
+ "split": false,
+ "words": [
+  "dare",
+  "stare",
+  "glare",
+  "share",
+  "care"
+ ],
+ "sentences": [
+  "I dare my brother to jump over the puddle.",
+  "It is not kind to stare at people.",
+  "The glare from the sun was very bright.",
+  "I like to share my toys with my friends.",
+  "I take care of my pet every day."
+ ],
+ "example": "care",
+ "exampleHtml": "c<b>are</b>",
+ "hunt": {
+  "yes": [
+   "dare",
+   "stare",
+   "glare",
+   "share",
+   "care",
+   "flare",
+   "rare",
+   "scare",
+   "square",
+   "spare"
+  ],
+  "no": {
+   "car": "ar sound",
+   "star": "ar sound",
+   "cat": "short a",
+   "bed": "short e",
+   "fish": "short i",
+   "sun": "short u",
+   "fork": "or sound",
+   "boat": "long o"
+  },
+  "graphemes": [
+   "are"
+  ]
+ },
+ "homehunt": [
+  "spare",
+  "square",
+  "glare",
+  "share",
+  "stare"
+ ],
+ "learnt": [
+  "the air sound",
+  "the letters a, r and e work together to say air: are",
+  "dare, stare, glare, share, care",
+  "ar or are? (car → care)"
+ ],
+ "contrast": {
+  "split": false,
+  "a": "ar",
+  "b": "are",
+  "aLabel": "ar",
+  "bLabel": "are",
+  "aName": "ar sound",
+  "bName": "air sound",
+  "aSound": "../vowels/g-ar.mp3",
+  "bSound": "../word/audio/care.mp3",
+  "amouth": "mouth wide open and relaxed, like at the doctor: ahh",
+  "bmouth": "mouth open, then a little smile: air",
+  "note": "Tap a word to hear it. The letter e on the end changes the sound! The a, r and e work together to say air.",
+  "pairs": [
+   [
+    "car",
+    "care"
+   ],
+   [
+    "star",
+    "stare"
+   ],
+   [
+    "scar",
+    "scare"
+   ],
+   [
+    "jar",
+    "share"
+   ]
+  ],
+  "listen": [
+   "car",
+   "care",
+   "star",
+   "stare",
+   "scar",
+   "scare",
+   "jar",
+   "share"
+  ],
+  "read": [
+   [
+    "car",
+    "care"
+   ],
+   [
+    "star",
+    "stare"
+   ],
+   [
+    "scar",
+    "scare"
+   ]
+  ],
+  "bset": [
+   "care",
+   "stare",
+   "scare",
+   "share"
+  ],
+  "hlA": "ar(?!e)",
+  "hlB": "are",
+  "rq": "Which word has the air sound?",
+  "wrongRead": "Look at the end of the word. Is there an e after the r?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a picnic…",
+   "stem": "I'm going on a picnic and I'm sharing",
+   "tip": "Tutor starts: \"I'm going on a picnic and I'm sharing a cake.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "cake",
+     "say": "a cake"
+    },
+    {
+     "w": "apple",
+     "say": "an apple"
+    },
+    {
+     "w": "sandwich",
+     "say": "a sandwich"
+    },
+    {
+     "w": "grapes",
+     "say": "some grapes"
+    },
+    {
+     "w": "cheese",
+     "say": "some cheese"
+    },
+    {
+     "w": "cupcake",
+     "say": "a cupcake"
+    },
+    {
+     "w": "lemon",
+     "say": "some lemonade"
+    },
+    {
+     "w": "jam",
+     "say": "some jam"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🤝",
+     "What is your favourite thing to share?"
+    ],
+    [
+     "🤝",
+     "Who do you like to share with?"
+    ],
+    [
+     "🤝",
+     "How does it feel when someone shares with you?"
+    ]
+   ],
+   [
+    [
+     "🐶",
+     "How do you take care of a pet?"
+    ],
+    [
+     "🐶",
+     "What do pets need to stay happy?"
+    ],
+    [
+     "🐶",
+     "Which pet would you like to take care of?"
+    ]
+   ],
+   [
+    [
+     "👀",
+     "What would you like to stare at for a long time?"
+    ],
+    [
+     "👀",
+     "Why is it not kind to stare at people?"
+    ],
+    [
+     "👀",
+     "What can you see out of your window right now?"
+    ]
+   ],
+   [
+    [
+     "☀️",
+     "Why do we wear sunglasses when it is bright?"
+    ],
+    [
+     "☀️",
+     "What is the brightest thing you have seen?"
+    ],
+    [
+     "☀️",
+     "What do you do when the sun is in your eyes?"
+    ]
+   ],
+   [
+    [
+     "🎯",
+     "What is the bravest thing you have done?"
+    ],
+    [
+     "🎯",
+     "What game could you dare a friend to play?"
+    ],
+    [
+     "🎯",
+     "What would you try if you were brave?"
+    ]
+   ],
+   [
+    [
+     "🧺",
+     "What would you put in a picnic basket?"
+    ],
+    [
+     "🧺",
+     "Where would you like to have a picnic?"
+    ],
+    [
+     "🧺",
+     "Who would you take on a picnic?"
+    ]
+   ],
+   [
+    [
+     "🍰",
+     "What is your favourite thing to bake?"
+    ],
+    [
+     "🍰",
+     "How would you share a cake with five friends?"
+    ],
+    [
+     "🍰",
+     "What do you like to eat at a party?"
+    ]
+   ],
+   [
+    [
+     "🏖️",
+     "What would you do on a day at the beach?"
+    ],
+    [
+     "🏖️",
+     "What do you take when you go to the beach?"
+    ],
+    [
+     "🏖️",
+     "What is your favourite thing about summer?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to share my snacks with my friends.",
+   "I once had a staring contest with a giraffe and won!",
+   "I help take care of my pet."
+  ],
+  "lie": 1
+ },
+ "prev": "dge-ge-b",
+ "next": "cont-r-ear-er-sound-b",
+ "nextStory": null,
+ "letterOpts": [
+  "are",
+  "air",
+  "ear"
+ ],
+ "guide": {
+  "nonwords": [
+   "zare",
+   "blare",
+   "nare"
+  ],
+  "dictWords": [
+   "care",
+   "share",
+   "stare"
+  ],
+  "dictSentence": "We share and care.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/d/ /are/ → dare",
+   "/sh/ /are/ → share",
+   "/c/ /are/ → care"
+  ],
+  "mouth": "mouth open, then a little smile: air",
+  "keyword": "care",
+  "common": "Reading are words like car (care said like car). The e on the end makes the a, r and e work together to say air, so say are as one sound.",
+  "endResult": [
+   "read and spell the 5 are words (dare, stare, glare, share, care)",
+   "find are in any decodable reader",
+   "tell ar sound from air sound (car/care)",
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:dare",
+     "wordlab:stare",
+     "wordlab:glare"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the air sound and the keyword care",
+     "Child finds are words and says the letters a, r and e work together to say air",
+     "Done the 6 small steps on dare, stare and glare"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (share and care are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:share",
+     "wordlab:care",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 5 words done with the 6 small steps",
+     "Child can tell car from care by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the are words and you highlight them. (From Level 2 up. Level 1 prints the are in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 5 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:care",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "flare",
+   "scare",
+   "zare",
+   "blare"
+  ]
+ },
+ "recapText": "We spell the <b>air</b> sound with <b>are</b>, like in c<b>are</b> and sh<b>are</b>. Tap me to hear it!",
+ "title": "air (are)",
+ "warm": [
+  "hinge",
+  "fridge",
+  "large",
+  "badge",
+  "judge",
+  "strange"
+ ],
+ "warmNote": "words from the lesson before",
+ "wotd": "share",
+ "purpose": {
+  "mission": "Learn a new way to spell the air sound!",
+  "hands": "Today you will learn the secret of are.",
+  "cards": [
+   [
+    "🤝",
+    "It is hiding in kind words: you can read <b>share</b> and <b>care</b> in every school rule!"
+   ],
+   [
+    "👀",
+    "You can write <b>stare</b> and <b>glare</b> to show how a character looks in a story."
+   ],
+   [
+    "🎯",
+    "You can read <b>dare</b> in games like truth or dare."
+   ],
+   [
+    "📖",
+    "You can spell <b>care</b> in notes and cards to say you care about someone."
+   ]
+  ]
+ },
+ "emoji": {
+  "apple": "🍎",
+  "badge": "🏅",
+  "care": "🤗",
+  "cheese": "🧀",
+  "cupcake": "🧁",
+  "dare": "🎯",
+  "fish": "🐟",
+  "flare": "🔥",
+  "fork": "🍴",
+  "fridge": "🧊",
+  "glare": "🌞",
+  "grapes": "🍇",
+  "hinge": "🚪",
+  "jam": "🍓",
+  "judge": "⚖️",
+  "large": "🐘",
+  "lemon": "🍋",
+  "rare": "💎",
+  "sandwich": "🥪",
+  "scare": "😱",
+  "share": "🤝",
+  "spare": "🛞",
+  "square": "🟦",
+  "star": "⭐",
+  "stare": "👀",
+  "strange": "🤔",
+  "sun": "☀️"
+ },
+ "contrastTitle": null
+}

@@ -1,0 +1,511 @@
+{
+ "id": "homophones-1-b",
+ "sound": "homophone",
+ "letter": "",
+ "big": "homophones",
+ "pure": "../word/audio/buy.mp3",
+ "akey": "homophone",
+ "split": false,
+ "words": [
+  "buy",
+  "by",
+  "bye",
+  "know",
+  "no",
+  "to",
+  "too",
+  "two"
+ ],
+ "sentences": [
+  "I will buy a new pencil case today.",
+  "We sat by the river and ate lunch.",
+  "I wave and say bye to my nan.",
+  "Do you know the answer to this one?",
+  "No, thank you, I do not want any.",
+  "We walk to school with our dog.",
+  "It is too hot to play outside.",
+  "I have two pet fish at home."
+ ],
+ "example": "buy",
+ "exampleHtml": "b<b>uy</b>",
+ "hunt": {
+  "yes": [
+   "buy",
+   "by",
+   "bye",
+   "know",
+   "no",
+   "to",
+   "too",
+   "two",
+   "toe",
+   "sun"
+  ],
+  "no": {
+   "cat": "short a: no homophone",
+   "pig": "short i: no homophone",
+   "bed": "short e: no homophone",
+   "bus": "short u: no homophone",
+   "tree": "one spelling",
+   "milk": "one spelling",
+   "hand": "one spelling",
+   "frog": "one spelling"
+  }
+ },
+ "homehunt": [
+  "sun",
+  "flower",
+  "hair",
+  "eye",
+  "pair of socks"
+ ],
+ "learnt": [
+  "homophones sound the same but are spelt differently",
+  "buy, by and bye sound the same",
+  "know and no sound the same",
+  "to, too and two sound the same"
+ ],
+ "contrast": {
+  "a": "long i",
+  "b": "long o",
+  "aLabel": "long i",
+  "bLabel": "long o",
+  "aName": "long i",
+  "bName": "long o",
+  "hlA": "uy|ye|y",
+  "hlB": "ow|o",
+  "bset": [
+   "know",
+   "no",
+   "go",
+   "so"
+  ],
+  "aSound": "../word/audio/buy.mp3",
+  "bSound": "../word/audio/no.mp3",
+  "amouth": "your mouth opens wide, then closes into a smile: eye",
+  "bmouth": "your lips make a round O shape: oh",
+  "note": "Tap a word to hear it. Buy, by and bye sound exactly the same. Know and no sound the same too!",
+  "lq": "Listen to the word. Do you hear long i or long o?",
+  "rq": "Which word has the long o sound?",
+  "wrongListen": "Listen again… does it say eye or oh? 👂",
+  "wrongRead": "Look at the word. Which one says oh?",
+  "pairs": [
+   [
+    "buy",
+    "know"
+   ],
+   [
+    "by",
+    "no"
+   ],
+   [
+    "bye",
+    "go"
+   ],
+   [
+    "my",
+    "so"
+   ]
+  ],
+  "listen": [
+   "buy",
+   "know",
+   "bye",
+   "no",
+   "by",
+   "go",
+   "my",
+   "so"
+  ],
+  "read": [
+   [
+    "by",
+    "no"
+   ],
+   [
+    "my",
+    "go"
+   ],
+   [
+    "bye",
+    "so"
+   ]
+  ],
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the shops…",
+   "stem": "I'm going to the shops to buy",
+   "tip": "Tutor starts: \"I'm going to the shops to buy an apple.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "apple",
+     "say": "an apple"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "ball",
+     "say": "a ball"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "umbrella",
+     "say": "an umbrella"
+    },
+    {
+     "w": "bottle",
+     "say": "a bottle"
+    },
+    {
+     "w": "wallet",
+     "say": "a wallet"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🛍️",
+     "What would you buy with five dollars?"
+    ],
+    [
+     "🛍️",
+     "Where do you go to buy food?"
+    ],
+    [
+     "🛍️",
+     "What is the best thing you have ever bought?"
+    ]
+   ],
+   [
+    [
+     "👋",
+     "Who do you say bye to every morning?"
+    ],
+    [
+     "👋",
+     "What is a fun way to wave bye?"
+    ],
+    [
+     "👋",
+     "How else can you say goodbye?"
+    ]
+   ],
+   [
+    [
+     "🧠",
+     "What is something you know how to do really well?"
+    ],
+    [
+     "🧠",
+     "What do you know about dogs?"
+    ],
+    [
+     "🧠",
+     "What would you like to know about space?"
+    ]
+   ],
+   [
+    [
+     "🚫",
+     "What is something you say no to?"
+    ],
+    [
+     "🚫",
+     "When is it a good idea to say no?"
+    ],
+    [
+     "🚫",
+     "What would you say no to eating?"
+    ]
+   ],
+   [
+    [
+     "2️⃣",
+     "What do you have two of?"
+    ],
+    [
+     "2️⃣",
+     "What can you do with two hands?"
+    ],
+    [
+     "2️⃣",
+     "What would you do with two wishes?"
+    ]
+   ],
+   [
+    [
+     "➡️",
+     "How do you get to school?"
+    ],
+    [
+     "➡️",
+     "Where would you like to go on holiday?"
+    ],
+    [
+     "➡️",
+     "Who do you like to talk to?"
+    ]
+   ],
+   [
+    [
+     "➕",
+     "What is too hot to eat?"
+    ],
+    [
+     "➕",
+     "What is too big to fit in your bag?"
+    ],
+    [
+     "➕",
+     "What is too heavy for you to lift?"
+    ]
+   ],
+   [
+    [
+     "📍",
+     "What is by your bed at night?"
+    ],
+    [
+     "📍",
+     "What do you like to sit by?"
+    ],
+    [
+     "📍",
+     "What is by your front door?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to say bye to my friends at school.",
+   "I know a cat that can drive a bus!",
+   "I have two hands."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "homophones",
+  "rhymes",
+  "opposites"
+ ],
+ "guide": {
+  "nonwords": [
+   "suy",
+   "knoe",
+   "plye"
+  ],
+  "dictWords": [
+   "buy",
+   "know",
+   "two"
+  ],
+  "dictSentence": "I know I can buy two apples.",
+  "tricky": [
+   "said",
+   "was",
+   "they"
+  ],
+  "pa": [
+   "/b/ /uy/ → buy",
+   "/n/ /o/ → no",
+   "/t/ /oo/ → two"
+  ],
+  "mouth": "buy, by and bye all say long i: your mouth opens wide, then smiles. Know and no say long o: your lips make a round O.",
+  "keyword": "buy",
+  "common": "Mixing up the spellings, like writing to when you mean two. Think about what the word means in the sentence before you spell it.",
+  "endResult": [
+   "read and spell the 8 homophone words (buy, by, bye, know, no, to, too, two)",
+   "find homophones in any decodable reader",
+   "pick the right homophone for the meaning",
+   "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:buy",
+     "wordlab:by",
+     "wordlab:bye"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the homophone sound and the keyword buy",
+     "Child finds homophones words and says words can sound the same but be spelt differently",
+     "Done the 6 small steps on buy, by and bye"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (know, no and to are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:know",
+     "wordlab:no",
+     "wordlab:to",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 8 words done with the 6 small steps",
+     "Child can say which spelling fits the meaning (buy, by, bye)",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the homophones words and you highlight them. (From Level 2 up. Level 1 prints the homophones in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 8 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:two",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "toe",
+   "sun",
+   "suy",
+   "knoe"
+  ]
+ },
+ "recapText": "<b>Homophones</b> are words that sound the same but are spelt differently, like <b>buy</b>, <b>by</b> and <b>bye</b>. Tap me to hear it!",
+ "title": "Homophones (1)",
+ "warm": [
+  "song",
+  "king",
+  "ring",
+  "swing",
+  "string",
+  "hang"
+ ],
+ "warmNote": "ng words from the lesson before",
+ "wotd": "buy",
+ "purpose": {
+  "mission": "Learn words that sound the same but are spelt differently!",
+  "hands": "Today you will learn the secret of homophones.",
+  "cards": [
+   [
+    "🛍️",
+    "You can write about what you <b>buy</b> at the shops and spell it right."
+   ],
+   [
+    "👋",
+    "You can write a card that says <b>bye</b> to a friend who is moving away."
+   ],
+   [
+    "🧠",
+    "You can write about what you <b>know</b> and pick the right word every time."
+   ],
+   [
+    "2️⃣",
+    "You can tell <b>to</b>, <b>too</b> and <b>two</b> apart when you read and write."
+   ]
+  ]
+ },
+ "emoji": {
+  "buy": "🛍️",
+  "bye": "👋",
+  "go": "🚶",
+  "hang": "🪝",
+  "king": "🤴",
+  "know": "🧠",
+  "no": "🚫",
+  "ring": "💍",
+  "so": "👉",
+  "song": "🎵",
+  "string": "🧵",
+  "swing": "🛝",
+  "to": "➡️",
+  "toe": "🦶",
+  "too": "➕",
+  "two": "2️⃣",
+  "wallet": "👛"
+ },
+ "contrastTitle": null
+}

@@ -1,0 +1,108 @@
+{
+ "target": {
+  "letter": "kn",
+  "name": "kn (silent k)",
+  "sound": "../word/audio/knock.mp3",
+  "letters": [
+   "kn"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "knock",
+   "segs": [
+    "kn",
+    "o",
+    "ck"
+   ],
+   "def": "Knock means to hit a door with your hand to say you are there.",
+   "ask": [
+    "When do you knock on a door?"
+   ],
+   "sentence": "Please knock on the door before you come in.",
+   "hasWriteImg": true,
+   "adultDef": "To knock means to tap on something, like a door, so people know you are there. We knock before we go into someone's room. The k is silent, so knock starts with n.",
+   "emoji": "✊"
+  },
+  {
+   "word": "knife",
+   "segs": [
+    "kn",
+    "i",
+    "f",
+    "e"
+   ],
+   "def": "A knife is a tool with a sharp edge for cutting.",
+   "ask": [
+    "How do we stay safe around a knife?"
+   ],
+   "sentence": "Use a knife and fork to cut your food.",
+   "hasWriteImg": true,
+   "adultDef": "A knife is a tool with a sharp edge that we use to cut food. We must be very careful with a knife and ask a grown-up to help. The k at the start is silent.",
+   "emoji": "🔪"
+  },
+  {
+   "word": "knee",
+   "segs": [
+    "kn",
+    "ee"
+   ],
+   "def": "Your knee is the bendy part in the middle of your leg.",
+   "ask": [
+    "What do you do with your knees?"
+   ],
+   "sentence": "I grazed my knee when I fell off my bike.",
+   "hasWriteImg": true,
+   "adultDef": "Your knee is the joint in the middle of your leg that lets you bend it. You use your knees to walk, run, jump and kneel. The k in knee is silent.",
+   "emoji": "🦵"
+  },
+  {
+   "word": "knight",
+   "segs": [
+    "kn",
+    "igh",
+    "t"
+   ],
+   "def": "A knight was a soldier long ago who rode a horse and wore armour.",
+   "ask": [
+    "What would you do if you were a knight?"
+   ],
+   "sentence": "The brave knight rode a white horse.",
+   "hasWriteImg": true,
+   "adultDef": "A knight was a brave soldier in the olden days who wore metal armour and rode a horse. Knights often served a king or queen. Knight sounds just like the word night.",
+   "emoji": "🛡️"
+  },
+  {
+   "word": "knit",
+   "segs": [
+    "kn",
+    "i",
+    "t"
+   ],
+   "def": "Knit means to make clothes from wool with two long needles.",
+   "ask": [
+    "What would you like to knit?"
+   ],
+   "sentence": "Nan likes to knit warm socks for winter.",
+   "hasWriteImg": true,
+   "adultDef": "To knit means to make cloth from wool or yarn using two long needles. People knit things like scarves, hats and jumpers. The k is silent in knit.",
+   "emoji": "🧶"
+  },
+  {
+   "word": "knew",
+   "segs": [
+    "kn",
+    "ew"
+   ],
+   "def": "Knew means you already had the answer in your mind.",
+   "ask": [
+    "What is something you knew before today?"
+   ],
+   "sentence": "I knew the answer to the quiz question.",
+   "hasWriteImg": true,
+   "adultDef": "Knew is the word for what happened before now. If you knew something, you had it in your mind already. Today we say know, and yesterday we said knew.",
+   "emoji": "💡"
+  }
+ ]
+}

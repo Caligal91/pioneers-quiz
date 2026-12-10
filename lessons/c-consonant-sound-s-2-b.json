@@ -1,0 +1,513 @@
+{
+ "id": "c-consonant-sound-s-2-b",
+ "sound": "soft c",
+ "letter": "",
+ "big": "c",
+ "pure": "../word/audio/city.mp3",
+ "akey": "softc",
+ "split": false,
+ "words": [
+  "ice",
+  "face",
+  "price",
+  "pencil",
+  "city",
+  "juicy",
+  "space"
+ ],
+ "sentences": [
+  "I put ice in my cold drink.",
+  "She has a big smile on her face.",
+  "The price of the ball is two dollars.",
+  "I wrote my name with a pencil.",
+  "We live in a big city near the sea.",
+  "The juicy orange dripped on my hands.",
+  "The rocket flew up into space."
+ ],
+ "example": "city",
+ "exampleHtml": "<b>c</b>ity",
+ "hunt": {
+  "yes": [
+   "ice",
+   "face",
+   "price",
+   "pencil",
+   "city",
+   "juicy",
+   "space",
+   "nice",
+   "rice",
+   "mice"
+  ],
+  "no": {
+   "cat": "hard c (k)",
+   "cup": "hard c (k)",
+   "car": "hard c (k)",
+   "cake": "hard c (k)",
+   "coat": "hard c (k)",
+   "cook": "hard c (k)",
+   "candle": "hard c (k)",
+   "camp": "hard c (k)"
+  },
+  "graphemes": [
+   "c"
+  ]
+ },
+ "homehunt": [
+  "pencil",
+  "ice",
+  "face",
+  "rice",
+  "mice"
+ ],
+ "learnt": [
+  "the letter c can say s (soft c)",
+  "c says s when e, i or y comes after it",
+  "ice, face, price, pencil, city, juicy, space",
+  "hard c or soft c? (cat → city)"
+ ],
+ "contrast": {
+  "a": "k",
+  "b": "s",
+  "aLabel": "hard c",
+  "bLabel": "soft c",
+  "aName": "hard c (k)",
+  "bName": "soft c (s)",
+  "split": false,
+  "aSound": "../word/audio/cat.mp3",
+  "bSound": "../word/audio/city.mp3",
+  "amouth": "back of the tongue lifts and pops: k, like in cat",
+  "bmouth": "teeth together, a thin hiss: sss, like in city",
+  "note": "Tap a word to hear it. The letter after the c decides. In front of e, i or y, c says s. In front of a, o or u, c says k.",
+  "pairs": [
+   [
+    "cat",
+    "city"
+   ],
+   [
+    "cup",
+    "cinema"
+   ],
+   [
+    "cake",
+    "cell"
+   ],
+   [
+    "coat",
+    "circle"
+   ]
+  ],
+  "listen": [
+   "cat",
+   "city",
+   "cup",
+   "cinema",
+   "cake",
+   "cell",
+   "coat",
+   "circle"
+  ],
+  "read": [
+   [
+    "cat",
+    "city"
+   ],
+   [
+    "cup",
+    "cinema"
+   ],
+   [
+    "cake",
+    "cell"
+   ]
+  ],
+  "hlA": "c(?=[aou])",
+  "hlB": "c(?=[eiy])",
+  "bset": [
+   "city",
+   "cinema",
+   "cell",
+   "circle"
+  ],
+  "lq": "Listen to the word. Does the c say k or s?",
+  "rq": "Which word has the soft c (the s sound)?",
+  "wrongListen": "Listen again… does the c say k or s? 👂",
+  "wrongRead": "Look at the letter after the c. Is it e, i or y?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the city…",
+   "stem": "I'm going to the city and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the city and I'm taking a pencil.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "pencil",
+     "say": "a pencil"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bike",
+     "say": "a bike"
+    },
+    {
+     "w": "cake",
+     "say": "some cake"
+    },
+    {
+     "w": "cup",
+     "say": "a cup"
+    },
+    {
+     "w": "car",
+     "say": "a car"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🧊",
+     "What do you like to put ice in?"
+    ],
+    [
+     "🧊",
+     "Have you ever made ice at home?"
+    ],
+    [
+     "🧊",
+     "What would you do with a giant block of ice?"
+    ]
+   ],
+   [
+    [
+     "😀",
+     "What makes you smile?"
+    ],
+    [
+     "😀",
+     "Can you pull your funniest face?"
+    ],
+    [
+     "😀",
+     "What face do you make when you taste something sour?"
+    ]
+   ],
+   [
+    [
+     "💲",
+     "What would you buy with five dollars?"
+    ],
+    [
+     "💲",
+     "How do you know the price of something in a shop?"
+    ],
+    [
+     "💲",
+     "What is the most expensive thing you have seen?"
+    ]
+   ],
+   [
+    [
+     "✏️",
+     "What do you like to draw with a pencil?"
+    ],
+    [
+     "✏️",
+     "What colour pencils do you like best?"
+    ],
+    [
+     "✏️",
+     "What would you do with a pencil that never ran out?"
+    ]
+   ],
+   [
+    [
+     "🏙️",
+     "Would you like to live in a city? Why?"
+    ],
+    [
+     "🏙️",
+     "What do you see in a big city?"
+    ],
+    [
+     "🏙️",
+     "What is the tallest building you have seen?"
+    ]
+   ],
+   [
+    [
+     "🍊",
+     "What is the juiciest fruit you have eaten?"
+    ],
+    [
+     "🍊",
+     "What do you do when juice drips on you?"
+    ],
+    [
+     "🍊",
+     "What juice do you like to drink?"
+    ]
+   ],
+   [
+    [
+     "🚀",
+     "Would you like to go to space? Why?"
+    ],
+    [
+     "🚀",
+     "What would you take in a space rocket?"
+    ],
+    [
+     "🚀",
+     "What do you think the Moon smells like?"
+    ]
+   ],
+   [
+    [
+     "🍚",
+     "Do you like rice? How do you like to eat it?"
+    ],
+    [
+     "🍚",
+     "What is your favourite food with rice?"
+    ],
+    [
+     "🍚",
+     "Have you ever helped cook rice?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I have drawn a picture of a city.",
+   "I once saw a mouse driving a rocket into space!",
+   "I like to eat juicy oranges."
+  ],
+  "lie": 1
+ },
+ "prev": "s-consonant-sound-s-1-b",
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "c",
+  "s",
+  "k"
+ ],
+ "guide": {
+  "nonwords": [
+   "cice",
+   "cyne",
+   "ceb"
+  ],
+  "dictWords": [
+   "ice",
+   "face",
+   "city"
+  ],
+  "dictSentence": "The city has a nice place.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/ie/ /s/ → ice",
+   "/f/ /ay/ /s/ → face",
+   "/s/ /i/ /t/ /ee/ → city"
+  ],
+  "mouth": "teeth close together, tongue behind them, a thin hiss: ssss",
+  "keyword": "city",
+  "common": "Reading the c as k (kity for city, kice for ice) or spelling the s sound with the letter s (sity for city). Check the letter after the c: e, i or y means the c says s.",
+  "endResult": [
+   "read and spell the 7 soft c words (ice, face, price, pencil, city, juicy, space)",
+   "find c in any decodable reader",
+   "tell hard c (k) from soft c (s) (cat/city)",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:ice",
+     "wordlab:face",
+     "wordlab:price"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the soft c sound and the keyword city",
+     "Child finds c words and says Child finds c words and says c says s when e, i or y comes after it",
+     "Done the 6 small steps on ice, face and price"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (pencil, city and juicy are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:pencil",
+     "wordlab:city",
+     "wordlab:juicy",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can tell cat from city by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the c words and you highlight them. (From Level 2 up. Level 1 prints the c in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:space",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "nice",
+   "rice",
+   "cice",
+   "cyne"
+  ]
+ },
+ "recapText": "The letter <b>c</b> can say <b>s</b>, like in <b>c</b>ity and fa<b>c</b>e. It happens when e, i or y comes after it. Tap me to hear it!",
+ "title": "Soft c (s)",
+ "warm": [
+  "six",
+  "ask",
+  "slide",
+  "soft",
+  "spin",
+  "sweet"
+ ],
+ "warmNote": "s words from the lesson before",
+ "wotd": "pencil",
+ "purpose": {
+  "mission": "Learn when the letter c says s!",
+  "hands": "Today you will learn a second sound for the letter c.",
+  "cards": [
+   [
+    "✏️",
+    "You can spell <b>pencil</b> when you write your school lists."
+   ],
+   [
+    "🏙️",
+    "You can write about <b>city</b> trips in your news."
+   ],
+   [
+    "🚀",
+    "You can spell <b>space</b> in stories about rockets and planets."
+   ],
+   [
+    "🍊",
+    "You can write about food that is <b>juicy</b> and <b>ice</b> that is cold."
+   ]
+  ]
+ },
+ "emoji": {
+  "ask": "🙋",
+  "cell": "🔬",
+  "cinema": "🎬",
+  "circle": "⭕",
+  "city": "🏙️",
+  "face": "😀",
+  "ice": "🧊",
+  "juicy": "🍊",
+  "mice": "🐭",
+  "nice": "😊",
+  "price": "💲",
+  "rice": "🍚",
+  "slide": "🛝",
+  "soft": "🧸",
+  "space": "🚀",
+  "spin": "🌀",
+  "sweet": "🍬"
+ },
+ "contrastTitle": null
+}

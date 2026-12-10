@@ -1,0 +1,512 @@
+{
+ "id": "j-final-consonant-sound-j-1-b",
+ "sound": "j",
+ "letter": "",
+ "big": "j",
+ "pure": "../word/audio/jam.mp3",
+ "akey": "j",
+ "split": false,
+ "words": [
+  "jacket",
+  "joke",
+  "jelly",
+  "jam",
+  "join",
+  "jar",
+  "juice"
+ ],
+ "sentences": [
+  "I wore my jacket in the cold.",
+  "He told a funny joke at lunch.",
+  "We ate red jelly at the party.",
+  "I spread jam on my toast.",
+  "Can I join your game?",
+  "Mum put the jam in a jar.",
+  "I drank orange juice at breakfast."
+ ],
+ "example": "jam",
+ "exampleHtml": "<b>j</b>am",
+ "hunt": {
+  "yes": [
+   "jacket",
+   "joke",
+   "jelly",
+   "jam",
+   "join",
+   "jar",
+   "juice",
+   "jump",
+   "jug",
+   "jet"
+  ],
+  "no": {
+   "yawn": "no j",
+   "yell": "no j",
+   "yes": "no j",
+   "yellow": "no j",
+   "dog": "no j",
+   "bag": "no j",
+   "hat": "no j",
+   "sun": "no j"
+  },
+  "graphemes": [
+   "j"
+  ]
+ },
+ "homehunt": [
+  "jacket",
+  "jar",
+  "jug",
+  "jam",
+  "juice"
+ ],
+ "learnt": [
+  "the j sound at the start of a word",
+  "jacket, joke, jelly, jam, join, jar, juice",
+  "j is the letter for the j sound at the start",
+  "j or y? (yam → jam)"
+ ],
+ "contrast": {
+  "a": "y",
+  "b": "j",
+  "aLabel": "y",
+  "bLabel": "j",
+  "aName": "y sound",
+  "bName": "j sound",
+  "split": false,
+  "aSound": "../word/audio/yam.mp3",
+  "bSound": "../word/audio/jam.mp3",
+  "amouth": "tongue lifted near the roof, a gentle glide: y, like in yam",
+  "bmouth": "lips pushed forward, tongue near the roof, a buzzing j: like in jam",
+  "note": "Tap a word to hear it. Changing y to j makes a different word!",
+  "pairs": [
+   [
+    "yam",
+    "jam"
+   ],
+   [
+    "yet",
+    "jet"
+   ],
+   [
+    "yellow",
+    "jelly"
+   ],
+   [
+    "yolk",
+    "joke"
+   ]
+  ],
+  "listen": [
+   "yam",
+   "jam",
+   "yet",
+   "jet",
+   "yellow",
+   "jelly",
+   "yolk",
+   "joke"
+  ],
+  "read": [
+   [
+    "yam",
+    "jam"
+   ],
+   [
+    "yet",
+    "jet"
+   ],
+   [
+    "yellow",
+    "jelly"
+   ]
+  ],
+  "hlA": "y",
+  "hlB": "j",
+  "bset": [
+   "jam",
+   "jet",
+   "jelly",
+   "joke"
+  ],
+  "wrongListen": "Listen again… is it y or j? 👂"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a trip…",
+   "stem": "I'm going on a trip and I'm packing",
+   "tip": "Tutor starts: \"I'm going on a trip and I'm packing a jacket.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "jacket",
+     "say": "a jacket"
+    },
+    {
+     "w": "jar",
+     "say": "a jar of jam"
+    },
+    {
+     "w": "juice",
+     "say": "some juice"
+    },
+    {
+     "w": "jug",
+     "say": "a jug"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "bike",
+     "say": "a bike"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🧥",
+     "What colour is your favourite jacket?"
+    ],
+    [
+     "🧥",
+     "When do you need a jacket?"
+    ],
+    [
+     "🧥",
+     "What would you put on a super jacket?"
+    ]
+   ],
+   [
+    [
+     "😂",
+     "What is the funniest joke you know?"
+    ],
+    [
+     "😂",
+     "Who makes you laugh the most?"
+    ],
+    [
+     "😂",
+     "What makes a good joke?"
+    ]
+   ],
+   [
+    [
+     "🍮",
+     "What colour jelly do you like best?"
+    ],
+    [
+     "🍮",
+     "What would you put in a jelly?"
+    ],
+    [
+     "🍮",
+     "Have you been to a party with jelly?"
+    ]
+   ],
+   [
+    [
+     "🍓",
+     "What kind of jam do you like?"
+    ],
+    [
+     "🍓",
+     "What do you like to spread on toast?"
+    ],
+    [
+     "🍓",
+     "What would you put in a jam sandwich?"
+    ]
+   ],
+   [
+    [
+     "🤝",
+     "Who would you like to join for lunch?"
+    ],
+    [
+     "🤝",
+     "What club would you like to join?"
+    ],
+    [
+     "🤝",
+     "How do you join a game at lunch?"
+    ]
+   ],
+   [
+    [
+     "🫙",
+     "What do you keep in a jar?"
+    ],
+    [
+     "🫙",
+     "What would you collect in a big jar?"
+    ],
+    [
+     "🫙",
+     "What is the biggest jar you have seen?"
+    ]
+   ],
+   [
+    [
+     "🧃",
+     "What juice do you like to drink?"
+    ],
+    [
+     "🧃",
+     "What fruit makes the best juice?"
+    ],
+    [
+     "🧃",
+     "How would you make juice?"
+    ]
+   ],
+   [
+    [
+     "🦘",
+     "Can you jump like a kangaroo?"
+    ],
+    [
+     "🦘",
+     "How high can you jump?"
+    ],
+    [
+     "🦘",
+     "What would you jump over?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like jam on my toast.",
+   "I once drank a whole jar of juice in a minute!",
+   "I can tell a funny joke."
+  ],
+  "lie": 1
+ },
+ "prev": "c-final-consonant-sound-k-3-b",
+ "next": "k-final-consonant-sound-k-2-b",
+ "nextStory": null,
+ "letterOpts": [
+  "j",
+  "g",
+  "dg"
+ ],
+ "guide": {
+  "nonwords": [
+   "jip",
+   "jeb",
+   "jotch"
+  ],
+  "dictWords": [
+   "jam",
+   "jar",
+   "joke"
+  ],
+  "dictSentence": "I put jam in the jar.",
+  "tricky": [
+   "said",
+   "was",
+   "you"
+  ],
+  "pa": [
+   "/j/ /a/ /m/ → jam",
+   "/j/ /o/ /k/ → joke",
+   "/j/ /ar/ → jar"
+  ],
+  "mouth": "lips pushed forward, tongue near the roof of the mouth, a buzzy j",
+  "keyword": "jam",
+  "common": "Spelling the j sound with g (gam for jam) or mixing j with y (yam for jam). The letter j is for the j sound at the start of a word.",
+  "endResult": [
+   "read and spell the 7 j words (jacket, joke, jelly, jam, join, jar, juice)",
+   "find j in any decodable reader",
+   "tell y sound from j sound (yam/jam)",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:jacket",
+     "wordlab:joke",
+     "wordlab:jelly"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the j sound and the keyword jam",
+     "Child finds j words and says Child finds j words and says the j sound at the start",
+     "Done the 6 small steps on jacket, joke and jelly"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (jam, join and jar are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:jam",
+     "wordlab:join",
+     "wordlab:jar",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can tell yam from jam by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the j words and you highlight them. (From Level 2 up. Level 1 prints the j in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:juice",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "jump",
+   "jug",
+   "jip",
+   "jeb"
+  ]
+ },
+ "recapText": "The letter <b>j</b> says <b>j</b>, like in <b>j</b>am and <b>j</b>uice. Tap me to hear it!",
+ "title": "Consonant sound j",
+ "warm": [
+  "magic",
+  "music",
+  "disc",
+  "tonic",
+  "fabric",
+  "picnic"
+ ],
+ "warmNote": "final c words from the lesson before",
+ "wotd": "jelly",
+ "purpose": {
+  "mission": "Learn to hear, read and spell the j sound!",
+  "hands": "Today you will learn the secret of the letter j.",
+  "cards": [
+   [
+    "🧥",
+    "You can spell <b>jacket</b> when you write a list of what to wear."
+   ],
+   [
+    "😂",
+    "You can write a <b>joke</b> for your friends to read."
+   ],
+   [
+    "🍓",
+    "You can write about food: <b>jelly</b>, <b>jam</b> and <b>juice</b>."
+   ],
+   [
+    "🤝",
+    "You can write <b>join</b> when you ask friends to play with you."
+   ]
+  ]
+ },
+ "emoji": {
+  "disc": "🥏",
+  "fabric": "🧵",
+  "jacket": "🧥",
+  "jar": "🫙",
+  "jelly": "🍮",
+  "join": "🤝",
+  "joke": "😂",
+  "juice": "🧃",
+  "magic": "✨",
+  "music": "🎵",
+  "picnic": "🧺",
+  "tonic": "🥤",
+  "yam": "🍠",
+  "yawn": "🥱",
+  "yell": "📣",
+  "yellow": "💛",
+  "yes": "✅",
+  "yet": "⏳",
+  "yolk": "🍳"
+ },
+ "contrastTitle": null
+}

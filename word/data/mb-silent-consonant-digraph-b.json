@@ -1,0 +1,111 @@
+{
+ "target": {
+  "letter": "mb",
+  "name": "mb (silent b)",
+  "sound": "../word/audio/lamb.mp3",
+  "letters": [
+   "mb"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "lamb",
+   "segs": [
+    "l",
+    "a",
+    "mb"
+   ],
+   "def": "A lamb is a baby sheep.",
+   "ask": [
+    "What would you call a pet lamb?"
+   ],
+   "sentence": "The little lamb ran across the green paddock.",
+   "hasWriteImg": true,
+   "adultDef": "A lamb is a young sheep. Lambs have soft, fluffy wool and little legs. They stay close to their mothers. The b at the end of lamb is silent.",
+   "emoji": "🐑"
+  },
+  {
+   "word": "thumb",
+   "segs": [
+    "th",
+    "u",
+    "mb"
+   ],
+   "def": "Your thumb is the short, thick finger on the side of your hand.",
+   "ask": [
+    "What can you do with your thumb?"
+   ],
+   "sentence": "I hit my thumb with the hammer.",
+   "hasWriteImg": true,
+   "adultDef": "Your thumb is the short, thick finger on the side of your hand. It helps you hold things, like a pencil or a ball. The b at the end of thumb is silent.",
+   "emoji": "👍"
+  },
+  {
+   "word": "climb",
+   "segs": [
+    "c",
+    "l",
+    "i",
+    "mb"
+   ],
+   "def": "Climb means to go up something, using your hands and feet.",
+   "ask": [
+    "What is the tallest thing you have climbed?"
+   ],
+   "sentence": "We like to climb the big tree in the park.",
+   "hasWriteImg": true,
+   "adultDef": "To climb means to go up something, like a tree, a ladder or a hill, using your hands and feet. Climb also has a silent b at the end.",
+   "emoji": "🧗"
+  },
+  {
+   "word": "limb",
+   "segs": [
+    "l",
+    "i",
+    "mb"
+   ],
+   "def": "A limb is a leg or arm, or a big branch on a tree.",
+   "ask": [
+    "What limbs can you move?"
+   ],
+   "sentence": "A strong limb fell from the old tree.",
+   "hasWriteImg": true,
+   "adultDef": "A limb is an arm or a leg on a person or an animal. It can also mean a big branch on a tree. The b at the end of limb is silent.",
+   "emoji": "🌳"
+  },
+  {
+   "word": "comb",
+   "segs": [
+    "c",
+    "o",
+    "mb"
+   ],
+   "def": "A comb is a flat tool with teeth that you use to tidy your hair.",
+   "ask": [
+    "When do you use a comb?"
+   ],
+   "sentence": "I use a comb to fix my hair.",
+   "hasWriteImg": true,
+   "adultDef": "A comb is a small tool with a row of teeth. We pull it through our hair to make it neat. The b at the end of comb is silent.",
+   "emoji": "🪮"
+  },
+  {
+   "word": "crumb",
+   "segs": [
+    "c",
+    "r",
+    "u",
+    "mb"
+   ],
+   "def": "A crumb is a tiny piece that breaks off bread or cake.",
+   "ask": [
+    "Where do crumbs fall when you eat a biscuit?"
+   ],
+   "sentence": "The bird ate every crumb of bread.",
+   "hasWriteImg": true,
+   "adultDef": "A crumb is a very small piece that falls off food like bread, cake or a biscuit. Birds love to eat crumbs. The b at the end of crumb is silent.",
+   "emoji": "🍞"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "target": {
+  "letter": "ue",
+  "name": "long u",
+  "sound": "../vowels/g-long-u.mp3",
+  "letters": [
+   "ue"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "argue",
+   "segs": [
+    "ar",
+    "g",
+    "ue"
+   ],
+   "def": "To argue is to say your side when you do not agree with someone.",
+   "ask": [
+    "How can you use kind words when you disagree?"
+   ],
+   "sentence": "My brother and I argue about who goes first.",
+   "hasWriteImg": true,
+   "adultDef": "To argue means to talk with someone when you disagree. People can argue about things like whose turn it is. It is best to use calm, kind words and to listen to the other person.",
+   "emoji": "🗣️"
+  },
+  {
+   "word": "due",
+   "segs": [
+    "d",
+    "ue"
+   ],
+   "def": "Due means the day something should be handed in or given back.",
+   "ask": [
+    "When is your homework due?"
+   ],
+   "sentence": "My library book is due back on Friday.",
+   "hasWriteImg": true,
+   "adultDef": "Due tells us when something is expected, like homework or a library book. If your book is due on Friday, you need to return it by then. The due date is the last day to finish.",
+   "emoji": "📅"
+  },
+  {
+   "word": "clue",
+   "segs": [
+    "c",
+    "l",
+    "ue"
+   ],
+   "def": "A clue is a little hint that helps you work something out.",
+   "ask": [
+    "What is the best clue you have ever found?"
+   ],
+   "sentence": "The footprint was a clue in our treasure hunt.",
+   "hasWriteImg": true,
+   "adultDef": "A clue is a hint that helps you solve a puzzle or find an answer. Detectives look for clues. In a treasure hunt, each clue leads you to the next spot.",
+   "emoji": "🔍"
+  },
+  {
+   "word": "true",
+   "segs": [
+    "t",
+    "r",
+    "ue"
+   ],
+   "def": "True means right and not made up.",
+   "ask": [
+    "Can you tell me something true about you?"
+   ],
+   "sentence": "It is true that the sun comes up each morning.",
+   "hasWriteImg": true,
+   "adultDef": "True means that something is right and really happened. A true story is not made up. The opposite of true is false.",
+   "emoji": "✅"
+  },
+  {
+   "word": "glue",
+   "segs": [
+    "g",
+    "l",
+    "ue"
+   ],
+   "def": "Glue is sticky stuff that makes things stick together.",
+   "ask": [
+    "What have you stuck together with glue?"
+   ],
+   "sentence": "I used glue to stick the paper onto the card.",
+   "hasWriteImg": true,
+   "adultDef": "Glue is a sticky liquid or stick that holds things together. We use it to stick paper and card in art class. Glue sticks are safe and easy for kids to use.",
+   "emoji": "🧴"
+  },
+  {
+   "word": "blue",
+   "segs": [
+    "b",
+    "l",
+    "ue"
+   ],
+   "def": "Blue is the colour of the sky on a sunny day.",
+   "ask": [
+    "What is your favourite blue thing?"
+   ],
+   "sentence": "The sky was bright blue over the beach.",
+   "hasWriteImg": true,
+   "adultDef": "Blue is a colour. The sea and the sky often look blue on a sunny day. Blue is one of the three primary colours, with red and yellow.",
+   "emoji": "🔵"
+  }
+ ]
+}

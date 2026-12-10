@@ -1,0 +1,108 @@
+{
+ "target": {
+  "letter": "igh",
+  "name": "long i",
+  "sound": "../vowels/g-long-i.mp3",
+  "letters": [
+   "igh"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "tight",
+   "segs": [
+    "t",
+    "igh",
+    "t"
+   ],
+   "def": "Tight means fitting very close, with no room to move.",
+   "ask": [
+    "What is something that feels tight, like new shoes?"
+   ],
+   "sentence": "My new shoes feel too tight on my feet.",
+   "hasWriteImg": true,
+   "adultDef": "Tight means held or fitted very close, with little room to move. A tight hug is a big squeeze, and tight shoes pinch your toes. A rope is tight when it is pulled straight.",
+   "emoji": "🤏"
+  },
+  {
+   "word": "night",
+   "segs": [
+    "n",
+    "igh",
+    "t"
+   ],
+   "def": "Night is the dark time when the moon and stars come out.",
+   "ask": [
+    "What can you see in the sky at night?"
+   ],
+   "sentence": "The moon and stars shine at night.",
+   "hasWriteImg": true,
+   "adultDef": "Night is the part of the day when it is dark outside. Most people sleep at night. The opposite of night is day.",
+   "emoji": "🌙"
+  },
+  {
+   "word": "fight",
+   "segs": [
+    "f",
+    "igh",
+    "t"
+   ],
+   "def": "A fight is when two people or animals struggle or argue against each other.",
+   "ask": [
+    "What could you do instead of a fight when you feel cross?"
+   ],
+   "sentence": "The puppies had a play fight on the grass.",
+   "hasWriteImg": true,
+   "adultDef": "A fight is when people argue or push against each other. We try to use kind words to fix problems instead. A pillow fight is a gentle, pretend kind that is just for fun.",
+   "emoji": "🤼"
+  },
+  {
+   "word": "high",
+   "segs": [
+    "h",
+    "igh"
+   ],
+   "def": "High means a long way up from the ground.",
+   "ask": [
+    "What is the highest thing you have climbed?"
+   ],
+   "sentence": "The kite flew high in the sky.",
+   "hasWriteImg": true,
+   "adultDef": "High means far above the ground, like a tall tree or a mountain. A bird can fly high in the sky. The opposite of high is low.",
+   "emoji": "⬆️"
+  },
+  {
+   "word": "light",
+   "segs": [
+    "l",
+    "igh",
+    "t"
+   ],
+   "def": "Light is what lets us see, like from the sun or a lamp.",
+   "ask": [
+    "What is your favourite kind of light?"
+   ],
+   "sentence": "Please turn on the light, it is dark.",
+   "hasWriteImg": true,
+   "adultDef": "Light is what helps us see things, like the sun, a lamp or a torch. When we turn on a light, the dark goes away. Light can also mean not heavy, like a feather.",
+   "emoji": "💡"
+  },
+  {
+   "word": "right",
+   "segs": [
+    "r",
+    "igh",
+    "t"
+   ],
+   "def": "Right means correct, with no mistakes. It is also the opposite of left.",
+   "ask": [
+    "Which hand is your right hand?"
+   ],
+   "sentence": "Turn right at the corner to get to school.",
+   "hasWriteImg": true,
+   "adultDef": "Right can mean correct, like a right answer. It can also be a direction, the opposite of left. Most people write with their right hand or their left hand.",
+   "emoji": "➡️"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "target": {
+  "letter": "dge / ge",
+  "name": "j",
+  "sound": "../vowels/../word/audio/badge.mp3",
+  "letters": [
+   "dge",
+   "ge"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "hinge",
+   "segs": [
+    "h",
+    "i",
+    "n",
+    "ge"
+   ],
+   "def": "A hinge is a small joint that lets a door or lid swing open and shut.",
+   "ask": [
+    "What else has a hinge, like a door?"
+   ],
+   "sentence": "The door has a squeaky hinge.",
+   "hasWriteImg": true,
+   "adultDef": "A hinge is a small metal joint that lets a door, gate or lid open and close. Doors swing on hinges. If a hinge is squeaky, it needs a little oil.",
+   "emoji": "🚪"
+  },
+  {
+   "word": "fridge",
+   "segs": [
+    "f",
+    "r",
+    "i",
+    "dge"
+   ],
+   "def": "A fridge is a cold box in the kitchen that keeps food fresh.",
+   "ask": [
+    "What is your favourite thing to find in the fridge?"
+   ],
+   "sentence": "I put the milk back in the fridge.",
+   "hasWriteImg": true,
+   "adultDef": "A fridge is a cold cupboard in the kitchen that keeps food and drinks fresh. It is short for refrigerator. Milk, cheese and fruit often live in the fridge.",
+   "emoji": "🧊"
+  },
+  {
+   "word": "large",
+   "segs": [
+    "l",
+    "ar",
+    "ge"
+   ],
+   "def": "Large means very big.",
+   "ask": [
+    "What is the largest animal you can think of?"
+   ],
+   "sentence": "A whale is a very large animal.",
+   "hasWriteImg": true,
+   "adultDef": "Large means big in size. An elephant is a large animal, and a house is a large building. The opposite of large is small.",
+   "emoji": "🐘"
+  },
+  {
+   "word": "badge",
+   "segs": [
+    "b",
+    "a",
+    "dge"
+   ],
+   "def": "A badge is a small sign that you pin on your clothes.",
+   "ask": [
+    "What would you put on a badge?"
+   ],
+   "sentence": "I pinned a gold star badge on my shirt.",
+   "hasWriteImg": true,
+   "adultDef": "A badge is a small sign or pin that you wear on your clothes. It can show your name, your school or a prize you won. Some people collect badges.",
+   "emoji": "🏅"
+  },
+  {
+   "word": "judge",
+   "segs": [
+    "j",
+    "u",
+    "dge"
+   ],
+   "def": "A judge is a person who decides who the winner is.",
+   "ask": [
+    "What would you like to be the judge of?"
+   ],
+   "sentence": "The judge gave first prize to the tallest sunflower.",
+   "hasWriteImg": true,
+   "adultDef": "A judge is a person who decides who wins a contest, like in a baking or art show. A judge also works in a court and makes careful decisions. A good judge is fair.",
+   "emoji": "👩‍⚖️"
+  },
+  {
+   "word": "strange",
+   "segs": [
+    "s",
+    "t",
+    "r",
+    "a",
+    "n",
+    "ge"
+   ],
+   "def": "Strange means odd or not what you expect.",
+   "ask": [
+    "What is something strange you have seen?"
+   ],
+   "sentence": "It was strange to see a pink cloud.",
+   "hasWriteImg": true,
+   "adultDef": "Strange means odd or not what you expect to see or hear. A cloud shaped like a dog might look strange. Something strange can be new, funny or a little puzzling.",
+   "emoji": "🤪"
+  }
+ ]
+}

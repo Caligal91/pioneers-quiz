@@ -1,0 +1,113 @@
+{
+ "target": {
+  "letter": "tch / ch",
+  "name": "ch",
+  "sound": "../vowels/../word/audio/couch.mp3",
+  "letters": [
+   "tch",
+   "ch"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "stretch",
+   "segs": [
+    "s",
+    "t",
+    "r",
+    "e",
+    "tch"
+   ],
+   "def": "To stretch is to reach out your arms and legs to make your body long.",
+   "ask": [
+    "How do you stretch when you wake up?"
+   ],
+   "sentence": "I stretch my arms up high when I wake up.",
+   "hasWriteImg": true,
+   "adultDef": "To stretch means to reach out your arms and legs so your body gets long. You might stretch when you wake up or before you run. A rubber band can stretch too.",
+   "emoji": "🙆"
+  },
+  {
+   "word": "bench",
+   "segs": [
+    "b",
+    "e",
+    "n",
+    "ch"
+   ],
+   "def": "A bench is a long seat that more than one person can sit on.",
+   "ask": [
+    "Where have you seen a bench?"
+   ],
+   "sentence": "We ate our lunch on a bench in the park.",
+   "hasWriteImg": true,
+   "adultDef": "A bench is a long seat for two or more people, often in a park or at a school. People sit on a bench to eat lunch or rest. Some benches are made of wood.",
+   "emoji": "🪑"
+  },
+  {
+   "word": "batch",
+   "segs": [
+    "b",
+    "a",
+    "tch"
+   ],
+   "def": "A batch is a group of things made at the same time.",
+   "ask": [
+    "What would you like to bake a batch of?"
+   ],
+   "sentence": "Mum baked a batch of biscuits for the fete.",
+   "hasWriteImg": true,
+   "adultDef": "A batch is a group of things that are made or cooked together at one time. You might bake a batch of biscuits or cupcakes. When the first batch is done, you can bake the next one.",
+   "emoji": "🍪"
+  },
+  {
+   "word": "couch",
+   "segs": [
+    "c",
+    "ou",
+    "ch"
+   ],
+   "def": "A couch is a big, soft seat for sitting or lying on.",
+   "ask": [
+    "What do you like to do on the couch?"
+   ],
+   "sentence": "Our cat sleeps on the couch all day.",
+   "hasWriteImg": true,
+   "adultDef": "A couch is a big, soft seat in a lounge room, long enough for a few people. It is a cosy place to read or watch a movie. Another word for couch is sofa.",
+   "emoji": "🛋️"
+  },
+  {
+   "word": "witch",
+   "segs": [
+    "w",
+    "i",
+    "tch"
+   ],
+   "def": "A witch is a woman with magic powers in a story.",
+   "ask": [
+    "What would a witch do with her magic in a story?"
+   ],
+   "sentence": "The witch in the story wore a pointy hat.",
+   "hasWriteImg": true,
+   "adultDef": "A witch is a make-believe character in stories, often with a pointy hat and magic powers. Witches are not real, they only live in books and movies. Some are kind and some are silly.",
+   "emoji": "🧙"
+  },
+  {
+   "word": "match",
+   "segs": [
+    "m",
+    "a",
+    "tch"
+   ],
+   "def": "A match is a game played between two teams.",
+   "ask": [
+    "What sport would you like to watch a match of?"
+   ],
+   "sentence": "We watched the footy match on Saturday.",
+   "hasWriteImg": true,
+   "adultDef": "A match is a game between two teams or players, like a footy match or a tennis match. To match also means to go together, like two socks that match. The word match is spelt with tch.",
+   "emoji": "⚽"
+  }
+ ]
+}

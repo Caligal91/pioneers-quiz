@@ -1,0 +1,512 @@
+{
+ "id": "cont-r-er-b",
+ "sound": "er",
+ "letter": "",
+ "big": "er",
+ "pure": "g-ur.mp3",
+ "akey": "er",
+ "split": false,
+ "words": [
+  "fern",
+  "serve",
+  "term",
+  "germ",
+  "her",
+  "herd"
+ ],
+ "sentences": [
+  "The fern in our garden is green and soft.",
+  "Mum will serve the dinner on the big plates.",
+  "We play footy at school in term three.",
+  "A germ is so tiny that we cannot see it.",
+  "I asked her to come and play with me.",
+  "A herd of cows walked across the paddock."
+ ],
+ "example": "fern",
+ "exampleHtml": "f<b>er</b>n",
+ "hunt": {
+  "yes": [
+   "fern",
+   "serve",
+   "term",
+   "germ",
+   "her",
+   "herd",
+   "verb",
+   "nerve",
+   "perch",
+   "stern"
+  ],
+  "no": {
+   "car": "ar sound",
+   "fork": "or sound",
+   "cat": "short a",
+   "pen": "short e",
+   "sun": "short u",
+   "fish": "short i",
+   "dog": "short o",
+   "moon": "oo sound"
+  },
+  "graphemes": [
+   "er"
+  ]
+ },
+ "homehunt": [
+  "fern",
+  "herd",
+  "perch",
+  "serve",
+  "verb"
+ ],
+ "learnt": [
+  "the er sound",
+  "the letters e and r work together to say er",
+  "fern, serve, term, germ, her, herd",
+  "short e or er? (hen → her)"
+ ],
+ "contrast": {
+  "split": false,
+  "a": "e",
+  "b": "er",
+  "aLabel": "e",
+  "bLabel": "er",
+  "aName": "short e",
+  "bName": "er sound",
+  "aSound": "../vowels/g-short-e.mp3",
+  "bSound": "../vowels/g-ur.mp3",
+  "amouth": "mouth a little open, a big smile: eh",
+  "bmouth": "lips relaxed, tongue pulled back a little: er",
+  "note": "Tap a word to hear it. The letter r after the e changes the sound! The e and r work together to say er.",
+  "pairs": [
+   [
+    "hen",
+    "her"
+   ],
+   [
+    "gem",
+    "germ"
+   ],
+   [
+    "ten",
+    "term"
+   ],
+   [
+    "fed",
+    "fern"
+   ]
+  ],
+  "listen": [
+   "hen",
+   "her",
+   "gem",
+   "germ",
+   "ten",
+   "term",
+   "fed",
+   "fern"
+  ],
+  "read": [
+   [
+    "gem",
+    "germ"
+   ],
+   [
+    "ten",
+    "term"
+   ],
+   [
+    "hen",
+    "her"
+   ]
+  ],
+  "bset": [
+   "her",
+   "germ",
+   "term",
+   "fern"
+  ],
+  "hlA": "e(?!r)",
+  "hlB": "er",
+  "rq": "Which word has the er sound?",
+  "wrongRead": "Look at the letters after the e. Is there an r?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a nature walk…",
+   "stem": "I'm going on a nature walk and I'm seeing",
+   "tip": "Tutor starts: \"I'm going on a nature walk and I'm seeing a fern.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "fern",
+     "say": "a fern"
+    },
+    {
+     "w": "bird",
+     "say": "a bird"
+    },
+    {
+     "w": "herd",
+     "say": "a herd of cows"
+    },
+    {
+     "w": "tree",
+     "say": "a tall tree"
+    },
+    {
+     "w": "bug",
+     "say": "a bug"
+    },
+    {
+     "w": "butterfly",
+     "say": "a butterfly"
+    },
+    {
+     "w": "sheep",
+     "say": "a sheep"
+    },
+    {
+     "w": "frog",
+     "say": "a frog"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🌿",
+     "Would you like a fern in your room? Why?"
+    ],
+    [
+     "🌿",
+     "Where have you seen a fern growing?"
+    ],
+    [
+     "🌿",
+     "What do you think a fern would feel like?"
+    ]
+   ],
+   [
+    [
+     "🐄",
+     "If you saw a herd of cows, what would you do?"
+    ],
+    [
+     "🐄",
+     "What is the biggest herd you can imagine?"
+    ],
+    [
+     "🐄",
+     "Why do you think cows stay in a herd?"
+    ]
+   ],
+   [
+    [
+     "🏫",
+     "What is your favourite thing about school this term?"
+    ],
+    [
+     "🏫",
+     "What would you like to learn next term?"
+    ],
+    [
+     "🏫",
+     "What is the best part of your school day?"
+    ]
+   ],
+   [
+    [
+     "🦠",
+     "How do you wash away germs?"
+    ],
+    [
+     "🦠",
+     "Why do we cover our mouths when we cough?"
+    ],
+    [
+     "🦠",
+     "How long do you wash your hands for?"
+    ]
+   ],
+   [
+    [
+     "🍽️",
+     "Who serves the food at your house?"
+    ],
+    [
+     "🍽️",
+     "What would you serve at a party?"
+    ],
+    [
+     "🍽️",
+     "What is your favourite meal to eat?"
+    ]
+   ],
+   [
+    [
+     "🐦",
+     "What bird do you see near your house?"
+    ],
+    [
+     "🐦",
+     "Where would a bird like to perch?"
+    ],
+    [
+     "🐦",
+     "What is the loudest bird you have heard?"
+    ]
+   ],
+   [
+    [
+     "🌳",
+     "What is your favourite tree?"
+    ],
+    [
+     "🌳",
+     "What animals live in a tree?"
+    ],
+    [
+     "🌳",
+     "Would you like to climb a tree? Why?"
+    ]
+   ],
+   [
+    [
+     "🐸",
+     "What sound does a frog make?"
+    ],
+    [
+     "🐸",
+     "Where would you find a frog?"
+    ],
+    [
+     "🐸",
+     "If you were a frog, how far could you jump?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to look at ferns in the garden.",
+   "I once saw a herd of elephants walk down my street!",
+   "I wash my hands to get rid of germs."
+  ],
+  "lie": 1
+ },
+ "prev": "cont-r-or-b",
+ "next": "cont-r-ir-b",
+ "nextStory": null,
+ "letterOpts": [
+  "er",
+  "ir",
+  "ur"
+ ],
+ "guide": {
+  "nonwords": [
+   "perb",
+   "ferd",
+   "nerp"
+  ],
+  "dictWords": [
+   "fern",
+   "germ",
+   "herd"
+  ],
+  "dictSentence": "Her fern was green.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/f/ /er/ /n/ → fern",
+   "/g/ /er/ /m/ → germ",
+   "/h/ /er/ /d/ → herd"
+  ],
+  "mouth": "lips relaxed, tongue pulled back a little: er",
+  "keyword": "fern",
+  "common": "Reading er words with the short e, like in hen (her said like hen). The e and r work together as a team to say er, so say them as one sound.",
+  "endResult": [
+   "read and spell the 6 er words (fern, serve, term, germ, her, herd)",
+   "find er in any decodable reader",
+   "tell short e from er sound (hen/her)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:fern",
+     "wordlab:serve",
+     "wordlab:term"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the er sound and the keyword fern",
+     "Child finds er words and says the letters e and r work together to say er",
+     "Done the 6 small steps on fern, serve and term"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (germ, her and herd are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:germ",
+     "wordlab:her",
+     "wordlab:herd",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell hen from her by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the er words and you highlight them. (From Level 2 up. Level 1 prints the er in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:herd",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "verb",
+   "nerve",
+   "perb",
+   "ferd"
+  ]
+ },
+ "recapText": "We spell the <b>er</b> sound with <b>er</b>, like in f<b>er</b>n and h<b>er</b>d. Tap me to hear it!",
+ "title": "er (fern)",
+ "warm": [
+  "fork",
+  "storm",
+  "cord",
+  "short",
+  "sport",
+  "corn"
+ ],
+ "warmNote": "or words from the lesson before",
+ "wotd": "fern",
+ "purpose": {
+  "mission": "Learn a new way to spell the er sound!",
+  "hands": "Today you will learn the secret of er.",
+  "cards": [
+   [
+    "🌿",
+    "It is hiding in plant and animal words: <b>fern</b> and <b>herd</b>!"
+   ],
+   [
+    "🏫",
+    "You can read and write <b>term</b> on your school report and calendar."
+   ],
+   [
+    "🔬",
+    "You can spell <b>germ</b> in your science and health lessons about washing hands."
+   ],
+   [
+    "🍽️",
+    "You can read <b>serve</b> on a menu and <b>her</b> in every story."
+   ]
+  ]
+ },
+ "emoji": {
+  "butterfly": "🦋",
+  "cord": "🔌",
+  "corn": "🌽",
+  "fern": "🌿",
+  "fish": "🐟",
+  "fork": "🍴",
+  "frog": "🐸",
+  "germ": "🦠",
+  "her": "👩",
+  "herd": "🐄",
+  "nerve": "🧠",
+  "perch": "🐦",
+  "serve": "🍽️",
+  "sheep": "🐑",
+  "short": "📏",
+  "sport": "🏅",
+  "stern": "😠",
+  "storm": "⛈️",
+  "sun": "☀️",
+  "term": "📅",
+  "verb": "🏃"
+ },
+ "contrastTitle": null
+}

@@ -1,0 +1,521 @@
+{
+ "id": "sh-consonant-digraph-2-b",
+ "sound": "sh",
+ "letter": "",
+ "big": "sh",
+ "pure": "../word/audio/shop.mp3",
+ "akey": "sh",
+ "split": false,
+ "words": [
+  "shape",
+  "sheep",
+  "crash",
+  "shark",
+  "brush",
+  "sharp",
+  "shop",
+  "wish"
+ ],
+ "sentences": [
+  "A circle is a round shape.",
+  "The sheep ate grass in the paddock.",
+  "The tower fell down with a crash.",
+  "A shark swims in the deep sea.",
+  "I brush my teeth every morning.",
+  "Be careful, that pencil is very sharp.",
+  "We went to the shop for some milk.",
+  "I make a wish when I blow out candles."
+ ],
+ "example": "sheep",
+ "exampleHtml": "<b>sh</b>eep",
+ "hunt": {
+  "yes": [
+   "shape",
+   "sheep",
+   "crash",
+   "shark",
+   "brush",
+   "sharp",
+   "shop",
+   "wish",
+   "ship",
+   "fish"
+  ],
+  "no": {
+   "cat": "short a: no sh",
+   "pig": "short i: no sh",
+   "bed": "short e: no sh",
+   "bus": "short u: no sh",
+   "chair": "ch",
+   "chip": "ch",
+   "sun": "s",
+   "thumb": "th"
+  },
+  "graphemes": [
+   "sh"
+  ]
+ },
+ "homehunt": [
+  "brush",
+  "shoe",
+  "shelf",
+  "dishes",
+  "shower"
+ ],
+ "learnt": [
+  "the sound sh",
+  "the letters s and h work together to say sh",
+  "shape, sheep, crash, shark, brush, sharp, shop, wish",
+  "ch or sh? (chip → ship)"
+ ],
+ "contrast": {
+  "a": "ch",
+  "b": "sh",
+  "aLabel": "ch",
+  "bLabel": "sh",
+  "aName": "ch",
+  "bName": "sh",
+  "hlA": "ch",
+  "hlB": "sh",
+  "bset": [
+   "ship",
+   "sheep",
+   "shop",
+   "shin",
+   "sheet",
+   "shoe"
+  ],
+  "aSound": "../word/audio/chip.mp3",
+  "bSound": "../word/audio/ship.mp3",
+  "amouth": "your tongue pops off the roof of your mouth: ch",
+  "bmouth": "your lips push forward and the air keeps blowing softly: sh",
+  "note": "Tap a word to hear it. ch is a quick pop. sh is a long soft whoosh, like asking someone to be quiet!",
+  "lq": "Listen to the word. Do you hear ch or sh at the start?",
+  "rq": "Which word has the sh sound?",
+  "wrongListen": "Listen again… is it a quick pop or a soft whoosh? 👂",
+  "wrongRead": "Look at the first two letters. Is it ch or sh?",
+  "pairs": [
+   [
+    "chip",
+    "ship"
+   ],
+   [
+    "cheap",
+    "sheep"
+   ],
+   [
+    "chop",
+    "shop"
+   ],
+   [
+    "chin",
+    "shin"
+   ]
+  ],
+  "listen": [
+   "chip",
+   "ship",
+   "cheap",
+   "sheep",
+   "chop",
+   "shop",
+   "chin",
+   "shin"
+  ],
+  "read": [
+   [
+    "cheat",
+    "sheet"
+   ],
+   [
+    "chop",
+    "shop"
+   ],
+   [
+    "chip",
+    "ship"
+   ]
+  ],
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the beach…",
+   "stem": "I'm going to the beach and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the beach and I'm taking a towel.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "towel",
+     "say": "a towel"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bucket",
+     "say": "a bucket"
+    },
+    {
+     "w": "spade",
+     "say": "a spade"
+    },
+    {
+     "w": "shell",
+     "say": "a shell"
+    },
+    {
+     "w": "ball",
+     "say": "a ball"
+    },
+    {
+     "w": "umbrella",
+     "say": "an umbrella"
+    },
+    {
+     "w": "sandwich",
+     "say": "a sandwich"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🐑",
+     "What do we get from a sheep?"
+    ],
+    [
+     "🐑",
+     "What sound does a sheep make?"
+    ],
+    [
+     "🐑",
+     "Would you like to feed a sheep? Why?"
+    ]
+   ],
+   [
+    [
+     "🦈",
+     "Where does a shark live?"
+    ],
+    [
+     "🦈",
+     "What do you know about sharks?"
+    ],
+    [
+     "🦈",
+     "Would you like to see a shark from a boat? Why?"
+    ]
+   ],
+   [
+    [
+     "🪥",
+     "How many times a day do you brush your teeth?"
+    ],
+    [
+     "🪥",
+     "What else can you use a brush for?"
+    ],
+    [
+     "🪥",
+     "What colour is your toothbrush?"
+    ]
+   ],
+   [
+    [
+     "🛍️",
+     "What is your favourite shop?"
+    ],
+    [
+     "🛍️",
+     "What would you buy at a toy shop?"
+    ],
+    [
+     "🛍️",
+     "Who goes to the shop with you?"
+    ]
+   ],
+   [
+    [
+     "🌠",
+     "What is a good birthday wish?"
+    ],
+    [
+     "🌠",
+     "If you could make three wishes, what would they be?"
+    ],
+    [
+     "🌠",
+     "Have you ever made a wish?"
+    ]
+   ],
+   [
+    [
+     "🔷",
+     "What shape is a pizza?"
+    ],
+    [
+     "🔷",
+     "Can you find a rectangle in this room?"
+    ],
+    [
+     "🔷",
+     "What is your favourite shape?"
+    ]
+   ],
+   [
+    [
+     "💥",
+     "What makes a loud crash?"
+    ],
+    [
+     "💥",
+     "What do you do when you hear a loud crash?"
+    ],
+    [
+     "💥",
+     "What is the loudest sound you have heard?"
+    ]
+   ],
+   [
+    [
+     "📌",
+     "What is sharp at home that you need to be careful with?"
+    ],
+    [
+     "📌",
+     "What do you do to keep a pencil sharp?"
+    ],
+    [
+     "📌",
+     "Why do we need to be careful with sharp things?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to see the sheep on a farm.",
+   "I have a pet shark that lives in my bath!",
+   "I make a wish on my birthday."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "sh",
+  "ch",
+  "s"
+ ],
+ "guide": {
+  "nonwords": [
+   "shup",
+   "blash",
+   "shom"
+  ],
+  "dictWords": [
+   "shop",
+   "sheep",
+   "wish"
+  ],
+  "dictSentence": "I wish I saw a sheep at the shop.",
+  "tricky": [
+   "said",
+   "was",
+   "they"
+  ],
+  "pa": [
+   "/sh/ /o/ /p/ → shop",
+   "/sh/ /ee/ /p/ → sheep",
+   "/w/ /i/ /sh/ → wish"
+  ],
+  "mouth": "lips push forward and the air keeps blowing softly: sh",
+  "keyword": "shop",
+  "common": "Writing s or ch instead of sh, like sop for shop. Look for the h after the s and keep the sound long and soft.",
+  "endResult": [
+   "read and spell the 8 sh words (shape, sheep, crash, shark, brush, sharp, shop, wish)",
+   "find sh in any decodable reader",
+   "tell ch from sh (chip/ship)",
+   "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:shape",
+     "wordlab:sheep",
+     "wordlab:crash"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the sh sound and the keyword shop",
+     "Child finds sh words and says the letters s and h work together to say sh",
+     "Done the 6 small steps on shape, sheep and crash"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (shark, brush and sharp are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:shark",
+     "wordlab:brush",
+     "wordlab:sharp",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 8 words done with the 6 small steps",
+     "Child can tell ch from sh by ear (chip/ship)",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the sh words and you highlight them. (From Level 2 up. Level 1 prints the sh in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 8 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:wish",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "ship",
+   "fish",
+   "shup",
+   "blash"
+  ]
+ },
+ "recapText": "We spell the sound <b>sh</b> with the letters <b>s</b> and <b>h</b>, like in <b>sh</b>eep and wi<b>sh</b>. Tap me to hear it!",
+ "title": "SH (consonant digraph)",
+ "warm": [
+  "apple",
+  "little",
+  "table",
+  "candle",
+  "simple",
+  "bubble"
+ ],
+ "warmNote": "final le words from the lesson before",
+ "wotd": "shark",
+ "purpose": {
+  "mission": "Learn how to spell the sound sh!",
+  "hands": "Today you will learn the secret of sh.",
+  "cards": [
+   [
+    "🐑",
+    "You can write about farm animals and spell <b>sheep</b> right in your stories."
+   ],
+   [
+    "🦈",
+    "You can read about ocean animals, like the <b>shark</b>, in science books."
+   ],
+   [
+    "🛍️",
+    "You can write about going to the <b>shop</b> and what you want to buy."
+   ],
+   [
+    "🌠",
+    "You can write your birthday <b>wish</b> and spell it right in a card."
+   ]
+  ]
+ },
+ "emoji": {
+  "bubble": "🫧",
+  "chair": "🪑",
+  "cheap": "🏷️",
+  "cheat": "🃏",
+  "chin": "🙂",
+  "chip": "🍟",
+  "chop": "🪓",
+  "crash": "💥",
+  "little": "🐥",
+  "shape": "🔷",
+  "shark": "🦈",
+  "sharp": "📌",
+  "sheet": "🛏️",
+  "shin": "🦵",
+  "simple": "👍",
+  "spade": "⛏️",
+  "table": "🪑",
+  "towel": "🧖",
+  "wish": "🌠"
+ },
+ "contrastTitle": null,
+ "graphemes": [
+  "sh"
+ ]
+}

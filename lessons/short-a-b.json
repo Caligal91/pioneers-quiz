@@ -1,0 +1,493 @@
+{
+ "id": "short-a-b",
+ "sound": "short a",
+ "letter": "a",
+ "big": "a",
+ "pure": "g-short-a.mp3",
+ "akey": "shorta",
+ "split": false,
+ "words": [
+  "plan",
+  "has",
+  "grab",
+  "flat",
+  "bats",
+  "as",
+  "ran",
+  "sat"
+ ],
+ "sentences": [
+  "We made a plan to go to the beach.",
+  "My cat has a long, fluffy tail.",
+  "Grab your hat before we go outside.",
+  "The road was long and flat.",
+  "Bats fly out at night to find food.",
+  "I dressed up as a dinosaur for the party.",
+  "Dad ran fast to catch the bus.",
+  "We sat on the mat and read a book."
+ ],
+ "example": "plan",
+ "exampleHtml": "pl<b>a</b>n",
+ "hunt": {
+  "yes": [
+   "plan",
+   "has",
+   "grab",
+   "flat",
+   "bats",
+   "ran",
+   "sat",
+   "cat",
+   "hat",
+   "map"
+  ],
+  "no": {
+   "pig": "short i",
+   "sun": "short u",
+   "bed": "short e",
+   "dog": "short o",
+   "fish": "short i",
+   "duck": "short u",
+   "cake": "long a: it says its name!",
+   "tent": "short e"
+  }
+ },
+ "graphemes": [
+  "a"
+ ],
+ "homehunt": [
+  "pan",
+  "bag",
+  "hat",
+  "tap",
+  "mat"
+ ],
+ "learnt": [
+  "the short a sound",
+  "the letter a says /a/ in plan, grab, flat and bats",
+  "plan, has, grab, flat, bats, as, ran, sat",
+  "short a or short e? (pan → pen)"
+ ],
+ "contrast": {
+  "a": "e",
+  "b": "a",
+  "aLabel": "e",
+  "bLabel": "a",
+  "aName": "short e",
+  "bName": "short a",
+  "split": false,
+  "aSound": "../vowels/g-short-e.mp3",
+  "bSound": "../vowels/g-short-a.mp3",
+  "amouth": "mouth a little open, lips stretched sideways: eh",
+  "bmouth": "big open mouth, like at the dentist: a",
+  "note": "Tap a word to hear it. Changing just the vowel letter changes the whole word!",
+  "pairs": [
+   [
+    "pen",
+    "pan"
+   ],
+   [
+    "bed",
+    "bad"
+   ],
+   [
+    "men",
+    "man"
+   ],
+   [
+    "set",
+    "sat"
+   ]
+  ],
+  "listen": [
+   "pen",
+   "pan",
+   "bed",
+   "bad",
+   "men",
+   "man",
+   "set",
+   "sat"
+  ],
+  "read": [
+   [
+    "ten",
+    "tan"
+   ],
+   [
+    "pet",
+    "pat"
+   ],
+   [
+    "beg",
+    "bag"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a camping trip…",
+   "stem": "I'm going on a camping trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a camping trip and I'm taking a map.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "map",
+     "say": "a map"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "cap",
+     "say": "a cap"
+    },
+    {
+     "w": "jam",
+     "say": "some jam"
+    },
+    {
+     "w": "ham",
+     "say": "some ham"
+    },
+    {
+     "w": "can",
+     "say": "a can of beans"
+    },
+    {
+     "w": "lamp",
+     "say": "a lamp"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🐱",
+     "What would you call a pet cat?"
+    ],
+    [
+     "🐱",
+     "Why do cats nap so much?"
+    ],
+    [
+     "🐱",
+     "If you could be a cat for a day, what would you do?"
+    ]
+   ],
+   [
+    [
+     "🎩",
+     "What kind of hat do you like to wear?"
+    ],
+    [
+     "🎩",
+     "Would you wear a hat in the sun? Why?"
+    ],
+    [
+     "🎩",
+     "If you could design a silly hat, what would it look like?"
+    ]
+   ],
+   [
+    [
+     "🗺️",
+     "Where would you go if you had a map to a secret place?"
+    ],
+    [
+     "🗺️",
+     "What would you put on a treasure map?"
+    ],
+    [
+     "🗺️",
+     "Have you ever got lost? What did you do?"
+    ]
+   ],
+   [
+    [
+     "👜",
+     "What do you carry in your school bag?"
+    ],
+    [
+     "👜",
+     "What would you pack in a bag for the beach?"
+    ],
+    [
+     "👜",
+     "What is the heaviest thing you have ever carried?"
+    ]
+   ],
+   [
+    [
+     "🍓",
+     "What is your favourite kind of jam?"
+    ],
+    [
+     "🍓",
+     "Do you like jam on toast? Why or why not?"
+    ],
+    [
+     "🍓",
+     "If you could make a jam, what fruit would you use?"
+    ]
+   ],
+   [
+    [
+     "🦇",
+     "Why do you think bats come out at night?"
+    ],
+    [
+     "🦇",
+     "Would you like to see a bat up close? Why?"
+    ],
+    [
+     "🦇",
+     "What do you think a bat dreams about?"
+    ]
+   ],
+   [
+    [
+     "⛺",
+     "Have you ever slept in a tent?"
+    ],
+    [
+     "⛺",
+     "What would you do on a camping trip?"
+    ],
+    [
+     "⛺",
+     "What is the best thing to cook over a campfire?"
+    ]
+   ],
+   [
+    [
+     "🚐",
+     "Where would you go on a long van trip?"
+    ],
+    [
+     "🚐",
+     "What would you pack for a trip in a van?"
+    ],
+    [
+     "🚐",
+     "If you had a van, what colour would you paint it?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once saw a bat fly past my window at night.",
+   "I have a pet cat that can ride a skateboard and do a flat spin!",
+   "I love jam on my toast."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": "short-e-b",
+ "nextStory": "",
+ "letterOpts": [
+  "a",
+  "e",
+  "i"
+ ],
+ "guide": {
+  "nonwords": [
+   "zat",
+   "frab",
+   "plam"
+  ],
+  "dictWords": [
+   "plan",
+   "flat",
+   "ran"
+  ],
+  "dictSentence": "The bats ran to the flat road.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/p/ /l/ /a/ /n/ → plan",
+   "/g/ /r/ /a/ /b/ → grab",
+   "/s/ /a/ /t/ → sat"
+  ],
+  "mouth": "big open mouth, like at the dentist: a",
+  "keyword": "plan",
+  "common": "Reading short a words as short e (pan as pen), or spelling the short a with another vowel (plen for plan). Point to the letter a and say its sound slowly, then blend the word.",
+  "endResult": [
+   "read and spell the 8 short a words (plan, has, grab, flat, bats, as, ran, sat)",
+   "find the letter a saying /a/ in any decodable reader",
+   "tell short a from short e (pan/pen)",
+   "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:plan",
+     "wordlab:has",
+     "wordlab:grab"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the short a sound and the keyword plan",
+     "Child finds short a words and says the letter a says /a/",
+     "Done the 6 small steps on plan, has and grab"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (flat, bats and as are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:flat",
+     "wordlab:bats",
+     "wordlab:as",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 8 words done with the 6 small steps",
+     "Child can tell pan from pen by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the short a words and you highlight them. (From Level 2 up. Level 1 prints the a in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 8 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:bats",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "cat",
+   "map",
+   "zat",
+   "frab"
+  ]
+ },
+ "recapText": "The letter <b>a</b> can say the <b>short a</b> sound, like in pl<b>a</b>n. Tap me to hear it!",
+ "title": "Short a",
+ "warm": [
+  "it",
+  "in",
+  "on",
+  "up",
+  "at",
+  "and"
+ ],
+ "warmNote": "simple words you already know",
+ "wotd": "plan",
+ "purpose": {
+  "mission": "Learn the short a sound and read lots of new words!",
+  "hands": "Today you will meet the letter a and its short sound.",
+  "cards": [
+   [
+    "🦇",
+    "You can read <b>bats</b>, <b>flat</b> and <b>plan</b> in stories and on signs."
+   ],
+   [
+    "🏃",
+    "You can spell <b>ran</b>, <b>sat</b> and <b>grab</b> when you write about your day."
+   ],
+   [
+    "🗺️",
+    "You can write your own <b>plan</b> for a weekend adventure."
+   ],
+   [
+    "📖",
+    "You can read the little words <b>has</b> and <b>as</b> all by yourself."
+   ]
+  ]
+ },
+ "emoji": {
+  "plan": "🗺️",
+  "has": "🤲",
+  "flat": "🫓",
+  "bats": "🦇",
+  "as": "🔗",
+  "ran": "🏃",
+  "sat": "🪑"
+ },
+ "contrastTitle": null
+}

@@ -1,0 +1,519 @@
+{
+ "id": "wh-consonant-digraph-4-b",
+ "sound": "wh",
+ "letter": "",
+ "big": "wh",
+ "pure": "../word/audio/whale.mp3",
+ "akey": "wh",
+ "split": false,
+ "words": [
+  "when",
+  "which",
+  "why",
+  "what",
+  "where",
+  "wheel",
+  "whale"
+ ],
+ "sentences": [
+  "When is your birthday this year?",
+  "Which hat do you like best?",
+  "Why is the sky blue?",
+  "What is your favourite game to play?",
+  "Where did you put your shoes?",
+  "The wheel on my bike is round.",
+  "A whale is the biggest animal in the sea."
+ ],
+ "example": "whale",
+ "exampleHtml": "<b>wh</b>ale",
+ "hunt": {
+  "yes": [
+   "when",
+   "which",
+   "why",
+   "what",
+   "where",
+   "wheel",
+   "whale",
+   "whip",
+   "white",
+   "wheat"
+  ],
+  "no": {
+   "cat": "short a: no wh",
+   "pig": "short i: no wh",
+   "bed": "short e: no wh",
+   "bus": "short u: no wh",
+   "sun": "s",
+   "dog": "d",
+   "frog": "f",
+   "fan": "f"
+  },
+  "graphemes": [
+   "wh"
+  ]
+ },
+ "homehunt": [
+  "whisker",
+  "whistle",
+  "white",
+  "wheelbarrow",
+  "whisper"
+ ],
+ "learnt": [
+  "the sound w can be spelt wh",
+  "wh comes at the start of a word",
+  "when, which, why, what, where, wheel, whale",
+  "w or wh? (witch → which)"
+ ],
+ "contrast": {
+  "a": "w",
+  "b": "wh",
+  "aLabel": "w",
+  "bLabel": "wh",
+  "aName": "w",
+  "bName": "wh",
+  "hlA": "^w(?!h)",
+  "hlB": "^wh",
+  "bset": [
+   "which",
+   "wheel",
+   "whale",
+   "whip"
+  ],
+  "aSound": "../word/audio/witch.mp3",
+  "bSound": "../word/audio/which.mp3",
+  "amouth": "your lips make a small round circle: w",
+  "bmouth": "you make the very same w sound, but you spell it wh!",
+  "note": "Tap a word to hear it. Both words start with the same w sound. The spelling is what changes. Look at the first letters!",
+  "lq": "Listen to the word. Is it spelt with w or wh at the start?",
+  "rq": "Which word starts with wh?",
+  "wrongListen": "Hmm, they sound the same! Think about how you have seen the word spelt. 👂",
+  "wrongRead": "Look at the first letters. Is it w or wh?",
+  "pairs": [
+   [
+    "witch",
+    "which"
+   ],
+   [
+    "web",
+    "wheel"
+   ],
+   [
+    "wig",
+    "whale"
+   ],
+   [
+    "win",
+    "whip"
+   ]
+  ],
+  "listen": [
+   "witch",
+   "which",
+   "web",
+   "wheel",
+   "wig",
+   "whale",
+   "win",
+   "whip"
+  ],
+  "read": [
+   [
+    "web",
+    "wheel"
+   ],
+   [
+    "wig",
+    "whale"
+   ],
+   [
+    "witch",
+    "which"
+   ]
+  ],
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the park…",
+   "stem": "I'm going to the park and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the park and I'm taking a ball.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "ball",
+     "say": "a ball"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    },
+    {
+     "w": "scooter",
+     "say": "a scooter"
+    },
+    {
+     "w": "helmet",
+     "say": "a helmet"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bottle",
+     "say": "a water bottle"
+    },
+    {
+     "w": "jumper",
+     "say": "a jumper"
+    },
+    {
+     "w": "towel",
+     "say": "a towel"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🕐",
+     "When is your birthday?"
+    ],
+    [
+     "🕐",
+     "When do you wake up in the morning?"
+    ],
+    [
+     "🕐",
+     "When is your favourite time of day?"
+    ]
+   ],
+   [
+    [
+     "🤔",
+     "Which is your favourite colour?"
+    ],
+    [
+     "🤔",
+     "Which food do you like best?"
+    ],
+    [
+     "🤔",
+     "Which game would you pick to play today?"
+    ]
+   ],
+   [
+    [
+     "❓",
+     "Why do you think the sky is blue?"
+    ],
+    [
+     "❓",
+     "Why do we need to sleep?"
+    ],
+    [
+     "❓",
+     "Why do you like your favourite toy?"
+    ]
+   ],
+   [
+    [
+     "❔",
+     "What is your favourite animal?"
+    ],
+    [
+     "❔",
+     "What did you eat for breakfast?"
+    ],
+    [
+     "❔",
+     "What would you like to learn about?"
+    ]
+   ],
+   [
+    [
+     "📍",
+     "Where would you like to go on holiday?"
+    ],
+    [
+     "📍",
+     "Where do you like to play?"
+    ],
+    [
+     "📍",
+     "Where is your favourite place to read?"
+    ]
+   ],
+   [
+    [
+     "🛞",
+     "What things have a wheel?"
+    ],
+    [
+     "🛞",
+     "How many wheels does a bike have?"
+    ],
+    [
+     "🛞",
+     "What would you build with big wheels?"
+    ]
+   ],
+   [
+    [
+     "🐋",
+     "What do you know about whales?"
+    ],
+    [
+     "🐋",
+     "Would you like to see a whale? Why?"
+    ],
+    [
+     "🐋",
+     "How big do you think a whale is?"
+    ]
+   ],
+   [
+    [
+     "🌾",
+     "What can we make from wheat?"
+    ],
+    [
+     "🌾",
+     "Have you seen a field of wheat?"
+    ],
+    [
+     "🌾",
+     "What is your favourite food made from wheat?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to ask why.",
+   "I have a whale that rides my bike!",
+   "I know where my shoes are."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "wh",
+  "w",
+  "ph"
+ ],
+ "guide": {
+  "nonwords": [
+   "whep",
+   "whib",
+   "whun"
+  ],
+  "dictWords": [
+   "when",
+   "whale",
+   "wheel"
+  ],
+  "dictSentence": "When the whale came up, I cheered.",
+  "tricky": [
+   "said",
+   "was",
+   "they"
+  ],
+  "pa": [
+   "/wh/ /e/ /n/ → when",
+   "/wh/ /ai/ /l/ → whale",
+   "/wh/ /ee/ /l/ → wheel"
+  ],
+  "mouth": "your lips make a small round circle: w",
+  "keyword": "whale",
+  "common": "Writing w instead of wh, like wen for when. Look for the h after the w at the start of the word.",
+  "endResult": [
+   "read and spell the 7 wh words (when, which, why, what, where, wheel, whale)",
+   "find wh in any decodable reader",
+   "pick w or wh at the start of a word",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:when",
+     "wordlab:which",
+     "wordlab:why"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the wh sound and the keyword whale",
+     "Child finds wh words and says the letters w and h work together to say w",
+     "Done the 6 small steps on when, which and why"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (what, where and wheel are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:what",
+     "wordlab:where",
+     "wordlab:wheel",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can pick w or wh for a word by looking at it",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the wh words and you highlight them. (From Level 2 up. Level 1 prints the wh in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:whale",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "whip",
+   "white",
+   "whep",
+   "whib"
+  ]
+ },
+ "recapText": "We can spell the sound <b>w</b> with the letters <b>wh</b> at the start of a word, like in <b>wh</b>ale and <b>wh</b>eel. Tap me to hear it!",
+ "title": "WH (consonant digraph)",
+ "warm": [
+  "chart",
+  "chair",
+  "chase",
+  "rich",
+  "chain",
+  "cherry"
+ ],
+ "warmNote": "ch words from the lesson before",
+ "wotd": "whale",
+ "purpose": {
+  "mission": "Learn how to spell the sound w with wh!",
+  "hands": "Today you will learn the secret of wh.",
+  "cards": [
+   [
+    "❓",
+    "You can write questions with <b>when</b>, <b>why</b>, <b>what</b>, <b>where</b> and <b>which</b>."
+   ],
+   [
+    "🐋",
+    "You can read about the biggest animal in the sea, the <b>whale</b>."
+   ],
+   [
+    "🛞",
+    "You can write about a bike with a round <b>wheel</b>."
+   ],
+   [
+    "📝",
+    "You can ask a friend <b>what</b> they like and <b>why</b> they like it."
+   ]
+  ]
+ },
+ "emoji": {
+  "chair": "🪑",
+  "chart": "📊",
+  "chase": "🏃",
+  "cherry": "🍒",
+  "fan": "🌀",
+  "jumper": "🧥",
+  "rich": "💰",
+  "scooter": "🛴",
+  "towel": "🧖",
+  "what": "❔",
+  "wheat": "🌾",
+  "wheel": "🛞",
+  "when": "🕐",
+  "where": "📍",
+  "which": "🤔",
+  "whip": "🪢",
+  "white": "🤍",
+  "why": "❓",
+  "wig": "💇",
+  "win": "🏆",
+  "witch": "🧙"
+ },
+ "contrastTitle": null,
+ "graphemes": [
+  "wh"
+ ]
+}

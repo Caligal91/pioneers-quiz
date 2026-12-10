@@ -1,0 +1,143 @@
+{
+ "target": {
+  "letter": "ch",
+  "name": "ch",
+  "sound": "../word/audio/chair.mp3",
+  "letters": [
+   "ch"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "chart",
+   "segs": [
+    "ch",
+    "ar",
+    "t"
+   ],
+   "def": "A chart is a page with pictures, numbers or words that show information.",
+   "ask": [
+    "What could you put on a chart?"
+   ],
+   "sentence": "We made a chart of our favourite fruit.",
+   "hasWriteImg": true,
+   "adultDef": "A chart is a page that shows information in a clear way, using pictures, numbers or words. A chart can show things like the weather, or how many children like each fruit. Charts help us to see and compare things.",
+   "emoji": "📊"
+  },
+  {
+   "word": "chair",
+   "segs": [
+    "ch",
+    "air"
+   ],
+   "def": "A chair is a seat with a back for one person.",
+   "ask": [
+    "Where do you sit on a chair?"
+   ],
+   "sentence": "Please push your chair under the table.",
+   "hasWriteImg": true,
+   "adultDef": "A chair is a seat for one person. It usually has a back and four legs. We sit on a chair at a table or a desk.",
+   "emoji": "🪑"
+  },
+  {
+   "word": "chase",
+   "segs": [
+    "ch",
+    "a",
+    "s",
+    "e"
+   ],
+   "def": "To chase is to run after someone or something to catch it.",
+   "ask": [
+    "What games do you chase in?"
+   ],
+   "sentence": "The dog likes to chase the ball.",
+   "hasWriteImg": true,
+   "adultDef": "To chase means to run after someone or something to catch it. Children chase each other in games like tag. A dog might chase a ball.",
+   "emoji": "🏃"
+  },
+  {
+   "word": "rich",
+   "segs": [
+    "r",
+    "i",
+    "ch"
+   ],
+   "def": "If you are rich, you have lots of money.",
+   "ask": [
+    "What would you do if you were rich?"
+   ],
+   "sentence": "The rich king lived in a big castle.",
+   "hasWriteImg": true,
+   "adultDef": "Rich describes someone who has lots of money or things. The opposite of rich is poor. Rich can also mean a food that is very creamy, like rich chocolate.",
+   "emoji": "💰"
+  },
+  {
+   "word": "chain",
+   "segs": [
+    "ch",
+    "ai",
+    "n"
+   ],
+   "def": "A chain is a line of rings joined together.",
+   "ask": [
+    "What can you make with a chain?"
+   ],
+   "sentence": "I made a paper chain for the party.",
+   "hasWriteImg": true,
+   "adultDef": "A chain is made of rings or links that are joined together in a line. We use chains on bikes and for necklaces. A paper chain is a fun thing to make for a party.",
+   "emoji": "⛓️"
+  },
+  {
+   "word": "cherry",
+   "segs": [
+    "ch",
+    "e",
+    "rr",
+    "y"
+   ],
+   "def": "A cherry is a small round red fruit with a stone inside.",
+   "ask": [
+    "Do you like cherries?"
+   ],
+   "sentence": "I put a red cherry on top of the cake.",
+   "hasWriteImg": true,
+   "adultDef": "A cherry is a small, round fruit that is usually red. It has a stone in the middle and a long stem. Cherries grow on cherry trees.",
+   "emoji": "🍒"
+  },
+  {
+   "word": "bench",
+   "segs": [
+    "b",
+    "e",
+    "n",
+    "ch"
+   ],
+   "def": "A bench is a long seat for more than one person.",
+   "ask": [
+    "Where have you seen a bench?"
+   ],
+   "sentence": "We sat on a bench at the park.",
+   "hasWriteImg": true,
+   "adultDef": "A bench is a long seat where two or more people can sit. You can find a bench in a park or at a bus stop. Some benches are made from wood.",
+   "emoji": "🪑"
+  },
+  {
+   "word": "cheese",
+   "segs": [
+    "ch",
+    "ee",
+    "se"
+   ],
+   "def": "Cheese is a food made from milk.",
+   "ask": [
+    "What do you like to eat with cheese?"
+   ],
+   "sentence": "I like cheese on my sandwich.",
+   "hasWriteImg": true,
+   "adultDef": "Cheese is a food that is made from milk. It can be soft or hard, and white or yellow. We put cheese on sandwiches and pizza.",
+   "emoji": "🧀"
+  }
+ ]
+}

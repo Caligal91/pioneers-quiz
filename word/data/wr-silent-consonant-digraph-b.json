@@ -1,0 +1,111 @@
+{
+ "target": {
+  "letter": "wr",
+  "name": "wr (silent w)",
+  "sound": "../word/audio/write.mp3",
+  "letters": [
+   "wr"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "write",
+   "segs": [
+    "wr",
+    "i",
+    "t",
+    "e"
+   ],
+   "def": "Write means to make letters or words with a pen or pencil.",
+   "ask": [
+    "What did you write today?"
+   ],
+   "sentence": "I like to write stories at school.",
+   "hasWriteImg": true,
+   "adultDef": "To write means to put words on paper with a pen or pencil, or to type them on a screen. We write letters, stories and lists. The w is silent, so write starts with the r sound.",
+   "emoji": "✏️"
+  },
+  {
+   "word": "wrap",
+   "segs": [
+    "wr",
+    "a",
+    "p"
+   ],
+   "def": "Wrap means to cover something all the way around.",
+   "ask": [
+    "What have you wrapped before?"
+   ],
+   "sentence": "Mum will wrap the present in shiny paper.",
+   "hasWriteImg": true,
+   "adultDef": "To wrap means to cover something, like putting paper around a present. You can also wrap a blanket around you to keep warm. The w is silent in wrap.",
+   "emoji": "🎁"
+  },
+  {
+   "word": "wrong",
+   "segs": [
+    "wr",
+    "o",
+    "ng"
+   ],
+   "def": "Wrong means not right, or not true.",
+   "ask": [
+    "What do you do when you get something wrong?"
+   ],
+   "sentence": "He called the wrong number by mistake.",
+   "hasWriteImg": true,
+   "adultDef": "Wrong means not correct or not right. If you make a mistake, you got something wrong. Wrong can also mean something that is not kind or not fair.",
+   "emoji": "❌"
+  },
+  {
+   "word": "wreath",
+   "segs": [
+    "wr",
+    "ea",
+    "th"
+   ],
+   "def": "A wreath is a ring of leaves or flowers.",
+   "ask": [
+    "Where have you seen a wreath?"
+   ],
+   "sentence": "We hung a wreath on the front door.",
+   "hasWriteImg": true,
+   "adultDef": "A wreath is a circle made of leaves, flowers or other things. People often hang a wreath on a door at Christmas time. Wreath ends with the th sound.",
+   "emoji": "🎄"
+  },
+  {
+   "word": "wreck",
+   "segs": [
+    "wr",
+    "e",
+    "ck"
+   ],
+   "def": "A wreck is something that is broken or badly damaged.",
+   "ask": [
+    "What could be a wreck after a big storm?"
+   ],
+   "sentence": "The old ship was a wreck on the sand.",
+   "hasWriteImg": true,
+   "adultDef": "A wreck is something that has been badly broken, like an old ship that sank in the sea or a car that has crashed. To wreck something means to break it.",
+   "emoji": "🚢"
+  },
+  {
+   "word": "wrist",
+   "segs": [
+    "wr",
+    "i",
+    "s",
+    "t"
+   ],
+   "def": "Your wrist is the part where your hand joins your arm.",
+   "ask": [
+    "What do you wear on your wrist?"
+   ],
+   "sentence": "She wears a watch on her wrist.",
+   "hasWriteImg": true,
+   "adultDef": "Your wrist is the bendy part of your arm just above your hand. It lets you turn and move your hand. Some people wear a watch or a bracelet on their wrist.",
+   "emoji": "⌚"
+  }
+ ]
+}

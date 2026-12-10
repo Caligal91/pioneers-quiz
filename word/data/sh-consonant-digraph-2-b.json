@@ -1,0 +1,144 @@
+{
+ "target": {
+  "letter": "sh",
+  "name": "sh",
+  "sound": "../word/audio/shop.mp3",
+  "letters": [
+   "sh"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "shape",
+   "segs": [
+    "sh",
+    "a",
+    "p",
+    "e"
+   ],
+   "def": "A shape is the outline of something, like a circle or a square.",
+   "ask": [
+    "What is your favourite shape?"
+   ],
+   "sentence": "A circle is a round shape.",
+   "hasWriteImg": true,
+   "adultDef": "A shape is the outline or form of something. A circle, a square and a triangle are all shapes. Everything around us has a shape.",
+   "emoji": "🔷"
+  },
+  {
+   "word": "sheep",
+   "segs": [
+    "sh",
+    "ee",
+    "p"
+   ],
+   "def": "A sheep is a farm animal with thick woolly fur.",
+   "ask": [
+    "What do we get from a sheep?"
+   ],
+   "sentence": "The sheep ate grass in the paddock.",
+   "hasWriteImg": true,
+   "adultDef": "A sheep is a farm animal that has thick wool. We use sheep wool to make jumpers and blankets. More than one sheep is still called sheep.",
+   "emoji": "🐑"
+  },
+  {
+   "word": "crash",
+   "segs": [
+    "c",
+    "r",
+    "a",
+    "sh"
+   ],
+   "def": "A crash is a loud noise when something falls or hits something.",
+   "ask": [
+    "What makes a loud crash?"
+   ],
+   "sentence": "The tower fell down with a crash.",
+   "hasWriteImg": true,
+   "adultDef": "A crash is a sudden loud noise made when something falls or smashes into something else. To crash also means to hit something hard. Crash can be a word for the sound and for the event.",
+   "emoji": "💥"
+  },
+  {
+   "word": "shark",
+   "segs": [
+    "sh",
+    "ar",
+    "k"
+   ],
+   "def": "A shark is a big fish with sharp teeth that lives in the sea.",
+   "ask": [
+    "Where do sharks live?"
+   ],
+   "sentence": "A shark swims in the deep sea.",
+   "hasWriteImg": true,
+   "adultDef": "A shark is a large fish that lives in the sea. It has a strong tail and many sharp teeth. There are lots of different kinds of shark.",
+   "emoji": "🦈"
+  },
+  {
+   "word": "brush",
+   "segs": [
+    "b",
+    "r",
+    "u",
+    "sh"
+   ],
+   "def": "A brush is a tool with lots of little bristles.",
+   "ask": [
+    "What do you use a brush for?"
+   ],
+   "sentence": "I brush my teeth every morning.",
+   "hasWriteImg": true,
+   "adultDef": "A brush is a tool with a handle and lots of little bristles. We use a brush to clean teeth, paint pictures or tidy hair. To brush also means to clean or tidy with a brush.",
+   "emoji": "🪥"
+  },
+  {
+   "word": "sharp",
+   "segs": [
+    "sh",
+    "ar",
+    "p"
+   ],
+   "def": "Sharp means something has a thin edge or a pointy end.",
+   "ask": [
+    "What is sharp at home?"
+   ],
+   "sentence": "Be careful, that pencil is very sharp.",
+   "hasWriteImg": true,
+   "adultDef": "Sharp describes something with a thin edge or a point that can cut or poke. A knife or a new pencil can be sharp. We need to be careful with sharp things.",
+   "emoji": "📌"
+  },
+  {
+   "word": "shop",
+   "segs": [
+    "sh",
+    "o",
+    "p"
+   ],
+   "def": "A shop is a place where you buy things.",
+   "ask": [
+    "What would you buy at a shop?"
+   ],
+   "sentence": "We went to the shop for some milk.",
+   "hasWriteImg": true,
+   "adultDef": "A shop is a building where people buy things. You can find food, clothes or toys in a shop. To shop means to go and buy things.",
+   "emoji": "🛍️"
+  },
+  {
+   "word": "wish",
+   "segs": [
+    "w",
+    "i",
+    "sh"
+   ],
+   "def": "A wish is something you hope for very much.",
+   "ask": [
+    "What is a good wish?"
+   ],
+   "sentence": "I make a wish when I blow out candles.",
+   "hasWriteImg": true,
+   "adultDef": "A wish is something you want or hope will come true. People make a wish when they blow out birthday candles. To wish means to hope for something.",
+   "emoji": "🌠"
+  }
+ ]
+}

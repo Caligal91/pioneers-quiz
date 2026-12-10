@@ -1,0 +1,113 @@
+{
+ "target": {
+  "letter": "ee",
+  "name": "long e",
+  "sound": "../vowels/g-long-e.mp3",
+  "letters": [
+   "ee"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "seed",
+   "segs": [
+    "s",
+    "ee",
+    "d"
+   ],
+   "def": "A seed is a tiny part of a plant that can grow into a new plant.",
+   "ask": [
+    "What would you like to grow from a seed?"
+   ],
+   "sentence": "We planted a seed in the garden.",
+   "hasWriteImg": true,
+   "adultDef": "A seed is a small part of a plant. When you put it in the soil and give it water and sun, it can grow into a new plant. Apples, beans and sunflowers all grow from seeds.",
+   "emoji": "🌱"
+  },
+  {
+   "word": "screen",
+   "segs": [
+    "s",
+    "c",
+    "r",
+    "ee",
+    "n"
+   ],
+   "def": "A screen is the flat part of a TV or computer where you see pictures.",
+   "ask": [
+    "What do you like to watch on a screen?"
+   ],
+   "sentence": "I watched a movie on the big screen.",
+   "hasWriteImg": true,
+   "adultDef": "A screen is the flat part of a TV, tablet or computer that shows pictures and words. We watch shows and play games on a screen. It is good to take breaks and play outside too.",
+   "emoji": "📺"
+  },
+  {
+   "word": "feet",
+   "segs": [
+    "f",
+    "ee",
+    "t"
+   ],
+   "def": "Feet are the parts at the end of your legs that you stand on.",
+   "ask": [
+    "What do you like to do in bare feet?"
+   ],
+   "sentence": "My feet are wet after the rain.",
+   "hasWriteImg": true,
+   "adultDef": "Feet is the word for more than one foot. They are the parts at the end of our legs that we stand and walk on. We wear socks and shoes to keep our feet warm and safe.",
+   "emoji": "🦶"
+  },
+  {
+   "word": "teeth",
+   "segs": [
+    "t",
+    "ee",
+    "th"
+   ],
+   "def": "Teeth are the hard white parts in your mouth that you use to chew.",
+   "ask": [
+    "How many times a day do you brush your teeth?"
+   ],
+   "sentence": "I brush my teeth every morning and night.",
+   "hasWriteImg": true,
+   "adultDef": "Teeth is the word for more than one tooth. We use them to bite and chew our food. We brush them every day to keep them clean and strong.",
+   "emoji": "🦷"
+  },
+  {
+   "word": "sweet",
+   "segs": [
+    "s",
+    "w",
+    "ee",
+    "t"
+   ],
+   "def": "Sweet means tasting like sugar or honey.",
+   "ask": [
+    "What is your favourite sweet treat?"
+   ],
+   "sentence": "The apple was sweet and juicy.",
+   "hasWriteImg": true,
+   "adultDef": "Sweet describes a taste like sugar, honey or ripe fruit. Sweet can also mean kind and nice, like a sweet smile. Too many sweet things are not good for our teeth.",
+   "emoji": "🍬"
+  },
+  {
+   "word": "creek",
+   "segs": [
+    "c",
+    "r",
+    "ee",
+    "k"
+   ],
+   "def": "A creek is a small stream of water that flows through the bush or a park.",
+   "ask": [
+    "What might you see near a creek?"
+   ],
+   "sentence": "We walked along the creek and saw a frog.",
+   "hasWriteImg": true,
+   "adultDef": "A creek is a small, narrow stream of flowing water. In Australia, creeks run through the bush and paddocks. Frogs, fish and birds like to live near them.",
+   "emoji": "🏞️"
+  }
+ ]
+}

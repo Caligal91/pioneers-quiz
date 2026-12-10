@@ -1,0 +1,92 @@
+{
+ "target": {
+  "letter": "ew",
+  "name": "long u",
+  "sound": "../vowels/g-long-u.mp3",
+  "letters": [
+   "ew"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "drew",
+   "segs": [
+    "d",
+    "r",
+    "ew"
+   ],
+   "def": "Drew means made a picture with a pencil or pen.",
+   "ask": [
+    "What did you draw last time?"
+   ],
+   "sentence": "I drew a picture of my dog at school.",
+   "hasWriteImg": true,
+   "adultDef": "Drew is the word we use when we made a picture in the past. Today we draw, and yesterday we drew. We can draw with pencils, crayons and chalk.",
+   "emoji": "🎨"
+  },
+  {
+   "word": "grew",
+   "segs": [
+    "g",
+    "r",
+    "ew"
+   ],
+   "def": "Grew means got bigger or taller.",
+   "ask": [
+    "What have you seen that grew very tall?"
+   ],
+   "sentence": "The sunflower grew taller than my dad.",
+   "hasWriteImg": true,
+   "adultDef": "Grew means something got bigger or taller. Today a plant grows, and yesterday it grew. Plants grow when they get sunshine and water.",
+   "emoji": "🌻"
+  },
+  {
+   "word": "blew",
+   "segs": [
+    "b",
+    "l",
+    "ew"
+   ],
+   "def": "Blew means pushed air out through your mouth or lips.",
+   "ask": [
+    "What is something you can blow up?"
+   ],
+   "sentence": "I blew out all the candles on my cake.",
+   "hasWriteImg": true,
+   "adultDef": "Blew is the word we use for blow in the past. When you blow, you push air out through your mouth, like when you blow bubbles. The wind blew the leaves across the yard.",
+   "emoji": "🎈"
+  },
+  {
+   "word": "chew",
+   "segs": [
+    "ch",
+    "ew"
+   ],
+   "def": "To chew is to crunch food with your teeth.",
+   "ask": [
+    "What food takes a long time to chew?"
+   ],
+   "sentence": "Chew your food slowly before you swallow it.",
+   "hasWriteImg": true,
+   "adultDef": "To chew is to bite and mash food with your teeth before you swallow it. We chew an apple or a carrot. Puppies like to chew on toys.",
+   "emoji": "🦷"
+  },
+  {
+   "word": "flew",
+   "segs": [
+    "f",
+    "l",
+    "ew"
+   ],
+   "def": "Flew means moved through the air with wings.",
+   "ask": [
+    "What flew past your window today?"
+   ],
+   "sentence": "The bird flew up into the tall gum tree.",
+   "hasWriteImg": true,
+   "adultDef": "Flew is the word we use for fly in the past. Birds, bees and planes can fly. A parrot flew over our house this morning.",
+   "emoji": "🕊️"
+  }
+ ]
+}

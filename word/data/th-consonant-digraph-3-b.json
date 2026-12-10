@@ -1,0 +1,141 @@
+{
+ "target": {
+  "letter": "th",
+  "name": "th",
+  "sound": "../word/audio/thumb.mp3",
+  "letters": [
+   "th"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "think",
+   "segs": [
+    "th",
+    "i",
+    "nk"
+   ],
+   "def": "To think is to use your brain to have an idea.",
+   "ask": [
+    "What do you think about before you go to sleep?"
+   ],
+   "sentence": "I think it will rain today.",
+   "hasWriteImg": true,
+   "adultDef": "To think means to use your brain to have an idea, solve a problem or remember something. We think all day long. When you say I think so, you mean you are nearly sure.",
+   "emoji": "💭"
+  },
+  {
+   "word": "three",
+   "segs": [
+    "th",
+    "r",
+    "ee"
+   ],
+   "def": "Three is the number 3, one more than two.",
+   "ask": [
+    "What are three things you can see?"
+   ],
+   "sentence": "I have three pencils in my bag.",
+   "hasWriteImg": true,
+   "adultDef": "Three is the number that comes after two and before four. You write it as 3. A triangle has three sides.",
+   "emoji": "3️⃣"
+  },
+  {
+   "word": "with",
+   "segs": [
+    "w",
+    "i",
+    "th"
+   ],
+   "def": "With means together, or by using something.",
+   "ask": [
+    "Who do you play with?"
+   ],
+   "sentence": "I play with my friends at lunch.",
+   "hasWriteImg": true,
+   "adultDef": "With is a little word that means together, like play with a friend. It can also mean by using something, like write with a pencil. It is a word we use a lot.",
+   "emoji": "🤝"
+  },
+  {
+   "word": "thumb",
+   "segs": [
+    "th",
+    "u",
+    "mb"
+   ],
+   "def": "Your thumb is the short thick finger on the side of your hand.",
+   "ask": [
+    "What can you do with your thumb?"
+   ],
+   "sentence": "I can wiggle my thumb on its own.",
+   "hasWriteImg": true,
+   "adultDef": "The thumb is the short, thick finger on the side of the hand. It helps us to hold and grip things. A thumb is spelt with a b on the end, but we do not say the b.",
+   "emoji": "👍"
+  },
+  {
+   "word": "they",
+   "segs": [
+    "th",
+    "ey"
+   ],
+   "def": "They is a word for more than one person or thing.",
+   "ask": [
+    "What did they do today?"
+   ],
+   "sentence": "They went to the park after school.",
+   "hasWriteImg": true,
+   "adultDef": "They is a word we use to talk about other people or things, not about ourselves. For example, They went to the park. It is also used when we do not say if someone is a boy or a girl.",
+   "emoji": "👫"
+  },
+  {
+   "word": "this",
+   "segs": [
+    "th",
+    "i",
+    "s"
+   ],
+   "def": "This is a word that points to something close to you.",
+   "ask": [
+    "What is this in your hand?"
+   ],
+   "sentence": "This is my favourite book.",
+   "hasWriteImg": true,
+   "adultDef": "This is a word that points to one thing that is near to us. We say this book when the book is close by. The word that points to things far away is that.",
+   "emoji": "👇"
+  },
+  {
+   "word": "there",
+   "segs": [
+    "th",
+    "ere"
+   ],
+   "def": "There is a word that points to a place that is not here.",
+   "ask": [
+    "What can you see over there?"
+   ],
+   "sentence": "Look over there, I see a bird!",
+   "hasWriteImg": true,
+   "adultDef": "There is a word for a place that is not where you are, like over there. It can also begin a sentence, like There is a bird. Do not mix it up with their and they're.",
+   "emoji": "👉"
+  },
+  {
+   "word": "brother",
+   "segs": [
+    "b",
+    "r",
+    "o",
+    "th",
+    "er"
+   ],
+   "def": "A brother is a boy in your family who has the same mum or dad as you.",
+   "ask": [
+    "Do you have a brother?"
+   ],
+   "sentence": "My brother likes to ride his bike.",
+   "hasWriteImg": true,
+   "adultDef": "A brother is a boy or man who shares at least one parent with you. Not everyone has a brother. A girl in the family with the same parent is a sister.",
+   "emoji": "👦"
+  }
+ ]
+}

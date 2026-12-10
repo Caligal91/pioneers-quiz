@@ -1,0 +1,514 @@
+{
+ "id": "cont-r-ur-b",
+ "sound": "er",
+ "letter": "",
+ "big": "ur",
+ "pure": "g-ur.mp3",
+ "akey": "er",
+ "split": false,
+ "words": [
+  "surf",
+  "hurt",
+  "fur",
+  "curl",
+  "turn",
+  "burn"
+ ],
+ "sentences": [
+  "My big sister likes to surf at the beach.",
+  "I hurt my knee when I fell over.",
+  "The kitten has soft white fur.",
+  "She has long hair with a curl at the end.",
+  "Turn left at the corner to get to school.",
+  "Wear a hat so the sun does not burn you."
+ ],
+ "example": "surf",
+ "exampleHtml": "s<b>ur</b>f",
+ "hunt": {
+  "yes": [
+   "surf",
+   "hurt",
+   "fur",
+   "curl",
+   "turn",
+   "burn",
+   "nurse",
+   "purse",
+   "burst",
+   "turtle"
+  ],
+  "no": {
+   "car": "ar sound",
+   "fork": "or sound",
+   "cat": "short a",
+   "sun": "short u",
+   "dog": "short o",
+   "pen": "short e",
+   "fish": "short i",
+   "moon": "oo sound"
+  },
+  "graphemes": [
+   "ur"
+  ]
+ },
+ "homehunt": [
+  "fur",
+  "purse",
+  "turtle",
+  "surf",
+  "curl"
+ ],
+ "learnt": [
+  "the er sound spelt ur",
+  "the letters u and r work together to say er",
+  "surf, hurt, fur, curl, turn, burn",
+  "short u or ur? (fun → fur)"
+ ],
+ "contrast": {
+  "split": false,
+  "a": "u",
+  "b": "ur",
+  "aLabel": "u",
+  "bLabel": "ur",
+  "aName": "short u",
+  "bName": "er sound",
+  "aSound": "../vowels/g-short-u.mp3",
+  "bSound": "../vowels/g-ur.mp3",
+  "amouth": "mouth a little open and relaxed: uh",
+  "bmouth": "lips relaxed, tongue pulled back a little: er",
+  "note": "Tap a word to hear it. The letter r after the u changes the sound! The u and r work together to say er.",
+  "pairs": [
+   [
+    "hut",
+    "hurt"
+   ],
+   [
+    "bun",
+    "burn"
+   ],
+   [
+    "fun",
+    "fur"
+   ],
+   [
+    "pup",
+    "purr"
+   ]
+  ],
+  "listen": [
+   "hut",
+   "hurt",
+   "bun",
+   "burn",
+   "fun",
+   "fur",
+   "pup",
+   "purr"
+  ],
+  "read": [
+   [
+    "hut",
+    "hurt"
+   ],
+   [
+    "bun",
+    "burn"
+   ],
+   [
+    "fun",
+    "fur"
+   ]
+  ],
+  "bset": [
+   "hurt",
+   "burn",
+   "fur",
+   "purr"
+  ],
+  "hlA": "u(?!r)",
+  "hlB": "ur",
+  "rq": "Which word has the er sound?",
+  "wrongRead": "Look at the letters after the u. Is there an r?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the beach…",
+   "stem": "I'm going to the beach and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the beach and I'm taking a surfboard.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "surf",
+     "say": "a surfboard"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bucket",
+     "say": "a bucket"
+    },
+    {
+     "w": "towel",
+     "say": "a towel"
+    },
+    {
+     "w": "umbrella",
+     "say": "an umbrella"
+    },
+    {
+     "w": "sandwich",
+     "say": "a sandwich"
+    },
+    {
+     "w": "ball",
+     "say": "a ball"
+    },
+    {
+     "w": "shell",
+     "say": "a shell"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🏄",
+     "Would you like to learn to surf? Why?"
+    ],
+    [
+     "🏄",
+     "What would you wear to go surfing?"
+    ],
+    [
+     "🏄",
+     "What do you like to do at the beach?"
+    ]
+   ],
+   [
+    [
+     "🐱",
+     "What animal has the softest fur?"
+    ],
+    [
+     "🐱",
+     "Would you like a pet with lots of fur?"
+    ],
+    [
+     "🐱",
+     "What do you like about furry animals?"
+    ]
+   ],
+   [
+    [
+     "🩹",
+     "What do you do when you hurt your knee?"
+    ],
+    [
+     "🩹",
+     "Who helps you when you are hurt?"
+    ],
+    [
+     "🩹",
+     "What helps you feel better when you are sad?"
+    ]
+   ],
+   [
+    [
+     "🌀",
+     "Do you have curly or straight hair?"
+    ],
+    [
+     "🌀",
+     "What other things can curl up?"
+    ],
+    [
+     "🌀",
+     "How would you curl up on a cold day?"
+    ]
+   ],
+   [
+    [
+     "🔄",
+     "Which way do you turn to get to the kitchen?"
+    ],
+    [
+     "🔄",
+     "Can you turn around three times? Try it!"
+    ],
+    [
+     "🔄",
+     "What is it like to take turns in a game?"
+    ]
+   ],
+   [
+    [
+     "🔥",
+     "How can we stay safe near a fire?"
+    ],
+    [
+     "🔥",
+     "What do you wear to stop the sun burning you?"
+    ],
+    [
+     "🔥",
+     "What do you like to do on a warm day?"
+    ]
+   ],
+   [
+    [
+     "🐢",
+     "Would you like a pet turtle? Why?"
+    ],
+    [
+     "🐢",
+     "Why do you think a turtle is slow?"
+    ],
+    [
+     "🐢",
+     "Where would a turtle like to live?"
+    ]
+   ],
+   [
+    [
+     "👛",
+     "What would you keep in a purse?"
+    ],
+    [
+     "👛",
+     "What would you buy with your pocket money?"
+    ],
+    [
+     "👛",
+     "What is your favourite thing to carry with you?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like going to the beach in summer.",
+   "I have a pet turtle that can surf!",
+   "I think soft fur feels nice."
+  ],
+  "lie": 1
+ },
+ "prev": "cont-r-ir-b",
+ "next": "wr-silent-consonant-digraph-b",
+ "nextStory": null,
+ "letterOpts": [
+  "ur",
+  "er",
+  "ir"
+ ],
+ "guide": {
+  "nonwords": [
+   "murf",
+   "durn",
+   "zurt"
+  ],
+  "dictWords": [
+   "surf",
+   "fur",
+   "turn"
+  ],
+  "dictSentence": "The kitten has soft fur.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/s/ /ur/ /f/ → surf",
+   "/f/ /ur/ → fur",
+   "/t/ /ur/ /n/ → turn"
+  ],
+  "mouth": "lips relaxed, tongue pulled back a little: er",
+  "keyword": "surf",
+  "common": "Reading ur words with the short u, like in cut (hurt said like hut). The u and r work together as a team to say er, so say them as one sound.",
+  "endResult": [
+   "read and spell the 6 ur words (surf, hurt, fur, curl, turn, burn)",
+   "find ur in any decodable reader",
+   "tell short u from er sound (hut/hurt)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:surf",
+     "wordlab:hurt",
+     "wordlab:fur"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the er sound and the keyword surf",
+     "Child finds ur words and says the letters u and r work together to say er",
+     "Done the 6 small steps on surf, hurt and fur"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (curl, turn and burn are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:curl",
+     "wordlab:turn",
+     "wordlab:burn",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell hut from hurt by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ur words and you highlight them. (From Level 2 up. Level 1 prints the ur in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:burn",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "nurse",
+   "purse",
+   "murf",
+   "durn"
+  ]
+ },
+ "recapText": "We spell the <b>er</b> sound with <b>ur</b>, like in s<b>ur</b>f and f<b>ur</b>. Tap me to hear it!",
+ "title": "ur (surf)",
+ "warm": [
+  "bird",
+  "first",
+  "dirt",
+  "skirt",
+  "shirt",
+  "girl"
+ ],
+ "warmNote": "ir words from the lesson before",
+ "wotd": "surf",
+ "purpose": {
+  "mission": "Learn one more way to spell the er sound!",
+  "hands": "Today you will learn the secret of ur.",
+  "cards": [
+   [
+    "🏄",
+    "It is hiding in beach words: you can read <b>surf</b> on signs at the beach!"
+   ],
+   [
+    "🐱",
+    "You can write about a soft cat with <b>fur</b> in your pet stories."
+   ],
+   [
+    "🌡️",
+    "You can read <b>hurt</b> and <b>burn</b> on safety signs and first aid posters."
+   ],
+   [
+    "🚦",
+    "You can read <b>turn</b> on road signs and spell <b>curl</b> in your own writing."
+   ]
+  ]
+ },
+ "emoji": {
+  "ball": "⚽",
+  "bucket": "🪣",
+  "burn": "🔥",
+  "burst": "🎈",
+  "curl": "➰",
+  "dirt": "🟫",
+  "first": "🥇",
+  "fish": "🐟",
+  "fork": "🍴",
+  "fur": "🧸",
+  "girl": "👧",
+  "hurt": "🤕",
+  "nurse": "🧑‍⚕️",
+  "purse": "👛",
+  "sandwich": "🥪",
+  "shell": "🐚",
+  "shirt": "👕",
+  "skirt": "👗",
+  "sun": "☀️",
+  "towel": "🧺",
+  "turn": "↪️",
+  "turtle": "🐢",
+  "umbrella": "☂️"
+ },
+ "contrastTitle": null
+}

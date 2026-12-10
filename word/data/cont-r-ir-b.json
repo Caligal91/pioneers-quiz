@@ -1,0 +1,111 @@
+{
+ "target": {
+  "letter": "ir",
+  "name": "er",
+  "sound": "../vowels/g-ir.mp3",
+  "letters": [
+   "ir"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "bird",
+   "segs": [
+    "b",
+    "ir",
+    "d"
+   ],
+   "def": "A bird is an animal with feathers and wings.",
+   "ask": [
+    "What kind of bird do you see near your home?"
+   ],
+   "sentence": "A little bird sat on the fence.",
+   "hasWriteImg": true,
+   "adultDef": "A bird is an animal with feathers, two wings and a beak. Most birds can fly, and they lay eggs. Some birds, like emus and penguins, cannot fly.",
+   "emoji": ""
+  },
+  {
+   "word": "first",
+   "segs": [
+    "f",
+    "ir",
+    "s",
+    "t"
+   ],
+   "def": "First means before all the others.",
+   "ask": [
+    "What did you do first today?"
+   ],
+   "sentence": "I came first in the running race.",
+   "hasWriteImg": true,
+   "adultDef": "First means number one, or coming before everything else. We say first when we put things in order, like first, next, then, last.",
+   "emoji": "🥇"
+  },
+  {
+   "word": "dirt",
+   "segs": [
+    "d",
+    "ir",
+    "t"
+   ],
+   "def": "Dirt is the soft brown stuff on the ground, like soil.",
+   "ask": [
+    "What can you do with dirt?"
+   ],
+   "sentence": "We dug in the dirt to plant seeds.",
+   "hasWriteImg": true,
+   "adultDef": "Dirt is the soil or dust you find on the ground. Plants grow in it, and it can get on our clothes when we play outside. We wash it off with water.",
+   "emoji": "🟫"
+  },
+  {
+   "word": "skirt",
+   "segs": [
+    "s",
+    "k",
+    "ir",
+    "t"
+   ],
+   "def": "A skirt is a piece of clothing that hangs from your waist.",
+   "ask": [
+    "What colour is your favourite skirt?"
+   ],
+   "sentence": "She wore a red skirt to the party.",
+   "hasWriteImg": true,
+   "adultDef": "A skirt is clothing that hangs down from the waist and has no legs. People wear skirts for school, for parties and for dancing.",
+   "emoji": "👗"
+  },
+  {
+   "word": "shirt",
+   "segs": [
+    "sh",
+    "ir",
+    "t"
+   ],
+   "def": "A shirt is clothing you wear on the top half of your body.",
+   "ask": [
+    "What is your favourite shirt?"
+   ],
+   "sentence": "Dad put on a clean shirt for work.",
+   "hasWriteImg": true,
+   "adultDef": "A shirt is clothing for the top half of the body. It usually has sleeves and a collar or a round neck. Many schools have a school shirt.",
+   "emoji": "👕"
+  },
+  {
+   "word": "girl",
+   "segs": [
+    "g",
+    "ir",
+    "l"
+   ],
+   "def": "A girl is a young female person.",
+   "ask": [
+    "What is your favourite thing to do with a friend?"
+   ],
+   "sentence": "The girl rode her bike to school.",
+   "hasWriteImg": true,
+   "adultDef": "A girl is a young female person who will grow up to be a woman. Girls like all sorts of things, like sport, art, music and reading.",
+   "emoji": "👧"
+  }
+ ]
+}

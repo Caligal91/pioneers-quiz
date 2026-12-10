@@ -1,0 +1,90 @@
+{
+ "target": {
+  "letter": "are",
+  "name": "air",
+  "sound": "../word/audio/care.mp3",
+  "letters": [
+   "are"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "dare",
+   "segs": [
+    "d",
+    "are"
+   ],
+   "def": "Dare means to ask someone to do something brave or hard.",
+   "ask": [
+    "What brave thing would you dare to try?"
+   ],
+   "sentence": "I dare my brother to jump over the puddle.",
+   "hasWriteImg": true,
+   "adultDef": "To dare someone means to ask them to do something brave or tricky. If you dare to do something, you are brave enough to try it. Always dare in a safe way.",
+   "emoji": "🎯"
+  },
+  {
+   "word": "stare",
+   "segs": [
+    "s",
+    "t",
+    "are"
+   ],
+   "def": "Stare means to look at something for a long time.",
+   "ask": [
+    "What could you stare at for a long time?"
+   ],
+   "sentence": "It is not kind to stare at people.",
+   "hasWriteImg": true,
+   "adultDef": "To stare means to keep looking at something or someone without looking away. It is polite to look, but not to stare at people for too long.",
+   "emoji": "👀"
+  },
+  {
+   "word": "glare",
+   "segs": [
+    "g",
+    "l",
+    "are"
+   ],
+   "def": "A glare is very bright light that hurts your eyes.",
+   "ask": [
+    "What helps when there is glare from the sun?"
+   ],
+   "sentence": "The glare from the sun was very bright.",
+   "hasWriteImg": true,
+   "adultDef": "A glare is a very strong, bright light, like the sun shining off a window or the water. It can make it hard to see. Sunglasses and hats help with the glare.",
+   "emoji": "🌞"
+  },
+  {
+   "word": "share",
+   "segs": [
+    "sh",
+    "are"
+   ],
+   "def": "Share means to give some of what you have to someone else.",
+   "ask": [
+    "What do you like to share with friends?"
+   ],
+   "sentence": "I like to share my toys with my friends.",
+   "hasWriteImg": true,
+   "adultDef": "To share means to let someone else have or use part of what you have, like your snack or your toys. Sharing is a kind thing to do and it makes friends happy.",
+   "emoji": "🤝"
+  },
+  {
+   "word": "care",
+   "segs": [
+    "c",
+    "are"
+   ],
+   "def": "Care means to look after someone or something and be kind.",
+   "ask": [
+    "How do you take care of a pet?"
+   ],
+   "sentence": "I take care of my pet every day.",
+   "hasWriteImg": true,
+   "adultDef": "To care means to look after someone or something and treat them kindly. We care for people, animals and plants. When you care about someone, they are important to you.",
+   "emoji": "🤗"
+  }
+ ]
+}

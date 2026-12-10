@@ -1,0 +1,133 @@
+{
+ "target": {
+  "letter": "g",
+  "name": "soft g",
+  "sound": "../word/audio/giant.mp3",
+  "letters": [
+   "g"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "huge",
+   "segs": [
+    "h",
+    "u",
+    "g",
+    "e"
+   ],
+   "def": "Huge means very, very big.",
+   "ask": [
+    "What is the hugest animal you know?"
+   ],
+   "sentence": "The whale is a huge animal.",
+   "hasWriteImg": true,
+   "adultDef": "Huge means extremely big, much bigger than usual. An elephant is huge. The opposite of huge is tiny.",
+   "emoji": "🐋"
+  },
+  {
+   "word": "gym",
+   "segs": [
+    "g",
+    "y",
+    "m"
+   ],
+   "def": "A gym is a place where you do sport and exercise.",
+   "ask": [
+    "What do you like to do at the gym?"
+   ],
+   "sentence": "We play games in the gym at school.",
+   "hasWriteImg": true,
+   "adultDef": "A gym is a room or building with space and equipment for exercise. Many schools have one for sport. Gym is short for gymnasium.",
+   "emoji": "🤸"
+  },
+  {
+   "word": "giant",
+   "segs": [
+    "g",
+    "i",
+    "a",
+    "n",
+    "t"
+   ],
+   "def": "A giant is a very, very tall person in stories.",
+   "ask": [
+    "What would a giant eat for lunch?"
+   ],
+   "sentence": "The giant stepped over the hill.",
+   "hasWriteImg": true,
+   "adultDef": "In stories a giant is a person who is much bigger than normal people. Giant can also mean very big, like a giant pumpkin. The opposite of a giant is a tiny elf.",
+   "emoji": "🧌"
+  },
+  {
+   "word": "page",
+   "segs": [
+    "p",
+    "a",
+    "g",
+    "e"
+   ],
+   "def": "A page is one side of a sheet of paper in a book.",
+   "ask": [
+    "What page are you up to in your book?"
+   ],
+   "sentence": "I turned the page to read more.",
+   "hasWriteImg": true,
+   "adultDef": "A page is one sheet of paper in a book, or one side of it. Pages have numbers so we can find our place. We turn the page to keep reading.",
+   "emoji": "📄"
+  },
+  {
+   "word": "danger",
+   "segs": [
+    "d",
+    "a",
+    "n",
+    "g",
+    "er"
+   ],
+   "def": "Danger means something that might hurt you.",
+   "ask": [
+    "What signs show danger?"
+   ],
+   "sentence": "The sign said danger, so we stayed back.",
+   "hasWriteImg": true,
+   "adultDef": "Danger means a chance that someone could get hurt. Signs and flashing lights warn us about danger. When we see danger we stay away and tell an adult.",
+   "emoji": "⚠️"
+  },
+  {
+   "word": "gem",
+   "segs": [
+    "g",
+    "e",
+    "m"
+   ],
+   "def": "A gem is a beautiful stone that sparkles.",
+   "ask": [
+    "What colour gem would you like?"
+   ],
+   "sentence": "She found a red gem in the sand.",
+   "hasWriteImg": true,
+   "adultDef": "A gem is a precious stone that is cut and polished so it sparkles. Rubies and diamonds are gems. People put gems in jewellery.",
+   "emoji": "💎"
+  },
+  {
+   "word": "giraffe",
+   "segs": [
+    "g",
+    "i",
+    "r",
+    "a",
+    "ffe"
+   ],
+   "def": "A giraffe is a tall animal with a very long neck.",
+   "ask": [
+    "What would you ask a giraffe?"
+   ],
+   "sentence": "The giraffe ate leaves from the tree.",
+   "hasWriteImg": true,
+   "adultDef": "A giraffe is the tallest animal in the world, with a very long neck and legs. It lives in Africa and eats leaves from tall trees. A giraffe has spots on its coat.",
+   "emoji": "🦒"
+  }
+ ]
+}

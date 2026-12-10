@@ -1,0 +1,490 @@
+{
+ "id": "a-ar-b",
+ "sound": "ar",
+ "letter": "",
+ "big": "a",
+ "pure": "g-ar.mp3",
+ "akey": "ar",
+ "split": false,
+ "words": [
+  "taco",
+  "plaza",
+  "lava",
+  "fast",
+  "pasta"
+ ],
+ "sentences": [
+  "I put cheese in my taco for lunch.",
+  "We met our friends at the plaza.",
+  "Lava is hot melted rock from a volcano.",
+  "A cheetah can run very fast.",
+  "We had pasta with sauce for dinner."
+ ],
+ "example": "fast",
+ "exampleHtml": "f<b>a</b>st",
+ "hunt": {
+  "yes": [
+   "taco",
+   "plaza",
+   "lava",
+   "fast",
+   "pasta",
+   "last",
+   "past",
+   "grass",
+   "class",
+   "glass"
+  ],
+  "no": {
+   "cat": "short a",
+   "hat": "short a",
+   "bag": "short a",
+   "rain": "long a",
+   "bed": "short e",
+   "dog": "short o",
+   "sun": "short u",
+   "pig": "short i"
+  }
+ },
+ "graphemes": [
+  "a"
+ ],
+ "homehunt": [
+  "glass",
+  "grass",
+  "pasta",
+  "taco",
+  "lamp"
+ ],
+ "learnt": [
+  "the ar sound",
+  "the letter a can say ar in taco, plaza, lava, fast and pasta",
+  "taco, plaza, lava, fast, pasta",
+  "short a or ar? (cat → cart)"
+ ],
+ "contrast": {
+  "a": "a",
+  "b": "ar",
+  "aLabel": "a",
+  "bLabel": "ar",
+  "aName": "short a",
+  "bName": "ar",
+  "split": false,
+  "aSound": "../vowels/g-short-a.mp3",
+  "bSound": "../vowels/g-ar.mp3",
+  "amouth": "big open mouth, like at the dentist: a",
+  "bmouth": "mouth wide open and relaxed, like at the doctor: ahh",
+  "note": "Tap a word to hear it. Adding the letter r changes a short a into the ar sound. In fast, pasta and lava the a says ar all by itself!",
+  "pairs": [
+   [
+    "cat",
+    "cart"
+   ],
+   [
+    "ham",
+    "harm"
+   ],
+   [
+    "pat",
+    "part"
+   ],
+   [
+    "ban",
+    "barn"
+   ]
+  ],
+  "listen": [
+   "cat",
+   "cart",
+   "ham",
+   "harm",
+   "pat",
+   "part",
+   "ban",
+   "barn"
+  ],
+  "read": [
+   [
+    "cat",
+    "cart"
+   ],
+   [
+    "ham",
+    "harm"
+   ],
+   [
+    "pat",
+    "part"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the plaza…",
+   "stem": "I'm going to the plaza and I'm buying",
+   "tip": "Tutor starts: \"I'm going to the plaza and I'm buying a taco.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "taco",
+     "say": "a taco"
+    },
+    {
+     "w": "pasta",
+     "say": "some pasta"
+    },
+    {
+     "w": "glass",
+     "say": "a glass of juice"
+    },
+    {
+     "w": "mask",
+     "say": "a mask"
+    },
+    {
+     "w": "lamp",
+     "say": "a lava lamp"
+    },
+    {
+     "w": "cake",
+     "say": "a cake"
+    },
+    {
+     "w": "cup",
+     "say": "a cup"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🌮",
+     "What would you put in a taco?"
+    ],
+    [
+     "🌮",
+     "Have you ever had a taco? What was it like?"
+    ],
+    [
+     "🌮",
+     "What is your favourite food to eat with your hands?"
+    ]
+   ],
+   [
+    [
+     "🍝",
+     "What is your favourite pasta shape?"
+    ],
+    [
+     "🍝",
+     "What sauce do you like on pasta?"
+    ],
+    [
+     "🍝",
+     "Have you ever helped cook pasta?"
+    ]
+   ],
+   [
+    [
+     "🌋",
+     "Would you like to see a volcano? Why?"
+    ],
+    [
+     "🌋",
+     "What do you think lava feels like?"
+    ],
+    [
+     "🌋",
+     "What do you think lives near a volcano?"
+    ]
+   ],
+   [
+    [
+     "💨",
+     "What is the fastest animal you know?"
+    ],
+    [
+     "💨",
+     "Can you run fast? Show me how."
+    ],
+    [
+     "💨",
+     "If you could go fast on anything, what would it be?"
+    ]
+   ],
+   [
+    [
+     "🏛️",
+     "What do you like to do at a plaza or park?"
+    ],
+    [
+     "🏛️",
+     "Who would you meet at a plaza?"
+    ],
+    [
+     "🏛️",
+     "What shops would you want in a plaza?"
+    ]
+   ],
+   [
+    [
+     "🥛",
+     "What do you like to drink from a glass?"
+    ],
+    [
+     "🥛",
+     "Why do we need to be careful with a glass?"
+    ],
+    [
+     "🥛",
+     "What is your favourite cold drink?"
+    ]
+   ],
+   [
+    [
+     "🌱",
+     "What do you like to do on the grass?"
+    ],
+    [
+     "🌱",
+     "What animals live in the grass?"
+    ],
+    [
+     "🌱",
+     "How does fresh grass smell?"
+    ]
+   ],
+   [
+    [
+     "🏫",
+     "What is your favourite thing about your class?"
+    ],
+    [
+     "🏫",
+     "What would you teach your class if you were the teacher?"
+    ],
+    [
+     "🏫",
+     "What is your favourite game to play at school?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to eat pasta with cheese.",
+   "I have a pet taco that can run really fast!",
+   "I once saw a picture of a real volcano."
+  ],
+  "lie": 1
+ },
+ "prev": "cont-r-ear-er-sound-b",
+ "next": "long-e-y-b",
+ "nextStory": "",
+ "letterOpts": [
+  "a",
+  "ar",
+  "au"
+ ],
+ "guide": {
+  "nonwords": [
+   "zast",
+   "nasta",
+   "brast"
+  ],
+  "dictWords": [
+   "taco",
+   "lava",
+   "fast"
+  ],
+  "dictSentence": "We ate pasta fast.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/t/ /ar/ /k/ /o/ → taco",
+   "/f/ /ar/ /s/ /t/ → fast",
+   "/l/ /ar/ /v/ /a/ → lava"
+  ],
+  "mouth": "mouth wide open and relaxed, like at the doctor: ahh",
+  "keyword": "fast",
+  "common": "Reading these words with a short a, like in cat (fast said like fat). Say the a with a wide open mouth: ar. Then blend the whole word.",
+  "endResult": [
+   "read and spell the 5 ar words (taco, plaza, lava, fast, pasta)",
+   "find the letter a saying ar in any decodable reader",
+   "tell short a from ar (cat/cart)",
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:taco",
+     "wordlab:plaza",
+     "wordlab:lava"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the ar sound and the keyword fast",
+     "Child finds words where the letter a says ar",
+     "Done the 6 small steps on taco, plaza and lava"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (fast and pasta are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:fast",
+     "wordlab:pasta",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 5 words done with the 6 small steps",
+     "Child can tell cat from cart by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the a that says ar words and you highlight them. (From Level 2 up. Level 1 prints the a in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 5 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:pasta",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "last",
+   "grass",
+   "zast",
+   "nasta"
+  ]
+ },
+ "recapText": "The letter <b>a</b> can say <b>ar</b>, like in f<b>a</b>st and p<b>a</b>sta. Tap me to hear it!",
+ "title": "ar (a)",
+ "warm": [
+  "wear",
+  "tear",
+  "swear",
+  "pear",
+  "bear",
+  "hair"
+ ],
+ "warmNote": "words from the lesson before",
+ "wotd": "pasta",
+ "purpose": {
+  "mission": "Learn when the letter a says ar!",
+  "hands": "Today you will learn a new sound for the letter a.",
+  "cards": [
+   [
+    "🌮",
+    "You can read <b>taco</b> and <b>pasta</b> on a menu and order your own lunch."
+   ],
+   [
+    "🌋",
+    "You can write about a volcano and <b>lava</b> in your science book."
+   ],
+   [
+    "💨",
+    "You can spell <b>fast</b> when you write about a race or a fast animal."
+   ],
+   [
+    "🏛️",
+    "You can read <b>plaza</b> on a map or a sign when you go on a trip."
+   ]
+  ]
+ },
+ "emoji": {
+  "taco": "🌮",
+  "plaza": "🏛️",
+  "lava": "🌋",
+  "fast": "💨",
+  "pasta": "🍝",
+  "last": "🏁",
+  "past": "⏪",
+  "grass": "🌱",
+  "class": "🏫",
+  "glass": "🥛",
+  "mask": "🎭"
+ },
+ "contrastTitle": null
+}

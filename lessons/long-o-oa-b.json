@@ -1,0 +1,506 @@
+{
+ "id": "long-o-oa-b",
+ "sound": "long o",
+ "letter": "o",
+ "big": "oa",
+ "pure": "g-long-o.mp3",
+ "akey": "longo",
+ "split": false,
+ "words": [
+  "boat",
+  "toad",
+  "float",
+  "cloak",
+  "goat",
+  "soap"
+ ],
+ "sentences": [
+  "We sailed our little boat across the lake.",
+  "A toad hopped across the garden path at night.",
+  "My toy duck can float on top of the bath.",
+  "The wizard wore a long red cloak to the party.",
+  "The goat ate grass beside the old farm gate.",
+  "Please use soap to wash your hands before lunch."
+ ],
+ "example": "boat",
+ "exampleHtml": "b<b>oa</b>t",
+ "hunt": {
+  "yes": [
+   "boat",
+   "toad",
+   "float",
+   "cloak",
+   "goat",
+   "soap",
+   "coat",
+   "road",
+   "foam",
+   "toast"
+  ],
+  "no": {
+   "dog": "short o",
+   "pot": "short o",
+   "box": "short o",
+   "frog": "short o",
+   "cat": "short a",
+   "pig": "short i",
+   "sun": "short u",
+   "bed": "short e"
+  },
+  "graphemes": [
+   "oa"
+  ]
+ },
+ "homehunt": [
+  "soap",
+  "coat",
+  "toast",
+  "oats",
+  "road"
+ ],
+ "learnt": [
+  "the long o sound",
+  "the letters o and a work together to say the long o: oa",
+  "boat, toad, float, cloak, goat, soap",
+  "short o or long o? (cot → coat)"
+ ],
+ "contrast": {
+  "a": "o",
+  "b": "oa",
+  "aLabel": "o",
+  "bLabel": "oa",
+  "aName": "short o",
+  "bName": "long o",
+  "split": false,
+  "aSound": "../vowels/g-short-o.mp3",
+  "bSound": "../vowels/g-long-o.mp3",
+  "amouth": "mouth open and round, like a surprised \"oh!\"",
+  "bmouth": "lips start round and stay in a circle: oh",
+  "note": "Tap a word to hear it. Adding the letter a next to the o changes the whole word!",
+  "pairs": [
+   [
+    "cot",
+    "coat"
+   ],
+   [
+    "got",
+    "goat"
+   ],
+   [
+    "rod",
+    "road"
+   ],
+   [
+    "lot",
+    "loaf"
+   ]
+  ],
+  "listen": [
+   "cot",
+   "coat",
+   "got",
+   "goat",
+   "rod",
+   "road",
+   "lot",
+   "loaf"
+  ],
+  "read": [
+   [
+    "sock",
+    "soak"
+   ],
+   [
+    "got",
+    "goat"
+   ],
+   [
+    "rod",
+    "road"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a boat trip…",
+   "stem": "I'm going on a boat trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a boat trip and I'm taking some soap.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "soap",
+     "say": "some soap"
+    },
+    {
+     "w": "coat",
+     "say": "a coat"
+    },
+    {
+     "w": "goat",
+     "say": "a goat"
+    },
+    {
+     "w": "toad",
+     "say": "a toad"
+    },
+    {
+     "w": "toast",
+     "say": "some toast"
+    },
+    {
+     "w": "oats",
+     "say": "some oats"
+    },
+    {
+     "w": "cloak",
+     "say": "a cloak"
+    },
+    {
+     "w": "float",
+     "say": "a float"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "⛵",
+     "Where would you sail if you had a boat?"
+    ],
+    [
+     "⛵",
+     "What would you call your boat?"
+    ],
+    [
+     "⛵",
+     "Would you like to be a boat captain? Why?"
+    ]
+   ],
+   [
+    [
+     "🧥",
+     "What is your favourite coat or jacket?"
+    ],
+    [
+     "🧥",
+     "What colour coat would you like to wear?"
+    ],
+    [
+     "🧥",
+     "When do you need to wear a coat?"
+    ]
+   ],
+   [
+    [
+     "🐐",
+     "If you had a pet goat, what would you call it?"
+    ],
+    [
+     "🐐",
+     "What do you think a goat likes to eat?"
+    ],
+    [
+     "🐐",
+     "Have you ever patted a goat at a farm?"
+    ]
+   ],
+   [
+    [
+     "🐸",
+     "Where do you think a toad likes to hide?"
+    ],
+    [
+     "🐸",
+     "Would you rather be a toad or a frog?"
+    ],
+    [
+     "🐸",
+     "What sound does a toad make?"
+    ]
+   ],
+   [
+    [
+     "🧼",
+     "What is your favourite smell of soap?"
+    ],
+    [
+     "🧼",
+     "Why is it good to wash with soap?"
+    ],
+    [
+     "🧼",
+     "Have you ever blown soap bubbles?"
+    ]
+   ],
+   [
+    [
+     "🍞",
+     "What do you like on your toast?"
+    ],
+    [
+     "🍞",
+     "Do you like toast for breakfast?"
+    ],
+    [
+     "🍞",
+     "What is the best thing to eat with toast?"
+    ]
+   ],
+   [
+    [
+     "🧙",
+     "If you had a magic cloak, what could it do?"
+    ],
+    [
+     "🧙",
+     "What colour would your magic cloak be?"
+    ],
+    [
+     "🧙",
+     "Where would you go if you wore a cloak?"
+    ]
+   ],
+   [
+    [
+     "🛟",
+     "What do you like to float on at the pool?"
+    ],
+    [
+     "🛟",
+     "Have you ever floated on your back in the water?"
+    ],
+    [
+     "🛟",
+     "What things float? What things sink?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once saw a goat standing on top of a car.",
+   "I can float on my back in the pool.",
+   "I eat toast with soap on top every morning!"
+  ],
+  "lie": 2
+ },
+ "prev": "long-i-igh-b",
+ "next": "long-o-ow-b",
+ "nextStory": "",
+ "letterOpts": [
+  "oa",
+  "ow",
+  "o_e"
+ ],
+ "guide": {
+  "nonwords": [
+   "zoam",
+   "vloat",
+   "joap"
+  ],
+  "dictWords": [
+   "boat",
+   "goat",
+   "soap"
+  ],
+  "dictSentence": "The goat sat in the boat.",
+  "tricky": [
+   "said",
+   "was",
+   "you"
+  ],
+  "pa": [
+   "/b/ /oh/ /t/ → boat",
+   "/g/ /oh/ /t/ → goat",
+   "/s/ /oh/ /p/ → soap"
+  ],
+  "mouth": "lips start round and stay in a circle: oh",
+  "keyword": "boat",
+  "common": "Reading oa words as short o (cot/coat), or spelling the long o with just o (bot for boat). Point to the two letters: o and a work together as a team to say the long o.",
+  "endResult": [
+   "read and spell the 6 long o words (boat, toad, float, cloak, goat, soap)",
+   "find oa in any decodable reader",
+   "tell short o from long o (cot/coat)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:boat",
+     "wordlab:toad",
+     "wordlab:float"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long o sound and the keyword boat",
+     "Child finds oa words and says the letters o and a work together to say the long o",
+     "Done the 6 small steps on boat, toad and float"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (cloak, goat and soap are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:cloak",
+     "wordlab:goat",
+     "wordlab:soap",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell cot from coat by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the oa words and you highlight them. (From Level 2 up. Level 1 prints the oa in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:soap",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "coat",
+   "road",
+   "zoam",
+   "vloat"
+  ]
+ },
+ "recapText": "We spell the <b>long o</b> sound with <b>oa</b>, like in b<b>oa</b>t. Tap me to hear it!",
+ "title": "Long o (oa)",
+ "warm": [
+  "night",
+  "light",
+  "high",
+  "right",
+  "fight",
+  "tight"
+ ],
+ "warmNote": "igh words from the lesson before",
+ "wotd": "goat",
+ "purpose": {
+  "mission": "Learn a new way to spell the long o!",
+  "hands": "Today you will learn the secret of oa.",
+  "cards": [
+   [
+    "⛵",
+    "It is hiding in words you see on holiday: <b>boat</b>, <b>float</b> and <b>coat</b>!"
+   ],
+   [
+    "🧼",
+    "You can read <b>soap</b> and <b>toast</b> on labels and menus with no help."
+   ],
+   [
+    "🐐",
+    "You can spell <b>goat</b> and <b>toad</b> when you write about animals at school."
+   ],
+   [
+    "🧥",
+    "You can write <b>cloak</b> and <b>coat</b> in your own stories about wizards and winter."
+   ]
+  ]
+ },
+ "emoji": {
+  "cloak": "🧥",
+  "coat": "🧥",
+  "cot": "🛏️",
+  "fight": "🥊",
+  "float": "🛟",
+  "foam": "🫧",
+  "frog": "🐸",
+  "got": "🎁",
+  "high": "🏔️",
+  "light": "💡",
+  "loaf": "🍞",
+  "lot": "🔢",
+  "night": "🌙",
+  "oats": "🥣",
+  "right": "✅",
+  "road": "🛣️",
+  "rod": "🎣",
+  "soak": "💦",
+  "soap": "🧼",
+  "sock": "🧦",
+  "sun": "☀️",
+  "tight": "🤏",
+  "toad": "🐸",
+  "toast": "🍞"
+ },
+ "contrastTitle": null
+}

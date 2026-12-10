@@ -1,0 +1,509 @@
+{
+ "id": "long-o-ow-b",
+ "sound": "long o",
+ "letter": "o",
+ "big": "ow",
+ "pure": "g-long-o.mp3",
+ "akey": "longo",
+ "split": false,
+ "words": [
+  "snow",
+  "pillow",
+  "arrow",
+  "below",
+  "slow"
+ ],
+ "sentences": [
+  "Soft white snow covered the top of the mountain.",
+  "I rest my head on a soft pillow at night.",
+  "Follow the arrow on the sign to find the gate.",
+  "The cat sat on the mat below the window.",
+  "A slow snail crept along the garden path."
+ ],
+ "example": "snow",
+ "exampleHtml": "sn<b>ow</b>",
+ "hunt": {
+  "yes": [
+   "snow",
+   "pillow",
+   "arrow",
+   "below",
+   "slow",
+   "low",
+   "rainbow",
+   "grow",
+   "window",
+   "yellow"
+  ],
+  "no": {
+   "cow": "ow as in cow",
+   "clown": "ow as in cow",
+   "dog": "short o",
+   "pot": "short o",
+   "box": "short o",
+   "mop": "short o",
+   "cat": "short a",
+   "pig": "short i"
+  },
+  "graphemes": [
+   "ow"
+  ]
+ },
+ "homehunt": [
+  "pillow",
+  "window",
+  "yellow",
+  "elbow",
+  "shadow"
+ ],
+ "learnt": [
+  "the long o sound",
+  "the letters o and w work together to say the long o: ow",
+  "snow, pillow, arrow, below, slow",
+  "short o or long o? (slot → slow)"
+ ],
+ "contrast": {
+  "a": "o",
+  "b": "ow",
+  "aLabel": "o",
+  "bLabel": "ow",
+  "aName": "short o",
+  "bName": "long o",
+  "split": false,
+  "aSound": "../vowels/g-short-o.mp3",
+  "bSound": "../vowels/g-long-o.mp3",
+  "amouth": "mouth open and round, like a surprised \"oh!\"",
+  "bmouth": "lips start round and stay in a circle: oh",
+  "note": "Tap a word to hear it. Changing the end of the word to ow changes the whole word!",
+  "pairs": [
+   [
+    "slot",
+    "slow"
+   ],
+   [
+    "shot",
+    "show"
+   ],
+   [
+    "crop",
+    "crow"
+   ],
+   [
+    "lot",
+    "low"
+   ]
+  ],
+  "listen": [
+   "slot",
+   "slow",
+   "shot",
+   "show",
+   "crop",
+   "crow",
+   "lot",
+   "low"
+  ],
+  "read": [
+   [
+    "flop",
+    "flow"
+   ],
+   [
+    "lot",
+    "low"
+   ],
+   [
+    "shot",
+    "show"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a snow trip…",
+   "stem": "I'm going on a snow trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a snow trip and I'm taking a pillow.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "pillow",
+     "say": "a pillow"
+    },
+    {
+     "w": "rainbow",
+     "say": "a rainbow"
+    },
+    {
+     "w": "crow",
+     "say": "a crow"
+    },
+    {
+     "w": "snowman",
+     "say": "a snowman"
+    },
+    {
+     "w": "arrow",
+     "say": "an arrow"
+    },
+    {
+     "w": "window",
+     "say": "a window"
+    },
+    {
+     "w": "bow",
+     "say": "a big bow"
+    },
+    {
+     "w": "rowboat",
+     "say": "a rowboat"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "❄️",
+     "What would you do on a snowy day?"
+    ],
+    [
+     "❄️",
+     "Have you ever touched real snow?"
+    ],
+    [
+     "❄️",
+     "What would you build out of snow?"
+    ]
+   ],
+   [
+    [
+     "🛏️",
+     "What do you need to sleep well, like a pillow?"
+    ],
+    [
+     "🛏️",
+     "Would you like a pillow fight? Why?"
+    ],
+    [
+     "🛏️",
+     "What is the softest pillow you have used?"
+    ]
+   ],
+   [
+    [
+     "🏹",
+     "Where have you seen an arrow sign?"
+    ],
+    [
+     "🏹",
+     "If an arrow could point to anything, what would you want?"
+    ],
+    [
+     "🏹",
+     "What would you put at the end of an arrow trail?"
+    ]
+   ],
+   [
+    [
+     "🌈",
+     "What colours can you see in a rainbow?"
+    ],
+    [
+     "🌈",
+     "Have you ever seen a rainbow? Where?"
+    ],
+    [
+     "🌈",
+     "If you found the end of a rainbow, what would be there?"
+    ]
+   ],
+   [
+    [
+     "🐢",
+     "Why do you think a tortoise is so slow?"
+    ],
+    [
+     "🐢",
+     "What would you do if you could only move slow for one day?"
+    ],
+    [
+     "🐢",
+     "Which is better, fast or slow? Why?"
+    ]
+   ],
+   [
+    [
+     "🪟",
+     "What can you see out of your window?"
+    ],
+    [
+     "🪟",
+     "If you had a magic window, what would it show?"
+    ],
+    [
+     "🪟",
+     "What is your favourite thing to look at out a window?"
+    ]
+   ],
+   [
+    [
+     "🟡",
+     "What yellow things can you think of?"
+    ],
+    [
+     "🟡",
+     "Is yellow a happy colour for you? Why?"
+    ],
+    [
+     "🟡",
+     "What would you paint yellow?"
+    ]
+   ],
+   [
+    [
+     "🐦‍⬛",
+     "What do you know about a crow?"
+    ],
+    [
+     "🐦‍⬛",
+     "What sound does a crow make?"
+    ],
+    [
+     "🐦‍⬛",
+     "Would you like a crow for a pet? Why?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I have slept with three pillows on my bed.",
+   "I once built a snowman taller than me.",
+   "My window is made of yellow jelly!"
+  ],
+  "lie": 2
+ },
+ "prev": "long-o-oa-b",
+ "next": "long-u-ue-b",
+ "nextStory": "",
+ "letterOpts": [
+  "ow",
+  "oa",
+  "o_e"
+ ],
+ "guide": {
+  "nonwords": [
+   "skow",
+   "vlow",
+   "jow"
+  ],
+  "dictWords": [
+   "snow",
+   "slow",
+   "below"
+  ],
+  "dictSentence": "The slow snow fell below the window.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/s/ /n/ /oh/ → snow",
+   "/s/ /l/ /oh/ → slow",
+   "/b/ /ee/ /l/ /oh/ → below"
+  ],
+  "mouth": "lips start round and stay in a circle: oh",
+  "keyword": "snow",
+  "common": "Reading ow as the sound in cow (it can say two sounds!), or spelling the long o with just o (sno for snow). Tell the child that in today's words ow says the long o.",
+  "endResult": [
+   "read and spell the 5 long o words (snow, pillow, arrow, below, slow)",
+   "find ow in any decodable reader",
+   "tell short o from long o (slot/slow)",
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:snow",
+     "wordlab:pillow",
+     "wordlab:arrow"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long o sound and the keyword snow",
+     "Child finds ow words and says the letters o and w work together to say the long o",
+     "Done the 6 small steps on snow, pillow and arrow"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (below and slow are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:below",
+     "wordlab:slow",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 5 words done with the 6 small steps",
+     "Child can tell slot from slow by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ow words and you highlight them. (From Level 2 up. Level 1 prints the ow in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 5 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:slow",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "low",
+   "window",
+   "skow",
+   "vlow"
+  ]
+ },
+ "recapText": "We spell the <b>long o</b> sound with <b>ow</b>, like in sn<b>ow</b>. Tap me to hear it!",
+ "title": "Long o (ow)",
+ "warm": [
+  "boat",
+  "toad",
+  "float",
+  "cloak",
+  "goat",
+  "soap"
+ ],
+ "warmNote": "oa words from the lesson before",
+ "wotd": "pillow",
+ "purpose": {
+  "mission": "Learn another way to spell the long o!",
+  "hands": "Today you will learn the secret of ow.",
+  "cards": [
+   [
+    "❄️",
+    "It is hiding in words you see in winter: <b>snow</b> and <b>below</b>!"
+   ],
+   [
+    "🛏️",
+    "You can write <b>pillow</b> on your packing list when you go to a sleepover."
+   ],
+   [
+    "🏹",
+    "You can read <b>arrow</b> and <b>slow</b> on road signs and maps with no help."
+   ],
+   [
+    "🌈",
+    "You can spell <b>window</b>, <b>yellow</b> and <b>rainbow</b> in your stories and drawings."
+   ]
+  ]
+ },
+ "emoji": {
+  "arrow": "🏹",
+  "below": "⬇️",
+  "bow": "🎀",
+  "cloak": "🧥",
+  "clown": "🤡",
+  "cow": "🐄",
+  "crop": "🌾",
+  "crow": "🐦‍⬛",
+  "elbow": "💪",
+  "float": "🛟",
+  "flop": "🤸",
+  "flow": "🌊",
+  "grow": "🌱",
+  "lot": "🔢",
+  "low": "⬇️",
+  "mop": "🧹",
+  "pillow": "🛏️",
+  "rainbow": "🌈",
+  "rowboat": "🚣",
+  "shadow": "🌑",
+  "shot": "🏀",
+  "show": "🎭",
+  "slot": "🎰",
+  "slow": "🐢",
+  "snow": "❄️",
+  "snowman": "⛄",
+  "soap": "🧼",
+  "toad": "🐸",
+  "window": "🪟",
+  "yellow": "🟡"
+ },
+ "contrastTitle": null
+}

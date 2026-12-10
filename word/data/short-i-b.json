@@ -1,0 +1,146 @@
+{
+ "target": {
+  "letter": "i",
+  "name": "short i",
+  "sound": "../vowels/g-short-i.mp3",
+  "letters": [
+   "i"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "slip",
+   "segs": [
+    "s",
+    "l",
+    "i",
+    "p"
+   ],
+   "def": "To slip means to slide by accident, like on a wet floor.",
+   "ask": [
+    "What should you do on a wet floor so you do not slip?"
+   ],
+   "sentence": "Be careful not to slip on the wet floor.",
+   "hasWriteImg": true,
+   "adultDef": "Slip means to slide by accident and lose your balance, like when you step on a wet floor or a banana skin. We walk carefully to stop ourselves slipping. A slip is not the same as a trip, when your foot gets caught.",
+   "emoji": "🍌"
+  },
+  {
+   "word": "kick",
+   "segs": [
+    "k",
+    "i",
+    "ck"
+   ],
+   "def": "To kick is to hit something with your foot.",
+   "ask": [
+    "What do you like to kick at the park?"
+   ],
+   "sentence": "I can kick the footy to my dad.",
+   "hasWriteImg": true,
+   "adultDef": "Kick means to hit or push something with your foot. You can kick a ball in football or soccer. Your leg swings and your foot touches the ball.",
+   "emoji": "⚽"
+  },
+  {
+   "word": "his",
+   "segs": [
+    "h",
+    "i",
+    "s"
+   ],
+   "def": "His tells us something belongs to a boy or a man.",
+   "ask": [
+    "What is something that belongs to someone you know? Say it with 'his'."
+   ],
+   "sentence": "His dog has a very long tail.",
+   "hasWriteImg": true,
+   "adultDef": "His is a word that shows something belongs to a boy or a man, like 'his hat' or 'his dog'. It is used when we are not saying the name again. Her is the word for a girl or a woman.",
+   "emoji": "👦"
+  },
+  {
+   "word": "did",
+   "segs": [
+    "d",
+    "i",
+    "d"
+   ],
+   "def": "Did is the past of do. It tells us something has already been done.",
+   "ask": [
+    "What did you do today?"
+   ],
+   "sentence": "She did all of her homework.",
+   "hasWriteImg": true,
+   "adultDef": "Did is the past of do. We use it to talk about something we already did, like 'I did my homework'. It is also used in questions, like 'Did you see that?'.",
+   "emoji": "✅"
+  },
+  {
+   "word": "flip",
+   "segs": [
+    "f",
+    "l",
+    "i",
+    "p"
+   ],
+   "def": "To flip is to turn something over quickly.",
+   "ask": [
+    "What can you flip over in the kitchen?"
+   ],
+   "sentence": "I can flip over on the trampoline.",
+   "hasWriteImg": true,
+   "adultDef": "Flip means to turn something over quickly. You can flip a pancake, flip a coin or do a flip in gymnastics. It is a fast, light turn.",
+   "emoji": "🤸"
+  },
+  {
+   "word": "digs",
+   "segs": [
+    "d",
+    "i",
+    "g",
+    "s"
+   ],
+   "def": "Digs means makes a hole in the ground. One dog or one person digs.",
+   "ask": [
+    "What would you dig for if you had a spade?"
+   ],
+   "sentence": "The dog digs a big hole in the garden.",
+   "hasWriteImg": true,
+   "adultDef": "Digs means makes a hole or turns over the soil with a spade or paws. One person or animal digs. A dog digs to bury a bone and a gardener digs to plant seeds.",
+   "emoji": "⛏️"
+  },
+  {
+   "word": "wins",
+   "segs": [
+    "w",
+    "i",
+    "n",
+    "s"
+   ],
+   "def": "Wins means gets first place in a game or a race.",
+   "ask": [
+    "What game do you want to win?"
+   ],
+   "sentence": "Our team wins when we all try hard.",
+   "hasWriteImg": true,
+   "adultDef": "Wins means finishes first or scores the most in a game or a race. One person or team wins. It feels great to win, but it is also good to be kind when you do not.",
+   "emoji": "🏆"
+  },
+  {
+   "word": "trick",
+   "segs": [
+    "t",
+    "r",
+    "i",
+    "ck"
+   ],
+   "def": "A trick is a clever thing you do to surprise or fool people for fun.",
+   "ask": [
+    "What magic trick would you like to learn?"
+   ],
+   "sentence": "My dad can do a magic trick.",
+   "hasWriteImg": true,
+   "adultDef": "A trick is a clever move that surprises people, like a magic trick with a coin. It is done for fun. Some tricks are tricks of the hand, and some are tricks you teach a pet, like rolling over.",
+   "emoji": "🎩"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "target": {
+  "letter": "er",
+  "name": "er",
+  "sound": "../vowels/g-ur.mp3",
+  "letters": [
+   "er"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "fern",
+   "segs": [
+    "f",
+    "er",
+    "n"
+   ],
+   "def": "A fern is a green plant with soft, feathery leaves.",
+   "ask": [
+    "Where have you seen a fern?"
+   ],
+   "sentence": "The fern in our garden is green and soft.",
+   "hasWriteImg": true,
+   "adultDef": "A fern is a plant with lots of small, soft leaves that look like feathers. Ferns like shady, damp places, like a rainforest. They do not have flowers.",
+   "emoji": "🌿"
+  },
+  {
+   "word": "serve",
+   "segs": [
+    "s",
+    "er",
+    "ve"
+   ],
+   "def": "Serve means to give food or drink to someone.",
+   "ask": [
+    "Who serves the food at your house?"
+   ],
+   "sentence": "Mum will serve the dinner on the big plates.",
+   "hasWriteImg": true,
+   "adultDef": "Serve means to bring food or drink to people, like a waiter does at a cafe. In tennis, to serve means to hit the ball to start the game. It can also mean to help someone.",
+   "emoji": "🍽️"
+  },
+  {
+   "word": "term",
+   "segs": [
+    "t",
+    "er",
+    "m"
+   ],
+   "def": "A term is one part of the school year.",
+   "ask": [
+    "What do you like about this term?"
+   ],
+   "sentence": "We play footy at school in term three.",
+   "hasWriteImg": true,
+   "adultDef": "A term is a block of weeks in the school year. Most Australian schools have four terms, with holidays in between. A term ends when the holidays start.",
+   "emoji": "📅"
+  },
+  {
+   "word": "germ",
+   "segs": [
+    "g",
+    "er",
+    "m"
+   ],
+   "def": "A germ is a tiny living thing that can make you sick.",
+   "ask": [
+    "How can you wash germs away?"
+   ],
+   "sentence": "A germ is so tiny that we cannot see it.",
+   "hasWriteImg": true,
+   "adultDef": "A germ is something so small that you cannot see it without a special microscope. Some germs can make us sick, but washing our hands with soap helps to get rid of them.",
+   "emoji": "🦠"
+  },
+  {
+   "word": "her",
+   "segs": [
+    "h",
+    "er"
+   ],
+   "def": "Her is a word for a girl or a woman.",
+   "ask": [
+    "Who is a her in your family?"
+   ],
+   "sentence": "I asked her to come and play with me.",
+   "hasWriteImg": true,
+   "adultDef": "We use her when we talk about a girl or a woman, like when we say \"I gave her a hug\". It is a small word, but we use it in many sentences.",
+   "emoji": "👩"
+  },
+  {
+   "word": "herd",
+   "segs": [
+    "h",
+    "er",
+    "d"
+   ],
+   "def": "A herd is a big group of animals that stay together.",
+   "ask": [
+    "What animals live in a herd?"
+   ],
+   "sentence": "A herd of cows walked across the paddock.",
+   "hasWriteImg": true,
+   "adultDef": "A herd is a large group of animals, like cows, sheep or elephants, that live and move together. Being in a herd helps keep them safe.",
+   "emoji": "🐄"
+  }
+ ]
+}

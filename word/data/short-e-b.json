@@ -1,0 +1,140 @@
+{
+ "target": {
+  "letter": "e",
+  "name": "short e",
+  "sound": "../vowels/g-short-e.mp3",
+  "letters": [
+   "e"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "sent",
+   "segs": [
+    "s",
+    "e",
+    "nt"
+   ],
+   "def": "Sent means you made something go to someone else, like a message or a parcel.",
+   "ask": [
+    "Who did you send a message to last?"
+   ],
+   "sentence": "Mum sent a message to my nan.",
+   "hasWriteImg": true,
+   "adultDef": "Sent is the past of send. You sent a letter when you posted it, or a message when you pressed the button. The letter or message goes from you to someone else.",
+   "emoji": "📨"
+  },
+  {
+   "word": "went",
+   "segs": [
+    "w",
+    "e",
+    "nt"
+   ],
+   "def": "Went means you moved from one place to another. It is the past of go.",
+   "ask": [
+    "Where did you go last weekend?"
+   ],
+   "sentence": "We went to the park after school.",
+   "hasWriteImg": true,
+   "adultDef": "Went is the word we use for something that already happened when we go somewhere. We say go for now and went for before. Yesterday I went to the shops.",
+   "emoji": "🚶"
+  },
+  {
+   "word": "legs",
+   "segs": [
+    "l",
+    "e",
+    "gs"
+   ],
+   "def": "Legs are the long parts of your body that you walk and run on.",
+   "ask": [
+    "What is your favourite thing to do with your legs?"
+   ],
+   "sentence": "A spider has eight legs.",
+   "hasWriteImg": true,
+   "adultDef": "Legs are the long body parts that people and many animals use to walk, run and jump. You have two legs. A dog has four legs and a spider has eight.",
+   "emoji": "🦵"
+  },
+  {
+   "word": "pen",
+   "segs": [
+    "p",
+    "e",
+    "n"
+   ],
+   "def": "A pen is a tool with ink that you write with.",
+   "ask": [
+    "What would you write with a magic pen?"
+   ],
+   "sentence": "I wrote my name with a blue pen.",
+   "hasWriteImg": true,
+   "adultDef": "A pen is a thin tool with ink inside. We use it to write words and draw pictures on paper. Pens come in lots of colours, like blue, black and red.",
+   "emoji": "🖊️"
+  },
+  {
+   "word": "wet",
+   "segs": [
+    "w",
+    "e",
+    "t"
+   ],
+   "def": "Wet means covered with water or another liquid.",
+   "ask": [
+    "What do you do when your socks get wet?"
+   ],
+   "sentence": "My socks got wet in the puddle.",
+   "hasWriteImg": true,
+   "adultDef": "Wet means covered or soaked with water. You get wet in the rain, in the bath or at the pool. The opposite of wet is dry.",
+   "emoji": "💦"
+  },
+  {
+   "word": "rest",
+   "segs": [
+    "r",
+    "e",
+    "st"
+   ],
+   "def": "Rest means you stop and take a break to feel better.",
+   "ask": [
+    "What do you like to do when you rest?"
+   ],
+   "sentence": "Let's rest in the shade for a bit.",
+   "hasWriteImg": true,
+   "adultDef": "To rest means to stop what you are doing so your body can relax. You can rest by sitting down, lying down or sleeping. Resting helps you feel strong again.",
+   "emoji": "😴"
+  },
+  {
+   "word": "left",
+   "segs": [
+    "l",
+    "e",
+    "ft"
+   ],
+   "def": "Left is the opposite side to right. It is also the side of your body that your heart is on.",
+   "ask": [
+    "Which hand do you write with, left or right?"
+   ],
+   "sentence": "I write with my left hand.",
+   "hasWriteImg": true,
+   "adultDef": "Left is one of the two sides of your body, the other is right. Most people have a left hand and a left foot. Left can also mean something went away, like 'she left the room'.",
+   "emoji": "⬅️"
+  },
+  {
+   "word": "end",
+   "segs": [
+    "e",
+    "nd"
+   ],
+   "def": "The end is the last part of something.",
+   "ask": [
+    "What is the best part at the end of a story?"
+   ],
+   "sentence": "We walked to the end of the jetty.",
+   "hasWriteImg": true,
+   "adultDef": "The end is the last part of something, like the end of a story, a road or a line. It is where something stops. A story starts with a beginning and finishes with an end.",
+   "emoji": "🏁"
+  }
+ ]
+}

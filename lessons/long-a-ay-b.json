@@ -1,0 +1,493 @@
+{
+ "id": "long-a-ay-b",
+ "sound": "long a",
+ "letter": "a",
+ "big": "ay",
+ "pure": "g-long-a.mp3",
+ "akey": "longa",
+ "split": false,
+ "words": [
+  "day",
+  "tray",
+  "hay",
+  "sway",
+  "play",
+  "say"
+ ],
+ "sentences": [
+  "It was a hot day, so we went to the beach.",
+  "Mum put the cups on the tray.",
+  "The horse ate hay in the paddock.",
+  "The tall trees sway in the wind.",
+  "We play cricket at the park after school.",
+  "Can you say your name for me?"
+ ],
+ "example": "day",
+ "exampleHtml": "d<b>ay</b>",
+ "hunt": {
+  "yes": [
+   "day",
+   "tray",
+   "hay",
+   "sway",
+   "play",
+   "say",
+   "stay",
+   "way",
+   "clay",
+   "spray"
+  ],
+  "no": {
+   "cat": "short a",
+   "pig": "short i",
+   "bed": "short e",
+   "dog": "short o",
+   "cup": "short u",
+   "bus": "short u",
+   "hat": "short a",
+   "pen": "short e"
+  },
+  "graphemes": [
+   "ay"
+  ]
+ },
+ "homehunt": [
+  "tray",
+  "clay",
+  "spray",
+  "crayon",
+  "hay"
+ ],
+ "learnt": [
+  "the long a sound",
+  "the letters a and y work together at the end of a word to say the long a: ay",
+  "day, tray, hay, sway, play, say",
+  "ai or ay? (ay is the spelling at the end of a word)"
+ ],
+ "contrast": {
+  "a": "a",
+  "b": "ay",
+  "aLabel": "a",
+  "bLabel": "ay",
+  "aName": "short a",
+  "bName": "long a",
+  "split": false,
+  "aSound": "../vowels/g-short-a.mp3",
+  "bSound": "../vowels/g-long-a.mp3",
+  "amouth": "big open mouth, like at the dentist",
+  "bmouth": "starts open, then slides into a smile: ay",
+  "note": "Tap a word to hear it. Adding the letter y after the a changes the whole word!",
+  "pairs": [
+   [
+    "man",
+    "may"
+   ],
+   [
+    "pan",
+    "pay"
+   ],
+   [
+    "had",
+    "hay"
+   ],
+   [
+    "lad",
+    "lay"
+   ]
+  ],
+  "listen": [
+   "man",
+   "may",
+   "pan",
+   "pay",
+   "had",
+   "hay",
+   "lad",
+   "lay"
+  ],
+  "read": [
+   [
+    "sad",
+    "say"
+   ],
+   [
+    "bad",
+    "bay"
+   ],
+   [
+    "ran",
+    "ray"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a play day…",
+   "stem": "I'm going on a play day and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a play day and I'm taking a tray.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "tray",
+     "say": "a tray"
+    },
+    {
+     "w": "hay",
+     "say": "some hay"
+    },
+    {
+     "w": "clay",
+     "say": "some clay"
+    },
+    {
+     "w": "spray",
+     "say": "a spray bottle"
+    },
+    {
+     "w": "crayon",
+     "say": "a crayon"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "☀️",
+     "What is your favourite day of the week? Why?"
+    ],
+    [
+     "☀️",
+     "What do you like to do on a sunny day?"
+    ],
+    [
+     "☀️",
+     "Tell me about the best day you ever had."
+    ]
+   ],
+   [
+    [
+     "🍽️",
+     "What would you carry on a tray?"
+    ],
+    [
+     "🍽️",
+     "Have you ever carried a tray of food? Was it hard?"
+    ],
+    [
+     "🍽️",
+     "What would you put on a tray for a picnic?"
+    ]
+   ],
+   [
+    [
+     "🌾",
+     "Which animals like to eat hay?"
+    ],
+    [
+     "🌾",
+     "Have you ever seen a big pile of hay?"
+    ],
+    [
+     "🌾",
+     "What would it feel like to jump into a pile of hay?"
+    ]
+   ],
+   [
+    [
+     "⚽",
+     "What is your favourite game to play?"
+    ],
+    [
+     "⚽",
+     "Who do you like to play with at lunch time?"
+    ],
+    [
+     "⚽",
+     "If you could invent a new game, what would it be?"
+    ]
+   ],
+   [
+    [
+     "🏺",
+     "What would you make out of clay?"
+    ],
+    [
+     "🏺",
+     "Have you ever squished clay? What did it feel like?"
+    ],
+    [
+     "🏺",
+     "If you made a clay animal, which one would it be?"
+    ]
+   ],
+   [
+    [
+     "🌴",
+     "What do trees do on a windy day?"
+    ],
+    [
+     "🌴",
+     "Can you sway like a tree? Show me!"
+    ],
+    [
+     "🌴",
+     "What sways in the wind at your house?"
+    ]
+   ],
+   [
+    [
+     "🖍️",
+     "What colour crayon do you use the most?"
+    ],
+    [
+     "🖍️",
+     "What would you draw with a crayon today?"
+    ],
+    [
+     "🖍️",
+     "Do you like crayons or textas more? Why?"
+    ]
+   ],
+   [
+    [
+     "🗣️",
+     "What would you say to a new friend at school?"
+    ],
+    [
+     "🗣️",
+     "What is your favourite thing to say?"
+    ],
+    [
+     "🗣️",
+     "What do you say when you meet someone new?"
+    ]
+   ]
+  ],
+  "truths": [
+   "My favourite day of the week is Saturday.",
+   "I once made a clay frog that could really hop away!",
+   "I like to play games on the weekend."
+  ],
+  "lie": 1
+ },
+ "prev": "long-a-ai-b",
+ "next": "long-i-y-b",
+ "nextStory": null,
+ "letterOpts": [
+  "ay",
+  "ai",
+  "a_e"
+ ],
+ "guide": {
+  "nonwords": [
+   "zay",
+   "vay",
+   "glay"
+  ],
+  "dictWords": [
+   "day",
+   "play",
+   "say"
+  ],
+  "dictSentence": "I say we play all day.",
+  "tricky": [
+   "said",
+   "they",
+   "you"
+  ],
+  "pa": [
+   "/d/ /ay/ → day",
+   "/t/ /r/ /ay/ → tray",
+   "/s/ /ay/ → say"
+  ],
+  "mouth": "starts open, then slides into a smile: ay",
+  "keyword": "day",
+  "common": "Spelling the long a at the end of a word with ai (dai for day), or reading ay as short a. Remember that ay is the spelling at the end of a word, and ai stays in the middle (rain).",
+  "endResult": [
+   "read and spell the 6 long a words (day, tray, hay, sway, play, say)",
+   "find ay in any decodable reader",
+   "tell short a from long a (pan/pay)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:day",
+     "wordlab:tray",
+     "wordlab:hay"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long a sound and the keyword day",
+     "Child finds ay words and says the letters a and y work together at the end of a word to say the long a",
+     "Done the 6 small steps on day, tray and hay"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (sway, play and say are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:sway",
+     "wordlab:play",
+     "wordlab:say",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell man from may by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ay words and you highlight them. (From Level 2 up. Level 1 prints the ay in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:play",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "clay",
+   "spray",
+   "zay",
+   "vay"
+  ]
+ },
+ "recapText": "We spell the <b>long a</b> sound with <b>ay</b>, like in d<b>ay</b>. Tap me to hear it!",
+ "title": "Long a (ay)",
+ "warm": [
+  "rain",
+  "tail",
+  "pain",
+  "mail",
+  "paid",
+  "nail"
+ ],
+ "warmNote": "ai words from the lesson before",
+ "wotd": "play",
+ "purpose": {
+  "mission": "Learn another way to spell the long a!",
+  "hands": "Today you will learn the secret of ay at the end of words.",
+  "cards": [
+   [
+    "☀️",
+    "It is hiding in words you say all the time: <b>day</b>, <b>play</b> and <b>say</b>!"
+   ],
+   [
+    "🍽️",
+    "You can spell <b>tray</b> and <b>hay</b> when you write about food and farms."
+   ],
+   [
+    "🌴",
+    "You can read <b>sway</b> in stories, songs and poems with no help."
+   ],
+   [
+    "⚽",
+    "You can write <b>play</b> and <b>day</b> in your own stories and notes to friends!"
+   ]
+  ]
+ },
+ "emoji": {
+  "day": "☀️",
+  "tray": "🍽️",
+  "hay": "🌾",
+  "sway": "🌴",
+  "play": "⚽",
+  "say": "🗣️",
+  "stay": "🏠",
+  "way": "🛣️",
+  "clay": "🏺",
+  "spray": "💦",
+  "crayon": "🖍️"
+ },
+ "contrastTitle": null
+}

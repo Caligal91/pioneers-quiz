@@ -1,0 +1,135 @@
+{
+ "target": {
+  "letter": "ed",
+  "name": "-ed ending",
+  "sound": "../word/audio/planned.mp3",
+  "letters": [
+   "ed"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "planned",
+   "segs": [
+    "p",
+    "l",
+    "a",
+    "nn",
+    "ed"
+   ],
+   "def": "Planned means you thought about what to do before you did it.",
+   "ask": [
+    "What have you planned for the weekend?"
+   ],
+   "sentence": "We planned a picnic at the park.",
+   "hasWriteImg": true,
+   "adultDef": "Planned comes from the word plan. A plan is an idea about what you will do. We add ed to say it already happened, and the n is doubled first.",
+   "emoji": "📝"
+  },
+  {
+   "word": "tagged",
+   "segs": [
+    "t",
+    "a",
+    "gg",
+    "ed"
+   ],
+   "def": "Tagged means you touched someone in a game of tag, or put a tag on something.",
+   "ask": [
+    "Do you like playing tag at lunch?"
+   ],
+   "sentence": "Mum tagged me and I had to run.",
+   "hasWriteImg": true,
+   "adultDef": "Tag is a chasing game where you touch a friend. A tag can also be a little label on clothes or a bag. Tagged is the word for when it already happened.",
+   "emoji": "🏷️"
+  },
+  {
+   "word": "shipped",
+   "segs": [
+    "sh",
+    "i",
+    "pp",
+    "ed"
+   ],
+   "def": "Shipped means something was sent from one place to another.",
+   "ask": [
+    "What would you like to have shipped to you?"
+   ],
+   "sentence": "The toys were shipped from far away.",
+   "hasWriteImg": true,
+   "adultDef": "When a parcel is shipped, it is packed up and sent to a new place. It may travel on a ship, a truck or a plane. We say shipped when the sending is finished.",
+   "emoji": "📦"
+  },
+  {
+   "word": "patted",
+   "segs": [
+    "p",
+    "a",
+    "tt",
+    "ed"
+   ],
+   "def": "Patted means you touched something softly with your flat hand.",
+   "ask": [
+    "What animal do you like to pat?"
+   ],
+   "sentence": "I patted the puppy on his soft head.",
+   "hasWriteImg": true,
+   "adultDef": "To pat is to touch gently again and again with a flat hand. We pat dogs, cats and friends. Patted is the word for when it already happened.",
+   "emoji": "🐕"
+  },
+  {
+   "word": "trapped",
+   "segs": [
+    "t",
+    "r",
+    "a",
+    "pp",
+    "ed"
+   ],
+   "def": "Trapped means stuck and not able to get out.",
+   "ask": [
+    "What could get trapped in a jar?"
+   ],
+   "sentence": "A little bug was trapped in the jar.",
+   "hasWriteImg": true,
+   "adultDef": "A trap holds something so it cannot get away. If you are trapped, you cannot get out. Trapped is the word for when it already happened.",
+   "emoji": "🪤"
+  },
+  {
+   "word": "hugged",
+   "segs": [
+    "h",
+    "u",
+    "gg",
+    "ed"
+   ],
+   "def": "Hugged means you put your arms around someone to show you care.",
+   "ask": [
+    "Who do you like to give a hug?"
+   ],
+   "sentence": "I hugged my nan when she came.",
+   "hasWriteImg": true,
+   "adultDef": "A hug is when you hold someone close with your arms. We hug people we love or to say thank you. Hugged is the word for when it already happened.",
+   "emoji": "🤗"
+  },
+  {
+   "word": "grabbed",
+   "segs": [
+    "g",
+    "r",
+    "a",
+    "bb",
+    "ed"
+   ],
+   "def": "Grabbed means you took hold of something quickly.",
+   "ask": [
+    "What do you grab before you go to school?"
+   ],
+   "sentence": "He grabbed his hat and ran outside.",
+   "hasWriteImg": true,
+   "adultDef": "To grab is to take hold of something fast. You might grab a bag, a ball or a hand. Grabbed is the word for when it already happened.",
+   "emoji": "🤲"
+  }
+ ]
+}

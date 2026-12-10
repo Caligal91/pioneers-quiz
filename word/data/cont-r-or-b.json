@@ -1,0 +1,111 @@
+{
+ "target": {
+  "letter": "or",
+  "name": "or",
+  "sound": "../vowels/g-or.mp3",
+  "letters": [
+   "or"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "fork",
+   "segs": [
+    "f",
+    "or",
+    "k"
+   ],
+   "def": "A fork is a tool with points that we use to pick up food.",
+   "ask": [
+    "What food do you eat with a fork?"
+   ],
+   "sentence": "I eat my peas with a fork.",
+   "hasWriteImg": true,
+   "adultDef": "A fork is a tool for eating. It has a handle and a few sharp points called prongs. We use a fork to pick up pasta, peas and other foods.",
+   "emoji": "🍴"
+  },
+  {
+   "word": "storm",
+   "segs": [
+    "s",
+    "t",
+    "or",
+    "m"
+   ],
+   "def": "A storm is bad weather with strong wind and heavy rain.",
+   "ask": [
+    "What do you do at home when there is a storm?"
+   ],
+   "sentence": "A big storm rolled in last night.",
+   "hasWriteImg": true,
+   "adultDef": "A storm is a time of wild weather. It can bring strong wind, heavy rain, thunder and lightning. It is safest to stay inside during a storm.",
+   "emoji": "⛈️"
+  },
+  {
+   "word": "cord",
+   "segs": [
+    "c",
+    "or",
+    "d"
+   ],
+   "def": "A cord is a thin rope or string.",
+   "ask": [
+    "What do you use a cord for?"
+   ],
+   "sentence": "Pull the cord to turn on the light.",
+   "hasWriteImg": true,
+   "adultDef": "A cord is a thin, strong rope or string. A cord on a curtain helps us open it. Some machines have an electric cord, and we must never play with those.",
+   "emoji": "🔌"
+  },
+  {
+   "word": "short",
+   "segs": [
+    "sh",
+    "or",
+    "t"
+   ],
+   "def": "Short means not long or not tall.",
+   "ask": [
+    "What is something short in your classroom?"
+   ],
+   "sentence": "The pencil is too short to hold.",
+   "hasWriteImg": true,
+   "adultDef": "Short means not long, or not tall. A pencil that has been used a lot can be short. A short person is not as tall as other people.",
+   "emoji": "📏"
+  },
+  {
+   "word": "sport",
+   "segs": [
+    "s",
+    "p",
+    "or",
+    "t"
+   ],
+   "def": "A sport is a game that people play to stay fit and have fun.",
+   "ask": [
+    "What sport do you like to play?"
+   ],
+   "sentence": "My favourite sport is netball.",
+   "hasWriteImg": true,
+   "adultDef": "A sport is a game that uses running, jumping, kicking or throwing. Football, netball and swimming are sports. Playing sport keeps our bodies strong and healthy.",
+   "emoji": "⚽"
+  },
+  {
+   "word": "corn",
+   "segs": [
+    "c",
+    "or",
+    "n"
+   ],
+   "def": "Corn is a yellow vegetable that grows on a tall plant.",
+   "ask": [
+    "How do you like to eat corn?"
+   ],
+   "sentence": "We had corn for dinner.",
+   "hasWriteImg": true,
+   "adultDef": "Corn is a vegetable with lots of yellow seeds called kernels. It grows on tall plants in a field. We can eat corn on the cob, or the kernels on their own.",
+   "emoji": "🌽"
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "id": "cont-r-ar-b",
+ "sound": "ar",
+ "letter": "",
+ "big": "ar",
+ "pure": "../vowels/g-ar.mp3",
+ "akey": "ar",
+ "split": false,
+ "words": [
+  "car",
+  "hard",
+  "art",
+  "sharp",
+  "start",
+  "jar"
+ ],
+ "sentences": [
+  "Dad drives the red car to work.",
+  "The rock was very hard.",
+  "I love art class on Fridays.",
+  "Be careful, that knife is very sharp.",
+  "The race will start when the whistle blows.",
+  "Mum put jam in a jar."
+ ],
+ "example": "car",
+ "exampleHtml": "c<b>ar</b>",
+ "hunt": {
+  "yes": [
+   "car",
+   "hard",
+   "art",
+   "sharp",
+   "start",
+   "jar",
+   "park",
+   "farm",
+   "barn",
+   "shark"
+  ],
+  "no": {
+   "cat": "short a",
+   "pot": "short o",
+   "fish": "short i",
+   "sun": "short u",
+   "bed": "short e",
+   "boat": "long o",
+   "fork": "or",
+   "bird": "ir"
+  }
+ },
+ "graphemes": [
+  "ar"
+ ],
+ "homehunt": [
+  "car",
+  "jar",
+  "car",
+  "star sticker"
+ ],
+ "learnt": [
+  "the ar sound, like in car",
+  "the letters a and r work together to say one sound: ar",
+  "car, hard, art, sharp, start, jar",
+  "short a or ar? (had → hard)"
+ ],
+ "contrast": {
+  "a": "a",
+  "b": "ar",
+  "aLabel": "a",
+  "bLabel": "ar",
+  "aName": "short a",
+  "bName": "ar",
+  "split": false,
+  "aSound": "../vowels/g-short-a.mp3",
+  "bSound": "../vowels/g-ar.mp3",
+  "amouth": "big open mouth, like at the dentist: a, like in cat",
+  "bmouth": "mouth open wide and relaxed, like at the doctor: ar",
+  "note": "Tap a word to hear it. The letters a and r together say the ar sound. It changes the whole word!",
+  "pairs": [
+   [
+    "pack",
+    "park"
+   ],
+   [
+    "had",
+    "hard"
+   ],
+   [
+    "sat",
+    "start"
+   ],
+   [
+    "ham",
+    "farm"
+   ]
+  ],
+  "listen": [
+   "pack",
+   "park",
+   "had",
+   "hard",
+   "sat",
+   "start",
+   "ham",
+   "farm"
+  ],
+  "read": [
+   [
+    "cap",
+    "car"
+   ],
+   [
+    "bat",
+    "sharp"
+   ],
+   [
+    "man",
+    "art"
+   ]
+  ],
+  "hlA": "a",
+  "hlB": "ar",
+  "bset": [
+   "park",
+   "hard",
+   "start",
+   "farm"
+  ],
+  "lq": "Listen to the word. Which sound do you hear?",
+  "rq": "Which word has the ar sound, like in car?",
+  "wrongListen": "Listen again… is it the short a or the ar sound? 👂",
+  "wrongRead": "Look at the letters after the a. Is it a on its own, or a and r together?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to a party…",
+   "stem": "I'm going to a party and I'm taking",
+   "tip": "Tutor starts: \"I'm going to a party and I'm taking a present.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "present",
+     "say": "a present"
+    },
+    {
+     "w": "jar",
+     "say": "a jar of jam"
+    },
+    {
+     "w": "plate",
+     "say": "a plate"
+    },
+    {
+     "w": "star",
+     "say": "a star"
+    },
+    {
+     "w": "car",
+     "say": "a toy car"
+    },
+    {
+     "w": "cake",
+     "say": "a cake"
+    },
+    {
+     "w": "balloon",
+     "say": "a balloon"
+    },
+    {
+     "w": "hat",
+     "say": "a party hat"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🚗",
+     "Where do you go in a car?"
+    ],
+    [
+     "🚗",
+     "What colour is your family car?"
+    ],
+    [
+     "🚗",
+     "If you could drive any car, what would it be?"
+    ]
+   ],
+   [
+    [
+     "🪨",
+     "What is something hard in your classroom?"
+    ],
+    [
+     "🪨",
+     "What hard food do you like to crunch?"
+    ],
+    [
+     "🪨",
+     "What is a hard thing you have learnt to do?"
+    ]
+   ],
+   [
+    [
+     "🎨",
+     "What would you make in art class?"
+    ],
+    [
+     "🎨",
+     "What is your favourite colour to paint with?"
+    ],
+    [
+     "🎨",
+     "Who would you give a piece of art to?"
+    ]
+   ],
+   [
+    [
+     "✂️",
+     "What sharp thing do you use at school?"
+    ],
+    [
+     "✂️",
+     "Why do we need to be careful with sharp things?"
+    ],
+    [
+     "✂️",
+     "What do you cut with scissors?"
+    ]
+   ],
+   [
+    [
+     "🏁",
+     "What time do you start school?"
+    ],
+    [
+     "🏁",
+     "What game would you like to start playing?"
+    ],
+    [
+     "🏁",
+     "What is the best way to start the day?"
+    ]
+   ],
+   [
+    [
+     "🫙",
+     "What do you keep in a jar?"
+    ],
+    [
+     "🫙",
+     "What would you put in a jar of treasures?"
+    ],
+    [
+     "🫙",
+     "What jar is in your kitchen?"
+    ]
+   ],
+   [
+    [
+     "🏞️",
+     "What do you like to do at the park?"
+    ],
+    [
+     "🏞️",
+     "What is your favourite thing to play on at the park?"
+    ],
+    [
+     "🏞️",
+     "Who do you go to the park with?"
+    ]
+   ],
+   [
+    [
+     "🚜",
+     "What animals live on a farm?"
+    ],
+    [
+     "🚜",
+     "Would you like to live on a farm? Why?"
+    ],
+    [
+     "🚜",
+     "What jobs can you do on a farm?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I love to draw in art class.",
+   "My car can fly to the moon all by itself!",
+   "I have a jar full of shells."
+  ],
+  "lie": 1
+ },
+ "prev": "oi-diphthong-b",
+ "next": "cont-r-or-b",
+ "nextStory": null,
+ "letterOpts": [
+  "ar",
+  "or",
+  "er"
+ ],
+ "guide": {
+  "nonwords": [
+   "blar",
+   "zarp",
+   "frart"
+  ],
+  "dictWords": [
+   "car",
+   "jar",
+   "hard"
+  ],
+  "dictSentence": "Dad will start the car.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/k/ /ar/ → car",
+   "/h/ /ar/ /d/ → hard",
+   "/j/ /ar/ → jar"
+  ],
+  "mouth": "mouth open wide and relaxed, like at the doctor: ar",
+  "keyword": "car",
+  "common": "Sounding out ar as two sounds, a then r, so car sounds like \"a-r\". Point to the two letters: a and r work together as a team to say one sound, ar.",
+  "endResult": [
+   "read and spell the 6 ar words (car, hard, art, sharp, start, jar)",
+   "find ar in any decodable reader",
+   "tell short a from ar (had/hard)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:car",
+     "wordlab:hard",
+     "wordlab:art"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the ar sound and the keyword car",
+     "Child finds ar words and says the letters a and r work together to say ar",
+     "Done the 6 small steps on car, hard and art"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (sharp, start and jar are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:sharp",
+     "wordlab:start",
+     "wordlab:jar",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell had from hard by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ar words and you highlight them. (From Level 2 up. Level 1 prints the ar in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:jar",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "park",
+   "farm",
+   "blar",
+   "zarp"
+  ]
+ },
+ "recapText": "We spell the <b>ar</b> sound with <b>ar</b>, like in c<b>ar</b>. Tap me to hear it!",
+ "title": "Controlled r (ar)",
+ "warm": [
+  "coin",
+  "noisy",
+  "soil",
+  "join",
+  "spoil",
+  "point"
+ ],
+ "warmNote": "oi words from the lesson before",
+ "wotd": "start",
+ "purpose": {
+  "mission": "Learn how the letter r changes the a!",
+  "hands": "Today you will learn the secret of ar.",
+  "cards": [
+   [
+    "🚗",
+    "It is hiding in words you see every day: <b>car</b>, <b>jar</b>, <b>start</b> and <b>hard</b>!"
+   ],
+   [
+    "🎨",
+    "You can spell <b>art</b> on your drawings and school work."
+   ],
+   [
+    "🏁",
+    "You can read <b>start</b> on games, races and signs with no help."
+   ],
+   [
+    "⚠️",
+    "You can read <b>sharp</b> on warning signs and keep yourself safe."
+   ]
+  ]
+ },
+ "emoji": {
+  "car": "🚗",
+  "hard": "🪨",
+  "art": "🎨",
+  "sharp": "✂️",
+  "start": "🏁",
+  "jar": "🫙",
+  "park": "🏞️",
+  "farm": "🚜",
+  "barn": "🏚️",
+  "shark": "🦈",
+  "present": "🎁",
+  "plate": "🍽️",
+  "star": "⭐",
+  "cake": "🎂",
+  "balloon": "🎈",
+  "hat": "🎩"
+ },
+ "contrastTitle": null
+}

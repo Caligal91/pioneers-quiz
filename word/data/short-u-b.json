@@ -1,0 +1,148 @@
+{
+ "target": {
+  "letter": "u",
+  "name": "short u",
+  "sound": "../vowels/g-short-u.mp3",
+  "letters": [
+   "u"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "stuck",
+   "segs": [
+    "s",
+    "t",
+    "u",
+    "ck"
+   ],
+   "def": "Stuck means you cannot move or come loose.",
+   "ask": [
+    "What would you do if your shoe got stuck in mud?"
+   ],
+   "sentence": "There is gum stuck to my shoe.",
+   "hasWriteImg": true,
+   "adultDef": "Stuck means something cannot move or cannot get free. Gum can get stuck to a shoe and a door can get stuck. The word is the past of stick, like in 'it stuck to my shoe'.",
+   "emoji": "😖"
+  },
+  {
+   "word": "truck",
+   "segs": [
+    "t",
+    "r",
+    "u",
+    "ck"
+   ],
+   "def": "A truck is a big vehicle that carries heavy things.",
+   "ask": [
+    "What would you like to carry in a truck?"
+   ],
+   "sentence": "A big truck drove down our street.",
+   "hasWriteImg": true,
+   "adultDef": "A truck is a big vehicle with wheels that carries heavy loads. There are trucks that carry food, building things and rubbish. Some trucks have a big tray at the back.",
+   "emoji": "🚚"
+  },
+  {
+   "word": "rugs",
+   "segs": [
+    "r",
+    "u",
+    "g",
+    "s"
+   ],
+   "def": "Rugs are soft mats that go on the floor.",
+   "ask": [
+    "What colour rug would you like in your room?"
+   ],
+   "sentence": "We put soft rugs on the floor.",
+   "hasWriteImg": true,
+   "adultDef": "A rug is a soft covering that goes on the floor. It keeps your feet warm and makes a room look nice. More than one rug is rugs.",
+   "emoji": "🧶"
+  },
+  {
+   "word": "dug",
+   "segs": [
+    "d",
+    "u",
+    "g"
+   ],
+   "def": "Dug means you made a hole in the ground. It is the past of dig.",
+   "ask": [
+    "What would you dig a hole for?"
+   ],
+   "sentence": "I dug a deep hole in the sand.",
+   "hasWriteImg": true,
+   "adultDef": "Dug is the past of dig. You dug when you made a hole in the ground with a spade or your hands. We say dig for now and dug for before.",
+   "emoji": "⛏️"
+  },
+  {
+   "word": "bugs",
+   "segs": [
+    "b",
+    "u",
+    "g",
+    "s"
+   ],
+   "def": "Bugs are small creatures like ants and beetles.",
+   "ask": [
+    "What is your favourite bug?"
+   ],
+   "sentence": "There are lots of bugs in the garden.",
+   "hasWriteImg": true,
+   "adultDef": "Bugs are small creatures with lots of legs, like ants, beetles and ladybirds. Many bugs live in the garden. They help plants grow and are food for other animals.",
+   "emoji": "🐛"
+  },
+  {
+   "word": "fun",
+   "segs": [
+    "f",
+    "u",
+    "n"
+   ],
+   "def": "Fun is a happy time when you enjoy yourself.",
+   "ask": [
+    "What is the most fun thing you do?"
+   ],
+   "sentence": "I think drawing is really fun.",
+   "hasWriteImg": true,
+   "adultDef": "Fun is the good feeling you get when you enjoy something, like playing with friends. Games, music and playing outside can be fun. When we say 'have fun', we hope someone enjoys themselves.",
+   "emoji": "🎉"
+  },
+  {
+   "word": "under",
+   "segs": [
+    "u",
+    "n",
+    "d",
+    "er"
+   ],
+   "def": "Under means below something.",
+   "ask": [
+    "What is under your bed?"
+   ],
+   "sentence": "The mouse is under the table.",
+   "hasWriteImg": true,
+   "adultDef": "Under is a word that says where something is, below something else. A cat can sit under a table. The opposite of under is over or on top.",
+   "emoji": "⬇️"
+  },
+  {
+   "word": "until",
+   "segs": [
+    "u",
+    "n",
+    "t",
+    "i",
+    "l"
+   ],
+   "def": "Until tells us when something stops or when something will start.",
+   "ask": [
+    "What do you have to wait until?"
+   ],
+   "sentence": "I cannot wait until my birthday.",
+   "hasWriteImg": true,
+   "adultDef": "Until is a word that tells us about time, how long something goes on or when it will happen. 'I will wait until two o'clock' means I will wait up to that time. It is spelt with just one l.",
+   "emoji": "⏳"
+  }
+ ]
+}

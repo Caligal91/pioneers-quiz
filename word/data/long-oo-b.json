@@ -1,0 +1,78 @@
+{
+ "target": {
+  "letter": "oo",
+  "name": "long oo",
+  "sound": "../vowels/g-long-oo.mp3",
+  "letters": [
+   "oo"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "food",
+   "segs": [
+    "f",
+    "oo",
+    "d"
+   ],
+   "def": "Food is what we eat to stay strong and healthy.",
+   "ask": [
+    "What is your favourite food?"
+   ],
+   "sentence": "We packed lots of food for the picnic.",
+   "hasWriteImg": true,
+   "adultDef": "Food is anything we eat to give our bodies energy. Fruit, vegetables, bread and pasta are all food. We need food to grow and to run and play.",
+   "emoji": "🍽️"
+  },
+  {
+   "word": "spoon",
+   "segs": [
+    "s",
+    "p",
+    "oo",
+    "n"
+   ],
+   "def": "A spoon is what you use to eat soup or cereal.",
+   "ask": [
+    "What do you eat with a spoon?"
+   ],
+   "sentence": "I stirred my soup with a big spoon.",
+   "hasWriteImg": true,
+   "adultDef": "A spoon is a tool with a small bowl on the end of a handle. We use it to eat soup, cereal and ice cream. A big wooden spoon is used to stir things when we cook.",
+   "emoji": "🥄"
+  },
+  {
+   "word": "hoop",
+   "segs": [
+    "h",
+    "oo",
+    "p"
+   ],
+   "def": "A hoop is a big ring you can spin around your waist.",
+   "ask": [
+    "Can you spin a hoop?"
+   ],
+   "sentence": "She spun the hoop around her waist ten times.",
+   "hasWriteImg": true,
+   "adultDef": "A hoop is a ring that is round like a circle. You can spin a hula hoop around your waist. In basketball, you shoot the ball through a hoop.",
+   "emoji": "⭕"
+  },
+  {
+   "word": "soon",
+   "segs": [
+    "s",
+    "oo",
+    "n"
+   ],
+   "def": "Soon means not long from now.",
+   "ask": [
+    "What are you looking forward to soon?"
+   ],
+   "sentence": "Dinner will be ready soon, so wash your hands.",
+   "hasWriteImg": true,
+   "adultDef": "Soon means that something will happen in a short time. If Mum says dinner is soon, you do not have to wait long. The opposite of soon is later.",
+   "emoji": "⏳"
+  }
+ ]
+}

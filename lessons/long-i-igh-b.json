@@ -1,0 +1,496 @@
+{
+ "id": "long-i-igh-b",
+ "sound": "long i",
+ "letter": "i",
+ "big": "igh",
+ "pure": "g-long-i.mp3",
+ "akey": "longi",
+ "split": false,
+ "words": [
+  "tight",
+  "night",
+  "fight",
+  "high",
+  "light",
+  "right"
+ ],
+ "sentences": [
+  "My new shoes feel too tight on my feet.",
+  "The moon and stars shine at night.",
+  "The puppies had a play fight on the grass.",
+  "The kite flew high in the sky.",
+  "Please turn on the light, it is dark.",
+  "Turn right at the corner to get to school."
+ ],
+ "example": "night",
+ "exampleHtml": "n<b>igh</b>t",
+ "hunt": {
+  "yes": [
+   "tight",
+   "night",
+   "fight",
+   "high",
+   "light",
+   "right",
+   "bright",
+   "sight",
+   "might",
+   "sigh"
+  ],
+  "no": {
+   "cat": "short a",
+   "pig": "short i",
+   "bed": "short e",
+   "dog": "short o",
+   "cup": "short u",
+   "bus": "short u",
+   "hat": "short a",
+   "pin": "short i"
+  },
+  "graphemes": [
+   "igh"
+  ]
+ },
+ "homehunt": [
+  "light",
+  "night light",
+  "flashlight",
+  "high chair",
+  "sunlight"
+ ],
+ "learnt": [
+  "the long i sound",
+  "the letters i, g and h work together to say the long i: igh",
+  "tight, night, fight, high, light, right",
+  "short i or long i? (sit → sight)"
+ ],
+ "contrast": {
+  "a": "i",
+  "b": "igh",
+  "aLabel": "i",
+  "bLabel": "igh",
+  "aName": "short i",
+  "bName": "long i",
+  "split": false,
+  "aSound": "../vowels/g-short-i.mp3",
+  "bSound": "../vowels/g-long-i.mp3",
+  "amouth": "small smile, tongue up near the front: ih",
+  "bmouth": "mouth drops open, then slides into a smile: eye",
+  "note": "Tap a word to hear it. Adding the letters gh after the i changes the whole word!",
+  "pairs": [
+   [
+    "sit",
+    "sight"
+   ],
+   [
+    "fit",
+    "fight"
+   ],
+   [
+    "lit",
+    "light"
+   ],
+   [
+    "rid",
+    "right"
+   ]
+  ],
+  "listen": [
+   "sit",
+   "sight",
+   "fit",
+   "fight",
+   "lit",
+   "light",
+   "rid",
+   "right"
+  ],
+  "read": [
+   [
+    "fit",
+    "fight"
+   ],
+   [
+    "lit",
+    "light"
+   ],
+   [
+    "sit",
+    "sight"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a night walk…",
+   "stem": "I'm going on a night walk and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a night walk and I'm taking a light.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "light",
+     "say": "a light"
+    },
+    {
+     "w": "tent",
+     "say": "a tent"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "cup",
+     "say": "a cup"
+    },
+    {
+     "w": "map",
+     "say": "a map"
+    },
+    {
+     "w": "boat",
+     "say": "a boat"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🌙",
+     "What do you see in the sky at night?"
+    ],
+    [
+     "🌙",
+     "What is your favourite thing to do before bed?"
+    ],
+    [
+     "🌙",
+     "Do you like the night? Why or why not?"
+    ]
+   ],
+   [
+    [
+     "💡",
+     "What is your favourite kind of light?"
+    ],
+    [
+     "💡",
+     "What would you do if the light went out?"
+    ],
+    [
+     "💡",
+     "Where do you have a light at home?"
+    ]
+   ],
+   [
+    [
+     "🎈",
+     "What is the highest thing you have climbed?"
+    ],
+    [
+     "🎈",
+     "If you could go as high as a bird, where would you fly?"
+    ],
+    [
+     "🎈",
+     "What can you see from somewhere high up?"
+    ]
+   ],
+   [
+    [
+     "➡️",
+     "Which hand do you write with, left or right?"
+    ],
+    [
+     "➡️",
+     "Can you point to your right ear?"
+    ],
+    [
+     "➡️",
+     "Which way do you turn right when you walk to school?"
+    ]
+   ],
+   [
+    [
+     "🤗",
+     "What is something that feels tight, like new shoes?"
+    ],
+    [
+     "🤗",
+     "Do you like a tight hug? Why?"
+    ],
+    [
+     "🤗",
+     "What would you do if your shoes felt too tight?"
+    ]
+   ],
+   [
+    [
+     "🪶",
+     "Have you ever had a pillow fight?"
+    ],
+    [
+     "🪶",
+     "What is a kind way to fix a problem with a friend?"
+    ],
+    [
+     "🪶",
+     "What do you do if you feel cross?"
+    ]
+   ],
+   [
+    [
+     "✨",
+     "What is the brightest thing you have seen?"
+    ],
+    [
+     "✨",
+     "What colour is the brightest star?"
+    ],
+    [
+     "✨",
+     "What do you like that is bright and shiny?"
+    ]
+   ],
+   [
+    [
+     "👀",
+     "What is the best sight you have ever seen?"
+    ],
+    [
+     "👀",
+     "What would you love to see one day?"
+    ],
+    [
+     "👀",
+     "What can you see from your window?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once stayed up late to look at the stars at night.",
+   "I can jump as high as a tall tree!",
+   "My favourite kind of light is a night light."
+  ],
+  "lie": 1
+ },
+ "prev": "long-i-y-b",
+ "next": "long-o-oa-b",
+ "nextStory": null,
+ "letterOpts": [
+  "igh",
+  "y",
+  "i_e"
+ ],
+ "guide": {
+  "nonwords": [
+   "zight",
+   "vigh",
+   "glight"
+  ],
+  "dictWords": [
+   "night",
+   "light",
+   "high"
+  ],
+  "dictSentence": "The light is high in the night.",
+  "tricky": [
+   "said",
+   "they",
+   "you"
+  ],
+  "pa": [
+   "/n/ /eye/ /t/ → night",
+   "/h/ /eye/ → high",
+   "/l/ /eye/ /t/ → light"
+  ],
+  "mouth": "mouth drops open, then slides into a smile: eye",
+  "keyword": "night",
+  "common": "Reading igh as short i plus g and h (sit-ghet for sight), or spelling it with just i (nit for night). Point to the three letters: i, g and h work together, and the gh is silent.",
+  "endResult": [
+   "read and spell the 6 long i words (tight, night, fight, high, light, right)",
+   "find igh in any decodable reader",
+   "tell short i from long i (sit/sight)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:tight",
+     "wordlab:night",
+     "wordlab:fight"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long i sound and the keyword night",
+     "Child finds igh words and says the letters i, g and h work together to say the long i",
+     "Done the 6 small steps on tight, night and fight"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (high, light and right are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:high",
+     "wordlab:light",
+     "wordlab:right",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell sit from sight by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the igh words and you highlight them. (From Level 2 up. Level 1 prints the igh in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:light",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "bright",
+   "sight",
+   "zight",
+   "vigh"
+  ]
+ },
+ "recapText": "We spell the <b>long i</b> sound with <b>igh</b>, like in n<b>igh</b>t. Tap me to hear it!",
+ "title": "Long i (igh)",
+ "warm": [
+  "cry",
+  "shy",
+  "spy",
+  "try",
+  "sky",
+  "dry"
+ ],
+ "warmNote": "y words from the lesson before",
+ "wotd": "night",
+ "purpose": {
+  "mission": "Learn a trio of letters that say the long i!",
+  "hands": "Today you will learn the secret of igh.",
+  "cards": [
+   [
+    "🌙",
+    "It is hiding in words you see every day: <b>night</b>, <b>light</b> and <b>high</b>!"
+   ],
+   [
+    "➡️",
+    "You can spell <b>right</b> and <b>tight</b> when you give directions or write about shoes."
+   ],
+   [
+    "💡",
+    "You can read <b>light</b> on signs and switches with no help."
+   ],
+   [
+    "🤗",
+    "You can write <b>good night</b> in a card for someone you love."
+   ]
+  ]
+ },
+ "emoji": {
+  "tight": "🤏",
+  "night": "🌙",
+  "fight": "🤼",
+  "high": "⬆️",
+  "light": "💡",
+  "right": "➡️",
+  "bright": "✨",
+  "sight": "👀",
+  "might": "💪",
+  "sigh": "😮",
+  "tent": "⛺",
+  "map": "🗺️",
+  "book": "📓",
+  "pin": "📌"
+ },
+ "contrastTitle": null
+}

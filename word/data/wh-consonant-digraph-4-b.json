@@ -1,0 +1,123 @@
+{
+ "target": {
+  "letter": "wh",
+  "name": "wh",
+  "sound": "../word/audio/whale.mp3",
+  "letters": [
+   "wh"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "when",
+   "segs": [
+    "wh",
+    "e",
+    "n"
+   ],
+   "def": "When is a word we use to ask about time.",
+   "ask": [
+    "When is your birthday?"
+   ],
+   "sentence": "When is your birthday this year?",
+   "hasWriteImg": true,
+   "adultDef": "When is a word we use to ask what time something happens. We can say when is lunch or when do we go home. It is a question word.",
+   "emoji": "🕐"
+  },
+  {
+   "word": "which",
+   "segs": [
+    "wh",
+    "i",
+    "ch"
+   ],
+   "def": "Which is a word we use to ask about one thing out of a group.",
+   "ask": [
+    "Which is your favourite colour?"
+   ],
+   "sentence": "Which hat do you like best?",
+   "hasWriteImg": true,
+   "adultDef": "Which is a word we use to pick one thing from a few things. We can say which hat or which book. It is a question word.",
+   "emoji": "🤔"
+  },
+  {
+   "word": "why",
+   "segs": [
+    "wh",
+    "y"
+   ],
+   "def": "Why is a word we use to ask the reason for something.",
+   "ask": [
+    "Why do you like your favourite toy?"
+   ],
+   "sentence": "Why is the sky blue?",
+   "hasWriteImg": true,
+   "adultDef": "Why is a word we use to ask for the reason that something happens. We can say why is the sky blue. It is a question word.",
+   "emoji": "❓"
+  },
+  {
+   "word": "what",
+   "segs": [
+    "wh",
+    "a",
+    "t"
+   ],
+   "def": "What is a word we use to ask about a thing.",
+   "ask": [
+    "What is your favourite animal?"
+   ],
+   "sentence": "What is your favourite game to play?",
+   "hasWriteImg": true,
+   "adultDef": "What is a word we use to ask about a thing or an idea. We can say what is that or what do you like. It is a question word.",
+   "emoji": "❔"
+  },
+  {
+   "word": "where",
+   "segs": [
+    "wh",
+    "ere"
+   ],
+   "def": "Where is a word we use to ask about a place.",
+   "ask": [
+    "Where do you like to play?"
+   ],
+   "sentence": "Where did you put your shoes?",
+   "hasWriteImg": true,
+   "adultDef": "Where is a word we use to ask about a place. We can say where is my hat or where do you live. It is a question word.",
+   "emoji": "📍"
+  },
+  {
+   "word": "wheel",
+   "segs": [
+    "wh",
+    "ee",
+    "l"
+   ],
+   "def": "A wheel is a round thing that turns.",
+   "ask": [
+    "What things have a wheel?"
+   ],
+   "sentence": "The wheel on my bike is round.",
+   "hasWriteImg": true,
+   "adultDef": "A wheel is a round object that turns around its middle. Bikes, cars and trolleys have wheels. Wheels help things to roll along.",
+   "emoji": "🛞"
+  },
+  {
+   "word": "whale",
+   "segs": [
+    "wh",
+    "a",
+    "le"
+   ],
+   "def": "A whale is a very big animal that lives in the sea.",
+   "ask": [
+    "Would you like to see a whale?"
+   ],
+   "sentence": "A whale is the biggest animal in the sea.",
+   "hasWriteImg": true,
+   "adultDef": "A whale is a very large animal that lives in the sea. It breathes air through a hole on the top of its head. A whale is a mammal, not a fish.",
+   "emoji": "🐋"
+  }
+ ]
+}

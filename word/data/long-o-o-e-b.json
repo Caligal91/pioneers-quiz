@@ -1,0 +1,120 @@
+{
+ "target": {
+  "letter": "o_e",
+  "name": "long o",
+  "sound": "../vowels/g-long-o.mp3",
+  "letters": [
+   "o",
+   "e"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "broke",
+   "segs": [
+    "b",
+    "r",
+    "o",
+    "k",
+    "e"
+   ],
+   "def": "Broke means something snapped or smashed into pieces.",
+   "ask": [
+    "Have you ever broken a toy? What did you do?"
+   ],
+   "sentence": "My toy car fell and broke into two pieces.",
+   "hasWriteImg": true,
+   "adultDef": "Broke is what we say when something snapped or smashed in the past. Today we say break, and yesterday something broke. A broken toy can sometimes be fixed with glue.",
+   "emoji": "💔"
+  },
+  {
+   "word": "stove",
+   "segs": [
+    "s",
+    "t",
+    "o",
+    "v",
+    "e"
+   ],
+   "def": "A stove is the part of the kitchen where you cook food.",
+   "ask": [
+    "What does your family cook on the stove?"
+   ],
+   "sentence": "Mum stirred the soup on the hot stove.",
+   "hasWriteImg": true,
+   "adultDef": "A stove is a kitchen machine with hot rings or flames on top. We put pots and pans on it to cook food. A stove gets very hot, so only grown-ups should use it.",
+   "emoji": "🍳"
+  },
+  {
+   "word": "vote",
+   "segs": [
+    "v",
+    "o",
+    "t",
+    "e"
+   ],
+   "def": "To vote is to pick the one you want.",
+   "ask": [
+    "What would you vote for at a class party?"
+   ],
+   "sentence": "We will vote for a name for our class pet.",
+   "hasWriteImg": true,
+   "adultDef": "To vote means to make a choice, often by putting up your hand or marking a paper. The choice with the most votes wins. Grown-ups vote to pick leaders, and kids can vote in class.",
+   "emoji": "🗳️"
+  },
+  {
+   "word": "rope",
+   "segs": [
+    "r",
+    "o",
+    "p",
+    "e"
+   ],
+   "def": "A rope is a thick, strong string you can tie or pull.",
+   "ask": [
+    "What can you do with a rope?"
+   ],
+   "sentence": "We used a rope to pull the heavy box.",
+   "hasWriteImg": true,
+   "adultDef": "A rope is made of lots of thin strings twisted together to make something strong. We use ropes to tie things up, to swing and to play tug of war. A skipping rope helps us exercise.",
+   "emoji": "🪢"
+  },
+  {
+   "word": "slope",
+   "segs": [
+    "s",
+    "l",
+    "o",
+    "p",
+    "e"
+   ],
+   "def": "A slope is a hill or a slanted path that goes up or down.",
+   "ask": [
+    "Would you rather roll down a slope or climb up it?"
+   ],
+   "sentence": "We rolled down the grassy slope at the park.",
+   "hasWriteImg": true,
+   "adultDef": "A slope is a surface that is higher at one end than the other, like a hill. You can walk, slide or roll down a slope. A ramp is a slope too.",
+   "emoji": "⛰️"
+  },
+  {
+   "word": "smoke",
+   "segs": [
+    "s",
+    "m",
+    "o",
+    "k",
+    "e"
+   ],
+   "def": "Smoke is the grey cloud that comes from a fire.",
+   "ask": [
+    "Why should we stay away from smoke?"
+   ],
+   "sentence": "Grey smoke rose up from the campfire.",
+   "hasWriteImg": true,
+   "adultDef": "Smoke is the grey or black cloud you see when something burns. It floats up into the air. Smoke can sting our eyes and make us cough, so we stay away from it.",
+   "emoji": "💨"
+  }
+ ]
+}

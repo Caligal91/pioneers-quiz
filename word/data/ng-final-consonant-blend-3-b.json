@@ -1,0 +1,130 @@
+{
+ "target": {
+  "letter": "ng",
+  "name": "ng",
+  "sound": "../word/audio/ring.mp3",
+  "letters": [
+   "ng"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "song",
+   "segs": [
+    "s",
+    "o",
+    "ng"
+   ],
+   "def": "A song is words and music that you sing.",
+   "ask": [
+    "What is your favourite song?"
+   ],
+   "sentence": "We sing a happy song at school.",
+   "hasWriteImg": true,
+   "adultDef": "A song is a piece of music with words that people sing. Songs can be happy, funny or calm. A song often has a tune you can hum.",
+   "emoji": "🎵"
+  },
+  {
+   "word": "string",
+   "segs": [
+    "s",
+    "t",
+    "r",
+    "i",
+    "ng"
+   ],
+   "def": "String is a thin rope that you can tie things with.",
+   "ask": [
+    "What could you tie with string?"
+   ],
+   "sentence": "I tied a string around the box.",
+   "hasWriteImg": true,
+   "adultDef": "String is a thin rope made of twisted threads. We use string to tie parcels, hang things up and fly kites. String is thinner than a rope.",
+   "emoji": "🧵"
+  },
+  {
+   "word": "king",
+   "segs": [
+    "k",
+    "i",
+    "ng"
+   ],
+   "def": "A king is a man who rules a country.",
+   "ask": [
+    "What would a king wear on his head?"
+   ],
+   "sentence": "The king wore a gold crown.",
+   "hasWriteImg": true,
+   "adultDef": "A king is a man who is the ruler of a country. Kings often live in a castle and wear a crown. A woman who rules a country is called a queen.",
+   "emoji": "🤴"
+  },
+  {
+   "word": "swing",
+   "segs": [
+    "s",
+    "w",
+    "i",
+    "ng"
+   ],
+   "def": "A swing is a seat that hangs from ropes and moves back and forth.",
+   "ask": [
+    "Do you like to swing high?"
+   ],
+   "sentence": "I like to swing high at the park.",
+   "hasWriteImg": true,
+   "adultDef": "A swing is a seat that hangs from ropes or chains so you can move back and forth. Many parks have a swing. To swing also means to move back and forth.",
+   "emoji": "🛝"
+  },
+  {
+   "word": "strong",
+   "segs": [
+    "s",
+    "t",
+    "r",
+    "o",
+    "ng"
+   ],
+   "def": "If you are strong, you have lots of power in your body.",
+   "ask": [
+    "What is the strongest thing you can lift?"
+   ],
+   "sentence": "The strong man lifted the box.",
+   "hasWriteImg": true,
+   "adultDef": "Strong means having a lot of power, or being hard to break. A strong person can lift heavy things. A strong rope does not snap easily.",
+   "emoji": "💪"
+  },
+  {
+   "word": "ring",
+   "segs": [
+    "r",
+    "i",
+    "ng"
+   ],
+   "def": "A ring is a round band you wear on your finger.",
+   "ask": [
+    "Where would you wear a ring?"
+   ],
+   "sentence": "I wear a gold ring on my finger.",
+   "hasWriteImg": true,
+   "adultDef": "A ring is a circle. Many people wear a ring on a finger. A ring can also be any round shape, like a ring of children holding hands.",
+   "emoji": "💍"
+  },
+  {
+   "word": "hang",
+   "segs": [
+    "h",
+    "a",
+    "ng"
+   ],
+   "def": "To hang is to hold something up so that the bottom part is free.",
+   "ask": [
+    "What do you hang up at home?"
+   ],
+   "sentence": "Please hang your bag on the hook.",
+   "hasWriteImg": true,
+   "adultDef": "To hang means to fix something at the top so that the rest of it is not touching the ground. We hang coats on hooks and pictures on walls. The past word is hung.",
+   "emoji": "🪝"
+  }
+ ]
+}

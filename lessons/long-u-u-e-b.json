@@ -1,0 +1,508 @@
+{
+ "id": "long-u-u-e-b",
+ "sound": "long u",
+ "letter": "u",
+ "big": "u_e",
+ "pure": "g-long-u.mp3",
+ "akey": "longu",
+ "split": true,
+ "words": [
+  "mute",
+  "cube",
+  "cute",
+  "use",
+  "tune",
+  "tube"
+ ],
+ "sentences": [
+  "Please mute the TV while I talk to you.",
+  "I put one ice cube in my glass of water.",
+  "The little puppy was so cute and fluffy.",
+  "We use a spoon to eat our cereal.",
+  "Dad hums a happy tune in the shower.",
+  "I squeezed some paint out of the tube."
+ ],
+ "example": "cube",
+ "exampleHtml": "c<b>u</b>b<b>e</b>",
+ "hunt": {
+  "yes": [
+   "mute",
+   "cube",
+   "cute",
+   "use",
+   "tune",
+   "tube",
+   "huge",
+   "flute",
+   "rule",
+   "June"
+  ],
+  "no": {
+   "sun": "short u",
+   "cup": "short u",
+   "bus": "short u",
+   "mud": "short u",
+   "bug": "short u",
+   "duck": "short u",
+   "cat": "short a",
+   "pig": "short i"
+  }
+ },
+ "homehunt": [
+  "cube",
+  "tube",
+  "flute",
+  "costume",
+  "tune"
+ ],
+ "learnt": [
+  "the long u sound",
+  "the bossy e at the end makes the u say its name: u_e",
+  "mute, cube, cute, use, tune, tube",
+  "short u or long u? (cub → cube)"
+ ],
+ "contrast": {
+  "a": "u",
+  "b": "u_e",
+  "aLabel": "u",
+  "bLabel": "u_e",
+  "aName": "short u",
+  "bName": "long u",
+  "split": true,
+  "aSound": "../vowels/g-short-u.mp3",
+  "bSound": "../vowels/g-long-u.mp3",
+  "amouth": "mouth relaxed and a little open: uh",
+  "bmouth": "lips pull back, then round into a circle: you",
+  "note": "Tap a word to hear it. Only one letter is added, the bossy e, and it changes the whole word!",
+  "pairs": [
+   [
+    "cub",
+    "cube"
+   ],
+   [
+    "cut",
+    "cute"
+   ],
+   [
+    "tub",
+    "tube"
+   ],
+   [
+    "us",
+    "use"
+   ]
+  ],
+  "listen": [
+   "cub",
+   "cube",
+   "cut",
+   "cute",
+   "tub",
+   "tube",
+   "us",
+   "use"
+  ],
+  "read": [
+   [
+    "hug",
+    "huge"
+   ],
+   [
+    "dun",
+    "dune"
+   ],
+   [
+    "plum",
+    "plume"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a music trip…",
+   "stem": "I'm going on a music trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a music trip and I'm taking a tube.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "tube",
+     "say": "a tube"
+    },
+    {
+     "w": "cube",
+     "say": "a cube"
+    },
+    {
+     "w": "flute",
+     "say": "a flute"
+    },
+    {
+     "w": "costume",
+     "say": "a costume"
+    },
+    {
+     "w": "tune",
+     "say": "a tune"
+    },
+    {
+     "w": "mule",
+     "say": "a mule"
+    },
+    {
+     "w": "dune",
+     "say": "a sand dune"
+    },
+    {
+     "w": "perfume",
+     "say": "some perfume"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🧊",
+     "What can you do with an ice cube?"
+    ],
+    [
+     "🧊",
+     "What shape is a cube? How many sides does it have?"
+    ],
+    [
+     "🧊",
+     "What things at home are shaped like a cube?"
+    ]
+   ],
+   [
+    [
+     "🐶",
+     "What is the cutest animal you know?"
+    ],
+    [
+     "🐶",
+     "What would you call a cute puppy?"
+    ],
+    [
+     "🐶",
+     "Have you ever cuddled a cute baby animal?"
+    ]
+   ],
+   [
+    [
+     "🎵",
+     "What is your favourite tune to hum?"
+    ],
+    [
+     "🎵",
+     "Can you hum a tune for me?"
+    ],
+    [
+     "🎵",
+     "What song do you know the tune of by heart?"
+    ]
+   ],
+   [
+    [
+     "🎭",
+     "What costume would you like to wear?"
+    ],
+    [
+     "🎭",
+     "Have you ever dressed up in a costume?"
+    ],
+    [
+     "🎭",
+     "What costume would be the funniest?"
+    ]
+   ],
+   [
+    [
+     "🎶",
+     "Would you like to play a flute? Why?"
+    ],
+    [
+     "🎶",
+     "What sound does a flute make?"
+    ],
+    [
+     "🎶",
+     "What instrument would you like to learn?"
+    ]
+   ],
+   [
+    [
+     "🔇",
+     "When would you need to mute the TV?"
+    ],
+    [
+     "🔇",
+     "What happens if someone forgets to unmute on a video call?"
+    ],
+    [
+     "🔇",
+     "Would you like to be on mute for a whole day?"
+    ]
+   ],
+   [
+    [
+     "🧴",
+     "What comes in a tube at your house?"
+    ],
+    [
+     "🧴",
+     "What would you put in a really big tube?"
+    ],
+    [
+     "🧴",
+     "Have you ever squeezed paint out of a tube?"
+    ]
+   ],
+   [
+    [
+     "🏜️",
+     "Would you like to slide down a sand dune?"
+    ],
+    [
+     "🏜️",
+     "What would you take to a sand dune?"
+    ],
+    [
+     "🏜️",
+     "What do you think is on the other side of a dune?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I know the tune of my favourite song by heart.",
+   "I have a cute teddy bear on my bed.",
+   "I once used a cube of ice as a hat!"
+  ],
+  "lie": 2
+ },
+ "prev": null,
+ "next": "long-a-ai-b",
+ "nextStory": "",
+ "letterOpts": [
+  "u_e",
+  "ue",
+  "ew"
+ ],
+ "guide": {
+  "nonwords": [
+   "zube",
+   "frume",
+   "vune"
+  ],
+  "dictWords": [
+   "cube",
+   "tune",
+   "tube"
+  ],
+  "dictSentence": "The cute pup hummed a tune.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/k/ /yoo/ /b/ → cube",
+   "/t/ /yoo/ /n/ → tune",
+   "/m/ /yoo/ /t/ → mute"
+  ],
+  "mouth": "lips pull back, then round into a circle: you",
+  "keyword": "cube",
+  "common": "Reading u_e words as short u (cub/cube) because the child forgets the e at the end, or leaving the e off when spelling (cub for cube). Tell the child that the bossy e at the end makes the u say its name.",
+  "endResult": [
+   "read and spell the 6 long u words (mute, cube, cute, use, tune, tube)",
+   "find u _ e in any decodable reader",
+   "tell short u from long u (cub/cube)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:mute",
+     "wordlab:cube",
+     "wordlab:cute"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long u sound and the keyword cube",
+     "Child finds u _ e words and says the bossy e at the end makes the u say its name",
+     "Done the 6 small steps on mute, cube and cute"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (use, tune and tube are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:use",
+     "wordlab:tune",
+     "wordlab:tube",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell cub from cube by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the u_e words and you highlight them. (From Level 2 up. Level 1 prints the u_e in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:tube",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "huge",
+   "flute",
+   "zube",
+   "frume"
+  ]
+ },
+ "recapText": "We spell the <b>long u</b> sound with <b>u_e</b>, like in c<b>u</b>b<b>e</b>. Tap me to hear it!",
+ "title": "Long u (u_e)",
+ "warm": [
+  "slide",
+  "like",
+  "time",
+  "nine",
+  "ride",
+  "bike"
+ ],
+ "warmNote": "i_e words from the lesson before",
+ "wotd": "cube",
+ "purpose": {
+  "mission": "Learn the bossy e that makes the long u!",
+  "hands": "Today you will learn the secret of u_e.",
+  "cards": [
+   [
+    "🧊",
+    "It is hiding in words you see every day: <b>cube</b>, <b>tube</b> and <b>tune</b>!"
+   ],
+   [
+    "🐶",
+    "You can write <b>cute</b> when you tell a friend about a puppy or a kitten."
+   ],
+   [
+    "🎵",
+    "You can spell <b>tune</b> in your music class and when you write a song."
+   ],
+   [
+    "🔇",
+    "You can read <b>mute</b> and <b>use</b> on screens and buttons with no help."
+   ]
+  ]
+ },
+ "emoji": {
+  "June": "📅",
+  "bike": "🚲",
+  "costume": "🎭",
+  "cub": "🐻",
+  "cube": "🧊",
+  "cut": "✂️",
+  "cute": "🥰",
+  "duck": "🦆",
+  "dun": "🟤",
+  "dune": "🏜️",
+  "flute": "🎶",
+  "huge": "🐘",
+  "like": "👍",
+  "mule": "🫏",
+  "mute": "🔇",
+  "nine": "9️⃣",
+  "perfume": "🌸",
+  "plum": "🍑",
+  "plume": "🪶",
+  "ride": "🎠",
+  "rule": "📏",
+  "slide": "🛝",
+  "sun": "☀️",
+  "time": "⏰",
+  "tub": "🛁",
+  "tube": "🧪",
+  "tune": "🎵",
+  "us": "👫",
+  "use": "🔧"
+ },
+ "contrastTitle": null
+}

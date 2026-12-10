@@ -1,0 +1,492 @@
+{
+ "id": "long-i-i-e-b",
+ "sound": "long i",
+ "letter": "i",
+ "big": "i_e",
+ "pure": "g-long-i.mp3",
+ "akey": "longi",
+ "split": true,
+ "words": [
+  "slide",
+  "like",
+  "time",
+  "nine",
+  "ride",
+  "bike"
+ ],
+ "sentences": [
+  "We went down the big slide at the park.",
+  "I like to play footy with my friends.",
+  "It is time to get ready for school.",
+  "There are nine ducks in the pond.",
+  "I can ride my scooter to the shops.",
+  "My bike has two wheels and a bell."
+ ],
+ "example": "bike",
+ "exampleHtml": "b<b>i</b>k<b>e</b>",
+ "hunt": {
+  "yes": [
+   "slide",
+   "like",
+   "time",
+   "nine",
+   "ride",
+   "bike",
+   "kite",
+   "five",
+   "smile",
+   "line"
+  ],
+  "no": {
+   "pig": "short i",
+   "lid": "short i",
+   "bin": "short i",
+   "hit": "short i",
+   "cat": "short a",
+   "dog": "short o",
+   "cup": "short u",
+   "bed": "short e"
+  }
+ },
+ "homehunt": [
+  "bike",
+  "kite",
+  "slide",
+  "pipe",
+  "tile"
+ ],
+ "learnt": [
+  "the long i sound",
+  "a bossy e at the end makes the i say its name: i_e",
+  "slide, like, time, nine, ride, bike",
+  "short i or long i? (bit → bite)"
+ ],
+ "contrast": {
+  "a": "i",
+  "b": "i_e",
+  "aLabel": "i",
+  "bLabel": "i_e",
+  "aName": "short i",
+  "bName": "long i",
+  "split": true,
+  "aSound": "../vowels/g-short-i.mp3",
+  "bSound": "../vowels/g-long-i.mp3",
+  "amouth": "small smile, tongue up near the front: ih",
+  "bmouth": "mouth drops open, then slides into a smile: eye",
+  "note": "Tap a word to hear it. Only one letter is added, the bossy e, and it changes the whole word!",
+  "pairs": [
+   [
+    "bit",
+    "bite"
+   ],
+   [
+    "kit",
+    "kite"
+   ],
+   [
+    "pin",
+    "pine"
+   ],
+   [
+    "rid",
+    "ride"
+   ]
+  ],
+  "listen": [
+   "bit",
+   "bite",
+   "kit",
+   "kite",
+   "pin",
+   "pine",
+   "rid",
+   "ride"
+  ],
+  "read": [
+   [
+    "hid",
+    "hide"
+   ],
+   [
+    "rip",
+    "ripe"
+   ],
+   [
+    "slid",
+    "slide"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the park…",
+   "stem": "I'm going to the park and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the park and I'm taking a bike.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "bike",
+     "say": "a bike"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "ball",
+     "say": "a ball"
+    },
+    {
+     "w": "bottle",
+     "say": "a drink bottle"
+    },
+    {
+     "w": "pie",
+     "say": "a pie"
+    },
+    {
+     "w": "cup",
+     "say": "a cup"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🛝",
+     "What is your favourite thing at the playground?"
+    ],
+    [
+     "🛝",
+     "How fast can you go down a slide?"
+    ],
+    [
+     "🛝",
+     "Would you rather slide or swing? Why?"
+    ]
+   ],
+   [
+    [
+     "🚲",
+     "Where do you like to ride your bike?"
+    ],
+    [
+     "🚲",
+     "What colour is your bike?"
+    ],
+    [
+     "🚲",
+     "What would you put on a bike to make it special?"
+    ]
+   ],
+   [
+    [
+     "⏰",
+     "What time do you get up on school days?"
+    ],
+    [
+     "⏰",
+     "What is your favourite time of the day?"
+    ],
+    [
+     "⏰",
+     "What do you do in your free time?"
+    ]
+   ],
+   [
+    [
+     "9️⃣",
+     "Can you count to nine on your fingers?"
+    ],
+    [
+     "9️⃣",
+     "What do you have nine of?"
+    ],
+    [
+     "9️⃣",
+     "What would you do with nine biscuits?"
+    ]
+   ],
+   [
+    [
+     "🪁",
+     "Have you ever flown a kite?"
+    ],
+    [
+     "🪁",
+     "What colour kite would you make?"
+    ],
+    [
+     "🪁",
+     "What is the best place to fly a kite?"
+    ]
+   ],
+   [
+    [
+     "👍",
+     "What is something you like to eat?"
+    ],
+    [
+     "👍",
+     "What do you like to do on the weekend?"
+    ],
+    [
+     "👍",
+     "Who do you like to play with?"
+    ]
+   ],
+   [
+    [
+     "🐴",
+     "Would you like to ride a horse? Why?"
+    ],
+    [
+     "🐴",
+     "What would you like to ride, a bike, a scooter or a skateboard?"
+    ],
+    [
+     "🐴",
+     "Where would you ride if you could go anywhere?"
+    ]
+   ],
+   [
+    [
+     "😀",
+     "What makes you smile?"
+    ],
+    [
+     "😀",
+     "Who makes you smile the most?"
+    ],
+    [
+     "😀",
+     "What is the funniest thing you have seen?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I learnt to ride my bike when I was six.",
+   "I once flew a kite as big as a house!",
+   "I like to go down the big slide at the park."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "i_e",
+  "igh",
+  "y"
+ ],
+ "guide": {
+  "nonwords": [
+   "zibe",
+   "vike",
+   "tride"
+  ],
+  "dictWords": [
+   "time",
+   "ride",
+   "bike"
+  ],
+  "dictSentence": "It is time to ride my bike.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/b/ /eye/ /k/ → bike",
+   "/t/ /eye/ /m/ → time",
+   "/n/ /eye/ /n/ → nine"
+  ],
+  "mouth": "mouth drops open, then slides into a smile: eye",
+  "keyword": "bike",
+  "common": "Reading i_e words as short i (bit for bite), or leaving off the bossy e (bik for bike). Point to the e at the end: it is silent, but it makes the i say its name.",
+  "endResult": [
+   "read and spell the 6 long i words (slide, like, time, nine, ride, bike)",
+   "find i_e in any decodable reader",
+   "tell short i from long i (bit/bite)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:slide",
+     "wordlab:like",
+     "wordlab:time"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long i sound and the keyword bike",
+     "Child finds i_e words and says the bossy e at the end makes the i say its name",
+     "Done the 6 small steps on slide, like and time"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (nine, ride and bike are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:nine",
+     "wordlab:ride",
+     "wordlab:bike",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell bit from bite by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the i_e words and you highlight them. (From Level 2 up. Level 1 prints the i_e in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:ride",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "kite",
+   "five",
+   "zibe",
+   "vike"
+  ]
+ },
+ "recapText": "We spell the <b>long i</b> sound with <b>i_e</b>, like in b<b>i</b>k<b>e</b>. Tap me to hear it!",
+ "title": "Long i (i_e)",
+ "warm": [
+  "broke",
+  "stove",
+  "rope",
+  "slope",
+  "smoke",
+  "vote"
+ ],
+ "warmNote": "o_e words from the lesson before",
+ "wotd": "bike",
+ "purpose": {
+  "mission": "Learn how a bossy e makes the i say its name!",
+  "hands": "Today you will learn the secret of i_e.",
+  "cards": [
+   [
+    "🚲",
+    "It is hiding in words you love: <b>bike</b>, <b>ride</b> and <b>slide</b>!"
+   ],
+   [
+    "⏰",
+    "You can spell <b>time</b> and <b>nine</b> when you tell the time or write a number."
+   ],
+   [
+    "👍",
+    "You can read <b>like</b> in messages and comments with no help."
+   ],
+   [
+    "🪁",
+    "You can write <b>I like to ride my bike</b> in your own stories."
+   ]
+  ]
+ },
+ "emoji": {
+  "slide": "🛝",
+  "like": "👍",
+  "time": "⏰",
+  "nine": "9️⃣",
+  "ride": "🚴",
+  "bike": "🚲",
+  "five": "5️⃣",
+  "smile": "😀",
+  "line": "📏",
+  "pin": "📌",
+  "ball": "⚽",
+  "bottle": "🍼",
+  "pie": "🥧"
+ },
+ "contrastTitle": null
+}

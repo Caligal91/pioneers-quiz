@@ -1,0 +1,503 @@
+{
+ "id": "oy-diphthong-b",
+ "sound": "oy",
+ "letter": "",
+ "big": "oy",
+ "pure": "../word/audio/toy.mp3",
+ "akey": "oy",
+ "split": false,
+ "words": [
+  "toy",
+  "cowboy",
+  "annoy",
+  "enjoy",
+  "boy"
+ ],
+ "sentences": [
+  "My toy robot can walk and make beeps.",
+  "The cowboy rode his horse across the paddock.",
+  "Please do not annoy the sleeping cat.",
+  "We enjoy swimming at the beach in summer.",
+  "The boy kicked the footy to his dad."
+ ],
+ "example": "toy",
+ "exampleHtml": "t<b>oy</b>",
+ "hunt": {
+  "yes": [
+   "toy",
+   "cowboy",
+   "annoy",
+   "enjoy",
+   "boy",
+   "joy",
+   "soy",
+   "royal",
+   "oyster",
+   "ahoy"
+  ],
+  "no": {
+   "boat": "long o",
+   "moon": "long oo",
+   "bird": "ir",
+   "cat": "short a",
+   "pot": "short o",
+   "fish": "short i",
+   "sun": "short u",
+   "bed": "short e"
+  }
+ },
+ "graphemes": [
+  "oy"
+ ],
+ "homehunt": [
+  "toy box",
+  "toy car",
+  "soy milk",
+  "toy cowboy hat",
+  "toy train"
+ ],
+ "learnt": [
+  "the oy sound, like in toy",
+  "the letters o and y work together to say the oy sound: oy",
+  "toy, cowboy, annoy, enjoy, boy",
+  "long o or oy? (so → soy)"
+ ],
+ "contrast": {
+  "a": "o",
+  "b": "oy",
+  "aLabel": "o",
+  "bLabel": "oy",
+  "aName": "long o",
+  "bName": "oy",
+  "split": false,
+  "aSound": "../vowels/g-long-o.mp3",
+  "bSound": "../word/audio/toy.mp3",
+  "amouth": "lips make a small round circle and stay still: oh",
+  "bmouth": "lips start round, then slide into a smile: oy",
+  "note": "Tap a word to hear it. Adding the letter y next to the o changes the whole word!",
+  "pairs": [
+   [
+    "so",
+    "soy"
+   ],
+   [
+    "go",
+    "boy"
+   ],
+   [
+    "low",
+    "joy"
+   ],
+   [
+    "no",
+    "toy"
+   ]
+  ],
+  "listen": [
+   "so",
+   "soy",
+   "go",
+   "boy",
+   "low",
+   "joy",
+   "no",
+   "toy"
+  ],
+  "read": [
+   [
+    "no",
+    "enjoy"
+   ],
+   [
+    "home",
+    "annoy"
+   ],
+   [
+    "go",
+    "cowboy"
+   ]
+  ],
+  "hlA": "o[aew]?",
+  "hlB": "oy",
+  "bset": [
+   "toy",
+   "soy",
+   "boy",
+   "joy"
+  ],
+  "lq": "Listen to the word. Which sound do you hear?",
+  "rq": "Which word has the oy sound?",
+  "wrongListen": "Listen again… is it the long o or the oy sound? 👂",
+  "wrongRead": "Look at the letters at the end. Is it o on its own, or o and y together?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm packing my toy box…",
+   "stem": "I'm packing my toy box and I'm putting in",
+   "tip": "Tutor starts: \"I'm packing my toy box and I'm putting in a toy cowboy.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "cowboy",
+     "say": "a toy cowboy"
+    },
+    {
+     "w": "car",
+     "say": "a toy car"
+    },
+    {
+     "w": "ball",
+     "say": "a ball"
+    },
+    {
+     "w": "teddy",
+     "say": "a teddy bear"
+    },
+    {
+     "w": "drum",
+     "say": "a drum"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    },
+    {
+     "w": "robot",
+     "say": "a robot"
+    },
+    {
+     "w": "doll",
+     "say": "a doll"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🧸",
+     "What is your favourite toy?"
+    ],
+    [
+     "🧸",
+     "If you could invent a new toy, what would it be?"
+    ],
+    [
+     "🧸",
+     "Which toy have you had for the longest time?"
+    ]
+   ],
+   [
+    [
+     "🤠",
+     "What do you think a cowboy eats for dinner?"
+    ],
+    [
+     "🤠",
+     "Would you like to ride a horse like a cowboy? Why?"
+    ],
+    [
+     "🤠",
+     "What do you think a cowboy hat is for?"
+    ]
+   ],
+   [
+    [
+     "🐝",
+     "What can annoy you when you are trying to read?"
+    ],
+    [
+     "🐝",
+     "What do you do when you feel a bit cross?"
+    ],
+    [
+     "🐝",
+     "What sound do you find annoying?"
+    ]
+   ],
+   [
+    [
+     "😊",
+     "What do you enjoy doing on the weekend?"
+    ],
+    [
+     "😊",
+     "What do you enjoy eating?"
+    ],
+    [
+     "😊",
+     "What is the most enjoyable game you have played?"
+    ]
+   ],
+   [
+    [
+     "👦",
+     "What game can a boy and a girl play together?"
+    ],
+    [
+     "👦",
+     "What is a fun thing to do with a friend?"
+    ],
+    [
+     "👦",
+     "What did you like to play when you were little?"
+    ]
+   ],
+   [
+    [
+     "🎉",
+     "What makes you jump for joy?"
+    ],
+    [
+     "🎉",
+     "What brings joy to your family?"
+    ],
+    [
+     "🎉",
+     "What is the happiest day you remember?"
+    ]
+   ],
+   [
+    [
+     "🥛",
+     "Have you ever tried soy milk?"
+    ],
+    [
+     "🥛",
+     "What do you like to drink at breakfast?"
+    ],
+    [
+     "🥛",
+     "What is your favourite drink?"
+    ]
+   ],
+   [
+    [
+     "👑",
+     "If you were royal for a day, what would you do?"
+    ],
+    [
+     "👑",
+     "What would you wear if you were a prince or princess?"
+    ],
+    [
+     "👑",
+     "Would you like a royal castle? Why?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I have a favourite toy that I take to bed.",
+   "I met a real cowboy who lives on a cloud!",
+   "I enjoy playing at the park."
+  ],
+  "lie": 1
+ },
+ "prev": "diphthong-au-b",
+ "next": "oi-diphthong-b",
+ "nextStory": null,
+ "letterOpts": [
+  "oy",
+  "oi",
+  "ow"
+ ],
+ "guide": {
+  "nonwords": [
+   "floy",
+   "gloy",
+   "zoyp"
+  ],
+  "dictWords": [
+   "toy",
+   "boy",
+   "enjoy"
+  ],
+  "dictSentence": "The boy will enjoy the toy.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/t/ /oy/ → toy",
+   "/b/ /oy/ → boy",
+   "/e/ /n/ /j/ /oy/ → enjoy"
+  ],
+  "mouth": "lips start round, then slide into a smile: oy",
+  "keyword": "toy",
+  "common": "Reading oy as the long o (so for soy), or spelling the oy sound as oi at the end of a word (soi for soy). Point to the two letters: o and y work together as a team to say oy.",
+  "endResult": [
+   "read and spell the 5 oy words (toy, cowboy, annoy, enjoy, boy)",
+   "find oy in any decodable reader",
+   "tell long o from oy (so/soy)",
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:toy",
+     "wordlab:cowboy",
+     "wordlab:annoy"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the oy sound and the keyword toy",
+     "Child finds oy words and says the letters o and y work together to say oy",
+     "Done the 6 small steps on toy, cowboy and annoy"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (enjoy and boy are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:enjoy",
+     "wordlab:boy",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 5 words done with the 6 small steps",
+     "Child can tell so from soy by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the oy words and you highlight them. (From Level 2 up. Level 1 prints the oy in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 5 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:boy",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "joy",
+   "soy",
+   "floy",
+   "gloy"
+  ]
+ },
+ "recapText": "We spell the <b>oy</b> sound with <b>oy</b>, like in t<b>oy</b>. Tap me to hear it!",
+ "title": "Diphthong (oy)",
+ "warm": [
+  "pause",
+  "fault",
+  "launch",
+  "sauce",
+  "cause",
+  "saucer"
+ ],
+ "warmNote": "au words from the lesson before",
+ "wotd": "enjoy",
+ "purpose": {
+  "mission": "Learn to read and spell the oy sound!",
+  "hands": "Today you will learn the secret of oy.",
+  "cards": [
+   [
+    "🧸",
+    "It is hiding in words you see every day: <b>toy</b>, <b>boy</b>, <b>enjoy</b> and <b>annoy</b>!"
+   ],
+   [
+    "🤠",
+    "You can read and spell <b>cowboy</b> in stories about farms, horses and the bush."
+   ],
+   [
+    "😊",
+    "You can write <b>enjoy</b> in a thank-you card to tell someone you had a great time."
+   ],
+   [
+    "🎁",
+    "You can spell <b>toy</b> and <b>boy</b> in birthday cards and wish lists."
+   ]
+  ]
+ },
+ "emoji": {
+  "toy": "🧸",
+  "cowboy": "🤠",
+  "annoy": "🐝",
+  "enjoy": "😊",
+  "boy": "👦",
+  "joy": "🎉",
+  "soy": "🥛",
+  "royal": "👑",
+  "oyster": "🦪",
+  "ahoy": "⚓",
+  "robot": "🤖",
+  "doll": "🪆",
+  "teddy": "🧸"
+ },
+ "contrastTitle": null
+}

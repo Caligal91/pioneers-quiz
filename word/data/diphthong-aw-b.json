@@ -1,0 +1,92 @@
+{
+ "target": {
+  "letter": "aw",
+  "name": "aw",
+  "sound": "../word/audio/paw.mp3",
+  "letters": [
+   "aw"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "draw",
+   "segs": [
+    "d",
+    "r",
+    "aw"
+   ],
+   "def": "To draw is to make a picture with a pencil, pen or crayon.",
+   "ask": [
+    "What would you like to draw today?"
+   ],
+   "sentence": "I like to draw pictures with my coloured pencils.",
+   "hasWriteImg": true,
+   "adultDef": "To draw means to make a picture or a design with a pencil, crayon or pen. People draw animals, houses, family and anything they imagine. Drawing is a great way to be creative.",
+   "emoji": "✏️"
+  },
+  {
+   "word": "paw",
+   "segs": [
+    "p",
+    "aw"
+   ],
+   "def": "A paw is the foot of an animal like a dog or a cat.",
+   "ask": [
+    "Which animals have paws?"
+   ],
+   "sentence": "The puppy licked its paw after the walk.",
+   "hasWriteImg": true,
+   "adultDef": "A paw is the soft foot of an animal such as a cat, a dog or a bear. Paws have little pads on the bottom and often claws on the end. Pets use their paws to walk, dig and play.",
+   "emoji": "🐾"
+  },
+  {
+   "word": "yawn",
+   "segs": [
+    "y",
+    "aw",
+    "n"
+   ],
+   "def": "A yawn is a big breath you take with your mouth wide open when you are sleepy.",
+   "ask": [
+    "When do you yawn the most?"
+   ],
+   "sentence": "I always yawn when I am sleepy.",
+   "hasWriteImg": true,
+   "adultDef": "A yawn is when you open your mouth wide and take a long, deep breath. People yawn when they feel sleepy. Yawns can even make the people near us yawn too!",
+   "emoji": "🥱"
+  },
+  {
+   "word": "lawn",
+   "segs": [
+    "l",
+    "aw",
+    "n"
+   ],
+   "def": "A lawn is an area of short grass around a house or park.",
+   "ask": [
+    "What games can you play on a lawn?"
+   ],
+   "sentence": "Dad mows the lawn on Saturday morning.",
+   "hasWriteImg": true,
+   "adultDef": "A lawn is a flat area of grass that is cut short. Many houses have a lawn in the front or back yard. It is a soft place to run, play and have picnics.",
+   "emoji": "🌿"
+  },
+  {
+   "word": "claw",
+   "segs": [
+    "c",
+    "l",
+    "aw"
+   ],
+   "def": "A claw is a hard, curved nail on the foot of an animal like a cat or a bird.",
+   "ask": [
+    "Which animals have claws?"
+   ],
+   "sentence": "The crab held the shell in its claw.",
+   "hasWriteImg": true,
+   "adultDef": "A claw is a hard, pointed nail on the foot of an animal. Cats, birds and bears have claws that help them climb and grab things. A crab has big claws on the front, too.",
+   "emoji": "🦀"
+  }
+ ]
+}

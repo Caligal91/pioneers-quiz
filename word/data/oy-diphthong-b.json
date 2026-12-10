@@ -1,0 +1,93 @@
+{
+ "target": {
+  "letter": "oy",
+  "name": "oy",
+  "sound": "../word/audio/toy.mp3",
+  "letters": [
+   "oy"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "toy",
+   "segs": [
+    "t",
+    "oy"
+   ],
+   "def": "A toy is a thing that children play with.",
+   "ask": [
+    "What is your favourite toy?"
+   ],
+   "sentence": "My toy robot can walk and make beeps.",
+   "hasWriteImg": true,
+   "adultDef": "A toy is something that children play with, like a ball, a doll or a toy car. Toys can be big or small. Playing with toys is fun and helps us use our imaginations.",
+   "emoji": "🧸"
+  },
+  {
+   "word": "cowboy",
+   "segs": [
+    "c",
+    "ow",
+    "b",
+    "oy"
+   ],
+   "def": "A cowboy is a person who rides a horse and looks after cows on a farm.",
+   "ask": [
+    "What do you think a cowboy wears on his head?"
+   ],
+   "sentence": "The cowboy rode his horse across the paddock.",
+   "hasWriteImg": true,
+   "adultDef": "A cowboy is a person who rides horses and looks after cattle on a big farm. Cowboys often wear a hat and boots. Many stories and games are about cowboys.",
+   "emoji": "🤠"
+  },
+  {
+   "word": "annoy",
+   "segs": [
+    "a",
+    "nn",
+    "oy"
+   ],
+   "def": "To annoy someone is to bother them so they feel cross.",
+   "ask": [
+    "What can annoy you when you are trying to read?"
+   ],
+   "sentence": "Please do not annoy the sleeping cat.",
+   "hasWriteImg": true,
+   "adultDef": "To annoy someone means to bother them until they feel a bit cross. A buzzing fly or a loud noise can annoy people. It is kind to stop if you are annoying someone.",
+   "emoji": "🐝"
+  },
+  {
+   "word": "enjoy",
+   "segs": [
+    "e",
+    "n",
+    "j",
+    "oy"
+   ],
+   "def": "To enjoy something is to like it and have fun with it.",
+   "ask": [
+    "What do you enjoy doing on the weekend?"
+   ],
+   "sentence": "We enjoy swimming at the beach in summer.",
+   "hasWriteImg": true,
+   "adultDef": "To enjoy something means to like it and feel happy while you do it. You might enjoy a game, a book or a yummy snack. When we enjoy things, we smile.",
+   "emoji": "😊"
+  },
+  {
+   "word": "boy",
+   "segs": [
+    "b",
+    "oy"
+   ],
+   "def": "A boy is a young male child.",
+   "ask": [
+    "Name a game that boys and girls can play together."
+   ],
+   "sentence": "The boy kicked the footy to his dad.",
+   "hasWriteImg": true,
+   "adultDef": "A boy is a young male person. A boy grows up to be a man. Boys and girls both love to play, learn and make friends.",
+   "emoji": "👦"
+  }
+ ]
+}

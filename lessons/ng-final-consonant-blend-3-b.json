@@ -1,0 +1,525 @@
+{
+ "id": "ng-final-consonant-blend-3-b",
+ "sound": "ng",
+ "letter": "",
+ "big": "ng",
+ "pure": "../word/audio/ring.mp3",
+ "akey": "ng",
+ "split": false,
+ "words": [
+  "song",
+  "string",
+  "king",
+  "swing",
+  "strong",
+  "ring",
+  "hang"
+ ],
+ "sentences": [
+  "We sing a happy song at school.",
+  "I tied a string around the box.",
+  "The king wore a gold crown.",
+  "I like to swing high at the park.",
+  "The strong man lifted the box.",
+  "I wear a gold ring on my finger.",
+  "Please hang your bag on the hook."
+ ],
+ "example": "ring",
+ "exampleHtml": "ri<b>ng</b>",
+ "hunt": {
+  "yes": [
+   "song",
+   "string",
+   "king",
+   "swing",
+   "strong",
+   "ring",
+   "hang",
+   "sing",
+   "wing",
+   "long"
+  ],
+  "no": {
+   "cat": "short a: no ng",
+   "pig": "short i: no ng",
+   "bed": "short e: no ng",
+   "bus": "short u: no ng",
+   "sink": "nk",
+   "pink": "nk",
+   "hand": "nd",
+   "tent": "nt"
+  },
+  "graphemes": [
+   "ng"
+  ]
+ },
+ "homehunt": [
+  "ring",
+  "string",
+  "swing",
+  "song",
+  "king"
+ ],
+ "learnt": [
+  "the end sound ng",
+  "the letters n and g work together at the end of a word: ng",
+  "song, string, king, swing, strong, ring, hang",
+  "ng or nk? (sing → sink)"
+ ],
+ "contrast": {
+  "a": "ng",
+  "b": "nk",
+  "aLabel": "ng",
+  "bLabel": "nk",
+  "aName": "ng",
+  "bName": "nk",
+  "hlA": "ng",
+  "hlB": "nk",
+  "bset": [
+   "sing",
+   "wing",
+   "ring",
+   "king",
+   "song",
+   "hang"
+  ],
+  "aSound": "../word/audio/sing.mp3",
+  "bSound": "../word/audio/sink.mp3",
+  "amouth": "back of the tongue lifts and the sound hums through your nose: ng",
+  "bmouth": "the same hum, then a quick little k at the end: nk",
+  "note": "Tap a word to hear it. ng hums and stops. nk finishes with a quick k!",
+  "lq": "Listen to the word. Does it end in ng or nk?",
+  "rq": "Which word ends in ng?",
+  "wrongListen": "Listen again… does the word end with a hum, or with a quick k? 👂",
+  "wrongRead": "Look at the last letters. Is it ng or nk?",
+  "pairs": [
+   [
+    "sink",
+    "sing"
+   ],
+   [
+    "wink",
+    "wing"
+   ],
+   [
+    "think",
+    "thing"
+   ],
+   [
+    "sunk",
+    "sung"
+   ]
+  ],
+  "listen": [
+   "sing",
+   "sink",
+   "wing",
+   "wink",
+   "thing",
+   "think",
+   "sung",
+   "sunk"
+  ],
+  "read": [
+   [
+    "rink",
+    "ring"
+   ],
+   [
+    "bank",
+    "bang"
+   ],
+   [
+    "sank",
+    "sang"
+   ]
+  ],
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the park…",
+   "stem": "I'm going to the park and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the park and I'm taking a ball.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "ball",
+     "say": "a ball"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "frog",
+     "say": "a toy frog"
+    },
+    {
+     "w": "drum",
+     "say": "a drum"
+    },
+    {
+     "w": "swing",
+     "say": "a swing rope"
+    },
+    {
+     "w": "boat",
+     "say": "a toy boat"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "💍",
+     "Where would you keep a ring so it stays safe?"
+    ],
+    [
+     "💍",
+     "What would you do if you found a ring on the ground?"
+    ],
+    [
+     "💍",
+     "What is a ring shaped like?"
+    ]
+   ],
+   [
+    [
+     "🤴",
+     "What would you do if you were a king for a day?"
+    ],
+    [
+     "🤴",
+     "What would a king eat for dinner?"
+    ],
+    [
+     "🤴",
+     "Where would your castle be?"
+    ]
+   ],
+   [
+    [
+     "🎤",
+     "What is your favourite song to sing?"
+    ],
+    [
+     "🎤",
+     "Do you like to sing in the shower or the car?"
+    ],
+    [
+     "🎤",
+     "Who do you sing with?"
+    ]
+   ],
+   [
+    [
+     "🪽",
+     "Which bird has the biggest wings?"
+    ],
+    [
+     "🪽",
+     "If you had wings, where would you fly?"
+    ],
+    [
+     "🪽",
+     "What can fly with wings?"
+    ]
+   ],
+   [
+    [
+     "🧶",
+     "What could you tie with a piece of string?"
+    ],
+    [
+     "🧶",
+     "What can you make with string and beads?"
+    ],
+    [
+     "🧶",
+     "How long is a piece of string you have seen?"
+    ]
+   ],
+   [
+    [
+     "💪",
+     "What is the strongest thing you can lift?"
+    ],
+    [
+     "💪",
+     "Who is the strongest person you know?"
+    ],
+    [
+     "💪",
+     "What animal do you think is very strong?"
+    ]
+   ],
+   [
+    [
+     "📏",
+     "What is the longest thing you have seen?"
+    ],
+    [
+     "📏",
+     "What is something long that you use every day?"
+    ],
+    [
+     "📏",
+     "Is your hair long or short?"
+    ]
+   ],
+   [
+    [
+     "🛝",
+     "Do you like to swing high or low?"
+    ],
+    [
+     "🛝",
+     "What do you like to play on at the park?"
+    ],
+    [
+     "🛝",
+     "How do you get a swing going?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to sing songs with my friends.",
+   "I have a ring that is as big as a bus!",
+   "I can swing very high at the park."
+  ],
+  "lie": 1
+ },
+ "prev": "nd-final-consonant-blend-2-b",
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "ng",
+  "nk",
+  "n"
+ ],
+ "guide": {
+  "nonwords": [
+   "flong",
+   "grung",
+   "zing"
+  ],
+  "dictWords": [
+   "ring",
+   "king",
+   "song"
+  ],
+  "dictSentence": "The king sang a long song.",
+  "tricky": [
+   "said",
+   "was",
+   "they"
+  ],
+  "pa": [
+   "/r/ /i/ /ng/ → ring",
+   "/s/ /o/ /ng/ → song",
+   "/h/ /a/ /ng/ → hang"
+  ],
+  "mouth": "back of the tongue lifts and the sound hums through your nose: ng",
+  "keyword": "ring",
+  "common": "Adding a hard g sound at the end of ng, or spelling the end as nk (sink for sing). Say it slowly: r-i-ng, with a hum and no g.",
+  "endResult": [
+   "read and spell the 7 ng words (song, string, king, swing, strong, ring, hang)",
+   "find ng in any decodable reader",
+   "tell ng from nk (sing/sink)",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:song",
+     "wordlab:string",
+     "wordlab:king"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the ng sound and the keyword ring",
+     "Child finds ng words and says the letters n and g work together at the end to say ng",
+     "Done the 6 small steps on song, string and king"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (swing, strong and ring are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:swing",
+     "wordlab:strong",
+     "wordlab:ring",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can tell sing from sink by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ng words and you highlight them. (From Level 2 up. Level 1 prints the ng in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:hang",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "sing",
+   "wing",
+   "flong",
+   "grung"
+  ]
+ },
+ "recapText": "We spell the end sound <b>ng</b> with the letters <b>n</b> and <b>g</b>, like in ri<b>ng</b> and si<b>ng</b>. Tap me to hear it!",
+ "title": "NG (final blend)",
+ "warm": [
+  "sink",
+  "pink",
+  "junk",
+  "think",
+  "chunk",
+  "blink"
+ ],
+ "warmNote": "nk words from earlier",
+ "wotd": "strong",
+ "purpose": {
+  "mission": "Learn how to spell the end sound ng!",
+  "hands": "Today you will learn the secret of ng.",
+  "cards": [
+   [
+    "🎵",
+    "You can write about your favourite <b>song</b> and spell it right in your stories."
+   ],
+   [
+    "🤴",
+    "You can read stories about a <b>king</b> and a <b>strong</b> knight in fairytale books."
+   ],
+   [
+    "🛝",
+    "You can write about what you do at the park, like how you <b>swing</b> high."
+   ],
+   [
+    "💍",
+    "You can spell <b>ring</b>, <b>string</b> and <b>hang</b> when you write about crafts and jobs."
+   ]
+  ]
+ },
+ "emoji": {
+  "bang": "💥",
+  "bank": "🏦",
+  "blink": "👁️",
+  "chunk": "🧀",
+  "hang": "🪝",
+  "junk": "🗑️",
+  "king": "🤴",
+  "long": "📏",
+  "pink": "🩷",
+  "ring": "💍",
+  "rink": "⛸️",
+  "sang": "🎤",
+  "sank": "⬇️",
+  "sing": "🎤",
+  "sink": "🚰",
+  "song": "🎵",
+  "string": "🧵",
+  "strong": "💪",
+  "sung": "🎶",
+  "sunk": "⚓",
+  "swing": "🛝",
+  "thing": "📦",
+  "think": "💭",
+  "wing": "🪽",
+  "wink": "😉"
+ },
+ "contrastTitle": null,
+ "graphemes": [
+  "ng"
+ ]
+}

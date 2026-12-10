@@ -1,0 +1,111 @@
+{
+ "target": {
+  "letter": "gn",
+  "name": "gn (silent g)",
+  "sound": "../word/audio/gnome.mp3",
+  "letters": [
+   "gn"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "sign",
+   "segs": [
+    "s",
+    "i",
+    "gn"
+   ],
+   "def": "A sign is a board with words or pictures that tells you something.",
+   "ask": [
+    "What signs can you see on the way to school?"
+   ],
+   "sentence": "The sign says the pool is open today.",
+   "hasWriteImg": true,
+   "adultDef": "A sign is a board or a notice with words or pictures on it, like a stop sign. Signs tell us where to go or what to do. The g in sign is silent.",
+   "emoji": "🪧"
+  },
+  {
+   "word": "gnaw",
+   "segs": [
+    "gn",
+    "aw"
+   ],
+   "def": "Gnaw means to keep biting or chewing on something hard.",
+   "ask": [
+    "What do dogs like to gnaw?"
+   ],
+   "sentence": "A dog likes to gnaw on a bone.",
+   "hasWriteImg": true,
+   "adultDef": "To gnaw means to bite and chew something hard again and again, like a dog with a bone. The g at the start of gnaw is silent.",
+   "emoji": "🦴"
+  },
+  {
+   "word": "gnash",
+   "segs": [
+    "gn",
+    "a",
+    "sh"
+   ],
+   "def": "Gnash means to grind your teeth together.",
+   "ask": [
+    "When might someone gnash their teeth?"
+   ],
+   "sentence": "The angry troll will gnash his teeth.",
+   "hasWriteImg": true,
+   "adultDef": "To gnash means to grind or bite your teeth together, often when you are angry or upset. You often read about it in stories. The g at the start of gnash is silent.",
+   "emoji": "😬"
+  },
+  {
+   "word": "gnat",
+   "segs": [
+    "gn",
+    "a",
+    "t"
+   ],
+   "def": "A gnat is a tiny fly that can bite.",
+   "ask": [
+    "What would you do if a gnat landed on you?"
+   ],
+   "sentence": "A tiny gnat landed on my arm.",
+   "hasWriteImg": true,
+   "adultDef": "A gnat is a very small flying insect. Some gnats bite people and animals. The g at the start of gnat is silent.",
+   "emoji": "🪰"
+  },
+  {
+   "word": "design",
+   "segs": [
+    "d",
+    "e",
+    "s",
+    "i",
+    "gn"
+   ],
+   "def": "Design means to plan how something will look or work.",
+   "ask": [
+    "What would you like to design?"
+   ],
+   "sentence": "I will design a poster for the school fair.",
+   "hasWriteImg": true,
+   "adultDef": "To design means to plan how something will look before you make it, like a poster, a toy or a house. A design is the plan or the picture. The g in design is silent.",
+   "emoji": "📐"
+  },
+  {
+   "word": "gnome",
+   "segs": [
+    "gn",
+    "o",
+    "m",
+    "e"
+   ],
+   "def": "A gnome is a small, make-believe man with a pointed hat.",
+   "ask": [
+    "Where would you put a garden gnome?"
+   ],
+   "sentence": "The gnome sat by the pond in the garden.",
+   "hasWriteImg": true,
+   "adultDef": "A gnome is a small, make-believe man in stories who often has a long beard and a pointed hat. People put gnome statues in their gardens. The g at the start of gnome is silent.",
+   "emoji": "🧙"
+  }
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "id": "nk-final-consonant-blend-1-b",
+ "sound": "nk",
+ "letter": "",
+ "big": "nk",
+ "pure": "../word/audio/sink.mp3",
+ "akey": "nk",
+ "split": false,
+ "words": [
+  "sink",
+  "blink",
+  "junk",
+  "pink",
+  "shrink",
+  "chunk",
+  "think"
+ ],
+ "sentences": [
+  "Please put the dirty cup in the sink.",
+  "I can blink my eyes very fast.",
+  "Dad put the old junk in the shed.",
+  "My little sister loves her pink hat.",
+  "My jumper will shrink if it is washed too hot.",
+  "I ate a big chunk of watermelon.",
+  "I think it will be sunny today."
+ ],
+ "example": "sink",
+ "exampleHtml": "si<b>nk</b>",
+ "hunt": {
+  "yes": [
+   "sink",
+   "blink",
+   "junk",
+   "pink",
+   "shrink",
+   "chunk",
+   "think",
+   "bunk",
+   "skunk",
+   "plank"
+  ],
+  "no": {
+   "cat": "short a: no nk",
+   "pig": "short i: no nk",
+   "bed": "short e: no nk",
+   "bus": "short u: no nk",
+   "ring": "ng",
+   "swing": "ng",
+   "hand": "nd",
+   "tent": "nt"
+  },
+  "graphemes": [
+   "nk"
+  ]
+ },
+ "homehunt": [
+  "sink",
+  "drink",
+  "bunk",
+  "blanket",
+  "trunk"
+ ],
+ "learnt": [
+  "the end sound nk",
+  "the letters n and k work together at the end of a word: nk",
+  "sink, blink, junk, pink, shrink, chunk, think",
+  "ng or nk? (sing → sink)"
+ ],
+ "contrast": {
+  "a": "ng",
+  "b": "nk",
+  "aLabel": "ng",
+  "bLabel": "nk",
+  "aName": "ng",
+  "bName": "nk",
+  "hlA": "ng",
+  "hlB": "nk",
+  "bset": [
+   "sink",
+   "wink",
+   "think",
+   "sunk",
+   "rink",
+   "bank",
+   "sank",
+   "pink"
+  ],
+  "aSound": "../word/audio/sing.mp3",
+  "bSound": "../word/audio/sink.mp3",
+  "amouth": "back of the tongue lifts and the sound hums through your nose: ng",
+  "bmouth": "the same hum, then a quick little k at the end: nk",
+  "note": "Tap a word to hear it. The only difference is the end. ng hums and stops. nk finishes with a quick k!",
+  "lq": "Listen to the word. Does it end in ng or nk?",
+  "rq": "Which word ends in nk?",
+  "wrongListen": "Listen again… is there a quick k sound at the end? 👂",
+  "wrongRead": "Look at the last letters. Is there a k?",
+  "pairs": [
+   [
+    "sing",
+    "sink"
+   ],
+   [
+    "wing",
+    "wink"
+   ],
+   [
+    "thing",
+    "think"
+   ],
+   [
+    "sung",
+    "sunk"
+   ]
+  ],
+  "listen": [
+   "sing",
+   "sink",
+   "wing",
+   "wink",
+   "thing",
+   "think",
+   "sung",
+   "sunk"
+  ],
+  "read": [
+   [
+    "ring",
+    "rink"
+   ],
+   [
+    "bang",
+    "bank"
+   ],
+   [
+    "sang",
+    "sank"
+   ]
+  ],
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a camping trip…",
+   "stem": "I'm going on a camping trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a camping trip and I'm taking a tent.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "tent",
+     "say": "a tent"
+    },
+    {
+     "w": "lamp",
+     "say": "a lamp"
+    },
+    {
+     "w": "bunk",
+     "say": "a bunk bed"
+    },
+    {
+     "w": "jug",
+     "say": "a jug"
+    },
+    {
+     "w": "sock",
+     "say": "some socks"
+    },
+    {
+     "w": "pillow",
+     "say": "a pillow"
+    },
+    {
+     "w": "skunk",
+     "say": "a toy skunk"
+    },
+    {
+     "w": "sandwich",
+     "say": "a sandwich"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🩷",
+     "What is your favourite thing that is pink?"
+    ],
+    [
+     "🩷",
+     "Do you like the colour pink? Why or why not?"
+    ],
+    [
+     "🩷",
+     "If you painted your room pink, what else would you add?"
+    ]
+   ],
+   [
+    [
+     "🚰",
+     "What do you wash in the sink at home?"
+    ],
+    [
+     "🚰",
+     "What would happen if the sink was full of bubbles?"
+    ],
+    [
+     "🚰",
+     "Who washes the dishes at your house?"
+    ]
+   ],
+   [
+    [
+     "🛏️",
+     "Would you like a bunk bed? Top or bottom?"
+    ],
+    [
+     "🛏️",
+     "What would you take to a sleepover on a bunk bed?"
+    ],
+    [
+     "🛏️",
+     "Who would you share a bunk bed with?"
+    ]
+   ],
+   [
+    [
+     "🦨",
+     "Why do you think a skunk smells so strong?"
+    ],
+    [
+     "🦨",
+     "If you saw a skunk, what would you do?"
+    ],
+    [
+     "🦨",
+     "Would a skunk make a good pet? Why?"
+    ]
+   ],
+   [
+    [
+     "💭",
+     "What do you think about when you go to bed?"
+    ],
+    [
+     "💭",
+     "What do you think will happen tomorrow?"
+    ],
+    [
+     "💭",
+     "What is the best idea you have ever thought of?"
+    ]
+   ],
+   [
+    [
+     "👁️",
+     "How many times can you blink in five seconds?"
+    ],
+    [
+     "👁️",
+     "Can you wink? Show me!"
+    ],
+    [
+     "👁️",
+     "What do your eyes help you do?"
+    ]
+   ],
+   [
+    [
+     "🧀",
+     "What is your favourite chunk of food?"
+    ],
+    [
+     "🧀",
+     "Would you rather have a chunk of cheese or a chunk of cake?"
+    ],
+    [
+     "🧀",
+     "What is the biggest chunk of food you ever ate?"
+    ]
+   ],
+   [
+    [
+     "🗑️",
+     "What junk could you turn into something fun?"
+    ],
+    [
+     "🗑️",
+     "What would you do with a box of old junk?"
+    ],
+    [
+     "🗑️",
+     "What junk is in your shed or garage?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to eat chunks of watermelon in summer.",
+   "I have a pet skunk that sleeps in my sink!",
+   "I can blink both of my eyes."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": "nd-final-consonant-blend-2-b",
+ "nextStory": null,
+ "letterOpts": [
+  "nk",
+  "ng",
+  "nt"
+ ],
+ "guide": {
+  "nonwords": [
+   "glink",
+   "frunk",
+   "slenk"
+  ],
+  "dictWords": [
+   "sink",
+   "pink",
+   "chunk"
+  ],
+  "dictSentence": "I think the pink chunk is in the sink.",
+  "tricky": [
+   "said",
+   "you",
+   "are"
+  ],
+  "pa": [
+   "/s/ /i/ /nk/ → sink",
+   "/ch/ /u/ /nk/ → chunk",
+   "/th/ /i/ /nk/ → think"
+  ],
+  "mouth": "tongue lifts at the back and the sound hums, then a quick k: nk",
+  "keyword": "sink",
+  "common": "Spelling nk as ng (sing for sink) or leaving the k off (sin for sink). Tap it out slowly: s-i-nk, and listen for the quick k at the end.",
+  "endResult": [
+   "read and spell the 7 nk words (sink, blink, junk, pink, shrink, chunk, think)",
+   "find nk in any decodable reader",
+   "tell ng from nk (sing/sink)",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:sink",
+     "wordlab:blink",
+     "wordlab:junk"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the nk sound and the keyword sink",
+     "Child finds nk words and says the letters n and k work together at the end to say nk",
+     "Done the 6 small steps on sink, blink and junk"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (pink, shrink and chunk are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:pink",
+     "wordlab:shrink",
+     "wordlab:chunk",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can tell sing from sink by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the nk words and you highlight them. (From Level 2 up. Level 1 prints the nk in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:think",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "bunk",
+   "skunk",
+   "glink",
+   "frunk"
+  ]
+ },
+ "recapText": "We spell the end sound <b>nk</b> with the letters <b>n</b> and <b>k</b>, like in si<b>nk</b> and pi<b>nk</b>. Tap me to hear it!",
+ "title": "NK (final blend)",
+ "warm": [
+  "sun",
+  "tin",
+  "hen",
+  "pin",
+  "ten",
+  "man"
+ ],
+ "warmNote": "easy words with n that you already know",
+ "wotd": "think",
+ "purpose": {
+  "mission": "Learn how to spell the end sound nk!",
+  "hands": "Today you will learn the secret of nk.",
+  "cards": [
+   [
+    "🎨",
+    "You can write about your favourite colour, <b>pink</b>, and spell it right."
+   ],
+   [
+    "💭",
+    "You can write what you <b>think</b> in your own stories and letters."
+   ],
+   [
+    "👁️",
+    "You can read about your body in science books, like how you <b>blink</b> your eyes."
+   ],
+   [
+    "🧹",
+    "You can spell <b>sink</b>, <b>junk</b> and <b>chunk</b> when you write about jobs and food."
+   ]
+  ]
+ },
+ "emoji": {
+  "bang": "💥",
+  "bank": "🏦",
+  "blink": "👁️",
+  "chunk": "🧀",
+  "junk": "🗑️",
+  "pink": "🩷",
+  "ring": "💍",
+  "rink": "⛸️",
+  "sang": "🎤",
+  "sank": "⬇️",
+  "shrink": "🤏",
+  "sing": "🎤",
+  "sink": "🚰",
+  "sung": "🎶",
+  "sunk": "⚓",
+  "swing": "🛝",
+  "thing": "📦",
+  "think": "💭",
+  "wing": "🪽",
+  "wink": "😉"
+ },
+ "contrastTitle": null,
+ "graphemes": [
+  "nk"
+ ]
+}

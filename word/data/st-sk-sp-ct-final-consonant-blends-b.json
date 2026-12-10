@@ -1,0 +1,79 @@
+{
+ "target": {
+  "letter": "st sk sp ct",
+  "name": "st, sk, sp, ct",
+  "sound": "../vowels/../word/audio/desk.mp3",
+  "letters": [
+   "sp",
+   "st",
+   "sk",
+   "ct"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "wasp",
+   "segs": [
+    "w",
+    "a",
+    "sp"
+   ],
+   "def": "A wasp is a flying insect with a thin waist that can sting.",
+   "ask": [
+    "What should you do if a wasp is near you?"
+   ],
+   "sentence": "A wasp flew past our picnic table.",
+   "hasWriteImg": true,
+   "adultDef": "A wasp is a flying insect with a thin waist and yellow and black stripes. It can sting, so we stay calm and move away from it. Wasps often build their nests in trees or under roofs.",
+   "emoji": "🐝"
+  },
+  {
+   "word": "trust",
+   "segs": [
+    "tr",
+    "u",
+    "st"
+   ],
+   "def": "To trust someone means you believe they are honest and will look after you.",
+   "ask": [
+    "Who do you trust the most?"
+   ],
+   "sentence": "I trust my best friend to keep a secret.",
+   "hasWriteImg": true,
+   "adultDef": "To trust someone means you believe they are honest and kind, and you feel safe with them. You might trust your family to look after you. Trust grows when people keep their promises.",
+   "emoji": "🤝"
+  },
+  {
+   "word": "desk",
+   "segs": [
+    "d",
+    "e",
+    "sk"
+   ],
+   "def": "A desk is a table where you sit to read, write or draw.",
+   "ask": [
+    "What do you keep on your desk?"
+   ],
+   "sentence": "I put my books on my desk.",
+   "hasWriteImg": true,
+   "adultDef": "A desk is a table made for working at, with a flat top and sometimes drawers. Kids sit at a desk to read, write and draw. A desk helps you keep your pencils and books in one place.",
+   "emoji": "🪑"
+  },
+  {
+   "word": "act",
+   "segs": [
+    "a",
+    "ct"
+   ],
+   "def": "To act is to pretend to be someone else, like in a play.",
+   "ask": [
+    "Who would you like to act as in a play?"
+   ],
+   "sentence": "I want to act in the school play.",
+   "hasWriteImg": true,
+   "adultDef": "To act means to pretend to be a different person, like in a play or a movie. It can also mean to do something, like act quickly. Actors act in stories on a stage.",
+   "emoji": "🎭"
+  }
+ ]
+}

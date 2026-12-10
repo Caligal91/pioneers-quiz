@@ -1,0 +1,108 @@
+{
+ "target": {
+  "letter": "ur",
+  "name": "er",
+  "sound": "../vowels/g-ur.mp3",
+  "letters": [
+   "ur"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "surf",
+   "segs": [
+    "s",
+    "ur",
+    "f"
+   ],
+   "def": "Surf means to ride a wave on a board.",
+   "ask": [
+    "Would you like to learn to surf?"
+   ],
+   "sentence": "My big sister likes to surf at the beach.",
+   "hasWriteImg": true,
+   "adultDef": "To surf means to stand on a board and ride on a wave in the sea. A surfer needs to be a good swimmer. Surf is also the name for the white foamy waves that crash on the beach.",
+   "emoji": ""
+  },
+  {
+   "word": "hurt",
+   "segs": [
+    "h",
+    "ur",
+    "t"
+   ],
+   "def": "Hurt means to feel pain, or to cause pain.",
+   "ask": [
+    "What do you do when you get hurt?"
+   ],
+   "sentence": "I hurt my knee when I fell over.",
+   "hasWriteImg": true,
+   "adultDef": "Hurt means to feel pain in your body, like when you bump your knee. It can also mean to feel sad inside. When someone is hurt, we try to help them.",
+   "emoji": "🤕"
+  },
+  {
+   "word": "fur",
+   "segs": [
+    "f",
+    "ur"
+   ],
+   "def": "Fur is the soft hair that covers some animals.",
+   "ask": [
+    "What animal has the softest fur?"
+   ],
+   "sentence": "The kitten has soft white fur.",
+   "hasWriteImg": true,
+   "adultDef": "Fur is the thick, soft hair on animals like cats, dogs and rabbits. It keeps them warm. Fur can be many colours and patterns.",
+   "emoji": "🧸"
+  },
+  {
+   "word": "curl",
+   "segs": [
+    "c",
+    "ur",
+    "l"
+   ],
+   "def": "A curl is a bend or a ring of hair.",
+   "ask": [
+    "Do you have a curl in your hair?"
+   ],
+   "sentence": "She has long hair with a curl at the end.",
+   "hasWriteImg": true,
+   "adultDef": "A curl is a piece of hair that bends into a ring or a spiral. To curl up also means to curl your body into a small ball, like a cat does when it sleeps.",
+   "emoji": "➰"
+  },
+  {
+   "word": "turn",
+   "segs": [
+    "t",
+    "ur",
+    "n"
+   ],
+   "def": "Turn means to move around, or to change the way you face.",
+   "ask": [
+    "Can you turn around three times?"
+   ],
+   "sentence": "Turn left at the corner to get to school.",
+   "hasWriteImg": true,
+   "adultDef": "Turn means to move in a circle or to face a new way, like when you turn left or right. We also use turn when we take turns in a game.",
+   "emoji": "↪️"
+  },
+  {
+   "word": "burn",
+   "segs": [
+    "b",
+    "ur",
+    "n"
+   ],
+   "def": "Burn means to be hurt by something very hot, or to be on fire.",
+   "ask": [
+    "How do you stay safe near fire?"
+   ],
+   "sentence": "Wear a hat so the sun does not burn you.",
+   "hasWriteImg": true,
+   "adultDef": "Burn means to be hurt by heat or fire, or to be on fire. The sun can burn our skin if we do not wear a hat and sunscreen. We keep safe by staying away from hot things.",
+   "emoji": "🔥"
+  }
+ ]
+}

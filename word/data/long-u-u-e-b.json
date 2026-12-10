@@ -1,0 +1,115 @@
+{
+ "target": {
+  "letter": "u_e",
+  "name": "long u",
+  "sound": "../vowels/g-long-u.mp3",
+  "letters": [
+   "u",
+   "e"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "mute",
+   "segs": [
+    "m",
+    "u",
+    "t",
+    "e"
+   ],
+   "def": "To mute is to turn the sound off.",
+   "ask": [
+    "When might you need to mute the TV?"
+   ],
+   "sentence": "Please mute the TV while I talk to you.",
+   "hasWriteImg": true,
+   "adultDef": "To mute something means to turn the sound off. On a computer or a phone, you can press a button to mute the sound. Something that is on mute is silent.",
+   "emoji": "🔇"
+  },
+  {
+   "word": "cube",
+   "segs": [
+    "c",
+    "u",
+    "b",
+    "e"
+   ],
+   "def": "A cube is a solid shape with six square sides.",
+   "ask": [
+    "What things at home are shaped like a cube?"
+   ],
+   "sentence": "I put one ice cube in my glass of water.",
+   "hasWriteImg": true,
+   "adultDef": "A cube is a solid shape with six square faces that are all the same size. A dice is a cube. An ice cube is a small cube of frozen water.",
+   "emoji": "🧊"
+  },
+  {
+   "word": "cute",
+   "segs": [
+    "c",
+    "u",
+    "t",
+    "e"
+   ],
+   "def": "Cute means sweet and nice to look at.",
+   "ask": [
+    "What is the cutest animal you know?"
+   ],
+   "sentence": "The little puppy was so cute and fluffy.",
+   "hasWriteImg": true,
+   "adultDef": "Cute means something is sweet, small and nice to look at. Many people say baby animals are cute. We can say a puppy or a kitten is cute.",
+   "emoji": "🥰"
+  },
+  {
+   "word": "use",
+   "segs": [
+    "u",
+    "s",
+    "e"
+   ],
+   "def": "To use something is to do a job with it.",
+   "ask": [
+    "What do you use to brush your teeth?"
+   ],
+   "sentence": "We use a spoon to eat our cereal.",
+   "hasWriteImg": true,
+   "adultDef": "To use something means to do a job with it. We use a pencil to write and a key to open a door. Using things the right way keeps us safe.",
+   "emoji": "🔧"
+  },
+  {
+   "word": "tune",
+   "segs": [
+    "t",
+    "u",
+    "n",
+    "e"
+   ],
+   "def": "A tune is a short song you can hum or whistle.",
+   "ask": [
+    "Can you hum a tune you know?"
+   ],
+   "sentence": "Dad hums a happy tune in the shower.",
+   "hasWriteImg": true,
+   "adultDef": "A tune is a pattern of musical notes that you can sing, hum or whistle. Every song has a tune. Some tunes are so catchy that we hum them all day.",
+   "emoji": "🎵"
+  },
+  {
+   "word": "tube",
+   "segs": [
+    "t",
+    "u",
+    "b",
+    "e"
+   ],
+   "def": "A tube is a long, round pipe that is hollow inside.",
+   "ask": [
+    "What comes in a tube, like toothpaste?"
+   ],
+   "sentence": "I squeezed some paint out of the tube.",
+   "hasWriteImg": true,
+   "adultDef": "A tube is a long, hollow shape like a pipe. Toothpaste and paint come in squeezy tubes. The cardboard roll inside toilet paper is a tube too.",
+   "emoji": "🧪"
+  }
+ ]
+}

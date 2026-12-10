@@ -1,0 +1,484 @@
+{
+ "id": "short-oo-b",
+ "sound": "short oo",
+ "letter": "",
+ "big": "oo",
+ "pure": "g-short-oo.mp3",
+ "akey": "shortoo",
+ "split": false,
+ "words": [
+  "good",
+  "hook",
+  "cook",
+  "stood"
+ ],
+ "sentences": [
+  "I read a good book at bedtime.",
+  "Hang your bag on the hook.",
+  "Mum will cook dinner for us tonight.",
+  "We stood in a line at the gate."
+ ],
+ "example": "good",
+ "exampleHtml": "g<b>oo</b>d",
+ "hunt": {
+  "yes": [
+   "good",
+   "hook",
+   "cook",
+   "stood",
+   "book",
+   "foot",
+   "wood",
+   "look",
+   "took",
+   "hood"
+  ],
+  "no": {
+   "moon": "long oo",
+   "spoon": "long oo",
+   "zoo": "long oo",
+   "food": "long oo",
+   "cat": "short a",
+   "pig": "short i",
+   "sun": "short u",
+   "rain": "long a"
+  }
+ },
+ "graphemes": [
+  "oo"
+ ],
+ "homehunt": [
+  "book",
+  "hook",
+  "wood",
+  "cookie",
+  "wool"
+ ],
+ "learnt": [
+  "the short oo sound",
+  "the letters oo can say the short oo in good, hook, cook and stood",
+  "good, hook, cook, stood",
+  "short oo or long oo? (foot → food)"
+ ],
+ "contrast": {
+  "a": "oo",
+  "b": "oo",
+  "aLabel": "oo (moon)",
+  "bLabel": "oo (book)",
+  "aName": "long oo",
+  "bName": "short oo",
+  "split": false,
+  "aSound": "../vowels/g-long-oo.mp3",
+  "bSound": "../vowels/g-short-oo.mp3",
+  "amouth": "lips tight and round, like blowing out a candle: oooo",
+  "bmouth": "lips a little round and loose, short and quick: oo",
+  "note": "Tap a word to hear it. Both sounds are spelt oo! Listen to tell which one you hear: food is long, foot is short.",
+  "pairs": [
+   [
+    "food",
+    "foot"
+   ],
+   [
+    "hoot",
+    "hook"
+   ],
+   [
+    "coop",
+    "cook"
+   ],
+   [
+    "loop",
+    "look"
+   ]
+  ],
+  "listen": [
+   "food",
+   "foot",
+   "hoot",
+   "hook",
+   "coop",
+   "cook",
+   "loop",
+   "look"
+  ],
+  "read": [
+   [
+    "shoot",
+    "shook"
+   ],
+   [
+    "boot",
+    "book"
+   ],
+   [
+    "goo",
+    "good"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a camping trip…",
+   "stem": "I'm going on a camping trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a camping trip and I'm taking a book.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "hook",
+     "say": "a fishing hook"
+    },
+    {
+     "w": "wood",
+     "say": "some wood for the fire"
+    },
+    {
+     "w": "cookie",
+     "say": "a cookie"
+    },
+    {
+     "w": "hood",
+     "say": "a jacket with a hood"
+    },
+    {
+     "w": "wool",
+     "say": "a wool jumper"
+    },
+    {
+     "w": "football",
+     "say": "a football"
+    },
+    {
+     "w": "notebook",
+     "say": "a notebook"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "📖",
+     "What is your favourite book?"
+    ],
+    [
+     "📖",
+     "Where do you like to read a book?"
+    ],
+    [
+     "📖",
+     "If you wrote a book, what would it be about?"
+    ]
+   ],
+   [
+    [
+     "🍪",
+     "What is your favourite kind of cookie?"
+    ],
+    [
+     "🍪",
+     "What would you put in a giant cookie?"
+    ],
+    [
+     "🍪",
+     "Would you like to bake cookies? Who would you share them with?"
+    ]
+   ],
+   [
+    [
+     "👨‍🍳",
+     "What would you like to cook for your family?"
+    ],
+    [
+     "👨‍🍳",
+     "Have you ever helped cook a meal?"
+    ],
+    [
+     "👨‍🍳",
+     "What is the best thing someone has cooked for you?"
+    ]
+   ],
+   [
+    [
+     "🪝",
+     "What do you hang on a hook at home?"
+    ],
+    [
+     "🪝",
+     "Have you ever been fishing? What did you catch?"
+    ],
+    [
+     "🪝",
+     "What would you hang on a giant hook?"
+    ]
+   ],
+   [
+    [
+     "🪵",
+     "What can you make out of wood?"
+    ],
+    [
+     "🪵",
+     "Have you ever sat by a fire made of wood?"
+    ],
+    [
+     "🪵",
+     "What would you build from wood?"
+    ]
+   ],
+   [
+    [
+     "🦶",
+     "What is your favourite thing to do with your feet?"
+    ],
+    [
+     "🦶",
+     "How big do you think your foot is?"
+    ],
+    [
+     "🦶",
+     "What do you wear on your feet when it rains?"
+    ]
+   ],
+   [
+    [
+     "👀",
+     "What is the best thing you have looked at today?"
+    ],
+    [
+     "👀",
+     "What do you like to look at in the night sky?"
+    ],
+    [
+     "👀",
+     "What would you look for in the garden?"
+    ]
+   ],
+   [
+    [
+     "🧥",
+     "Do you have a jacket with a hood?"
+    ],
+    [
+     "🧥",
+     "What do you wear when it rains?"
+    ],
+    [
+     "🧥",
+     "What colour hood would you choose?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once helped cook dinner for my family.",
+   "I have a book that reads itself out loud to me!",
+   "I like to look at the stars at night."
+  ],
+  "lie": 1
+ },
+ "prev": "long-o-oa-ow-b",
+ "next": null,
+ "nextStory": "",
+ "letterOpts": [
+  "oo",
+  "u",
+  "ou"
+ ],
+ "guide": {
+  "nonwords": [
+   "zook",
+   "bood",
+   "frook"
+  ],
+  "dictWords": [
+   "good",
+   "hook",
+   "cook"
+  ],
+  "dictSentence": "Mum will cook a good dinner.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/g/ /oo/ /d/ → good",
+   "/h/ /oo/ /k/ → hook",
+   "/s/ /t/ /oo/ /d/ → stood"
+  ],
+  "mouth": "lips a little round and loose, short and quick: oo",
+  "keyword": "book",
+  "common": "Reading short oo words with the long oo sound (good said like food), or spelling the short oo with just o or u. Say both sounds out loud and listen: good is short, food is long.",
+  "endResult": [
+   "read and spell the 4 short oo words (good, hook, cook, stood)",
+   "find oo saying the short sound in any decodable reader",
+   "tell short oo from long oo (foot/food)",
+   "All 4 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:good",
+     "wordlab:hook",
+     "wordlab:cook"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the short oo sound and the keyword book",
+     "Child finds short oo words and says the letters oo can say the short oo",
+     "Done the 6 small steps on good, hook and cook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (stood are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:stood",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 4 words done with the 6 small steps",
+     "Child can tell food from foot by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the short oo words and you highlight them. (From Level 2 up. Level 1 prints the oo in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 4 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 4 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:stood",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 4 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "book",
+   "foot",
+   "zook",
+   "bood"
+  ]
+ },
+ "recapText": "The letters <b>oo</b> can say the <b>short oo</b> sound, like in g<b>oo</b>d. Tap me to hear it!",
+ "title": "Short oo",
+ "warm": [
+  "foam",
+  "goat",
+  "coat",
+  "boat",
+  "low",
+  "snow"
+ ],
+ "warmNote": "long o words from the lesson before",
+ "wotd": "cook",
+ "purpose": {
+  "mission": "Learn the short oo sound in good, hook and cook!",
+  "hands": "Today you will learn the short sound of the letters oo.",
+  "cards": [
+   [
+    "📖",
+    "You can read <b>good</b> and <b>book</b> in every story you pick up."
+   ],
+   [
+    "👨‍🍳",
+    "You can read a recipe and know when to <b>cook</b> and what to do."
+   ],
+   [
+    "🪝",
+    "You can spell <b>hook</b> when you write about fishing or hanging up your bag."
+   ],
+   [
+    "🧍",
+    "You can write about where you <b>stood</b> in a line or on a stage."
+   ]
+  ]
+ },
+ "emoji": {
+  "hook": "🪝",
+  "stood": "🧍",
+  "look": "👀",
+  "hood": "🧥",
+  "cookie": "🍪",
+  "wool": "🧶",
+  "football": "🏈",
+  "notebook": "📓"
+ },
+ "contrastTitle": null
+}

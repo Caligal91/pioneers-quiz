@@ -1,0 +1,128 @@
+{
+ "target": {
+  "letter": "j",
+  "name": "j",
+  "sound": "../word/audio/jam.mp3",
+  "letters": [
+   "j"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "jacket",
+   "segs": [
+    "j",
+    "a",
+    "ck",
+    "e",
+    "t"
+   ],
+   "def": "A jacket is a short coat you wear to keep warm.",
+   "ask": [
+    "When do you wear a jacket?"
+   ],
+   "sentence": "I wore my jacket in the cold.",
+   "hasWriteImg": true,
+   "adultDef": "A jacket is a short coat with sleeves that keeps you warm. We wear one in cold or windy weather. Some jackets also keep out the rain.",
+   "emoji": "🧥"
+  },
+  {
+   "word": "joke",
+   "segs": [
+    "j",
+    "o",
+    "k",
+    "e"
+   ],
+   "def": "A joke is something funny you say to make people laugh.",
+   "ask": [
+    "What is your favourite joke?"
+   ],
+   "sentence": "He told a funny joke at lunch.",
+   "hasWriteImg": true,
+   "adultDef": "A joke is a short, funny story or question that makes people laugh. Jokes often have a surprise at the end. We share jokes with friends and family.",
+   "emoji": "😂"
+  },
+  {
+   "word": "jelly",
+   "segs": [
+    "j",
+    "e",
+    "ll",
+    "y"
+   ],
+   "def": "Jelly is a wobbly sweet food that comes in many colours.",
+   "ask": [
+    "What colour jelly do you like?"
+   ],
+   "sentence": "We ate red jelly at the party.",
+   "hasWriteImg": true,
+   "adultDef": "Jelly is a soft, wobbly, sweet food. It is made from fruit flavour and sets in a mould. Jelly is often served at birthday parties.",
+   "emoji": "🍮"
+  },
+  {
+   "word": "jam",
+   "segs": [
+    "j",
+    "a",
+    "m"
+   ],
+   "def": "Jam is a sweet food made from fruit that you spread on bread.",
+   "ask": [
+    "What kind of jam do you like?"
+   ],
+   "sentence": "I spread jam on my toast.",
+   "hasWriteImg": true,
+   "adultDef": "Jam is a sweet spread made by cooking fruit with sugar. We spread it on toast or scones. Strawberry jam is a favourite.",
+   "emoji": ""
+  },
+  {
+   "word": "join",
+   "segs": [
+    "j",
+    "oi",
+    "n"
+   ],
+   "def": "To join means to come together with others.",
+   "ask": [
+    "Who would you like to join for lunch?"
+   ],
+   "sentence": "Can I join your game?",
+   "hasWriteImg": true,
+   "adultDef": "To join is to come together with other people or to connect things. We can join a team or a club. We also join two pieces together.",
+   "emoji": "🤝"
+  },
+  {
+   "word": "jar",
+   "segs": [
+    "j",
+    "ar"
+   ],
+   "def": "A jar is a glass container with a lid.",
+   "ask": [
+    "What do you keep in a jar?"
+   ],
+   "sentence": "Mum put the jam in a jar.",
+   "hasWriteImg": true,
+   "adultDef": "A jar is a container, usually made of glass, with a lid. We keep jam, honey and cookies in jars. A jar can be washed and used again.",
+   "emoji": "🫙"
+  },
+  {
+   "word": "juice",
+   "segs": [
+    "j",
+    "ui",
+    "ce"
+   ],
+   "def": "Juice is the drink that comes from fruit.",
+   "ask": [
+    "What juice do you like to drink?"
+   ],
+   "sentence": "I drank orange juice at breakfast.",
+   "hasWriteImg": true,
+   "adultDef": "Juice is the liquid you get when you squeeze fruit like oranges or apples. We drink it cold. Fruit juice has natural sugar in it.",
+   "emoji": "🧃"
+  }
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "id": "tch-ch-b",
+ "sound": "ch",
+ "letter": "",
+ "big": "tch / ch",
+ "pure": "../word/audio/couch.mp3",
+ "akey": "ch",
+ "split": false,
+ "words": [
+  "stretch",
+  "bench",
+  "batch",
+  "couch",
+  "witch",
+  "match"
+ ],
+ "sentences": [
+  "I stretch my arms up high when I wake up.",
+  "We ate our lunch on a bench in the park.",
+  "Mum baked a batch of biscuits for the fete.",
+  "Our cat sleeps on the couch all day.",
+  "The witch in the story wore a pointy hat.",
+  "We watched the footy match on Saturday."
+ ],
+ "example": "match",
+ "exampleHtml": "ma<b>tch</b>",
+ "hunt": {
+  "yes": [
+   "stretch",
+   "bench",
+   "batch",
+   "couch",
+   "witch",
+   "match",
+   "catch",
+   "lunch",
+   "chick",
+   "cheese"
+  ],
+  "no": {
+   "cat": "no ch",
+   "dog": "no ch",
+   "sun": "no ch",
+   "bed": "no ch",
+   "pig": "no ch",
+   "bus": "no ch",
+   "map": "no ch",
+   "hat": "no ch"
+  }
+ },
+ "graphemes": [
+  "tch",
+  "ch"
+ ],
+ "homehunt": [
+  "couch",
+  "bench",
+  "lunch",
+  "cheese",
+  "match"
+ ],
+ "learnt": [
+  "two ways to spell the ch sound at the end: tch and ch",
+  "tch comes right after a short vowel (batch, witch)",
+  "ch comes after a consonant or another vowel sound (bench, couch)",
+  "stretch, bench, batch, couch, witch, match"
+ ],
+ "contrast": {
+  "a": "tch",
+  "b": "ch",
+  "aLabel": "tch",
+  "bLabel": "ch",
+  "aName": "tch",
+  "bName": "ch",
+  "aSound": "../word/audio/batch.mp3",
+  "bSound": "../word/audio/bench.mp3",
+  "amouth": "tch comes straight after a short vowel: bat-ch",
+  "bmouth": "ch comes after a consonant or another vowel sound: ben-ch",
+  "note": "Both spellings say the same sound: ch! Use tch right after a short vowel (batch, witch). Use ch after a consonant (bench, lunch) or another vowel sound (couch).",
+  "pairs": [
+   [
+    "batch",
+    "bench"
+   ],
+   [
+    "witch",
+    "pinch"
+   ],
+   [
+    "match",
+    "lunch"
+   ],
+   [
+    "stretch",
+    "couch"
+   ]
+  ],
+  "listen": [
+   "batch",
+   "bench",
+   "witch",
+   "pinch",
+   "match",
+   "lunch",
+   "stretch",
+   "couch"
+  ],
+  "bset": [
+   "bench",
+   "pinch",
+   "lunch",
+   "couch"
+  ],
+  "read": [
+   [
+    "batch",
+    "bench"
+   ],
+   [
+    "witch",
+    "pinch"
+   ],
+   [
+    "match",
+    "lunch"
+   ]
+  ],
+  "hlA": "tch",
+  "hlB": "ch",
+  "lq": "Listen to the word. Is it spelt with tch or ch?",
+  "rq": "Which word is spelt with ch (and no t)?",
+  "wrongListen": "Listen again… is the vowel before it short, with no other consonant in between? Then use tch! 👂",
+  "wrongRead": "Look at the letters before the ending. Is there a t in front of the ch?",
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a picnic…",
+   "stem": "I'm going on a picnic and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a picnic and I'm taking some cheese.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "cheese",
+     "say": "some cheese"
+    },
+    {
+     "w": "cake",
+     "say": "a cake"
+    },
+    {
+     "w": "egg",
+     "say": "an egg"
+    },
+    {
+     "w": "bottle",
+     "say": "a bottle of water"
+    },
+    {
+     "w": "ball",
+     "say": "a ball"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🙆",
+     "How do you stretch when you wake up?"
+    ],
+    [
+     "🙆",
+     "Why do you think it feels good to stretch?"
+    ],
+    [
+     "🙆",
+     "What animal stretches the most?"
+    ]
+   ],
+   [
+    [
+     "🪑",
+     "Where have you seen a bench?"
+    ],
+    [
+     "🪑",
+     "Would you rather sit on a bench or a rug at a picnic? Why?"
+    ],
+    [
+     "🪑",
+     "If you could put a bench anywhere, where would it be?"
+    ]
+   ],
+   [
+    [
+     "🍪",
+     "What would you like to bake a batch of?"
+    ],
+    [
+     "🍪",
+     "Who would you share a batch of biscuits with?"
+    ],
+    [
+     "🍪",
+     "What is your favourite thing to bake?"
+    ]
+   ],
+   [
+    [
+     "🛋️",
+     "What do you like to do on the couch?"
+    ],
+    [
+     "🛋️",
+     "Where is the comfiest place you have ever sat?"
+    ],
+    [
+     "🛋️",
+     "What would you put on a giant couch?"
+    ]
+   ],
+   [
+    [
+     "🧙",
+     "What would a friendly witch do in a story?"
+    ],
+    [
+     "🧙",
+     "If you had magic, what would you do first?"
+    ],
+    [
+     "🧙",
+     "What colour hat would a witch wear?"
+    ]
+   ],
+   [
+    [
+     "⚽",
+     "What match would you love to watch?"
+    ],
+    [
+     "⚽",
+     "What game do you like to play on a team?"
+    ],
+    [
+     "⚽",
+     "Why do you think kids like to play team games?"
+    ]
+   ],
+   [
+    [
+     "🥪",
+     "What is in your favourite lunch?"
+    ],
+    [
+     "🥪",
+     "Where do you like to eat lunch?"
+    ],
+    [
+     "🥪",
+     "What would you pack in a lunchbox for a friend?"
+    ]
+   ],
+   [
+    [
+     "🧤",
+     "What is the best thing you ever caught?"
+    ],
+    [
+     "🧤",
+     "Can you catch a ball with one hand?"
+    ],
+    [
+     "🧤",
+     "Who do you like to play catch with?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to stretch when I wake up.",
+   "I once helped bake a batch of biscuits.",
+   "A witch sleeps on my couch every night."
+  ],
+  "lie": 2
+ },
+ "prev": null,
+ "next": "dge-ge-b",
+ "nextStory": "",
+ "letterOpts": [
+  "tch / ch",
+  "sh / th",
+  "ph / wh"
+ ],
+ "guide": {
+  "nonwords": [
+   "fatch",
+   "zench",
+   "yitch"
+  ],
+  "dictWords": [
+   "batch",
+   "couch",
+   "witch"
+  ],
+  "dictSentence": "The witch sat on the couch.",
+  "tricky": [
+   "said",
+   "they",
+   "come"
+  ],
+  "pa": [
+   "/b/ /a/ /tch/ → batch",
+   "/b/ /e/ /n/ /ch/ → bench",
+   "/c/ /ou/ /ch/ → couch"
+  ],
+  "mouth": "lips pushed forward and a quick burst of air: ch",
+  "keyword": "couch",
+  "common": "Spelling the ch sound the wrong way, like bech for bench or bach for batch. Ask: is the vowel before it short? Then use tch. Is there a consonant before it? Then use ch.",
+  "endResult": [
+   "read and spell the 6 words (stretch, bench, batch, couch, witch, match)",
+   "find tch / ch in any decodable reader",
+   "tell the words apart and spell them with the right pattern",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:stretch",
+     "wordlab:bench",
+     "wordlab:batch"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the ch sound and the keyword couch",
+     "Child finds tch and ch words and says the two spellings make the same sound",
+     "Done the 6 small steps on stretch, bench and batch"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (couch and witch linked below).",
+    "open": [
+     "warmup",
+     "wordlab:couch",
+     "wordlab:witch",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can pick tch or ch (or dge or ge) for the words in the Which Sound? page",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the tch and ch words and you highlight them. (From Level 2 up. Level 1 prints the tch / ch in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:match",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "catch",
+   "lunch",
+   "fatch",
+   "zench"
+  ]
+ },
+ "recapText": "We spell the <b>ch</b> sound at the end of words with <b>tch</b> after a short vowel, like ma<b>tch</b>, or <b>ch</b> after a consonant, like ben<b>ch</b>. Tap me to hear it!",
+ "title": "ch (tch / ch)",
+ "warm": [
+  "when",
+  "which",
+  "why",
+  "what",
+  "where",
+  "whale"
+ ],
+ "warmNote": "the wh words from the earlier lesson",
+ "wotd": "couch",
+ "purpose": {
+  "mission": "Learn two ways to spell the ch sound at the end of words!",
+  "hands": "Today you will learn the secret of tch and ch.",
+  "cards": [
+   [
+    "🛋️",
+    "You can spell <b>couch</b> and <b>bench</b> when you write about your home and the park."
+   ],
+   [
+    "🧙",
+    "You can read <b>witch</b> in spooky stories, fairy tales and Book Week costumes."
+   ],
+   [
+    "⚽",
+    "You can write <b>match</b> when you tell about a footy or netball game."
+   ],
+   [
+    "🍪",
+    "You can spell <b>batch</b> when you help bake and write a recipe."
+   ]
+  ]
+ },
+ "emoji": {
+  "stretch": "🙆",
+  "bench": "🪑",
+  "batch": "🍪",
+  "couch": "🛋️",
+  "witch": "🧙",
+  "match": "⚽",
+  "catch": "🧤",
+  "lunch": "🥪",
+  "cheese": "🧀"
+ },
+ "contrastTitle": null
+}

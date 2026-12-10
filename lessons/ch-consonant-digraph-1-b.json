@@ -1,0 +1,521 @@
+{
+ "id": "ch-consonant-digraph-1-b",
+ "sound": "ch",
+ "letter": "",
+ "big": "ch",
+ "pure": "../word/audio/chair.mp3",
+ "akey": "ch",
+ "split": false,
+ "words": [
+  "chart",
+  "chair",
+  "chase",
+  "rich",
+  "chain",
+  "cherry",
+  "bench",
+  "cheese"
+ ],
+ "sentences": [
+  "We made a chart of our favourite fruit.",
+  "Please push your chair under the table.",
+  "The dog likes to chase the ball.",
+  "The rich king lived in a big castle.",
+  "I made a paper chain for the party.",
+  "I put a red cherry on top of the cake.",
+  "We sat on a bench at the park.",
+  "I like cheese on my sandwich."
+ ],
+ "example": "chair",
+ "exampleHtml": "<b>ch</b>air",
+ "hunt": {
+  "yes": [
+   "chart",
+   "chair",
+   "chase",
+   "rich",
+   "chain",
+   "cherry",
+   "bench",
+   "cheese",
+   "chip",
+   "lunch"
+  ],
+  "no": {
+   "cat": "short a: no ch",
+   "pig": "short i: no ch",
+   "bed": "short e: no ch",
+   "bus": "short u: no ch",
+   "ship": "sh",
+   "shell": "sh",
+   "tent": "t",
+   "thumb": "th"
+  },
+  "graphemes": [
+   "ch"
+  ]
+ },
+ "homehunt": [
+  "chair",
+  "cheese",
+  "chicken",
+  "chocolate",
+  "bench"
+ ],
+ "learnt": [
+  "the sound ch",
+  "the letters c and h work together to say ch",
+  "chart, chair, chase, rich, chain, cherry, bench, cheese",
+  "sh or ch? (ship → chip)"
+ ],
+ "contrast": {
+  "a": "sh",
+  "b": "ch",
+  "aLabel": "sh",
+  "bLabel": "ch",
+  "aName": "sh",
+  "bName": "ch",
+  "hlA": "sh",
+  "hlB": "ch",
+  "bset": [
+   "chip",
+   "cheap",
+   "chop",
+   "chin",
+   "cheat"
+  ],
+  "aSound": "../word/audio/ship.mp3",
+  "bSound": "../word/audio/chip.mp3",
+  "amouth": "your lips push forward and the air keeps blowing softly: sh",
+  "bmouth": "your tongue pops off the roof of your mouth with a quick burst of air: ch",
+  "note": "Tap a word to hear it. sh is a long soft whoosh. ch is a quick pop, like a train: choo choo!",
+  "lq": "Listen to the word. Do you hear sh or ch at the start?",
+  "rq": "Which word has the ch sound?",
+  "wrongListen": "Listen again… is it a soft whoosh or a quick pop? 👂",
+  "wrongRead": "Look at the first two letters. Is it sh or ch?",
+  "pairs": [
+   [
+    "ship",
+    "chip"
+   ],
+   [
+    "sheep",
+    "cheap"
+   ],
+   [
+    "shop",
+    "chop"
+   ],
+   [
+    "shin",
+    "chin"
+   ]
+  ],
+  "listen": [
+   "ship",
+   "chip",
+   "sheep",
+   "cheap",
+   "shop",
+   "chop",
+   "shin",
+   "chin"
+  ],
+  "read": [
+   [
+    "sheet",
+    "cheat"
+   ],
+   [
+    "ship",
+    "chip"
+   ],
+   [
+    "shop",
+    "chop"
+   ]
+  ],
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a picnic…",
+   "stem": "I'm going on a picnic and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a picnic and I'm taking a chair.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "chair",
+     "say": "a chair"
+    },
+    {
+     "w": "cheese",
+     "say": "some cheese"
+    },
+    {
+     "w": "cherry",
+     "say": "some cherries"
+    },
+    {
+     "w": "sandwich",
+     "say": "a sandwich"
+    },
+    {
+     "w": "juice",
+     "say": "some juice"
+    },
+    {
+     "w": "blanket",
+     "say": "a blanket"
+    },
+    {
+     "w": "basket",
+     "say": "a basket"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🧀",
+     "Do you like cheese? What do you eat it with?"
+    ],
+    [
+     "🧀",
+     "What is your favourite food to have with cheese?"
+    ],
+    [
+     "🧀",
+     "What would you do with a giant block of cheese?"
+    ]
+   ],
+   [
+    [
+     "🍒",
+     "Have you ever eaten a cherry? What was it like?"
+    ],
+    [
+     "🍒",
+     "What colour are cherries?"
+    ],
+    [
+     "🍒",
+     "What do you think a cherry tree looks like?"
+    ]
+   ],
+   [
+    [
+     "🪑",
+     "What is your favourite chair at home?"
+    ],
+    [
+     "🪑",
+     "Where do you like to sit at school?"
+    ],
+    [
+     "🪑",
+     "What would a giant chair look like?"
+    ]
+   ],
+   [
+    [
+     "🏃",
+     "What games do you like to play where you chase?"
+    ],
+    [
+     "🏃",
+     "Who is the fastest runner you know?"
+    ],
+    [
+     "🏃",
+     "What animal do you think chases the fastest?"
+    ]
+   ],
+   [
+    [
+     "⛓️",
+     "What could you make with a paper chain?"
+    ],
+    [
+     "⛓️",
+     "What else is made of links like a chain?"
+    ],
+    [
+     "⛓️",
+     "How long a paper chain could you make?"
+    ]
+   ],
+   [
+    [
+     "📊",
+     "What would you put on a chart about your family?"
+    ],
+    [
+     "📊",
+     "What is your favourite chart or graph?"
+    ],
+    [
+     "📊",
+     "What could we count and put on a chart?"
+    ]
+   ],
+   [
+    [
+     "💰",
+     "If you were rich, what is the first thing you would buy?"
+    ],
+    [
+     "💰",
+     "What makes a person feel rich besides money?"
+    ],
+    [
+     "💰",
+     "What would you do with lots of money?"
+    ]
+   ],
+   [
+    [
+     "🪑",
+     "Where have you seen a bench?"
+    ],
+    [
+     "🪑",
+     "Who would you like to sit on a bench with?"
+    ],
+    [
+     "🪑",
+     "What do you like to do on a bench in the park?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like cheese on my sandwich.",
+   "I have a chair that can fly!",
+   "I can run fast when we chase each other."
+  ],
+  "lie": 1
+ },
+ "prev": "th-consonant-digraph-3-b",
+ "next": "ed-suffixes-1-b",
+ "nextStory": null,
+ "letterOpts": [
+  "ch",
+  "sh",
+  "c"
+ ],
+ "guide": {
+  "nonwords": [
+   "chib",
+   "chup",
+   "blench"
+  ],
+  "dictWords": [
+   "chair",
+   "cheese",
+   "bench"
+  ],
+  "dictSentence": "I sat on a bench and ate cheese.",
+  "tricky": [
+   "said",
+   "was",
+   "they"
+  ],
+  "pa": [
+   "/ch/ /air/ → chair",
+   "/ch/ /ee/ /z/ → cheese",
+   "/b/ /e/ /n/ /ch/ → bench"
+  ],
+  "mouth": "your tongue pops off the roof of your mouth with a quick burst of air: ch",
+  "keyword": "chair",
+  "common": "Writing sh for ch, like shair for chair, or leaving out the h, like cair. Look for the h after the c and remember the quick pop.",
+  "endResult": [
+   "read and spell the 8 ch words (chart, chair, chase, rich, chain, cherry, bench, cheese)",
+   "find ch in any decodable reader",
+   "tell sh from ch (ship/chip)",
+   "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:chart",
+     "wordlab:chair",
+     "wordlab:chase"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the ch sound and the keyword chair",
+     "Child finds ch words and says the letters c and h work together to say ch",
+     "Done the 6 small steps on chart, chair and chase"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (rich, chain and cherry are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:rich",
+     "wordlab:chain",
+     "wordlab:cherry",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 8 words done with the 6 small steps",
+     "Child can tell sh from ch by ear (ship/chip)",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ch words and you highlight them. (From Level 2 up. Level 1 prints the ch in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 8 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:cheese",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "chip",
+   "lunch",
+   "chib",
+   "chup"
+  ]
+ },
+ "recapText": "We spell the sound <b>ch</b> with the letters <b>c</b> and <b>h</b>, like in <b>ch</b>air and ri<b>ch</b>. Tap me to hear it!",
+ "title": "CH (consonant digraph)",
+ "warm": [
+  "think",
+  "three",
+  "with",
+  "thumb",
+  "this",
+  "brother"
+ ],
+ "warmNote": "th words from the lesson before",
+ "wotd": "cheese",
+ "purpose": {
+  "mission": "Learn how to spell the sound ch!",
+  "hands": "Today you will learn the secret of ch.",
+  "cards": [
+   [
+    "🧀",
+    "You can write about your favourite food and spell <b>cheese</b> and <b>cherry</b> right."
+   ],
+   [
+    "🪑",
+    "You can write about your classroom and spell <b>chair</b> and <b>bench</b>."
+   ],
+   [
+    "🏃",
+    "You can write a story about how you <b>chase</b> a friend at the park."
+   ],
+   [
+    "📊",
+    "You can read a <b>chart</b> and write about what it shows."
+   ]
+  ]
+ },
+ "emoji": {
+  "bench": "🪑",
+  "blanket": "🧺",
+  "brother": "👦",
+  "chair": "🪑",
+  "chart": "📊",
+  "chase": "🏃",
+  "cheap": "🏷️",
+  "cheat": "🃏",
+  "cherry": "🍒",
+  "chin": "🙂",
+  "chip": "🍟",
+  "chop": "🪓",
+  "juice": "🧃",
+  "lunch": "🥪",
+  "rich": "💰",
+  "sheet": "🛏️",
+  "shin": "🦵",
+  "think": "💭",
+  "this": "👇",
+  "with": "🤝"
+ },
+ "contrastTitle": null,
+ "graphemes": [
+  "ch"
+ ]
+}

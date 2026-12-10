@@ -1,0 +1,131 @@
+{
+ "target": {
+  "letter": "k",
+  "name": "final k",
+  "sound": "../word/audio/leak.mp3",
+  "letters": [
+   "k"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "leak",
+   "segs": [
+    "l",
+    "ea",
+    "k"
+   ],
+   "def": "A leak is a small hole where water gets out.",
+   "ask": [
+    "Where could a leak be in a house?"
+   ],
+   "sentence": "Water drips from the leak in the roof.",
+   "hasWriteImg": true,
+   "adultDef": "A leak is a small hole or crack that lets water or air get out. A tap or a roof can have a leak. We fix a leak so things do not get wet.",
+   "emoji": "💧"
+  },
+  {
+   "word": "cheek",
+   "segs": [
+    "ch",
+    "ee",
+    "k"
+   ],
+   "def": "Your cheek is the soft side of your face.",
+   "ask": [
+    "What do you do with your cheeks when you smile?"
+   ],
+   "sentence": "Nan gave me a kiss on the cheek.",
+   "hasWriteImg": true,
+   "adultDef": "Your cheek is the soft part on each side of your face, below your eye. Cheeks can turn pink when it is cold. We puff our cheeks out when we blow.",
+   "emoji": "😚"
+  },
+  {
+   "word": "drink",
+   "segs": [
+    "d",
+    "r",
+    "i",
+    "n",
+    "k"
+   ],
+   "def": "To drink means to swallow a liquid.",
+   "ask": [
+    "What do you like to drink on a hot day?"
+   ],
+   "sentence": "I need a drink of water.",
+   "hasWriteImg": true,
+   "adultDef": "To drink is to swallow a liquid like water or milk. A drink is also the liquid itself. We need to drink water every day.",
+   "emoji": "🥤"
+  },
+  {
+   "word": "speak",
+   "segs": [
+    "s",
+    "p",
+    "ea",
+    "k"
+   ],
+   "def": "To speak means to say words out loud.",
+   "ask": [
+    "Who do you like to speak with?"
+   ],
+   "sentence": "Please speak in a clear voice.",
+   "hasWriteImg": true,
+   "adultDef": "To speak is to say words out loud to someone. We speak when we talk to friends and teachers. A speaker is a person who gives a talk.",
+   "emoji": "🗣️"
+  },
+  {
+   "word": "week",
+   "segs": [
+    "w",
+    "ee",
+    "k"
+   ],
+   "def": "A week is seven days.",
+   "ask": [
+    "What day of the week is today?"
+   ],
+   "sentence": "We go to the pool every week.",
+   "hasWriteImg": true,
+   "adultDef": "A week is seven days in a row, from Sunday to Saturday. There are seven days in a week. A week is shorter than a month.",
+   "emoji": "📅"
+  },
+  {
+   "word": "thank",
+   "segs": [
+    "th",
+    "a",
+    "n",
+    "k"
+   ],
+   "def": "To thank someone means to tell them you are grateful.",
+   "ask": [
+    "Who do you thank at school?"
+   ],
+   "sentence": "I thank Mum for my lunch.",
+   "hasWriteImg": true,
+   "adultDef": "To thank someone is to tell them you are grateful for what they did. We say thank you when we get a gift. Good manners include saying thank you.",
+   "emoji": "🙏"
+  },
+  {
+   "word": "shrink",
+   "segs": [
+    "sh",
+    "r",
+    "i",
+    "n",
+    "k"
+   ],
+   "def": "To shrink means to get smaller.",
+   "ask": [
+    "What might shrink in a hot wash?"
+   ],
+   "sentence": "Wool can shrink in a hot wash.",
+   "hasWriteImg": true,
+   "adultDef": "To shrink is to become smaller. Some clothes shrink if they are washed in hot water. The opposite of shrink is grow.",
+   "emoji": "📉"
+  }
+ ]
+}

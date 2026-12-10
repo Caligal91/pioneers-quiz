@@ -1,0 +1,108 @@
+{
+ "target": {
+  "letter": "y",
+  "name": "long i",
+  "sound": "../vowels/g-long-i.mp3",
+  "letters": [
+   "y"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "cry",
+   "segs": [
+    "c",
+    "r",
+    "y"
+   ],
+   "def": "To cry is to have tears come from your eyes because you feel sad or hurt.",
+   "ask": [
+    "What helps someone feel better when they cry?"
+   ],
+   "sentence": "The baby began to cry in the night.",
+   "hasWriteImg": true,
+   "adultDef": "To cry means to let tears fall from your eyes, usually when you feel sad or hurt. Everyone cries sometimes and that is okay. People can also cry when they laugh a lot.",
+   "emoji": "😢"
+  },
+  {
+   "word": "shy",
+   "segs": [
+    "sh",
+    "y"
+   ],
+   "def": "Shy means feeling a bit nervous around people you do not know.",
+   "ask": [
+    "How could you help a shy person feel welcome?"
+   ],
+   "sentence": "The shy puppy hid behind the couch.",
+   "hasWriteImg": true,
+   "adultDef": "A shy person feels a bit nervous or quiet around new people. Lots of children feel shy at first, and that is okay. Being kind and giving them time helps them feel safe.",
+   "emoji": "🙈"
+  },
+  {
+   "word": "spy",
+   "segs": [
+    "s",
+    "p",
+    "y"
+   ],
+   "def": "To spy is to look carefully so you can see something.",
+   "ask": [
+    "What can you spy with your little eye right now?"
+   ],
+   "sentence": "I spy a red bird in the tree.",
+   "hasWriteImg": true,
+   "adultDef": "To spy means to look carefully and notice something, like in the game 'I spy'. A spy is also a person who secretly watches for information. In our games, spying just means looking closely.",
+   "emoji": "🕵️"
+  },
+  {
+   "word": "try",
+   "segs": [
+    "t",
+    "r",
+    "y"
+   ],
+   "def": "To try is to have a go at something.",
+   "ask": [
+    "What is something you would like to try this week?"
+   ],
+   "sentence": "I will try my best at the swimming carnival.",
+   "hasWriteImg": true,
+   "adultDef": "To try means to have a go, even if it is hard. When we try, we learn and get better. Saying 'I will try' is a brave and clever thing to do.",
+   "emoji": "💪"
+  },
+  {
+   "word": "sky",
+   "segs": [
+    "s",
+    "k",
+    "y"
+   ],
+   "def": "The sky is the space above us where we see clouds, the sun and stars.",
+   "ask": [
+    "What can you see in the sky tonight?"
+   ],
+   "sentence": "The sky was blue with no clouds.",
+   "hasWriteImg": true,
+   "adultDef": "The sky is everything we see when we look up from the ground. In the day it is often blue, with clouds and the sun. At night we see the moon and the stars.",
+   "emoji": "☁️"
+  },
+  {
+   "word": "dry",
+   "segs": [
+    "d",
+    "r",
+    "y"
+   ],
+   "def": "Dry means not wet.",
+   "ask": [
+    "What do you do to get dry after a swim?"
+   ],
+   "sentence": "I used a towel to get dry.",
+   "hasWriteImg": true,
+   "adultDef": "Dry means that there is no water on something. We use a towel to get dry after a bath or swim. A dry day is a day with no rain.",
+   "emoji": "🌵"
+  }
+ ]
+}

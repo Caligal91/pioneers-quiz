@@ -1,0 +1,510 @@
+{
+ "id": "long-o-o-e-b",
+ "sound": "long o",
+ "letter": "o",
+ "big": "o_e",
+ "pure": "g-long-o.mp3",
+ "akey": "longo",
+ "split": true,
+ "words": [
+  "broke",
+  "stove",
+  "vote",
+  "rope",
+  "slope",
+  "smoke"
+ ],
+ "sentences": [
+  "My toy car fell and broke into two pieces.",
+  "Mum stirred the soup on the hot stove.",
+  "We will vote for a name for our class pet.",
+  "We used a rope to pull the heavy box.",
+  "We rolled down the grassy slope at the park.",
+  "Grey smoke rose up from the campfire."
+ ],
+ "example": "rope",
+ "exampleHtml": "r<b>o</b>p<b>e</b>",
+ "hunt": {
+  "yes": [
+   "broke",
+   "stove",
+   "vote",
+   "rope",
+   "slope",
+   "smoke",
+   "bone",
+   "nose",
+   "note",
+   "rose"
+  ],
+  "no": {
+   "dog": "short o",
+   "pot": "short o",
+   "box": "short o",
+   "mop": "short o",
+   "frog": "short o",
+   "top": "short o",
+   "cake": "long a",
+   "kite": "long i"
+  }
+ },
+ "homehunt": [
+  "stove",
+  "rope",
+  "nose",
+  "phone",
+  "hose"
+ ],
+ "learnt": [
+  "the long o sound",
+  "the bossy e at the end makes the o say its name: o_e",
+  "broke, stove, vote, rope, slope, smoke",
+  "short o or long o? (hop → hope)"
+ ],
+ "contrast": {
+  "a": "o",
+  "b": "o_e",
+  "aLabel": "o",
+  "bLabel": "o_e",
+  "aName": "short o",
+  "bName": "long o",
+  "split": true,
+  "aSound": "../vowels/g-short-o.mp3",
+  "bSound": "../vowels/g-long-o.mp3",
+  "amouth": "mouth open and round, like a surprised \"oh!\"",
+  "bmouth": "lips start round and stay in a circle: oh",
+  "note": "Tap a word to hear it. Only one letter is added, the bossy e, and it changes the whole word!",
+  "pairs": [
+   [
+    "hop",
+    "hope"
+   ],
+   [
+    "not",
+    "note"
+   ],
+   [
+    "rob",
+    "robe"
+   ],
+   [
+    "cod",
+    "code"
+   ]
+  ],
+  "listen": [
+   "hop",
+   "hope",
+   "not",
+   "note",
+   "rob",
+   "robe",
+   "rod",
+   "rode"
+  ],
+  "read": [
+   [
+    "con",
+    "cone"
+   ],
+   [
+    "slop",
+    "slope"
+   ],
+   [
+    "glob",
+    "globe"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a camping trip…",
+   "stem": "I'm going on a camping trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a camping trip and I'm taking a rope.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "rope",
+     "say": "a rope"
+    },
+    {
+     "w": "stove",
+     "say": "a stove"
+    },
+    {
+     "w": "phone",
+     "say": "a phone"
+    },
+    {
+     "w": "bone",
+     "say": "a bone"
+    },
+    {
+     "w": "rose",
+     "say": "a rose"
+    },
+    {
+     "w": "nose",
+     "say": "a big nose"
+    },
+    {
+     "w": "cone",
+     "say": "an ice cream cone"
+    },
+    {
+     "w": "globe",
+     "say": "a globe"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🪢",
+     "What could you do with a very long rope?"
+    ],
+    [
+     "🪢",
+     "Have you ever played tug of war with a rope?"
+    ],
+    [
+     "🪢",
+     "Can you tie a knot in a rope?"
+    ]
+   ],
+   [
+    [
+     "🍳",
+     "What is your favourite thing to cook on a stove?"
+    ],
+    [
+     "🍳",
+     "Why do grown-ups say a stove is hot?"
+    ],
+    [
+     "🍳",
+     "What did you have for dinner last night?"
+    ]
+   ],
+   [
+    [
+     "🗳️",
+     "If you could vote for any food at lunch, what would it be?"
+    ],
+    [
+     "🗳️",
+     "What would you vote for at a class party?"
+    ],
+    [
+     "🗳️",
+     "Why is it good to vote?"
+    ]
+   ],
+   [
+    [
+     "⛰️",
+     "Would you rather roll down a slope or climb up it?"
+    ],
+    [
+     "⛰️",
+     "Have you ever slid down a slope? How did it feel?"
+    ],
+    [
+     "⛰️",
+     "What would you take on a hike up a slope?"
+    ]
+   ],
+   [
+    [
+     "🔥",
+     "Why do we stay away from smoke?"
+    ],
+    [
+     "🔥",
+     "What should you do if you hear a smoke alarm?"
+    ],
+    [
+     "🔥",
+     "Who helps us when there is a fire?"
+    ]
+   ],
+   [
+    [
+     "🦴",
+     "What does a dog do with a bone?"
+    ],
+    [
+     "🦴",
+     "If you were a dog, what would you do all day?"
+    ],
+    [
+     "🦴",
+     "Would you rather have a pet dog or cat? Why?"
+    ]
+   ],
+   [
+    [
+     "🌹",
+     "What is your favourite flower?"
+    ],
+    [
+     "🌹",
+     "Who would you like to give a rose to?"
+    ],
+    [
+     "🌹",
+     "Where do roses like to grow?"
+    ]
+   ],
+   [
+    [
+     "📱",
+     "Who would you like to call on a phone?"
+    ],
+    [
+     "📱",
+     "What would you say if the phone rang right now?"
+    ],
+    [
+     "📱",
+     "What is your favourite thing to do with a phone?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I have climbed a big grassy slope.",
+   "I can tie a knot in a rope.",
+   "I once cooked dinner on a stove made of ice!"
+  ],
+  "lie": 2
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": "",
+ "letterOpts": [
+  "o_e",
+  "oa",
+  "ow"
+ ],
+ "guide": {
+  "nonwords": [
+   "zope",
+   "glote",
+   "jome"
+  ],
+  "dictWords": [
+   "rope",
+   "stove",
+   "smoke"
+  ],
+  "dictSentence": "Smoke came out of the stove.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/r/ /oh/ /p/ → rope",
+   "/v/ /oh/ /t/ → vote",
+   "/s/ /m/ /oh/ /k/ → smoke"
+  ],
+  "mouth": "lips start round and stay in a circle: oh",
+  "keyword": "rope",
+  "common": "Reading o_e words as short o (hop/hope) because the child forgets the e at the end, or leaving the e off when spelling (rop for rope). Tell the child that the bossy e at the end makes the o say its name.",
+  "endResult": [
+   "read and spell the 6 long o words (broke, stove, vote, rope, slope, smoke)",
+   "find o _ e in any decodable reader",
+   "tell short o from long o (hop/hope)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:broke",
+     "wordlab:stove",
+     "wordlab:vote"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long o sound and the keyword rope",
+     "Child finds o _ e words and says the bossy e at the end makes the o say its name",
+     "Done the 6 small steps on broke, stove and vote"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (rope, slope and smoke are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:rope",
+     "wordlab:slope",
+     "wordlab:smoke",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell hop from hope by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the o_e words and you highlight them. (From Level 2 up. Level 1 prints the o_e in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:smoke",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "bone",
+   "note",
+   "zope",
+   "glote"
+  ]
+ },
+ "recapText": "We spell the <b>long o</b> sound with <b>o_e</b>, like in r<b>o</b>p<b>e</b>. Tap me to hear it!",
+ "title": "Long o (o_e)",
+ "warm": [
+  "cake",
+  "tape",
+  "made",
+  "plate",
+  "flame",
+  "shake"
+ ],
+ "warmNote": "a_e words from the lesson before",
+ "wotd": "rope",
+ "purpose": {
+  "mission": "Learn the bossy e that makes the long o!",
+  "hands": "Today you will learn the secret of o_e.",
+  "cards": [
+   [
+    "🪢",
+    "It is hiding in words you see every day: <b>rope</b>, <b>stove</b> and <b>slope</b>!"
+   ],
+   [
+    "🗳️",
+    "You can read <b>vote</b> on posters and ballots and know what it says."
+   ],
+   [
+    "🔥",
+    "You can spell <b>smoke</b> in a fire safety poster and be a safe kid."
+   ],
+   [
+    "🏔️",
+    "You can write <b>broke</b> and <b>slope</b> in your own adventure stories."
+   ]
+  ]
+ },
+ "emoji": {
+  "broke": "💔",
+  "cod": "🐟",
+  "code": "💻",
+  "con": "🎭",
+  "cone": "🍦",
+  "flame": "🔥",
+  "frog": "🐸",
+  "glob": "🫧",
+  "globe": "🌍",
+  "hop": "🐰",
+  "hope": "🤞",
+  "hose": "🚿",
+  "made": "🛠️",
+  "mop": "🧹",
+  "not": "🚫",
+  "note": "📝",
+  "phone": "📱",
+  "plate": "🍽️",
+  "rob": "🦹",
+  "robe": "👘",
+  "rod": "🎣",
+  "rode": "🚲",
+  "rope": "🪢",
+  "rose": "🌹",
+  "shake": "🥤",
+  "slop": "🥣",
+  "slope": "⛰️",
+  "smoke": "💨",
+  "stove": "🍳",
+  "tape": "📼",
+  "vote": "🗳️"
+ },
+ "contrastTitle": null
+}

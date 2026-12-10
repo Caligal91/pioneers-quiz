@@ -1,0 +1,80 @@
+{
+ "target": {
+  "letter": "bl fl cr br",
+  "name": "bl, fl, cr, br",
+  "sound": "../vowels/../word/audio/blow.mp3",
+  "letters": [
+   "bl",
+   "fl",
+   "cr",
+   "br"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "creep",
+   "segs": [
+    "cr",
+    "ee",
+    "p"
+   ],
+   "def": "To creep is to move very slowly and quietly.",
+   "ask": [
+    "When would you creep very quietly?"
+   ],
+   "sentence": "I creep past the baby so she can sleep.",
+   "hasWriteImg": true,
+   "adultDef": "To creep means to move slowly and quietly so nobody hears you. A cat might creep up on a toy, and you might creep into a room where a baby is sleeping. It is a soft, careful way to move.",
+   "emoji": "🐛"
+  },
+  {
+   "word": "blow",
+   "segs": [
+    "bl",
+    "ow"
+   ],
+   "def": "To blow is to push air out of your mouth.",
+   "ask": [
+    "What can you blow with your mouth?"
+   ],
+   "sentence": "I can blow a big bubble with my wand.",
+   "hasWriteImg": true,
+   "adultDef": "To blow means to push air out through your mouth, like when you blow out birthday candles or blow up a balloon. Wind can blow too. You can also blow a bubble.",
+   "emoji": "💨"
+  },
+  {
+   "word": "float",
+   "segs": [
+    "fl",
+    "oa",
+    "t"
+   ],
+   "def": "To float is to stay on top of the water and not sink.",
+   "ask": [
+    "What do you like to float on at the pool?"
+   ],
+   "sentence": "My toy boat can float on the pond.",
+   "hasWriteImg": true,
+   "adultDef": "To float means to stay on top of water instead of going under. A rubber duck floats in the bath, and a boat floats on the sea. A leaf can float on a pond.",
+   "emoji": "🛟"
+  },
+  {
+   "word": "brave",
+   "segs": [
+    "br",
+    "a",
+    "v",
+    "e"
+   ],
+   "def": "Brave means you do something even when you feel a little scared.",
+   "ask": [
+    "When was a time you felt brave?"
+   ],
+   "sentence": "She was brave when she went on the tall slide.",
+   "hasWriteImg": true,
+   "adultDef": "Brave means you can do something even when you feel a bit scared or nervous. You might be brave at the dentist or on a big slide. Being brave does not mean you are never scared.",
+   "emoji": "🦸"
+  }
+ ]
+}

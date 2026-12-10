@@ -1,0 +1,107 @@
+{
+ "target": {
+  "letter": "ar",
+  "name": "ar",
+  "sound": "../vowels/g-ar.mp3",
+  "letters": [
+   "ar"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "car",
+   "segs": [
+    "c",
+    "ar"
+   ],
+   "def": "A car is a vehicle with four wheels that takes people from place to place.",
+   "ask": [
+    "Where do you go in a car?"
+   ],
+   "sentence": "Dad drives the red car to work.",
+   "hasWriteImg": true,
+   "adultDef": "A car is a vehicle with four wheels and an engine. Families use cars to go to school, shops and holidays. Always wear a seatbelt in a car.",
+   "emoji": "🚗"
+  },
+  {
+   "word": "hard",
+   "segs": [
+    "h",
+    "ar",
+    "d"
+   ],
+   "def": "Hard means not soft, and not easy to squash or bend.",
+   "ask": [
+    "What is something hard in your classroom?"
+   ],
+   "sentence": "The rock was very hard.",
+   "hasWriteImg": true,
+   "adultDef": "Hard means firm and not soft. A rock, a table and a brick are all hard. Hard can also mean not easy, like a hard puzzle.",
+   "emoji": "🪨"
+  },
+  {
+   "word": "art",
+   "segs": [
+    "ar",
+    "t"
+   ],
+   "def": "Art is making pictures and other things to look at, like paintings and drawings.",
+   "ask": [
+    "What would you make in art class?"
+   ],
+   "sentence": "I love art class on Fridays.",
+   "hasWriteImg": true,
+   "adultDef": "Art is when people make pictures or things to look at. Painting, drawing and clay models are all art. Artists share their ideas with art.",
+   "emoji": "🎨"
+  },
+  {
+   "word": "sharp",
+   "segs": [
+    "sh",
+    "ar",
+    "p"
+   ],
+   "def": "Sharp means having a thin edge or a point that can cut.",
+   "ask": [
+    "What sharp thing do you use in the kitchen?"
+   ],
+   "sentence": "Be careful, that knife is very sharp.",
+   "hasWriteImg": true,
+   "adultDef": "Sharp means having a very thin edge or a tip that can cut or poke. Knives, scissors and pins are sharp. We need to be careful with sharp things.",
+   "emoji": "✂️"
+  },
+  {
+   "word": "start",
+   "segs": [
+    "s",
+    "t",
+    "ar",
+    "t"
+   ],
+   "def": "To start means to begin.",
+   "ask": [
+    "What time do you start school?"
+   ],
+   "sentence": "The race will start when the whistle blows.",
+   "hasWriteImg": true,
+   "adultDef": "To start means to begin something. You start a race, a game or a new day. The opposite of start is stop or finish.",
+   "emoji": "🏁"
+  },
+  {
+   "word": "jar",
+   "segs": [
+    "j",
+    "ar"
+   ],
+   "def": "A jar is a glass or plastic container with a lid.",
+   "ask": [
+    "What do you keep in a jar?"
+   ],
+   "sentence": "Mum put jam in a jar.",
+   "hasWriteImg": true,
+   "adultDef": "A jar is a container with a wide mouth and a lid. People keep jam, honey, lollies and coins in jars. Many jars are made of glass.",
+   "emoji": "🫙"
+  }
+ ]
+}

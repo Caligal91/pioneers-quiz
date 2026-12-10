@@ -1,0 +1,510 @@
+{
+ "id": "long-u-ue-b",
+ "sound": "long u",
+ "letter": "u",
+ "big": "ue",
+ "pure": "g-long-u.mp3",
+ "akey": "longu",
+ "split": false,
+ "words": [
+  "argue",
+  "due",
+  "clue",
+  "true",
+  "glue",
+  "blue"
+ ],
+ "sentences": [
+  "My brother and I argue about who goes first.",
+  "My library book is due back on Friday.",
+  "The footprint was a clue in our treasure hunt.",
+  "It is true that the sun comes up each morning.",
+  "I used glue to stick the paper onto the card.",
+  "The sky was bright blue over the beach."
+ ],
+ "example": "blue",
+ "exampleHtml": "bl<b>ue</b>",
+ "hunt": {
+  "yes": [
+   "argue",
+   "due",
+   "clue",
+   "true",
+   "glue",
+   "blue",
+   "rescue",
+   "statue",
+   "tissue",
+   "value"
+  ],
+  "no": {
+   "sun": "short u",
+   "cup": "short u",
+   "bus": "short u",
+   "mud": "short u",
+   "bug": "short u",
+   "duck": "short u",
+   "cat": "short a",
+   "pig": "short i"
+  },
+  "graphemes": [
+   "ue"
+  ]
+ },
+ "homehunt": [
+  "blue",
+  "glue",
+  "tissue",
+  "statue",
+  "clue"
+ ],
+ "learnt": [
+  "the long u sound",
+  "the letters u and e work together at the end of a word: ue",
+  "argue, due, clue, true, glue, blue",
+  "short u or long u? (club → clue)"
+ ],
+ "contrast": {
+  "a": "u",
+  "b": "ue",
+  "aLabel": "u",
+  "bLabel": "ue",
+  "aName": "short u",
+  "bName": "long u",
+  "split": false,
+  "aSound": "../vowels/g-short-u.mp3",
+  "bSound": "../vowels/g-long-u.mp3",
+  "amouth": "mouth relaxed and a little open: uh",
+  "bmouth": "lips pull back, then round into a circle: you",
+  "note": "Tap a word to hear it. Ending the word with ue changes the whole word!",
+  "pairs": [
+   [
+    "club",
+    "clue"
+   ],
+   [
+    "glum",
+    "glue"
+   ],
+   [
+    "dud",
+    "due"
+   ],
+   [
+    "trust",
+    "true"
+   ]
+  ],
+  "listen": [
+   "club",
+   "clue",
+   "glum",
+   "glue",
+   "dud",
+   "due",
+   "trust",
+   "true"
+  ],
+  "read": [
+   [
+    "cut",
+    "cue"
+   ],
+   [
+    "hug",
+    "huge"
+   ],
+   [
+    "tub",
+    "tube"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a treasure hunt…",
+   "stem": "I'm going on a treasure hunt and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a treasure hunt and I'm taking a clue.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "clue",
+     "say": "a clue"
+    },
+    {
+     "w": "glue",
+     "say": "some glue"
+    },
+    {
+     "w": "statue",
+     "say": "a statue"
+    },
+    {
+     "w": "tissue",
+     "say": "a tissue"
+    },
+    {
+     "w": "blue",
+     "say": "a blue pencil"
+    },
+    {
+     "w": "barbecue",
+     "say": "a barbecue"
+    },
+    {
+     "w": "cue",
+     "say": "a pool cue"
+    },
+    {
+     "w": "rescue",
+     "say": "a rescue rope"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🔵",
+     "What blue things can you think of?"
+    ],
+    [
+     "🔵",
+     "Is blue your favourite colour? Why or why not?"
+    ],
+    [
+     "🔵",
+     "What would you paint blue?"
+    ]
+   ],
+   [
+    [
+     "🔍",
+     "What would be a good clue for a treasure hunt?"
+    ],
+    [
+     "🔍",
+     "Where would you hide a clue for a friend?"
+    ],
+    [
+     "🔍",
+     "Do you like to be a detective?"
+    ]
+   ],
+   [
+    [
+     "🖇️",
+     "What is the best thing you have ever made with glue?"
+    ],
+    [
+     "🖇️",
+     "What would you stick together if you had lots of glue?"
+    ],
+    [
+     "🖇️",
+     "Why is glue sticky?"
+    ]
+   ],
+   [
+    [
+     "🗽",
+     "If a statue came alive, what would it do?"
+    ],
+    [
+     "🗽",
+     "What would you make a statue of?"
+    ],
+    [
+     "🗽",
+     "Have you ever stood very still like a statue?"
+    ]
+   ],
+   [
+    [
+     "🧻",
+     "When do you need a tissue?"
+    ],
+    [
+     "🧻",
+     "What would you do with a really big box of tissues?"
+    ],
+    [
+     "🧻",
+     "Have you ever made something out of tissue paper?"
+    ]
+   ],
+   [
+    [
+     "📚",
+     "When is your next library book due back?"
+    ],
+    [
+     "📚",
+     "What is the best book you have ever borrowed?"
+    ],
+    [
+     "📚",
+     "What homework do you like best?"
+    ]
+   ],
+   [
+    [
+     "🗣️",
+     "What can you do to stop an argument?"
+    ],
+    [
+     "🗣️",
+     "What kind words can you say when you disagree?"
+    ],
+    [
+     "🗣️",
+     "How do you feel after you say sorry?"
+    ]
+   ],
+   [
+    [
+     "✅",
+     "Can you tell me something true about your family?"
+    ],
+    [
+     "✅",
+     "What is the most amazing true fact you know?"
+    ],
+    [
+     "✅",
+     "How can you tell if a story is true?"
+    ]
+   ]
+  ],
+  "truths": [
+   "My favourite colour is blue.",
+   "I once made a statue out of glue and paper.",
+   "I can find clues like a detective."
+  ],
+  "lie": 1
+ },
+ "prev": "long-o-ow-b",
+ "next": "long-u-ew-b",
+ "nextStory": "",
+ "letterOpts": [
+  "ue",
+  "u_e",
+  "ew"
+ ],
+ "guide": {
+  "nonwords": [
+   "frue",
+   "zue",
+   "vlue"
+  ],
+  "dictWords": [
+   "clue",
+   "glue",
+   "blue"
+  ],
+  "dictSentence": "The clue was under the blue box.",
+  "tricky": [
+   "said",
+   "was",
+   "they"
+  ],
+  "pa": [
+   "/k/ /l/ /oo/ → clue",
+   "/g/ /l/ /oo/ → glue",
+   "/b/ /l/ /oo/ → blue"
+  ],
+  "mouth": "lips pull back, then round into a circle: you",
+  "keyword": "blue",
+  "common": "Reading ue words as short u (club/clue), or leaving the e off when spelling (glu for glue). Tell the child that u and e work together at the end of a word to say the long u. It can say you or just oo.",
+  "endResult": [
+   "read and spell the 6 long u words (argue, due, clue, true, glue, blue)",
+   "find ue in any decodable reader",
+   "tell short u from long u (club/clue)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:argue",
+     "wordlab:due",
+     "wordlab:clue"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long u sound and the keyword blue",
+     "Child finds ue words and says the letters u and e work together at the end of a word",
+     "Done the 6 small steps on argue, due and clue"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (true, glue and blue are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:true",
+     "wordlab:glue",
+     "wordlab:blue",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell club from clue by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ue words and you highlight them. (From Level 2 up. Level 1 prints the ue in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:blue",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "rescue",
+   "statue",
+   "frue",
+   "zue"
+  ]
+ },
+ "recapText": "We spell the <b>long u</b> sound with <b>ue</b>, like in bl<b>ue</b>. Tap me to hear it!",
+ "title": "Long u (ue)",
+ "warm": [
+  "snow",
+  "pillow",
+  "arrow",
+  "below",
+  "slow",
+  "low"
+ ],
+ "warmNote": "ow words from the lesson before",
+ "wotd": "glue",
+ "purpose": {
+  "mission": "Learn a new way to spell the long u!",
+  "hands": "Today you will learn the secret of ue.",
+  "cards": [
+   [
+    "🔵",
+    "It is hiding in words you see every day: <b>blue</b>, <b>glue</b> and <b>true</b>!"
+   ],
+   [
+    "🔍",
+    "You can write <b>clue</b> in a treasure hunt and spell it right for your friends."
+   ],
+   [
+    "✂️",
+    "You can read <b>glue</b> and <b>blue</b> on art supplies and labels with no help."
+   ],
+   [
+    "📚",
+    "You can spell <b>due</b> when a library book or homework is due back."
+   ]
+  ]
+ },
+ "emoji": {
+  "argue": "🗣️",
+  "arrow": "🏹",
+  "barbecue": "🍖",
+  "below": "⬇️",
+  "blue": "🔵",
+  "club": "🏏",
+  "clue": "🔍",
+  "cue": "🎱",
+  "cut": "✂️",
+  "duck": "🦆",
+  "dud": "🙁",
+  "due": "📅",
+  "glue": "🧴",
+  "glum": "😔",
+  "huge": "🐘",
+  "low": "⬇️",
+  "pillow": "🛏️",
+  "rescue": "🚒",
+  "slow": "🐢",
+  "snow": "❄️",
+  "statue": "🗽",
+  "sun": "☀️",
+  "tissue": "🧻",
+  "true": "✅",
+  "trust": "🤝",
+  "tub": "🛁",
+  "tube": "🧪",
+  "value": "💎"
+ },
+ "contrastTitle": null
+}

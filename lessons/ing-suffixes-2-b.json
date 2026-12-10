@@ -1,0 +1,519 @@
+{
+ "id": "ing-suffixes-2-b",
+ "sound": "-ing ending",
+ "letter": "",
+ "big": "ing",
+ "pure": "../word/audio/running.mp3",
+ "akey": "ingending",
+ "split": false,
+ "words": [
+  "running",
+  "getting",
+  "sitting",
+  "stopping",
+  "wrapping",
+  "winning",
+  "clapping"
+ ],
+ "sentences": [
+  "I love running on the oval at lunch.",
+  "We are getting a new puppy on Friday.",
+  "Dad is sitting on the couch with the cat.",
+  "The bus is stopping at the school gate.",
+  "Mum is wrapping a present for my brother.",
+  "Our team is winning the footy game!",
+  "The crowd is clapping and cheering."
+ ],
+ "example": "running",
+ "exampleHtml": "runn<b>ing</b>",
+ "hunt": {
+  "yes": [
+   "running",
+   "getting",
+   "sitting",
+   "stopping",
+   "wrapping",
+   "winning",
+   "clapping",
+   "swimming",
+   "hopping",
+   "digging"
+  ],
+  "no": {
+   "run": "no -ing",
+   "sit": "no -ing",
+   "stop": "no -ing",
+   "clap": "no -ing",
+   "swim": "no -ing",
+   "hop": "no -ing",
+   "dig": "no -ing",
+   "hug": "no -ing"
+  },
+  "graphemes": [
+   "ing"
+  ]
+ },
+ "homehunt": [
+  "running",
+  "sitting",
+  "clapping",
+  "wrapping",
+  "stopping"
+ ],
+ "learnt": [
+  "the -ing ending shows something happening now",
+  "short words with one vowel and one consonant double the last letter: run → running",
+  "running, getting, sitting, stopping, wrapping, winning, clapping",
+  "one p or two? (hoping → hopping)"
+ ],
+ "contrast": {
+  "a": "long",
+  "b": "short",
+  "aLabel": "long",
+  "bLabel": "short",
+  "aName": "long vowel (one consonant)",
+  "bName": "short vowel (double consonant)",
+  "split": false,
+  "aSound": "../word/audio/hoping.mp3",
+  "bSound": "../word/audio/hopping.mp3",
+  "amouth": "one consonant before -ing: the vowel says its name, like hoping",
+  "bmouth": "two consonants before -ing: the vowel stays short, like hopping",
+  "note": "Tap a word to hear it. One p keeps the vowel long (hoping). Two p's keep it short (hopping). Doubling the letter changes the whole word!",
+  "pairs": [
+   [
+    "hoping",
+    "hopping"
+   ],
+   [
+    "taping",
+    "tapping"
+   ],
+   [
+    "filing",
+    "filling"
+   ],
+   [
+    "moping",
+    "mopping"
+   ]
+  ],
+  "listen": [
+   "hoping",
+   "hopping",
+   "taping",
+   "tapping",
+   "filing",
+   "filling",
+   "moping",
+   "mopping"
+  ],
+  "read": [
+   [
+    "hoping",
+    "hopping"
+   ],
+   [
+    "taping",
+    "tapping"
+   ],
+   [
+    "filing",
+    "filling"
+   ]
+  ],
+  "hlA": "[a-z]ing$",
+  "hlB": "([a-z])\\1ing$",
+  "bset": [
+   "hopping",
+   "tapping",
+   "filling",
+   "mopping"
+  ],
+  "lq": "Listen to the word. Is the vowel long (says its name) or short?",
+  "rq": "Which word has the short vowel and the double letter?",
+  "wrongListen": "Listen again… is the vowel long or short? 👂",
+  "wrongRead": "Look for the double letter before ing. Is there one letter or two?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the park…",
+   "stem": "I'm going to the park and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the park and I'm taking a ball.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "ball",
+     "say": "a ball"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    },
+    {
+     "w": "bike",
+     "say": "a bike"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "dog",
+     "say": "my dog"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "cake",
+     "say": "some cake"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🏃",
+     "Where do you like running the most?"
+    ],
+    [
+     "🏃",
+     "Can you run faster than your friend?"
+    ],
+    [
+     "🏃",
+     "What would you do if you were running in a big race?"
+    ]
+   ],
+   [
+    [
+     "🎁",
+     "What would you like to be getting for your birthday?"
+    ],
+    [
+     "🎁",
+     "What is the best thing you have got from a friend?"
+    ],
+    [
+     "🎁",
+     "What are you getting ready for this week?"
+    ]
+   ],
+   [
+    [
+     "🪑",
+     "Where is your favourite spot for sitting?"
+    ],
+    [
+     "🪑",
+     "What do you do when you are sitting on the bus?"
+    ],
+    [
+     "🪑",
+     "Would you rather sit on a chair or the floor?"
+    ]
+   ],
+   [
+    [
+     "🛑",
+     "What do you see stopping at a red light?"
+    ],
+    [
+     "🛑",
+     "Why do cars need to stop?"
+    ],
+    [
+     "🛑",
+     "Where do you see a stop sign?"
+    ]
+   ],
+   [
+    [
+     "🎀",
+     "Have you helped with wrapping a present?"
+    ],
+    [
+     "🎀",
+     "What paper would you pick for wrapping?"
+    ],
+    [
+     "🎀",
+     "Who would you like to give a wrapped present to?"
+    ]
+   ],
+   [
+    [
+     "🏆",
+     "What game do you like winning?"
+    ],
+    [
+     "🏆",
+     "How do you feel when your friend is winning?"
+    ],
+    [
+     "🏆",
+     "What would you like to win?"
+    ]
+   ],
+   [
+    [
+     "👏",
+     "When do people do some clapping?"
+    ],
+    [
+     "👏",
+     "What song do you like clapping along to?"
+    ],
+    [
+     "👏",
+     "Can you clap a fast beat?"
+    ]
+   ],
+   [
+    [
+     "🏊",
+     "Do you like swimming? Where do you go?"
+    ],
+    [
+     "🏊",
+     "What do you see when you are swimming?"
+    ],
+    [
+     "🏊",
+     "What would you wear for swimming?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like running on the beach.",
+   "I am wrapping a present for a giraffe!",
+   "I love clapping along to music."
+  ],
+  "lie": 1
+ },
+ "prev": "ed-suffixes-1-b",
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "ing",
+  "ig",
+  "in"
+ ],
+ "guide": {
+  "nonwords": [
+   "zunning",
+   "vubbing",
+   "dopping"
+  ],
+  "dictWords": [
+   "running",
+   "sitting",
+   "clapping"
+  ],
+  "dictSentence": "We are running and clapping.",
+  "tricky": [
+   "was",
+   "were",
+   "said"
+  ],
+  "pa": [
+   "/r/ /u/ /n/ /i/ /ng/ → running",
+   "/s/ /i/ /t/ /i/ /ng/ → sitting",
+   "/c/ /l/ /a/ /p/ /i/ /ng/ → clapping"
+  ],
+  "mouth": "the back of your tongue lifts to say ng at the end of the word",
+  "keyword": "running",
+  "common": "Forgetting to double the last letter (runing for running), or writing in at the end instead of ing (runnin). Say the word slowly, then check: one vowel and one consonant at the end? Double it before ing.",
+  "endResult": [
+   "read and spell the 7 -ing ending words (running, getting, sitting, stopping, wrapping, winning, clapping)",
+   "find ing in any decodable reader",
+   "tell long vowel (one consonant) from short vowel (double consonant) (hoping/hopping)",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:running",
+     "wordlab:getting",
+     "wordlab:sitting"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the -ing ending sound and the keyword running",
+     "Child finds ing words and says Child finds ing words and says we double the last letter first (run → running)",
+     "Done the 6 small steps on running, getting and sitting"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (stopping, wrapping and winning are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:stopping",
+     "wordlab:wrapping",
+     "wordlab:winning",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can tell hoping from hopping by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ing words and you highlight them. (From Level 2 up. Level 1 prints the ing in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:clapping",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "swimming",
+   "hopping",
+   "zunning",
+   "vubbing"
+  ]
+ },
+ "recapText": "We add <b>ing</b> to say it is happening now, like in runn<b>ing</b>. Short words double the last letter first: run → runn<b>ing</b>. Tap me to hear it!",
+ "title": "Suffix -ing (doubling)",
+ "warm": [
+  "planned",
+  "tagged",
+  "shipped",
+  "patted",
+  "hugged",
+  "grabbed"
+ ],
+ "warmNote": "ed words from the lesson before",
+ "wotd": "running",
+ "purpose": {
+  "mission": "Learn how to spell words that tell what is happening now!",
+  "hands": "Today you will learn the secret of -ing and double letters.",
+  "cards": [
+   [
+    "🏃",
+    "You can write about sport: <b>running</b>, <b>winning</b> and <b>clapping</b>!"
+   ],
+   [
+    "🎁",
+    "You can write <b>wrapping</b> on a card when you help get a present ready."
+   ],
+   [
+    "🪑",
+    "You can spell <b>sitting</b> and <b>getting</b> in your news about what you are doing."
+   ],
+   [
+    "🚌",
+    "You can read <b>stopping</b> on signs and in stories about buses and trains."
+   ]
+  ]
+ },
+ "emoji": {
+  "clapping": "👏",
+  "digging": "⛏️",
+  "filing": "🗂️",
+  "filling": "🥧",
+  "getting": "🤲",
+  "grabbed": "🤲",
+  "hoping": "🤞",
+  "hopping": "🐇",
+  "hugged": "🤗",
+  "moping": "😞",
+  "mopping": "🧹",
+  "patted": "🐕",
+  "planned": "📝",
+  "running": "🏃",
+  "shipped": "📦",
+  "sitting": "🪑",
+  "stopping": "🛑",
+  "swimming": "🏊",
+  "tagged": "🏷️",
+  "taping": "📼",
+  "tapping": "👆",
+  "winning": "🏆",
+  "wrapping": "🎁"
+ },
+ "contrastTitle": null
+}

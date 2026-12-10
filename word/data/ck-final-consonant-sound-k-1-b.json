@@ -1,0 +1,128 @@
+{
+ "target": {
+  "letter": "ck",
+  "name": "ck",
+  "sound": "../word/audio/duck.mp3",
+  "letters": [
+   "ck"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "check",
+   "segs": [
+    "ch",
+    "e",
+    "ck"
+   ],
+   "def": "To check means to look carefully to make sure something is right.",
+   "ask": [
+    "What do you check before you leave home?"
+   ],
+   "sentence": "Please check that your bag is shut.",
+   "hasWriteImg": true,
+   "adultDef": "To check is to look or test so you know something is right. We check our work, the road and our bags. A check can also be a tick.",
+   "emoji": ""
+  },
+  {
+   "word": "track",
+   "segs": [
+    "t",
+    "r",
+    "a",
+    "ck"
+   ],
+   "def": "A track is a path or the rails that a train runs on.",
+   "ask": [
+    "Where have you seen a track?"
+   ],
+   "sentence": "The train ran along the track.",
+   "hasWriteImg": true,
+   "adultDef": "A track can be a path that people or animals use. It can also be the metal rails for trains. A race track is the path that runners or cars race around.",
+   "emoji": ""
+  },
+  {
+   "word": "back",
+   "segs": [
+    "b",
+    "a",
+    "ck"
+   ],
+   "def": "Your back is the part of your body behind you, between your neck and your bottom.",
+   "ask": [
+    "What can you carry on your back?"
+   ],
+   "sentence": "I put my bag on my back.",
+   "hasWriteImg": true,
+   "adultDef": "Your back is the long part of your body behind your tummy. We carry school bags on our back. Back can also mean returning, like coming back home.",
+   "emoji": "🎒"
+  },
+  {
+   "word": "duck",
+   "segs": [
+    "d",
+    "u",
+    "ck"
+   ],
+   "def": "A duck is a bird that swims on water and says quack.",
+   "ask": [
+    "What sound does a duck make?"
+   ],
+   "sentence": "A duck swam on the pond.",
+   "hasWriteImg": true,
+   "adultDef": "A duck is a bird with a flat beak and webbed feet that can swim. Ducks say quack. Duck can also mean to bend down quickly.",
+   "emoji": ""
+  },
+  {
+   "word": "sick",
+   "segs": [
+    "s",
+    "i",
+    "ck"
+   ],
+   "def": "Sick means not well, or feeling ill.",
+   "ask": [
+    "What do you do when you feel sick?"
+   ],
+   "sentence": "I felt sick, so I stayed home.",
+   "hasWriteImg": true,
+   "adultDef": "When you are sick, your body is not well and you might need to rest. We stay home to get better. The opposite of sick is well.",
+   "emoji": "🤒"
+  },
+  {
+   "word": "snack",
+   "segs": [
+    "s",
+    "n",
+    "a",
+    "ck"
+   ],
+   "def": "A snack is a small bit of food you eat between meals.",
+   "ask": [
+    "What is your favourite snack?"
+   ],
+   "sentence": "We had a snack after school.",
+   "hasWriteImg": true,
+   "adultDef": "A snack is a small amount of food that you eat when you are a bit hungry. Fruit and crackers are healthy snacks. Snacks are smaller than a meal.",
+   "emoji": ""
+  },
+  {
+   "word": "clock",
+   "segs": [
+    "c",
+    "l",
+    "o",
+    "ck"
+   ],
+   "def": "A clock is something on the wall that shows you the time.",
+   "ask": [
+    "Where is the clock in your house?"
+   ],
+   "sentence": "The clock on the wall said four.",
+   "hasWriteImg": true,
+   "adultDef": "A clock shows what time it is, with hands or numbers. Clocks can be on a wall, a phone or a wrist. They tell us when to eat, go to school and sleep.",
+   "emoji": ""
+  }
+ ]
+}

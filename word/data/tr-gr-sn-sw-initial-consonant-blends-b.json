@@ -1,0 +1,80 @@
+{
+ "target": {
+  "letter": "tr gr sn sw",
+  "name": "tr, gr, sn, sw",
+  "sound": "../vowels/../word/audio/snake.mp3",
+  "letters": [
+   "tr",
+   "gr",
+   "sn",
+   "sw"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "snake",
+   "segs": [
+    "sn",
+    "a",
+    "k",
+    "e"
+   ],
+   "def": "A snake is a long animal with no legs that slides along the ground.",
+   "ask": [
+    "Have you ever seen a snake at the zoo?"
+   ],
+   "sentence": "The snake slid under the log in the sun.",
+   "hasWriteImg": true,
+   "adultDef": "A snake is a long, thin animal with no legs. It slides along the ground and many snakes live in grass or under logs. Some snakes are tiny and some are very long.",
+   "emoji": "🐍"
+  },
+  {
+   "word": "trip",
+   "segs": [
+    "tr",
+    "i",
+    "p"
+   ],
+   "def": "A trip is when you go somewhere and then come back.",
+   "ask": [
+    "Where would you like to go on a trip?"
+   ],
+   "sentence": "We went on a trip to the beach with Nan.",
+   "hasWriteImg": true,
+   "adultDef": "A trip is when you travel to a place and come back, like a trip to the beach or the zoo. It can be short or long. Trip can also mean to stumble on something, but today we use it for going somewhere.",
+   "emoji": "🧳"
+  },
+  {
+   "word": "grow",
+   "segs": [
+    "gr",
+    "ow"
+   ],
+   "def": "To grow is to get bigger.",
+   "ask": [
+    "What do you want to grow in a garden?"
+   ],
+   "sentence": "We water the seeds so they can grow into flowers.",
+   "hasWriteImg": true,
+   "adultDef": "To grow means to get bigger. Plants grow from seeds when they get water and sunshine, and you grow taller every year. It happens slowly, so you do not see it day to day.",
+   "emoji": "🌱"
+  },
+  {
+   "word": "swing",
+   "segs": [
+    "sw",
+    "i",
+    "ng"
+   ],
+   "def": "A swing is a seat on ropes that moves back and forth.",
+   "ask": [
+    "How high can you swing at the park?"
+   ],
+   "sentence": "I love to swing high at the park.",
+   "hasWriteImg": true,
+   "adultDef": "A swing is a seat that hangs from ropes or chains and moves back and forth. Kids love to swing at the park. To swing also means to move back and forth like a swing.",
+   "emoji": "🛝"
+  }
+ ]
+}

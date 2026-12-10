@@ -1,0 +1,513 @@
+{
+ "id": "s-consonant-sound-s-1-b",
+ "sound": "s",
+ "letter": "",
+ "big": "s",
+ "pure": "../word/audio/six.mp3",
+ "akey": "s",
+ "split": false,
+ "words": [
+  "six",
+  "ask",
+  "slide",
+  "soft",
+  "spin",
+  "sweet",
+  "scarf"
+ ],
+ "sentences": [
+  "We saw six ducks on the pond.",
+  "I will ask Mum if I can play.",
+  "I went down the slide three times.",
+  "My cat has soft white fur.",
+  "I like to spin on the swing.",
+  "The mango was ripe and very sweet.",
+  "I wore a warm scarf to the footy."
+ ],
+ "example": "six",
+ "exampleHtml": "<b>s</b>ix",
+ "hunt": {
+  "yes": [
+   "six",
+   "ask",
+   "slide",
+   "soft",
+   "spin",
+   "sweet",
+   "scarf",
+   "sun",
+   "sock",
+   "snake"
+  ],
+  "no": {
+   "dog": "no s",
+   "cat": "no s",
+   "pig": "no s",
+   "bed": "no s",
+   "hat": "no s",
+   "bird": "no s",
+   "bag": "no s",
+   "map": "no s"
+  },
+  "graphemes": [
+   "s"
+  ]
+ },
+ "homehunt": [
+  "sock",
+  "sun",
+  "soap",
+  "spoon",
+  "sink"
+ ],
+ "learnt": [
+  "the s sound",
+  "s can be at the start: six, soft",
+  "s works with other letters: slide, spin, sweet, scarf",
+  "s can be in the middle of a word: ask"
+ ],
+ "contrast": {
+  "a": "sh",
+  "b": "s",
+  "aLabel": "sh",
+  "bLabel": "s",
+  "aName": "sh sound",
+  "bName": "s sound",
+  "split": false,
+  "aSound": "../word/audio/ship.mp3",
+  "bSound": "../word/audio/six.mp3",
+  "amouth": "lips pushed forward and rounded, air flows: shhh",
+  "bmouth": "teeth close together, lips spread, a thin hiss: ssss",
+  "note": "Tap a word to hear it. Changing sh to s (or s to sh) makes a different word!",
+  "pairs": [
+   [
+    "ship",
+    "sip"
+   ],
+   [
+    "shell",
+    "sell"
+   ],
+   [
+    "shave",
+    "save"
+   ],
+   [
+    "short",
+    "sort"
+   ]
+  ],
+  "listen": [
+   "ship",
+   "sip",
+   "shell",
+   "sell",
+   "shave",
+   "save",
+   "short",
+   "sort"
+  ],
+  "read": [
+   [
+    "ship",
+    "sip"
+   ],
+   [
+    "shell",
+    "sell"
+   ],
+   [
+    "shave",
+    "save"
+   ]
+  ],
+  "hlA": "sh",
+  "hlB": "s",
+  "bset": [
+   "sip",
+   "sell",
+   "save",
+   "sort"
+  ],
+  "wrongListen": "Listen again… is it a hissing s or a quiet sh? 👂"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the shops…",
+   "stem": "I'm going to the shops and I'm buying",
+   "tip": "Tutor starts: \"I'm going to the shops and I'm buying a sock.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "sock",
+     "say": "a sock"
+    },
+    {
+     "w": "scarf",
+     "say": "a scarf"
+    },
+    {
+     "w": "sandals",
+     "say": "some sandals"
+    },
+    {
+     "w": "spoon",
+     "say": "a spoon"
+    },
+    {
+     "w": "soap",
+     "say": "some soap"
+    },
+    {
+     "w": "sandwich",
+     "say": "a sandwich"
+    },
+    {
+     "w": "sunflower",
+     "say": "a sunflower"
+    },
+    {
+     "w": "snack",
+     "say": "a snack"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🔢",
+     "What are six things you can see right now?"
+    ],
+    [
+     "🔢",
+     "Can you count to six in a funny voice?"
+    ],
+    [
+     "🔢",
+     "What would you do with six balloons?"
+    ]
+   ],
+   [
+    [
+     "🙋",
+     "What would you ask a robot?"
+    ],
+    [
+     "🙋",
+     "Who would you ask if you were lost?"
+    ],
+    [
+     "🙋",
+     "What is the best question you have ever asked?"
+    ]
+   ],
+   [
+    [
+     "🛝",
+     "What is your favourite thing at the playground?"
+    ],
+    [
+     "🛝",
+     "How would you build the tallest slide?"
+    ],
+    [
+     "🛝",
+     "Do you go down the slide fast or slow?"
+    ]
+   ],
+   [
+    [
+     "🧸",
+     "What is the softest thing you own?"
+    ],
+    [
+     "🧸",
+     "What would you make out of something soft?"
+    ],
+    [
+     "🧸",
+     "Do you like soft music or loud music?"
+    ]
+   ],
+   [
+    [
+     "🌀",
+     "What do you like to spin around on?"
+    ],
+    [
+     "🌀",
+     "How many times can you spin without getting dizzy?"
+    ],
+    [
+     "🌀",
+     "What spins at your house?"
+    ]
+   ],
+   [
+    [
+     "🍭",
+     "What is your favourite sweet treat?"
+    ],
+    [
+     "🍭",
+     "What is the sweetest thing you have eaten?"
+    ],
+    [
+     "🍭",
+     "What would you put in a sweet shop?"
+    ]
+   ],
+   [
+    [
+     "🧣",
+     "What colour is your favourite scarf?"
+    ],
+    [
+     "🧣",
+     "When do you need to wear a scarf?"
+    ],
+    [
+     "🧣",
+     "What would you do with a very long scarf?"
+    ]
+   ],
+   [
+    [
+     "☀️",
+     "What do you like to do on a sunny day?"
+    ],
+    [
+     "☀️",
+     "What do you wear in the sun?"
+    ],
+    [
+     "☀️",
+     "Where would you go on a sunny day?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I have a soft toy that I sleep with.",
+   "I can spin around a hundred times without getting dizzy!",
+   "I think a sweet mango is yummy."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": "c-consonant-sound-s-2-b",
+ "nextStory": null,
+ "letterOpts": [
+  "s",
+  "c",
+  "z"
+ ],
+ "guide": {
+  "nonwords": [
+   "sib",
+   "sast",
+   "spum"
+  ],
+  "dictWords": [
+   "six",
+   "soft",
+   "spin"
+  ],
+  "dictSentence": "I spin six soft scarves.",
+  "tricky": [
+   "said",
+   "was",
+   "does"
+  ],
+  "pa": [
+   "/s/ /i/ /x/ → six",
+   "/s/ /o/ /f/ /t/ → soft",
+   "/s/ /p/ /i/ /n/ → spin"
+  ],
+  "mouth": "teeth close together, tongue behind them, a thin hiss: ssss",
+  "keyword": "six",
+  "common": "Mixing up s with sh (sip for ship) or leaving the s out of blends (lide for slide). Make a long hissing snake sound first, then add the next sound.",
+  "endResult": [
+   "read and spell the 7 s words (six, ask, slide, soft, spin, sweet, scarf)",
+   "find s in any decodable reader",
+   "tell sh sound from s sound (ship/sip)",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:six",
+     "wordlab:ask",
+     "wordlab:slide"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the s sound and the keyword six",
+     "Child finds s words and says Child finds s words and says the s makes a hissing sound",
+     "Done the 6 small steps on six, ask and slide"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (soft, spin and sweet are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:soft",
+     "wordlab:spin",
+     "wordlab:sweet",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can tell ship from sip by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the s words and you highlight them. (From Level 2 up. Level 1 prints the s in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:scarf",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "sun",
+   "sock",
+   "sib",
+   "sast"
+  ]
+ },
+ "recapText": "The letter <b>s</b> says <b>s</b>, like in <b>s</b>ix and <b>s</b>oft. It can team up too: <b>s</b>lide, <b>s</b>pin. Tap me to hear it!",
+ "title": "Consonant sound s",
+ "warm": [
+  "running",
+  "getting",
+  "sitting",
+  "stopping",
+  "winning",
+  "clapping"
+ ],
+ "warmNote": "ing words from an earlier lesson",
+ "wotd": "sweet",
+ "purpose": {
+  "mission": "Learn to hear, read and spell the s sound!",
+  "hands": "Today you will learn the secret of the letter s.",
+  "cards": [
+   [
+    "🔢",
+    "You can read and write numbers like <b>six</b> in maths and on signs."
+   ],
+   [
+    "🛝",
+    "You can spell <b>slide</b> and <b>spin</b> when you write about the playground."
+   ],
+   [
+    "🧣",
+    "You can write about winter clothes: a soft <b>scarf</b> for a cold day."
+   ],
+   [
+    "🍬",
+    "You can describe food and treats as <b>sweet</b> or <b>soft</b> in your writing."
+   ]
+  ]
+ },
+ "emoji": {
+  "ask": "🙋",
+  "clapping": "👏",
+  "getting": "🤲",
+  "running": "🏃",
+  "sandals": "🩴",
+  "save": "💰",
+  "scarf": "🧣",
+  "sell": "🏷️",
+  "shave": "🪒",
+  "short": "📏",
+  "sink": "🚰",
+  "sip": "🥤",
+  "sitting": "🪑",
+  "slide": "🛝",
+  "soap": "🧼",
+  "soft": "🧸",
+  "spin": "🌀",
+  "stopping": "🛑",
+  "sweet": "🍬",
+  "winning": "🏆"
+ },
+ "contrastTitle": null
+}

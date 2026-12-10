@@ -1,0 +1,503 @@
+{
+ "id": "dge-ge-b",
+ "sound": "j",
+ "letter": "",
+ "big": "dge / ge",
+ "pure": "../word/audio/badge.mp3",
+ "akey": "j",
+ "split": false,
+ "words": [
+  "hinge",
+  "fridge",
+  "large",
+  "badge",
+  "judge",
+  "strange"
+ ],
+ "sentences": [
+  "The door has a squeaky hinge.",
+  "I put the milk back in the fridge.",
+  "A whale is a very large animal.",
+  "I pinned a gold star badge on my shirt.",
+  "The judge gave first prize to the tallest sunflower.",
+  "It was strange to see a pink cloud."
+ ],
+ "example": "badge",
+ "exampleHtml": "ba<b>dge</b>",
+ "hunt": {
+  "yes": [
+   "hinge",
+   "fridge",
+   "large",
+   "badge",
+   "judge",
+   "strange",
+   "bridge",
+   "edge",
+   "cage",
+   "page"
+  ],
+  "no": {
+   "goat": "hard g",
+   "gift": "hard g",
+   "game": "hard g",
+   "cat": "no j",
+   "dog": "no j",
+   "hat": "no j",
+   "pig": "no j",
+   "bus": "no j"
+  }
+ },
+ "graphemes": [
+  "dge",
+  "ge"
+ ],
+ "homehunt": [
+  "fridge",
+  "badge",
+  "hinge",
+  "bridge",
+  "page"
+ ],
+ "learnt": [
+  "two ways to spell the j sound at the end: dge and ge",
+  "dge comes right after a short vowel (badge, fridge, judge)",
+  "ge comes after a consonant or a long vowel (hinge, large, strange)",
+  "hinge, fridge, large, badge, judge, strange"
+ ],
+ "contrast": {
+  "a": "dge",
+  "b": "ge",
+  "aLabel": "dge",
+  "bLabel": "ge",
+  "aName": "dge",
+  "bName": "ge",
+  "aSound": "../word/audio/badge.mp3",
+  "bSound": "../word/audio/hinge.mp3",
+  "amouth": "dge comes straight after a short vowel: ba-dge",
+  "bmouth": "ge comes after a consonant or a long vowel: hin-ge",
+  "note": "Both spellings say the same sound: j! Use dge right after a short vowel (badge, fridge, judge). Use ge after a consonant (hinge, large, strange) or a long vowel (page).",
+  "pairs": [
+   [
+    "badge",
+    "page"
+   ],
+   [
+    "fridge",
+    "hinge"
+   ],
+   [
+    "judge",
+    "large"
+   ],
+   [
+    "bridge",
+    "strange"
+   ]
+  ],
+  "listen": [
+   "badge",
+   "page",
+   "fridge",
+   "hinge",
+   "judge",
+   "large",
+   "bridge",
+   "strange"
+  ],
+  "bset": [
+   "page",
+   "hinge",
+   "large",
+   "strange"
+  ],
+  "read": [
+   [
+    "badge",
+    "page"
+   ],
+   [
+    "fridge",
+    "hinge"
+   ],
+   [
+    "judge",
+    "large"
+   ]
+  ],
+  "hlA": "dge",
+  "hlB": "ge",
+  "lq": "Listen to the word. Is it spelt with dge or ge?",
+  "rq": "Which word is spelt with ge (and no d)?",
+  "wrongListen": "Listen again… is the vowel before it short, with no other consonant in between? Then use dge! 👂",
+  "wrongRead": "Look at the letters before the ending. Is there a d in front of the ge?",
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm opening the fridge…",
+   "stem": "I'm opening the fridge and I'm taking out",
+   "tip": "Tutor starts: \"I'm opening the fridge and I'm taking out some cheese.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "cheese",
+     "say": "some cheese"
+    },
+    {
+     "w": "egg",
+     "say": "an egg"
+    },
+    {
+     "w": "milk",
+     "say": "some milk"
+    },
+    {
+     "w": "butter",
+     "say": "some butter"
+    },
+    {
+     "w": "cake",
+     "say": "a cake"
+    },
+    {
+     "w": "bottle",
+     "say": "a bottle of juice"
+    },
+    {
+     "w": "melon",
+     "say": "a melon"
+    },
+    {
+     "w": "lemon",
+     "say": "a lemon"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🚪",
+     "What else has a hinge, like a door?"
+    ],
+    [
+     "🚪",
+     "What happens when a hinge is squeaky?"
+    ],
+    [
+     "🚪",
+     "If a door had no hinge, what would happen?"
+    ]
+   ],
+   [
+    [
+     "🧊",
+     "What is your favourite thing to find in the fridge?"
+    ],
+    [
+     "🧊",
+     "What would you keep in a giant fridge?"
+    ],
+    [
+     "🧊",
+     "What do you do when you open the fridge and are not hungry?"
+    ]
+   ],
+   [
+    [
+     "🐘",
+     "What is the largest animal you can think of?"
+    ],
+    [
+     "🐘",
+     "Would you like a large pizza or a small one?"
+    ],
+    [
+     "🐘",
+     "What is the largest thing in your house?"
+    ]
+   ],
+   [
+    [
+     "🏅",
+     "What would you put on a badge?"
+    ],
+    [
+     "🏅",
+     "Have you ever won a badge or a sticker?"
+    ],
+    [
+     "🏅",
+     "If you made a badge for your family, what would it say?"
+    ]
+   ],
+   [
+    [
+     "🧑‍⚖️",
+     "What would you like to be the judge of?"
+    ],
+    [
+     "🧑‍⚖️",
+     "What makes someone a fair judge?"
+    ],
+    [
+     "🧑‍⚖️",
+     "If you were a judge at a cake contest, what cake would win?"
+    ]
+   ],
+   [
+    [
+     "🌉",
+     "Have you ever walked over a bridge?"
+    ],
+    [
+     "🌉",
+     "What do you think is under a bridge?"
+    ],
+    [
+     "🌉",
+     "If you built a bridge, where would it go?"
+    ]
+   ],
+   [
+    [
+     "🤪",
+     "What is something strange you have seen?"
+    ],
+    [
+     "🤪",
+     "What is the strangest food you have tried?"
+    ],
+    [
+     "🤪",
+     "What is a strange dream you remember?"
+    ]
+   ],
+   [
+    [
+     "📄",
+     "What is your favourite page in a book?"
+    ],
+    [
+     "📄",
+     "What would you draw on a blank page?"
+    ],
+    [
+     "📄",
+     "How many pages are in the longest book you have read?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I have a badge on my school bag.",
+   "I like to find snacks in the fridge.",
+   "My fridge is as large as a whole house."
+  ],
+  "lie": 2
+ },
+ "prev": "tch-ch-b",
+ "next": null,
+ "nextStory": "",
+ "letterOpts": [
+  "dge / ge",
+  "ng / nk",
+  "ph / wh"
+ ],
+ "guide": {
+  "nonwords": [
+   "zadge",
+   "vinge",
+   "drenge"
+  ],
+  "dictWords": [
+   "badge",
+   "fridge",
+   "large"
+  ],
+  "dictSentence": "The judge has a large badge.",
+  "tricky": [
+   "said",
+   "they",
+   "come"
+  ],
+  "pa": [
+   "/b/ /a/ /dge/ → badge",
+   "/h/ /i/ /n/ /ge/ → hinge",
+   "/l/ /ar/ /ge/ → large"
+  ],
+  "mouth": "lips pushed a little forward, a short buzzing burst: j",
+  "keyword": "badge",
+  "common": "Spelling the j sound the wrong way, like baj for badge or hindge for hinge. Ask: is the vowel before it short? Then use dge. Is there a consonant before it? Then use ge.",
+  "endResult": [
+   "read and spell the 6 words (hinge, fridge, large, badge, judge, strange)",
+   "find dge / ge in any decodable reader",
+   "tell the words apart and spell them with the right pattern",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:hinge",
+     "wordlab:fridge",
+     "wordlab:large"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the j sound and the keyword badge",
+     "Child finds dge and ge words and says the two spellings make the same sound",
+     "Done the 6 small steps on hinge, fridge and large"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (badge and judge linked below).",
+    "open": [
+     "warmup",
+     "wordlab:badge",
+     "wordlab:judge",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can pick tch or ch (or dge or ge) for the words in the Which Sound? page",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the dge and ge words and you highlight them. (From Level 2 up. Level 1 prints the dge / ge in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:strange",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "bridge",
+   "page",
+   "zadge",
+   "vinge"
+  ]
+ },
+ "recapText": "We spell the <b>j</b> sound at the end of words with <b>dge</b> after a short vowel, like ba<b>dge</b>, or <b>ge</b> after a consonant, like hin<b>ge</b>. Tap me to hear it!",
+ "title": "j (dge / ge)",
+ "warm": [
+  "stretch",
+  "bench",
+  "batch",
+  "couch",
+  "witch",
+  "match"
+ ],
+ "warmNote": "the tch and ch words from the lesson before",
+ "wotd": "fridge",
+ "purpose": {
+  "mission": "Learn two ways to spell the j sound at the end of words!",
+  "hands": "Today you will learn the secret of dge and ge.",
+  "cards": [
+   [
+    "🧊",
+    "You can spell <b>fridge</b> when you write a shopping list."
+   ],
+   [
+    "🏅",
+    "You can read <b>badge</b> and <b>judge</b> at shows, contests and school awards."
+   ],
+   [
+    "🐘",
+    "You can write <b>large</b> to tell how big something is in your stories."
+   ],
+   [
+    "🚪",
+    "You can spell <b>hinge</b> and <b>strange</b> when you write about doors and funny things."
+   ]
+  ]
+ },
+ "emoji": {
+  "hinge": "🚪",
+  "fridge": "🧊",
+  "large": "🐘",
+  "badge": "🏅",
+  "judge": "👩‍⚖️",
+  "strange": "🤪",
+  "bridge": "🌉",
+  "edge": "📐",
+  "cage": "🐦",
+  "page": "📄"
+ },
+ "contrastTitle": null
+}

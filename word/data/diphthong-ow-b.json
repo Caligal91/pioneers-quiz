@@ -1,0 +1,97 @@
+{
+ "target": {
+  "letter": "ow",
+  "name": "ow",
+  "sound": "../word/audio/clown.mp3",
+  "letters": [
+   "ow"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "brown",
+   "segs": [
+    "b",
+    "r",
+    "ow",
+    "n"
+   ],
+   "def": "Brown is the colour of chocolate and tree trunks.",
+   "ask": [
+    "What brown things can you see in your house?"
+   ],
+   "sentence": "My brown dog loves to chase the ball.",
+   "hasWriteImg": true,
+   "adultDef": "Brown is a colour. Chocolate, mud and the trunk of a tree are all brown. It is a warm colour that you can make by mixing other paint colours together.",
+   "emoji": "🟤"
+  },
+  {
+   "word": "clown",
+   "segs": [
+    "c",
+    "l",
+    "ow",
+    "n"
+   ],
+   "def": "A clown is a funny person in bright clothes who makes people laugh.",
+   "ask": [
+    "What funny thing would a clown do at a party?"
+   ],
+   "sentence": "The clown made everyone laugh at the party.",
+   "hasWriteImg": true,
+   "adultDef": "A clown is a performer who wears bright clothes, a red nose and big shoes. Clowns do funny tricks to make people laugh at parties and at the circus. Some clowns juggle or twist balloons into animals.",
+   "emoji": "🤡"
+  },
+  {
+   "word": "down",
+   "segs": [
+    "d",
+    "ow",
+    "n"
+   ],
+   "def": "Down means towards the ground, or to a lower place.",
+   "ask": [
+    "What can you slide down at the playground?"
+   ],
+   "sentence": "We ran down the hill to the beach.",
+   "hasWriteImg": true,
+   "adultDef": "Down is the opposite of up. When you go down the stairs or down a slide, you move to a lower place. It also tells us which way something falls, like rain falling down from the clouds.",
+   "emoji": "⬇️"
+  },
+  {
+   "word": "growl",
+   "segs": [
+    "g",
+    "r",
+    "ow",
+    "l"
+   ],
+   "def": "A growl is a low, rumbling sound that an animal makes.",
+   "ask": [
+    "Which animal can you think of that growls?"
+   ],
+   "sentence": "The big dog gave a low growl.",
+   "hasWriteImg": true,
+   "adultDef": "A growl is a deep, rumbling noise. Dogs, bears and lions growl in their throats. A person can growl too, when they are pretending to be a grumpy monster!",
+   "emoji": "🐻"
+  },
+  {
+   "word": "crown",
+   "segs": [
+    "c",
+    "r",
+    "ow",
+    "n"
+   ],
+   "def": "A crown is a gold hat with jewels that a king or queen wears.",
+   "ask": [
+    "If you wore a crown for a day, what would you do?"
+   ],
+   "sentence": "The king wore a gold crown on his head.",
+   "hasWriteImg": true,
+   "adultDef": "A crown is a special hat made of gold or silver, often with jewels. Kings and queens wear crowns on important days. Children love to make paper crowns at parties and in craft time.",
+   "emoji": "👑"
+  }
+ ]
+}

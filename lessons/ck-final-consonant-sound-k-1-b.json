@@ -1,0 +1,509 @@
+{
+ "id": "ck-final-consonant-sound-k-1-b",
+ "sound": "ck",
+ "letter": "",
+ "big": "ck",
+ "pure": "../word/audio/duck.mp3",
+ "akey": "ck",
+ "split": false,
+ "words": [
+  "check",
+  "track",
+  "back",
+  "duck",
+  "sick",
+  "snack",
+  "clock"
+ ],
+ "sentences": [
+  "Please check that your bag is shut.",
+  "The train ran along the track.",
+  "I put my bag on my back.",
+  "A duck swam on the pond.",
+  "I felt sick, so I stayed home.",
+  "We had a snack after school.",
+  "The clock on the wall said four."
+ ],
+ "example": "duck",
+ "exampleHtml": "du<b>ck</b>",
+ "hunt": {
+  "yes": [
+   "check",
+   "track",
+   "back",
+   "duck",
+   "sick",
+   "snack",
+   "clock",
+   "sock",
+   "rock",
+   "truck"
+  ],
+  "no": {
+   "dog": "no ck",
+   "sun": "no ck",
+   "pig": "no ck",
+   "bed": "no ck",
+   "hat": "no ck",
+   "fish": "no ck",
+   "map": "no ck",
+   "bus": "no ck"
+  },
+  "graphemes": [
+   "ck"
+  ]
+ },
+ "homehunt": [
+  "clock",
+  "sock",
+  "duck",
+  "truck",
+  "brick"
+ ],
+ "learnt": [
+  "the ck at the end says k",
+  "ck comes right after a short vowel",
+  "check, track, back, duck, sick, snack, clock",
+  "k or ck? (leak → lick)"
+ ],
+ "contrast": {
+  "a": "k",
+  "b": "ck",
+  "aLabel": "k",
+  "bLabel": "ck",
+  "aName": "k (after a long vowel)",
+  "bName": "ck (after a short vowel)",
+  "split": false,
+  "aSound": "../word/audio/leak.mp3",
+  "bSound": "../word/audio/duck.mp3",
+  "amouth": "the back of your tongue pops up: k, after a long vowel",
+  "bmouth": "the same k pop, but right after a short vowel: ck",
+  "note": "Tap a word to hear it. After a short vowel at the end of a word we use ck (back, duck). After a long vowel we use just k (leak, week).",
+  "pairs": [
+   [
+    "leak",
+    "lick"
+   ],
+   [
+    "peak",
+    "pick"
+   ],
+   [
+    "beak",
+    "back"
+   ],
+   [
+    "seek",
+    "sick"
+   ]
+  ],
+  "listen": [
+   "leak",
+   "lick",
+   "peak",
+   "pick",
+   "beak",
+   "back",
+   "seek",
+   "sick"
+  ],
+  "read": [
+   [
+    "leak",
+    "lick"
+   ],
+   [
+    "peak",
+    "pick"
+   ],
+   [
+    "beak",
+    "back"
+   ]
+  ],
+  "hlA": "(ea|ee)k",
+  "hlB": "ck",
+  "bset": [
+   "lick",
+   "pick",
+   "back",
+   "sick"
+  ],
+  "lq": "Listen to the word. Is the vowel long (says its name) or short?",
+  "rq": "Which word has the ck after a short vowel?",
+  "wrongListen": "Listen again… is the vowel long or short? 👂",
+  "wrongRead": "Look at the end. Is it ck or just k?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a picnic…",
+   "stem": "I'm going on a picnic and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a picnic and I'm taking a snack.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "snack",
+     "say": "a snack"
+    },
+    {
+     "w": "cake",
+     "say": "some cake"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "bike",
+     "say": "a bike"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    },
+    {
+     "w": "clock",
+     "say": "a clock"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "✅",
+     "What do you check before you go to school?"
+    ],
+    [
+     "✅",
+     "How do you check your work?"
+    ],
+    [
+     "✅",
+     "What would you check before a long trip?"
+    ]
+   ],
+   [
+    [
+     "🚂",
+     "Would you like to ride a train on a track?"
+    ],
+    [
+     "🚂",
+     "Where would a train track take you?"
+    ],
+    [
+     "🚂",
+     "What do you see along a train track?"
+    ]
+   ],
+   [
+    [
+     "🎒",
+     "What do you carry on your back?"
+    ],
+    [
+     "🎒",
+     "What is in your school bag?"
+    ],
+    [
+     "🎒",
+     "Would you like to carry a backpack on a hike?"
+    ]
+   ],
+   [
+    [
+     "🦆",
+     "What do ducks like to do?"
+    ],
+    [
+     "🦆",
+     "What sound does a duck make?"
+    ],
+    [
+     "🦆",
+     "If you had a pet duck, what would you call it?"
+    ]
+   ],
+   [
+    [
+     "🤒",
+     "What do you do when you feel sick?"
+    ],
+    [
+     "🤒",
+     "What helps you feel better?"
+    ],
+    [
+     "🤒",
+     "What is your favourite thing to do when you stay home?"
+    ]
+   ],
+   [
+    [
+     "🍎",
+     "What is your favourite snack?"
+    ],
+    [
+     "🍎",
+     "What snack would you pack for a picnic?"
+    ],
+    [
+     "🍎",
+     "Do you like sweet snacks or salty snacks?"
+    ]
+   ],
+   [
+    [
+     "⏰",
+     "What time do you get up?"
+    ],
+    [
+     "⏰",
+     "Where is the clock at your house?"
+    ],
+    [
+     "⏰",
+     "What would you do with an extra hour on the clock?"
+    ]
+   ],
+   [
+    [
+     "🚚",
+     "What would you carry in a big truck?"
+    ],
+    [
+     "🚚",
+     "Have you ever seen a really big truck?"
+    ],
+    [
+     "🚚",
+     "What sound does a truck make?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I have a clock on my bedroom wall.",
+   "I saw a duck driving a truck down the road!",
+   "I like to eat a snack after school."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": "g-final-consonant-sound-j-2-b",
+ "nextStory": null,
+ "letterOpts": [
+  "ck",
+  "k",
+  "c"
+ ],
+ "guide": {
+  "nonwords": [
+   "zick",
+   "fack",
+   "vuck"
+  ],
+  "dictWords": [
+   "back",
+   "duck",
+   "clock"
+  ],
+  "dictSentence": "The duck sat on the clock.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/d/ /u/ /ck/ → duck",
+   "/b/ /a/ /ck/ → back",
+   "/s/ /n/ /a/ /ck/ → snack"
+  ],
+  "mouth": "the back of your tongue pops up against the roof of your mouth: k",
+  "keyword": "duck",
+  "common": "Spelling the end with just k (duk for duck, bak for back) or using c alone (sic for sick). Short vowel, then a k sound at the end? Use ck.",
+  "endResult": [
+   "read and spell the 7 ck words (check, track, back, duck, sick, snack, clock)",
+   "find ck in any decodable reader",
+   "tell k (after a long vowel) from ck (after a short vowel) (leak/lick)",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:check",
+     "wordlab:track",
+     "wordlab:back"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the ck sound and the keyword duck",
+     "Child finds ck words and says Child finds ck words and says ck comes after a short vowel",
+     "Done the 6 small steps on check, track and back"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (duck, sick and snack are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:duck",
+     "wordlab:sick",
+     "wordlab:snack",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can tell leak from lick by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ck words and you highlight them. (From Level 2 up. Level 1 prints the ck in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:clock",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "sock",
+   "truck",
+   "zick",
+   "fack"
+  ]
+ },
+ "recapText": "We spell the <b>k</b> sound at the end of a short-vowel word with <b>ck</b>, like in du<b>ck</b>. Tap me to hear it!",
+ "title": "Final ck (k)",
+ "warm": [
+  "ice",
+  "face",
+  "price",
+  "pencil",
+  "city",
+  "space"
+ ],
+ "warmNote": "soft c words from the lesson before",
+ "wotd": "duck",
+ "purpose": {
+  "mission": "Learn to spell the k sound at the end of a word!",
+  "hands": "Today you will learn the secret of ck.",
+  "cards": [
+   [
+    "🦆",
+    "You can spell <b>duck</b> in animal and pond stories."
+   ],
+   [
+    "🚂",
+    "You can read <b>track</b> and <b>clock</b> on signs and in stories about trains and time."
+   ],
+   [
+    "🍎",
+    "You can write about food: a healthy <b>snack</b> and a <b>check</b> on your lunch list."
+   ],
+   [
+    "🎒",
+    "You can spell <b>back</b> and <b>sick</b> when you write your news and notes."
+   ]
+  ]
+ },
+ "emoji": {
+  "back": "🎒",
+  "beak": "🐦",
+  "city": "🏙️",
+  "face": "😀",
+  "ice": "🧊",
+  "leak": "💧",
+  "lick": "👅",
+  "peak": "🏔️",
+  "pick": "🤏",
+  "price": "💲",
+  "seek": "🔍",
+  "sick": "🤒",
+  "space": "🚀"
+ },
+ "contrastTitle": null
+}

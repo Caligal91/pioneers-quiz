@@ -1,0 +1,498 @@
+{
+ "id": "long-e-ea-b",
+ "sound": "long e",
+ "letter": "e",
+ "big": "ea",
+ "pure": "g-long-e.mp3",
+ "akey": "longe",
+ "split": false,
+ "words": [
+  "read",
+  "team",
+  "peach",
+  "cream",
+  "seal",
+  "beak",
+  "teach"
+ ],
+ "sentences": [
+  "I like to read a book before bed.",
+  "Our team won the game on Saturday.",
+  "I ate a juicy peach for lunch.",
+  "We had cream and jam on our scones.",
+  "We saw a seal at the beach.",
+  "The bird picked up a seed with its beak.",
+  "Mum will teach me how to ride a bike."
+ ],
+ "example": "peach",
+ "exampleHtml": "p<b>ea</b>ch",
+ "hunt": {
+  "yes": [
+   "read",
+   "team",
+   "peach",
+   "cream",
+   "seal",
+   "beak",
+   "teach",
+   "beach",
+   "leaf",
+   "eat"
+  ],
+  "no": {
+   "head": "ea says short e",
+   "bread": "ea says short e",
+   "cat": "short a",
+   "pig": "short i",
+   "dog": "short o",
+   "cup": "short u",
+   "bed": "short e",
+   "hat": "short a"
+  },
+  "graphemes": [
+   "ea"
+  ]
+ },
+ "homehunt": [
+  "peach",
+  "cream",
+  "tea",
+  "leaf",
+  "beach ball"
+ ],
+ "learnt": [
+  "the long e sound",
+  "the letters e and a work together to say the long e: ea",
+  "read, team, peach, cream, seal, beak, teach",
+  "short e or long e? (pet → peat)"
+ ],
+ "contrast": {
+  "a": "e",
+  "b": "ea",
+  "aLabel": "e",
+  "bLabel": "ea",
+  "aName": "short e",
+  "bName": "long e",
+  "split": false,
+  "aSound": "../vowels/g-short-e.mp3",
+  "bSound": "../vowels/g-long-e.mp3",
+  "amouth": "mouth a little open, like a small smile: eh",
+  "bmouth": "a wide smile, like saying cheese: eee",
+  "note": "Tap a word to hear it. Adding the letter a next to the e changes the whole word!",
+  "pairs": [
+   [
+    "pet",
+    "peat"
+   ],
+   [
+    "met",
+    "meat"
+   ],
+   [
+    "men",
+    "mean"
+   ],
+   [
+    "set",
+    "seat"
+   ]
+  ],
+  "listen": [
+   "pet",
+   "peat",
+   "met",
+   "meat",
+   "men",
+   "mean",
+   "set",
+   "seat"
+  ],
+  "read": [
+   [
+    "bet",
+    "beat"
+   ],
+   [
+    "sell",
+    "seal"
+   ],
+   [
+    "pen",
+    "pea"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the beach…",
+   "stem": "I'm going to the beach and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the beach and I'm taking a peach.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "peach",
+     "say": "a peach"
+    },
+    {
+     "w": "cream",
+     "say": "some sun cream"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "cup",
+     "say": "a cup"
+    },
+    {
+     "w": "boat",
+     "say": "a boat"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "📖",
+     "What is the best book you have read?"
+    ],
+    [
+     "📖",
+     "Where do you like to read?"
+    ],
+    [
+     "📖",
+     "What would you like to read next?"
+    ]
+   ],
+   [
+    [
+     "👥",
+     "What team would you like to be on?"
+    ],
+    [
+     "👥",
+     "What do you like about working in a team?"
+    ],
+    [
+     "👥",
+     "What game do you like to play in a team?"
+    ]
+   ],
+   [
+    [
+     "🍑",
+     "Do you like peaches? What other fruit do you like?"
+    ],
+    [
+     "🍑",
+     "What is the juiciest fruit you have eaten?"
+    ],
+    [
+     "🍑",
+     "Would you rather eat a peach or an apple?"
+    ]
+   ],
+   [
+    [
+     "🍦",
+     "What do you like to put cream on?"
+    ],
+    [
+     "🍦",
+     "What is your favourite ice cream flavour?"
+    ],
+    [
+     "🍦",
+     "What would a cream-coloured cat look like?"
+    ]
+   ],
+   [
+    [
+     "🦭",
+     "What do you know about seals?"
+    ],
+    [
+     "🦭",
+     "Would you like to see a seal at the zoo or the beach?"
+    ],
+    [
+     "🦭",
+     "How do you think a seal swims so well?"
+    ]
+   ],
+   [
+    [
+     "🐦",
+     "What kind of bird has the biggest beak?"
+    ],
+    [
+     "🐦",
+     "What do birds use their beaks for?"
+    ],
+    [
+     "🐦",
+     "If you had a beak, what would you do with it?"
+    ]
+   ],
+   [
+    [
+     "🧑‍🏫",
+     "What would you like to teach someone?"
+    ],
+    [
+     "🧑‍🏫",
+     "Who taught you to ride a bike or swim?"
+    ],
+    [
+     "🧑‍🏫",
+     "What is the best thing a teacher has taught you?"
+    ]
+   ],
+   [
+    [
+     "🏖️",
+     "What do you like to do at the beach?"
+    ],
+    [
+     "🏖️",
+     "What would you build in the sand?"
+    ],
+    [
+     "🏖️",
+     "What shells or things have you found at the beach?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I love to read a book before bed.",
+   "I once met a seal that could talk!",
+   "My favourite fruit is a juicy peach."
+  ],
+  "lie": 1
+ },
+ "prev": "long-e-ee-b",
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "ea",
+  "ee",
+  "y"
+ ],
+ "guide": {
+  "nonwords": [
+   "zeam",
+   "veap",
+   "jeach"
+  ],
+  "dictWords": [
+   "team",
+   "seal",
+   "beak"
+  ],
+  "dictSentence": "The team saw a seal with a beak.",
+  "tricky": [
+   "said",
+   "they",
+   "you"
+  ],
+  "pa": [
+   "/t/ /ee/ /m/ → team",
+   "/s/ /ee/ /l/ → seal",
+   "/b/ /ee/ /k/ → beak"
+  ],
+  "mouth": "a wide smile, like saying cheese: eee",
+  "keyword": "peach",
+  "common": "Reading ea words as short e (pet for peat), or spelling the long e with just e (tem for team). Point to the two letters: e and a work together to say the long e.",
+  "endResult": [
+   "read and spell the 7 long e words (read, team, peach, cream, seal, beak, teach)",
+   "find ea in any decodable reader",
+   "tell short e from long e (pet/peat)",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:read",
+     "wordlab:team",
+     "wordlab:peach"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long e sound and the keyword peach",
+     "Child finds ea words and says the letters e and a work together to say the long e",
+     "Done the 6 small steps on read, team and peach"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (cream, seal, beak and teach are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:cream",
+     "wordlab:seal",
+     "wordlab:beak",
+     "wordlab:teach",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can tell pet from peat by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ea words and you highlight them. (From Level 2 up. Level 1 prints the ea in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:seal",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "beach",
+   "leaf",
+   "zeam",
+   "veap"
+  ]
+ },
+ "recapText": "We spell the <b>long e</b> sound with <b>ea</b>, like in p<b>ea</b>ch. Tap me to hear it!",
+ "title": "Long e (ea)",
+ "warm": [
+  "seed",
+  "screen",
+  "feet",
+  "teeth",
+  "sweet",
+  "creek"
+ ],
+ "warmNote": "ee words from the lesson before",
+ "wotd": "peach",
+ "purpose": {
+  "mission": "Learn another way to spell the long e!",
+  "hands": "Today you will learn the secret of ea.",
+  "cards": [
+   [
+    "🍑",
+    "It is hiding in yummy words: <b>peach</b> and <b>cream</b>!"
+   ],
+   [
+    "📖",
+    "You can spell <b>read</b> and <b>teach</b> when you write about school and books."
+   ],
+   [
+    "🦭",
+    "You can spell <b>seal</b> and <b>beak</b> in your animal reports."
+   ],
+   [
+    "👥",
+    "You can write <b>team</b> in your sports notes and stories."
+   ]
+  ]
+ },
+ "emoji": {
+  "read": "📖",
+  "team": "👥",
+  "peach": "🍑",
+  "cream": "🍦",
+  "seal": "🦭",
+  "beak": "🐦",
+  "teach": "🧑‍🏫",
+  "beach": "🏖️",
+  "leaf": "🍃",
+  "eat": "🍴",
+  "head": "🙂",
+  "bread": "🍞",
+  "book": "📓"
+ },
+ "contrastTitle": null
+}

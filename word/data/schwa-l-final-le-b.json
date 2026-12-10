@@ -1,0 +1,133 @@
+{
+ "target": {
+  "letter": "le",
+  "name": "final -le",
+  "sound": "../word/audio/apple.mp3",
+  "letters": [
+   "le"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "apple",
+   "segs": [
+    "a",
+    "pp",
+    "le"
+   ],
+   "def": "An apple is a round fruit that grows on a tree.",
+   "ask": [
+    "What colour is your favourite apple?"
+   ],
+   "sentence": "I ate a red apple for lunch.",
+   "hasWriteImg": true,
+   "adultDef": "An apple is a round fruit with a firm skin and a core in the middle. Apples can be red, green or yellow. They grow on apple trees.",
+   "emoji": "🍎"
+  },
+  {
+   "word": "bubble",
+   "segs": [
+    "b",
+    "u",
+    "bb",
+    "le"
+   ],
+   "def": "A bubble is a thin ball of soap or water filled with air.",
+   "ask": [
+    "How big a bubble can you blow?"
+   ],
+   "sentence": "I blew a big bubble in the garden.",
+   "hasWriteImg": true,
+   "adultDef": "A bubble is a thin ball of liquid with air inside it. You can blow bubbles with soap. A bubble goes pop when it touches something.",
+   "emoji": "🫧"
+  },
+  {
+   "word": "jungle",
+   "segs": [
+    "j",
+    "u",
+    "n",
+    "g",
+    "le"
+   ],
+   "def": "A jungle is a thick forest where it is hot and wet.",
+   "ask": [
+    "What animals live in a jungle?"
+   ],
+   "sentence": "A monkey swings through the jungle.",
+   "hasWriteImg": true,
+   "adultDef": "A jungle is a thick forest with lots of tall trees and plants. It is usually hot and wet. Many animals and birds live in a jungle.",
+   "emoji": "🌴"
+  },
+  {
+   "word": "little",
+   "segs": [
+    "l",
+    "i",
+    "tt",
+    "le"
+   ],
+   "def": "Little means small in size.",
+   "ask": [
+    "What is something little that you like?"
+   ],
+   "sentence": "The little duck swam across the pond.",
+   "hasWriteImg": true,
+   "adultDef": "Little means small, or not big. A kitten is little and a lion is big. The opposite of little is big.",
+   "emoji": "🐥"
+  },
+  {
+   "word": "middle",
+   "segs": [
+    "m",
+    "i",
+    "dd",
+    "le"
+   ],
+   "def": "The middle is the part in the centre.",
+   "ask": [
+    "What is in the middle of your hand?"
+   ],
+   "sentence": "Please sit in the middle of the mat.",
+   "hasWriteImg": true,
+   "adultDef": "The middle is the part that is the same distance from each edge or end. In a line of three, the second one is in the middle. The middle is also called the centre.",
+   "emoji": "🎯"
+  },
+  {
+   "word": "puzzle",
+   "segs": [
+    "p",
+    "u",
+    "zz",
+    "le"
+   ],
+   "def": "A puzzle is a game where you fit pieces together or work something out.",
+   "ask": [
+    "Do you like to do puzzles?"
+   ],
+   "sentence": "We did a big puzzle on the floor.",
+   "hasWriteImg": true,
+   "adultDef": "A puzzle is a game or a problem that you work out. A jigsaw puzzle has pieces that fit together to make a picture. Puzzles make you think.",
+   "emoji": "🧩"
+  },
+  {
+   "word": "simple",
+   "segs": [
+    "s",
+    "i",
+    "m",
+    "p",
+    "le"
+   ],
+   "def": "Simple means easy and not hard to do.",
+   "ask": [
+    "What is a simple game to play?"
+   ],
+   "sentence": "This game is simple and easy to learn.",
+   "hasWriteImg": true,
+   "adultDef": "Simple means easy to understand or to do. A simple game has only a few rules. The opposite of simple is hard.",
+   "emoji": "👍"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "target": {
+  "letter": "c",
+  "name": "final c",
+  "sound": "../word/audio/music.mp3",
+  "letters": [
+   "c"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "magic",
+   "segs": [
+    "m",
+    "a",
+    "g",
+    "i",
+    "c"
+   ],
+   "def": "Magic is the make-believe power to do amazing tricks.",
+   "ask": [
+    "What magic trick would you like to do?"
+   ],
+   "sentence": "The magic show was so much fun.",
+   "hasWriteImg": true,
+   "adultDef": "Magic is the make-believe power to make amazing things happen. A magician does tricks that seem like magic. We read about magic in stories.",
+   "emoji": "✨"
+  },
+  {
+   "word": "music",
+   "segs": [
+    "m",
+    "u",
+    "s",
+    "i",
+    "c"
+   ],
+   "def": "Music is sounds put together to sing or play.",
+   "ask": [
+    "What music do you like to listen to?"
+   ],
+   "sentence": "We sing along to music in class.",
+   "hasWriteImg": true,
+   "adultDef": "Music is sounds that are put together to make songs and tunes. We can sing it or play it on instruments. Music can make us feel happy or calm.",
+   "emoji": "🎵"
+  },
+  {
+   "word": "disc",
+   "segs": [
+    "d",
+    "i",
+    "s",
+    "c"
+   ],
+   "def": "A disc is a flat, round object.",
+   "ask": [
+    "What can you do with a disc?"
+   ],
+   "sentence": "I threw the disc across the park.",
+   "hasWriteImg": true,
+   "adultDef": "A disc is a flat, round shape like a plate or a coin. A throwing disc flies through the air. Some discs hold music or movies.",
+   "emoji": "🥏"
+  },
+  {
+   "word": "toxic",
+   "segs": [
+    "t",
+    "o",
+    "x",
+    "i",
+    "c"
+   ],
+   "def": "Toxic means poisonous and bad for you.",
+   "ask": [
+    "Who can tell you if something is toxic?"
+   ],
+   "sentence": "Do not drink toxic liquids.",
+   "hasWriteImg": true,
+   "adultDef": "Toxic means poisonous, so it can make people or animals sick. Some cleaning products are toxic. We keep toxic things away from small children.",
+   "emoji": "☠️"
+  },
+  {
+   "word": "tonic",
+   "segs": [
+    "t",
+    "o",
+    "n",
+    "i",
+    "c"
+   ],
+   "def": "A tonic is a drink that helps you feel well and strong.",
+   "ask": [
+    "When might someone drink a tonic?"
+   ],
+   "sentence": "Grandpa drank a tonic with his lunch.",
+   "hasWriteImg": true,
+   "adultDef": "A tonic is a drink or medicine that is meant to help someone feel well and strong. It is also the name of a fizzy drink. Tonic is said with the stress on the first part.",
+   "emoji": "🥤"
+  },
+  {
+   "word": "fabric",
+   "segs": [
+    "f",
+    "a",
+    "b",
+    "r",
+    "i",
+    "c"
+   ],
+   "def": "Fabric is cloth that clothes and curtains are made from.",
+   "ask": [
+    "What fabric is your shirt made from?"
+   ],
+   "sentence": "Mum chose soft fabric for the dress.",
+   "hasWriteImg": true,
+   "adultDef": "Fabric is cloth made by weaving or knitting threads together. Cotton and wool are fabrics. We use fabric to make clothes, curtains and bags.",
+   "emoji": "🧵"
+  },
+  {
+   "word": "picnic",
+   "segs": [
+    "p",
+    "i",
+    "c",
+    "n",
+    "i",
+    "c"
+   ],
+   "def": "A picnic is a meal you eat outside.",
+   "ask": [
+    "Where would you like to have a picnic?"
+   ],
+   "sentence": "We had a picnic by the river.",
+   "hasWriteImg": true,
+   "adultDef": "A picnic is a meal that people pack and eat outside, often in a park. We lay a rug on the grass. A picnic basket holds the food.",
+   "emoji": "🧺"
+  }
+ ]
+}

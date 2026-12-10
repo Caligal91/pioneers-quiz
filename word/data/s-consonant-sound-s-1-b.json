@@ -1,0 +1,131 @@
+{
+ "target": {
+  "letter": "s",
+  "name": "s",
+  "sound": "../word/audio/six.mp3",
+  "letters": [
+   "s"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "six",
+   "segs": [
+    "s",
+    "i",
+    "x"
+   ],
+   "def": "Six is the number that comes after five.",
+   "ask": [
+    "What can you count to six with?"
+   ],
+   "sentence": "We saw six ducks on the pond.",
+   "hasWriteImg": true,
+   "adultDef": "Six is a number. It comes after five and before seven. Half a dozen is six.",
+   "emoji": ""
+  },
+  {
+   "word": "ask",
+   "segs": [
+    "a",
+    "s",
+    "k"
+   ],
+   "def": "Ask means you say something to find out an answer.",
+   "ask": [
+    "What would you like to ask your teacher?"
+   ],
+   "sentence": "I will ask Mum if I can play.",
+   "hasWriteImg": true,
+   "adultDef": "To ask is to say a question out loud so someone can answer. We use a question mark when we write it. The s in ask comes in the middle of the word.",
+   "emoji": "🙋"
+  },
+  {
+   "word": "slide",
+   "segs": [
+    "s",
+    "l",
+    "i",
+    "d",
+    "e"
+   ],
+   "def": "A slide is a smooth playground ramp you go down.",
+   "ask": [
+    "Do you like going down the slide?"
+   ],
+   "sentence": "I went down the slide three times.",
+   "hasWriteImg": true,
+   "adultDef": "A slide is a long, smooth ramp at the playground. You climb up the steps and slide down. To slide also means to glide smoothly.",
+   "emoji": "🛝"
+  },
+  {
+   "word": "soft",
+   "segs": [
+    "s",
+    "o",
+    "f",
+    "t"
+   ],
+   "def": "Soft means gentle and nice to touch, not hard.",
+   "ask": [
+    "What is the softest thing you know?"
+   ],
+   "sentence": "My cat has soft white fur.",
+   "hasWriteImg": true,
+   "adultDef": "Something soft is gentle to touch, like a pillow or a puppy's fur. The opposite of soft is hard. Soft can also mean quiet, like a soft voice.",
+   "emoji": "🧸"
+  },
+  {
+   "word": "spin",
+   "segs": [
+    "s",
+    "p",
+    "i",
+    "n"
+   ],
+   "def": "Spin means to turn around and around.",
+   "ask": [
+    "Can you spin around three times?"
+   ],
+   "sentence": "I like to spin on the swing.",
+   "hasWriteImg": true,
+   "adultDef": "To spin is to turn around and around quickly. A top can spin and so can a dancer. When you spin too much you might feel dizzy!",
+   "emoji": "🌀"
+  },
+  {
+   "word": "sweet",
+   "segs": [
+    "s",
+    "w",
+    "ee",
+    "t"
+   ],
+   "def": "Sweet means tasting like sugar or honey.",
+   "ask": [
+    "What is your favourite sweet treat?"
+   ],
+   "sentence": "The mango was ripe and very sweet.",
+   "hasWriteImg": true,
+   "adultDef": "Sweet is how sugar, honey and ripe fruit taste. People also say sweet when someone is kind. The opposite of sweet is sour.",
+   "emoji": "🍬"
+  },
+  {
+   "word": "scarf",
+   "segs": [
+    "s",
+    "c",
+    "ar",
+    "f"
+   ],
+   "def": "A scarf is a long piece of cloth you wear around your neck.",
+   "ask": [
+    "When do you wear a scarf?"
+   ],
+   "sentence": "I wore a warm scarf to the footy.",
+   "hasWriteImg": true,
+   "adultDef": "A scarf is a long piece of cloth that keeps your neck warm. People wear one in cold weather. Scarves can be knitted from wool.",
+   "emoji": "🧣"
+  }
+ ]
+}

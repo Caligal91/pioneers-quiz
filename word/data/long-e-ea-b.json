@@ -1,0 +1,126 @@
+{
+ "target": {
+  "letter": "ea",
+  "name": "long e",
+  "sound": "../vowels/g-long-e.mp3",
+  "letters": [
+   "ea"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "read",
+   "segs": [
+    "r",
+    "ea",
+    "d"
+   ],
+   "def": "To read is to look at words and know what they say.",
+   "ask": [
+    "What is the best book you have read?"
+   ],
+   "sentence": "I like to read a book before bed.",
+   "hasWriteImg": true,
+   "adultDef": "To read means to look at the letters and say or understand the words. We read books, signs and messages. When it sounds like 'reed' it means now, and when it sounds like 'red' it means you did it before.",
+   "emoji": "📖"
+  },
+  {
+   "word": "team",
+   "segs": [
+    "t",
+    "ea",
+    "m"
+   ],
+   "def": "A team is a group of people who play or work together.",
+   "ask": [
+    "What team would you like to be on?"
+   ],
+   "sentence": "Our team won the game on Saturday.",
+   "hasWriteImg": true,
+   "adultDef": "A team is a group of people who work or play together to reach the same goal. There are sports teams and class teams. Good team players help each other and share.",
+   "emoji": "👥"
+  },
+  {
+   "word": "peach",
+   "segs": [
+    "p",
+    "ea",
+    "ch"
+   ],
+   "def": "A peach is a soft, juicy, round fruit with a fuzzy skin.",
+   "ask": [
+    "Do you like peaches?"
+   ],
+   "sentence": "I ate a juicy peach for lunch.",
+   "hasWriteImg": true,
+   "adultDef": "A peach is a sweet, juicy fruit that grows on a tree. It has soft, fuzzy skin and a big stone in the middle. Peaches are orange, yellow and a bit pink.",
+   "emoji": "🍑"
+  },
+  {
+   "word": "cream",
+   "segs": [
+    "c",
+    "r",
+    "ea",
+    "m"
+   ],
+   "def": "Cream is the thick, creamy part of milk.",
+   "ask": [
+    "What do you like to put cream on?"
+   ],
+   "sentence": "We had cream and jam on our scones.",
+   "hasWriteImg": true,
+   "adultDef": "Cream is the thick, rich part of milk that rises to the top. We can whip it to make it fluffy. People put cream on cakes, fruit and scones.",
+   "emoji": "🍦"
+  },
+  {
+   "word": "seal",
+   "segs": [
+    "s",
+    "ea",
+    "l"
+   ],
+   "def": "A seal is a sea animal with flippers that swims and eats fish.",
+   "ask": [
+    "What do you know about seals?"
+   ],
+   "sentence": "We saw a seal at the beach.",
+   "hasWriteImg": true,
+   "adultDef": "A seal is an animal that lives in and near the sea. It has flippers for swimming and smooth skin. Seals eat fish and sometimes rest on rocks or the beach.",
+   "emoji": "🦭"
+  },
+  {
+   "word": "beak",
+   "segs": [
+    "b",
+    "ea",
+    "k"
+   ],
+   "def": "A beak is the hard, pointy part of a bird's mouth.",
+   "ask": [
+    "What do birds use their beaks for?"
+   ],
+   "sentence": "The bird picked up a seed with its beak.",
+   "hasWriteImg": true,
+   "adultDef": "A beak is the hard, pointed part of a bird's mouth. Birds use their beaks to eat, to build nests and to clean their feathers. Different birds have different shaped beaks.",
+   "emoji": "🐦"
+  },
+  {
+   "word": "teach",
+   "segs": [
+    "t",
+    "ea",
+    "ch"
+   ],
+   "def": "To teach is to show someone how to do something.",
+   "ask": [
+    "What would you like to teach someone?"
+   ],
+   "sentence": "Mum will teach me how to ride a bike.",
+   "hasWriteImg": true,
+   "adultDef": "To teach means to show or tell someone how to do something so they can learn. A teacher teaches at school. A friend or a grown-up can teach you things too, like how to ride a bike.",
+   "emoji": "🧑‍🏫"
+  }
+ ]
+}

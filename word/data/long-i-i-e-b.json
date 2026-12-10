@@ -1,0 +1,117 @@
+{
+ "target": {
+  "letter": "i_e",
+  "name": "long i",
+  "sound": "../vowels/g-long-i.mp3",
+  "letters": [
+   "i",
+   "e"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "slide",
+   "segs": [
+    "s",
+    "l",
+    "i",
+    "d",
+    "e"
+   ],
+   "def": "A slide is a smooth ramp that you whoosh down at the park.",
+   "ask": [
+    "What is your favourite thing at the playground?"
+   ],
+   "sentence": "We went down the big slide at the park.",
+   "hasWriteImg": true,
+   "adultDef": "A slide is a smooth, sloping ramp that you sit on and whoosh down. Slides are found at playgrounds and some pools. To slide also means to glide across something smooth, like socks on a shiny floor.",
+   "emoji": "🛝"
+  },
+  {
+   "word": "like",
+   "segs": [
+    "l",
+    "i",
+    "k",
+    "e"
+   ],
+   "def": "To like something means you enjoy it.",
+   "ask": [
+    "What food do you like the most?"
+   ],
+   "sentence": "I like to play footy with my friends.",
+   "hasWriteImg": true,
+   "adultDef": "To like something means that you enjoy it or think it is nice. We like our friends, our favourite games and our favourite food. Like is a good word to use when we want to say what we enjoy.",
+   "emoji": "👍"
+  },
+  {
+   "word": "time",
+   "segs": [
+    "t",
+    "i",
+    "m",
+    "e"
+   ],
+   "def": "Time is what we measure with a clock, like hours and minutes.",
+   "ask": [
+    "What time do you get up on school days?"
+   ],
+   "sentence": "It is time to get ready for school.",
+   "hasWriteImg": true,
+   "adultDef": "Time is how we measure hours, minutes and days. We use a clock or a watch to tell the time. We have a time to wake up, a time for lunch and a time for bed.",
+   "emoji": "⏰"
+  },
+  {
+   "word": "nine",
+   "segs": [
+    "n",
+    "i",
+    "n",
+    "e"
+   ],
+   "def": "Nine is the number that comes after eight and before ten.",
+   "ask": [
+    "Can you count to nine on your fingers?"
+   ],
+   "sentence": "There are nine ducks in the pond.",
+   "hasWriteImg": true,
+   "adultDef": "Nine is a number. It comes after eight and before ten. If you hold up all your fingers except one, you are showing nine.",
+   "emoji": "9️⃣"
+  },
+  {
+   "word": "ride",
+   "segs": [
+    "r",
+    "i",
+    "d",
+    "e"
+   ],
+   "def": "To ride is to sit on something and let it take you along.",
+   "ask": [
+    "What would you like to ride, a bike or a scooter?"
+   ],
+   "sentence": "I can ride my scooter to the shops.",
+   "hasWriteImg": true,
+   "adultDef": "To ride means to sit on something that carries you along, like a bike, a scooter or a horse. We also ride in a car, on a bus or on a train. We always wear a helmet when we ride a bike.",
+   "emoji": "🚴"
+  },
+  {
+   "word": "bike",
+   "segs": [
+    "b",
+    "i",
+    "k",
+    "e"
+   ],
+   "def": "A bike has two wheels and pedals that you push with your feet.",
+   "ask": [
+    "Where do you like to ride your bike?"
+   ],
+   "sentence": "My bike has two wheels and a bell.",
+   "hasWriteImg": true,
+   "adultDef": "A bike is short for bicycle. It has two wheels, a seat, handlebars and pedals. You push the pedals with your feet to make it go, and you wear a helmet to stay safe.",
+   "emoji": "🚲"
+  }
+ ]
+}

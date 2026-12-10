@@ -1,0 +1,492 @@
+{
+ "id": "short-u-b",
+ "sound": "short u",
+ "letter": "u",
+ "big": "u",
+ "pure": "g-short-u.mp3",
+ "akey": "shortu",
+ "split": false,
+ "words": [
+  "stuck",
+  "truck",
+  "rugs",
+  "dug",
+  "bugs",
+  "fun",
+  "under",
+  "until"
+ ],
+ "sentences": [
+  "There is gum stuck to my shoe.",
+  "A big truck drove down our street.",
+  "We put soft rugs on the floor.",
+  "I dug a deep hole in the sand.",
+  "There are lots of bugs in the garden.",
+  "I think drawing is really fun.",
+  "The mouse is under the table.",
+  "I cannot wait until my birthday."
+ ],
+ "example": "truck",
+ "exampleHtml": "tr<b>u</b>ck",
+ "hunt": {
+  "yes": [
+   "stuck",
+   "truck",
+   "rugs",
+   "dug",
+   "bugs",
+   "fun",
+   "under",
+   "until",
+   "sun",
+   "cup"
+  ],
+  "no": {
+   "cat": "short a",
+   "bed": "short e",
+   "pig": "short i",
+   "dog": "short o",
+   "rain": "long a",
+   "boat": "long o",
+   "moon": "long oo",
+   "tree": "long e"
+  }
+ },
+ "graphemes": [
+  "u"
+ ],
+ "homehunt": [
+  "cup",
+  "rug",
+  "bug",
+  "sun",
+  "mug"
+ ],
+ "learnt": [
+  "the short u sound",
+  "the letter u says /u/ in stuck, truck, bugs and fun",
+  "stuck, truck, rugs, dug, bugs, fun, under, until",
+  "short u or short a? (cut → cat)"
+ ],
+ "contrast": {
+  "a": "a",
+  "b": "u",
+  "aLabel": "a",
+  "bLabel": "u",
+  "aName": "short a",
+  "bName": "short u",
+  "split": false,
+  "aSound": "../vowels/g-short-a.mp3",
+  "bSound": "../vowels/g-short-u.mp3",
+  "amouth": "big open mouth, like at the dentist: a",
+  "bmouth": "mouth relaxed, jaw drops a little: uh",
+  "note": "Tap a word to hear it. Changing just the vowel letter changes the whole word!",
+  "pairs": [
+   [
+    "cat",
+    "cut"
+   ],
+   [
+    "bag",
+    "bug"
+   ],
+   [
+    "cap",
+    "cup"
+   ],
+   [
+    "hat",
+    "hut"
+   ]
+  ],
+  "listen": [
+   "cat",
+   "cut",
+   "bag",
+   "bug",
+   "cap",
+   "cup",
+   "hat",
+   "hut"
+  ],
+  "read": [
+   [
+    "ran",
+    "run"
+   ],
+   [
+    "ham",
+    "hum"
+   ],
+   [
+    "mad",
+    "mud"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to a party…",
+   "stem": "I'm going to a party and I'm taking",
+   "tip": "Tutor starts: \"I'm going to a party and I'm taking a cup.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "cup",
+     "say": "a cup"
+    },
+    {
+     "w": "bun",
+     "say": "a bun"
+    },
+    {
+     "w": "jug",
+     "say": "a jug of juice"
+    },
+    {
+     "w": "nut",
+     "say": "some nuts"
+    },
+    {
+     "w": "drum",
+     "say": "a drum"
+    },
+    {
+     "w": "muffin",
+     "say": "a muffin"
+    },
+    {
+     "w": "mug",
+     "say": "a mug"
+    },
+    {
+     "w": "umbrella",
+     "say": "an umbrella"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🚚",
+     "What would you like to carry in a big truck?"
+    ],
+    [
+     "🚚",
+     "Would you like to drive a truck one day? Why?"
+    ],
+    [
+     "🚚",
+     "What colour would you paint a truck?"
+    ]
+   ],
+   [
+    [
+     "🐛",
+     "What is your favourite bug?"
+    ],
+    [
+     "🐛",
+     "Have you ever seen a bug up close?"
+    ],
+    [
+     "🐛",
+     "What do you think bugs do at night?"
+    ]
+   ],
+   [
+    [
+     "🎉",
+     "What is the most fun thing you did this week?"
+    ],
+    [
+     "🎉",
+     "What is your favourite game to play with friends?"
+    ],
+    [
+     "🎉",
+     "How do you make a boring day more fun?"
+    ]
+   ],
+   [
+    [
+     "🧁",
+     "What is your favourite kind of muffin?"
+    ],
+    [
+     "🧁",
+     "Would you like to bake muffins? What would you put in them?"
+    ],
+    [
+     "🧁",
+     "Who would you share a muffin with?"
+    ]
+   ],
+   [
+    [
+     "🥁",
+     "Can you tap out a beat on a drum?"
+    ],
+    [
+     "🥁",
+     "What would a drum sound like in a jungle?"
+    ],
+    [
+     "🥁",
+     "Would you like to be in a band? What would you play?"
+    ]
+   ],
+   [
+    [
+     "☂️",
+     "Do you like using an umbrella in the rain?"
+    ],
+    [
+     "☂️",
+     "What colour is the best umbrella?"
+    ],
+    [
+     "☂️",
+     "What else could you use to keep dry?"
+    ]
+   ],
+   [
+    [
+     "⛏️",
+     "What would you like to dig up?"
+    ],
+    [
+     "⛏️",
+     "Have you ever dug a hole at the beach?"
+    ],
+    [
+     "⛏️",
+     "What would you bury in a treasure hole?"
+    ]
+   ],
+   [
+    [
+     "☀️",
+     "What do you like to do on a sunny day?"
+    ],
+    [
+     "☀️",
+     "Why do we need the sun?"
+    ],
+    [
+     "☀️",
+     "How do you stay safe in the sun?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once dug a big hole at the beach.",
+   "I have a pet bug that drives a little truck!",
+   "I think the best thing about summer is the fun."
+  ],
+  "lie": 1
+ },
+ "prev": "short-o-b",
+ "next": "long-a-a-e-b",
+ "nextStory": "",
+ "letterOpts": [
+  "u",
+  "o",
+  "a"
+ ],
+ "guide": {
+  "nonwords": [
+   "zub",
+   "frun",
+   "plut"
+  ],
+  "dictWords": [
+   "dug",
+   "bugs",
+   "fun"
+  ],
+  "dictSentence": "The bugs dug under the rugs for fun.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/d/ /u/ /g/ → dug",
+   "/t/ /r/ /u/ /k/ → truck",
+   "/f/ /u/ /n/ → fun"
+  ],
+  "mouth": "mouth relaxed, jaw drops a little: uh",
+  "keyword": "truck",
+  "common": "Reading short u words as short a (cut as cat), or spelling the short u with another vowel (tronk for truck). Point to the letter u and say its sound slowly, then blend the word.",
+  "endResult": [
+   "read and spell the 8 short u words (stuck, truck, rugs, dug, bugs, fun, under, until)",
+   "find the letter u saying /u/ in any decodable reader",
+   "tell short u from short a (cut/cat)",
+   "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:stuck",
+     "wordlab:truck",
+     "wordlab:rugs"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the short u sound and the keyword truck",
+     "Child finds short u words and says the letter u says /u/",
+     "Done the 6 small steps on stuck, truck and rugs"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (dug, bugs and fun are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:dug",
+     "wordlab:bugs",
+     "wordlab:fun",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 8 words done with the 6 small steps",
+     "Child can tell cat from cut by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the short u words and you highlight them. (From Level 2 up. Level 1 prints the u in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 8 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:bugs",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "sun",
+   "cup",
+   "zub",
+   "frun"
+  ]
+ },
+ "recapText": "The letter <b>u</b> can say the <b>short u</b> sound, like in tr<b>u</b>ck. Tap me to hear it!",
+ "title": "Short u",
+ "warm": [
+  "job",
+  "lot",
+  "box",
+  "top",
+  "drop",
+  "stop"
+ ],
+ "warmNote": "short o words from the lesson before",
+ "wotd": "truck",
+ "purpose": {
+  "mission": "Learn the short u sound and read new words!",
+  "hands": "Today you will meet the letter u and its short sound.",
+  "cards": [
+   [
+    "🚚",
+    "You can read <b>truck</b> on the side of a big lorry and write about trucks you see."
+   ],
+   [
+    "🐛",
+    "You can write about <b>bugs</b> in science and spell <b>dug</b> and <b>stuck</b> in your stories."
+   ],
+   [
+    "🎉",
+    "You can say what is <b>fun</b> and write your own story about it."
+   ],
+   [
+    "🔍",
+    "You can read the useful words <b>under</b> and <b>until</b> in every book."
+   ]
+  ]
+ },
+ "emoji": {
+  "stuck": "😖",
+  "rugs": "🧶",
+  "dug": "⛏️",
+  "bugs": "🐛",
+  "under": "⬇️",
+  "until": "⏳"
+ },
+ "contrastTitle": null
+}

@@ -1,0 +1,95 @@
+{
+ "target": {
+  "letter": "ow",
+  "name": "long o",
+  "sound": "../vowels/g-long-o.mp3",
+  "letters": [
+   "ow"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "snow",
+   "segs": [
+    "s",
+    "n",
+    "ow"
+   ],
+   "def": "Snow is soft white flakes of frozen water that fall from the sky.",
+   "ask": [
+    "What would you build if you had lots of snow?"
+   ],
+   "sentence": "Soft white snow covered the top of the mountain.",
+   "hasWriteImg": true,
+   "adultDef": "Snow is made of tiny pieces of ice that fall from the clouds when it is very cold. It looks white and soft. In Australia, you can see snow on the mountains in winter.",
+   "emoji": "❄️"
+  },
+  {
+   "word": "pillow",
+   "segs": [
+    "p",
+    "i",
+    "ll",
+    "ow"
+   ],
+   "def": "A pillow is a soft cushion you rest your head on in bed.",
+   "ask": [
+    "Do you like a soft pillow or a flat pillow?"
+   ],
+   "sentence": "I rest my head on a soft pillow at night.",
+   "hasWriteImg": true,
+   "adultDef": "A pillow is a soft bag filled with feathers or foam. We rest our heads on it when we sleep. Pillows are also great for building a cubby house.",
+   "emoji": "🛏️"
+  },
+  {
+   "word": "arrow",
+   "segs": [
+    "a",
+    "rr",
+    "ow"
+   ],
+   "def": "An arrow is a sign that points the way.",
+   "ask": [
+    "Where have you seen an arrow sign?"
+   ],
+   "sentence": "Follow the arrow on the sign to find the gate.",
+   "hasWriteImg": true,
+   "adultDef": "An arrow is a shape with a pointy end that shows which way to go. You see arrows on road signs and maps. Arrows are also used in the sport of archery.",
+   "emoji": "🏹"
+  },
+  {
+   "word": "below",
+   "segs": [
+    "b",
+    "e",
+    "l",
+    "ow"
+   ],
+   "def": "Below means lower down, under something.",
+   "ask": [
+    "What is below your feet right now?"
+   ],
+   "sentence": "The cat sat on the mat below the window.",
+   "hasWriteImg": true,
+   "adultDef": "Below means lower than something else. If you are on the top bunk, your friend on the bottom bunk is below you. The opposite of below is above.",
+   "emoji": "⬇️"
+  },
+  {
+   "word": "slow",
+   "segs": [
+    "s",
+    "l",
+    "ow"
+   ],
+   "def": "Slow means not fast. It takes a long time.",
+   "ask": [
+    "What is the slowest animal you know?"
+   ],
+   "sentence": "A slow snail crept along the garden path.",
+   "hasWriteImg": true,
+   "adultDef": "Slow means not moving fast. A snail and a tortoise are slow animals. When you are very tired, you might walk at a slow pace. The opposite of slow is fast.",
+   "emoji": "🐢"
+  }
+ ]
+}

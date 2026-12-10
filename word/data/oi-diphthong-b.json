@@ -1,0 +1,112 @@
+{
+ "target": {
+  "letter": "oi",
+  "name": "oi",
+  "sound": "../word/audio/coin.mp3",
+  "letters": [
+   "oi"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "coin",
+   "segs": [
+    "c",
+    "oi",
+    "n"
+   ],
+   "def": "A coin is a small, flat piece of metal that we use as money.",
+   "ask": [
+    "What can you buy with a coin?"
+   ],
+   "sentence": "I found a shiny coin in my pocket.",
+   "hasWriteImg": true,
+   "adultDef": "A coin is a small, round piece of metal that is used as money. Australian coins have animals and people on them. You can save coins in a money box.",
+   "emoji": "🪙"
+  },
+  {
+   "word": "noisy",
+   "segs": [
+    "n",
+    "oi",
+    "s",
+    "y"
+   ],
+   "def": "Noisy means making a lot of loud sound.",
+   "ask": [
+    "What is the noisiest place you know?"
+   ],
+   "sentence": "The playground gets very noisy at lunchtime.",
+   "hasWriteImg": true,
+   "adultDef": "Noisy means full of loud sounds. A busy playground, a drum band and a big storm can all be noisy. The opposite of noisy is quiet.",
+   "emoji": "🔊"
+  },
+  {
+   "word": "soil",
+   "segs": [
+    "s",
+    "oi",
+    "l"
+   ],
+   "def": "Soil is the dirt on the ground where plants grow.",
+   "ask": [
+    "What would you plant in the soil?"
+   ],
+   "sentence": "We put seeds in the soil and gave them water.",
+   "hasWriteImg": true,
+   "adultDef": "Soil is the brown dirt on the ground. Plants put their roots in the soil to get water and food. Worms live in soil, too.",
+   "emoji": "🌱"
+  },
+  {
+   "word": "join",
+   "segs": [
+    "j",
+    "oi",
+    "n"
+   ],
+   "def": "To join is to put things together, or to become part of a group.",
+   "ask": [
+    "Which group would you like to join?"
+   ],
+   "sentence": "Can I join your game at lunch?",
+   "hasWriteImg": true,
+   "adultDef": "To join means to put two things together or to become part of a group. You can join two pieces of string with a knot. You can join a team or a club.",
+   "emoji": "🤝"
+  },
+  {
+   "word": "spoil",
+   "segs": [
+    "s",
+    "p",
+    "oi",
+    "l"
+   ],
+   "def": "To spoil food is to let it go bad so you cannot eat it.",
+   "ask": [
+    "How can you stop food from going bad?"
+   ],
+   "sentence": "Do not leave milk out or it will spoil.",
+   "hasWriteImg": true,
+   "adultDef": "To spoil means to ruin something. Food can spoil if it is left out for too long. Rain can spoil a picnic, too.",
+   "emoji": "🥛"
+  },
+  {
+   "word": "point",
+   "segs": [
+    "p",
+    "oi",
+    "n",
+    "t"
+   ],
+   "def": "To point is to show where something is with your finger.",
+   "ask": [
+    "What can you point to in the room?"
+   ],
+   "sentence": "Please point to the tallest tree.",
+   "hasWriteImg": true,
+   "adultDef": "To point means to show where something is, often with your finger. We point to things so other people can look at them. A point can also be the sharp end of a pencil.",
+   "emoji": "👆"
+  }
+ ]
+}

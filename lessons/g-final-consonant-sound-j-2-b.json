@@ -1,0 +1,516 @@
+{
+ "id": "g-final-consonant-sound-j-2-b",
+ "sound": "soft g",
+ "letter": "",
+ "big": "g",
+ "pure": "../word/audio/giant.mp3",
+ "akey": "softg",
+ "split": false,
+ "words": [
+  "huge",
+  "gym",
+  "giant",
+  "page",
+  "danger",
+  "gem",
+  "giraffe"
+ ],
+ "sentences": [
+  "The whale is a huge animal.",
+  "We play games in the gym at school.",
+  "The giant stepped over the hill.",
+  "I turned the page to read more.",
+  "The sign said danger, so we stayed back.",
+  "She found a red gem in the sand.",
+  "The giraffe ate leaves from the tree."
+ ],
+ "example": "giant",
+ "exampleHtml": "<b>g</b>iant",
+ "hunt": {
+  "yes": [
+   "huge",
+   "gym",
+   "giant",
+   "page",
+   "danger",
+   "gem",
+   "giraffe",
+   "cage",
+   "stage",
+   "orange"
+  ],
+  "no": {
+   "go": "hard g (g)",
+   "game": "hard g (g)",
+   "gum": "hard g (g)",
+   "goat": "hard g (g)",
+   "dog": "hard g (g)",
+   "big": "hard g (g)",
+   "bag": "hard g (g)",
+   "pig": "hard g (g)"
+  },
+  "graphemes": [
+   "g"
+  ]
+ },
+ "homehunt": [
+  "page",
+  "cage",
+  "gem",
+  "orange",
+  "giant"
+ ],
+ "learnt": [
+  "the letter g can say j (soft g)",
+  "g says j when e, i or y comes after it",
+  "huge, gym, giant, page, danger, gem, giraffe",
+  "hard g or soft g? (go → gym)"
+ ],
+ "contrast": {
+  "a": "g",
+  "b": "j",
+  "aLabel": "hard g",
+  "bLabel": "soft g",
+  "aName": "hard g (g)",
+  "bName": "soft g (j)",
+  "split": false,
+  "aSound": "../word/audio/goat.mp3",
+  "bSound": "../word/audio/giant.mp3",
+  "amouth": "the back of your tongue pops down: g, like in goat",
+  "bmouth": "lips pushed forward, tongue near the roof, a buzzing j: like in giant",
+  "note": "Tap a word to hear it. In front of e, i or y, the letter g can say j. In front of a, o or u, g says g.",
+  "pairs": [
+   [
+    "go",
+    "gym"
+   ],
+   [
+    "game",
+    "gem"
+   ],
+   [
+    "gum",
+    "giant"
+   ],
+   [
+    "goat",
+    "giraffe"
+   ]
+  ],
+  "listen": [
+   "go",
+   "gym",
+   "game",
+   "gem",
+   "gum",
+   "giant",
+   "goat",
+   "giraffe"
+  ],
+  "read": [
+   [
+    "go",
+    "gym"
+   ],
+   [
+    "game",
+    "gem"
+   ],
+   [
+    "gum",
+    "giant"
+   ]
+  ],
+  "hlA": "g(?=[aou])",
+  "hlB": "g(?=[eiy])",
+  "bset": [
+   "gym",
+   "gem",
+   "giant",
+   "giraffe"
+  ],
+  "lq": "Listen to the word. Does the g say g or j?",
+  "rq": "Which word has the soft g (the j sound)?",
+  "wrongListen": "Listen again… does the g say g or j? 👂",
+  "wrongRead": "Look at the letter after the g. Is it e, i or y?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the zoo…",
+   "stem": "I'm going to the zoo and I'm seeing",
+   "tip": "Tutor starts: \"I'm going to the zoo and I'm seeing a giraffe.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "giraffe",
+     "say": "a giraffe"
+    },
+    {
+     "w": "lion",
+     "say": "a lion"
+    },
+    {
+     "w": "zebra",
+     "say": "a zebra"
+    },
+    {
+     "w": "monkey",
+     "say": "a monkey"
+    },
+    {
+     "w": "snake",
+     "say": "a snake"
+    },
+    {
+     "w": "elephant",
+     "say": "an elephant"
+    },
+    {
+     "w": "tiger",
+     "say": "a tiger"
+    },
+    {
+     "w": "parrot",
+     "say": "a parrot"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🐘",
+     "What is the hugest thing you have seen?"
+    ],
+    [
+     "🐘",
+     "What would you do with a huge cake?"
+    ],
+    [
+     "🐘",
+     "What huge animal would you like to meet?"
+    ]
+   ],
+   [
+    [
+     "🤸",
+     "What do you like to play in the gym?"
+    ],
+    [
+     "🤸",
+     "Can you do a cartwheel?"
+    ],
+    [
+     "🤸",
+     "What sport would you like to learn?"
+    ]
+   ],
+   [
+    [
+     "🧌",
+     "What would you say to a friendly giant?"
+    ],
+    [
+     "🧌",
+     "What would a giant have for breakfast?"
+    ],
+    [
+     "🧌",
+     "How would a giant play hide and seek?"
+    ]
+   ],
+   [
+    [
+     "📖",
+     "What is your favourite book?"
+    ],
+    [
+     "📖",
+     "What page would you draw on?"
+    ],
+    [
+     "📖",
+     "Who do you like to read with?"
+    ]
+   ],
+   [
+    [
+     "⚠️",
+     "What signs show danger?"
+    ],
+    [
+     "⚠️",
+     "What do you do if you see danger?"
+    ],
+    [
+     "⚠️",
+     "Who helps keep us safe?"
+    ]
+   ],
+   [
+    [
+     "💎",
+     "What colour gem would you hide?"
+    ],
+    [
+     "💎",
+     "Where would you hide a treasure?"
+    ],
+    [
+     "💎",
+     "What would you do with a magic gem?"
+    ]
+   ],
+   [
+    [
+     "🦒",
+     "Why do you think a giraffe has a long neck?"
+    ],
+    [
+     "🦒",
+     "What would you feed a giraffe?"
+    ],
+    [
+     "🦒",
+     "Which animal is your favourite at the zoo?"
+    ]
+   ],
+   [
+    [
+     "🍊",
+     "What is your favourite fruit?"
+    ],
+    [
+     "🍊",
+     "Do you like orange juice?"
+    ],
+    [
+     "🍊",
+     "What things are orange?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I have turned a page of a book into a paper plane.",
+   "I once rode a giraffe to school!",
+   "I like to play in the gym at school."
+  ],
+  "lie": 1
+ },
+ "prev": "ck-final-consonant-sound-k-1-b",
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "g",
+  "j",
+  "dg"
+ ],
+ "guide": {
+  "nonwords": [
+   "gide",
+   "gyp",
+   "gebe"
+  ],
+  "dictWords": [
+   "huge",
+   "page",
+   "gem"
+  ],
+  "dictSentence": "The giant had a huge gem.",
+  "tricky": [
+   "said",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/g/ /e/ /m/ → gem",
+   "/p/ /ay/ /j/ → page",
+   "/h/ /ue/ /j/ → huge"
+  ],
+  "mouth": "lips pushed forward, tongue near the roof of the mouth, a buzzy j: j",
+  "keyword": "giant",
+  "common": "Reading the g as g (guh-ym for gym) or spelling the j sound with the letter j (jym for gym). Check the letter after the g: e, i or y often means the g says j.",
+  "endResult": [
+   "read and spell the 7 soft g words (huge, gym, giant, page, danger, gem, giraffe)",
+   "find g in any decodable reader",
+   "tell hard g (g) from soft g (j) (go/gym)",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:huge",
+     "wordlab:gym",
+     "wordlab:giant"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the soft g sound and the keyword giant",
+     "Child finds g words and says Child finds g words and says g says j when e, i or y comes after it",
+     "Done the 6 small steps on huge, gym and giant"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (page, danger and gem are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:page",
+     "wordlab:danger",
+     "wordlab:gem",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can tell go from gym by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the g words and you highlight them. (From Level 2 up. Level 1 prints the g in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:giraffe",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "cage",
+   "stage",
+   "gide",
+   "gyp"
+  ]
+ },
+ "recapText": "The letter <b>g</b> can say <b>j</b>, like in <b>g</b>iant and <b>g</b>em. It happens when e, i or y comes after it. Tap me to hear it!",
+ "title": "Soft g (j)",
+ "warm": [
+  "check",
+  "track",
+  "back",
+  "duck",
+  "sick",
+  "snack"
+ ],
+ "warmNote": "ck words from the lesson before",
+ "wotd": "giraffe",
+ "purpose": {
+  "mission": "Learn when the letter g says j!",
+  "hands": "Today you will learn a second sound for the letter g.",
+  "cards": [
+   [
+    "🦒",
+    "You can spell <b>giraffe</b> when you write about zoo animals."
+   ],
+   [
+    "📖",
+    "You can write <b>page</b> when you tell someone where to read in a book."
+   ],
+   [
+    "⚠️",
+    "You can read the word <b>danger</b> on warning signs."
+   ],
+   [
+    "💎",
+    "You can write about treasure in stories: a shiny <b>gem</b> and a <b>huge</b> chest."
+   ]
+  ]
+ },
+ "emoji": {
+  "back": "🎒",
+  "cage": "🔒",
+  "danger": "⚠️",
+  "elephant": "🐘",
+  "gem": "💎",
+  "giant": "🧌",
+  "giraffe": "🦒",
+  "go": "🟢",
+  "gum": "🫧",
+  "gym": "🤸",
+  "huge": "🐋",
+  "lion": "🦁",
+  "monkey": "🐒",
+  "orange": "🍊",
+  "page": "📄",
+  "parrot": "🦜",
+  "sick": "🤒",
+  "stage": "🎭",
+  "tiger": "🐯",
+  "zebra": "🦓"
+ },
+ "contrastTitle": null
+}

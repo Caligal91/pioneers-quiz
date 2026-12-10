@@ -1,0 +1,127 @@
+{
+ "target": {
+  "letter": "nk",
+  "name": "nk",
+  "sound": "../word/audio/sink.mp3",
+  "letters": [
+   "nk"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "sink",
+   "segs": [
+    "s",
+    "i",
+    "nk"
+   ],
+   "def": "A sink is a basin in the kitchen or bathroom where you wash things.",
+   "ask": [
+    "What do you wash in a sink?"
+   ],
+   "sentence": "Please put the dirty cup in the sink.",
+   "hasWriteImg": true,
+   "adultDef": "A sink is a bowl built into a kitchen or bathroom with a tap over it. We use it to wash dishes and our hands. The water runs down the plughole.",
+   "emoji": "🚰"
+  },
+  {
+   "word": "blink",
+   "segs": [
+    "b",
+    "l",
+    "i",
+    "nk"
+   ],
+   "def": "To blink is to close and open your eyes very quickly.",
+   "ask": [
+    "Can you blink ten times fast?"
+   ],
+   "sentence": "I can blink my eyes very fast.",
+   "hasWriteImg": true,
+   "adultDef": "To blink means to shut your eyes and open them again quickly. We blink all day without thinking about it. Blinking keeps our eyes wet and clean.",
+   "emoji": "👁️"
+  },
+  {
+   "word": "junk",
+   "segs": [
+    "j",
+    "u",
+    "nk"
+   ],
+   "def": "Junk is old things that nobody wants any more.",
+   "ask": [
+    "What junk could you find in a shed?"
+   ],
+   "sentence": "Dad put the old junk in the shed.",
+   "hasWriteImg": true,
+   "adultDef": "Junk is a pile of old things that we do not need or use any more. Some people throw junk away. Other people turn junk into something new and fun.",
+   "emoji": "🗑️"
+  },
+  {
+   "word": "pink",
+   "segs": [
+    "p",
+    "i",
+    "nk"
+   ],
+   "def": "Pink is a colour you get when you mix red and white.",
+   "ask": [
+    "What is something pink that you like?"
+   ],
+   "sentence": "My little sister loves her pink hat.",
+   "hasWriteImg": true,
+   "adultDef": "Pink is a soft colour that is a mix of red and white. Flamingos, roses and bubble gum can be pink. Many people have a favourite colour, and some choose pink.",
+   "emoji": "🩷"
+  },
+  {
+   "word": "shrink",
+   "segs": [
+    "sh",
+    "r",
+    "i",
+    "nk"
+   ],
+   "def": "To shrink is to get smaller.",
+   "ask": [
+    "What could shrink if it got too hot?"
+   ],
+   "sentence": "My jumper will shrink if it is washed too hot.",
+   "hasWriteImg": true,
+   "adultDef": "To shrink means to become smaller. A woollen jumper can shrink if it is washed in water that is too hot. The opposite of shrink is grow.",
+   "emoji": "🤏"
+  },
+  {
+   "word": "chunk",
+   "segs": [
+    "ch",
+    "u",
+    "nk"
+   ],
+   "def": "A chunk is a big thick piece of something.",
+   "ask": [
+    "What is your favourite chunk of food?"
+   ],
+   "sentence": "I ate a big chunk of watermelon.",
+   "hasWriteImg": true,
+   "adultDef": "A chunk is a thick piece that is broken or cut off something bigger. You can have a chunk of cheese, bread or watermelon. A chunk is bigger than a crumb.",
+   "emoji": "🧀"
+  },
+  {
+   "word": "think",
+   "segs": [
+    "th",
+    "i",
+    "nk"
+   ],
+   "def": "To think is to use your brain to have an idea.",
+   "ask": [
+    "What do you think about before you go to sleep?"
+   ],
+   "sentence": "I think it will be sunny today.",
+   "hasWriteImg": true,
+   "adultDef": "To think means to use your brain to have an idea, solve a problem or remember something. We think all day long. When you say \"I think so\", you mean you are nearly sure.",
+   "emoji": "💭"
+  }
+ ]
+}

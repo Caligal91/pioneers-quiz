@@ -1,0 +1,511 @@
+{
+ "id": "long-u-ew-b",
+ "sound": "long u",
+ "letter": "u",
+ "big": "ew",
+ "pure": "g-long-u.mp3",
+ "akey": "longu",
+ "split": false,
+ "words": [
+  "drew",
+  "grew",
+  "blew",
+  "chew",
+  "flew"
+ ],
+ "sentences": [
+  "I drew a picture of my dog at school.",
+  "The sunflower grew taller than my dad.",
+  "I blew out all the candles on my cake.",
+  "Chew your food slowly before you swallow it.",
+  "The bird flew up into the tall gum tree."
+ ],
+ "example": "drew",
+ "exampleHtml": "dr<b>ew</b>",
+ "hunt": {
+  "yes": [
+   "drew",
+   "grew",
+   "blew",
+   "chew",
+   "flew",
+   "new",
+   "few",
+   "stew",
+   "crew",
+   "brew"
+  ],
+  "no": {
+   "bed": "short e",
+   "pen": "short e",
+   "hen": "short e",
+   "red": "short e",
+   "net": "short e",
+   "web": "short e",
+   "dog": "short o",
+   "cat": "short a"
+  },
+  "graphemes": [
+   "ew"
+  ]
+ },
+ "homehunt": [
+  "stew",
+  "screw",
+  "jewel",
+  "newspaper",
+  "chew toy"
+ ],
+ "learnt": [
+  "the long u sound",
+  "the letters e and w work together to say the long u: ew",
+  "drew, grew, blew, chew, flew",
+  "short e or long u? (fled → flew)"
+ ],
+ "contrast": {
+  "a": "e",
+  "b": "ew",
+  "aLabel": "e",
+  "bLabel": "ew",
+  "aName": "short e",
+  "bName": "long u",
+  "split": false,
+  "aSound": "../vowels/g-short-e.mp3",
+  "bSound": "../vowels/g-long-u.mp3",
+  "amouth": "mouth open a little, with a small smile: eh",
+  "bmouth": "lips pull back, then round into a circle: you",
+  "note": "Tap a word to hear it. Ending the word with ew changes the whole word!",
+  "pairs": [
+   [
+    "fled",
+    "flew"
+   ],
+   [
+    "check",
+    "chew"
+   ],
+   [
+    "net",
+    "new"
+   ],
+   [
+    "fed",
+    "few"
+   ]
+  ],
+  "listen": [
+   "fled",
+   "flew",
+   "check",
+   "chew",
+   "net",
+   "new",
+   "fed",
+   "few"
+  ],
+  "read": [
+   [
+    "step",
+    "stew"
+   ],
+   [
+    "dread",
+    "drew"
+   ],
+   [
+    "crept",
+    "crew"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a camping trip…",
+   "stem": "I'm going on a camping trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a camping trip and I'm taking some stew.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "stew",
+     "say": "some stew"
+    },
+    {
+     "w": "screw",
+     "say": "a screw"
+    },
+    {
+     "w": "jewel",
+     "say": "a jewel"
+    },
+    {
+     "w": "newspaper",
+     "say": "a newspaper"
+    },
+    {
+     "w": "crew",
+     "say": "a crew of friends"
+    },
+    {
+     "w": "nephew",
+     "say": "my nephew"
+    },
+    {
+     "w": "view",
+     "say": "a good view"
+    },
+    {
+     "w": "cashew",
+     "say": "some cashews"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🎨",
+     "What did you draw last time you drew a picture?"
+    ],
+    [
+     "🎨",
+     "What do you like to draw best?"
+    ],
+    [
+     "🎨",
+     "If you could draw anything and it came to life, what would it be?"
+    ]
+   ],
+   [
+    [
+     "🌻",
+     "What do you think is the tallest thing that has grown in your garden?"
+    ],
+    [
+     "🌻",
+     "What would you like to grow in a garden?"
+    ],
+    [
+     "🌻",
+     "What do plants need to grow?"
+    ]
+   ],
+   [
+    [
+     "🎈",
+     "What is the biggest balloon you have blown up?"
+    ],
+    [
+     "🎈",
+     "What can you blow, like bubbles or a whistle?"
+    ],
+    [
+     "🎈",
+     "What happens when you blow on a dandelion?"
+    ]
+   ],
+   [
+    [
+     "🕊️",
+     "If you could fly like a bird, where would you go?"
+    ],
+    [
+     "🕊️",
+     "What flew past your window today?"
+    ],
+    [
+     "🕊️",
+     "Would you rather fly in a plane or on a bird? Why?"
+    ]
+   ],
+   [
+    [
+     "🍲",
+     "What is your favourite kind of stew or soup?"
+    ],
+    [
+     "🍲",
+     "Who cooks the best food in your family?"
+    ],
+    [
+     "🍲",
+     "What would you put in a very silly stew?"
+    ]
+   ],
+   [
+    [
+     "💎",
+     "If you found a jewel, what would you do with it?"
+    ],
+    [
+     "💎",
+     "What colour jewel would you like to find?"
+    ],
+    [
+     "💎",
+     "Where would a pirate hide a jewel?"
+    ]
+   ],
+   [
+    [
+     "🥜",
+     "Have you ever tried a cashew nut?"
+    ],
+    [
+     "🥜",
+     "What is your favourite snack?"
+    ],
+    [
+     "🥜",
+     "What snack would you take on a camping trip?"
+    ]
+   ],
+   [
+    [
+     "🦷",
+     "What food takes the longest to chew?"
+    ],
+    [
+     "🦷",
+     "Why do we chew our food slowly?"
+    ],
+    [
+     "🦷",
+     "What do puppies like to chew?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I drew a picture of my dog today.",
+   "I have blown up a big balloon all by myself.",
+   "Yesterday I flew to the moon and back before breakfast!"
+  ],
+  "lie": 2
+ },
+ "prev": "long-u-ue-b",
+ "next": "long-e-ee-b",
+ "nextStory": "",
+ "letterOpts": [
+  "ew",
+  "ue",
+  "u_e"
+ ],
+ "guide": {
+  "nonwords": [
+   "zew",
+   "vlew",
+   "snew"
+  ],
+  "dictWords": [
+   "drew",
+   "grew",
+   "flew"
+  ],
+  "dictSentence": "The bird flew over the plant that grew.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/d/ /r/ /oo/ → drew",
+   "/g/ /r/ /oo/ → grew",
+   "/ch/ /oo/ → chew"
+  ],
+  "mouth": "lips pull back, then round into a circle: you",
+  "keyword": "drew",
+  "common": "Reading ew words with a short e (fled/flew), or spelling the long u with just u (dru for drew). Point to the two letters: e and w work together as a team to say the long u. In drew and flew it says oo.",
+  "endResult": [
+   "read and spell the 5 long u words (drew, grew, blew, chew, flew)",
+   "find ew in any decodable reader",
+   "tell short e from long u (fled/flew)",
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:drew",
+     "wordlab:grew",
+     "wordlab:blew"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long u sound and the keyword drew",
+     "Child finds ew words and says the letters e and w work together to say the long u",
+     "Done the 6 small steps on drew, grew and blew"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (chew and flew are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:chew",
+     "wordlab:flew",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 5 words done with the 6 small steps",
+     "Child can tell fled from flew by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ew words and you highlight them. (From Level 2 up. Level 1 prints the ew in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 5 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:flew",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "new",
+   "stew",
+   "zew",
+   "vlew"
+  ]
+ },
+ "recapText": "We spell the <b>long u</b> sound with <b>ew</b>, like in dr<b>ew</b>. Tap me to hear it!",
+ "title": "Long u (ew)",
+ "warm": [
+  "argue",
+  "due",
+  "clue",
+  "true",
+  "glue",
+  "blue"
+ ],
+ "warmNote": "ue words from the lesson before",
+ "wotd": "flew",
+ "purpose": {
+  "mission": "Learn another way to spell the long u!",
+  "hands": "Today you will learn the secret of ew.",
+  "cards": [
+   [
+    "🎨",
+    "It is hiding in words you see every day: <b>drew</b>, <b>grew</b> and <b>blew</b>!"
+   ],
+   [
+    "🕊️",
+    "You can write <b>flew</b> in your stories about birds, planes and kites."
+   ],
+   [
+    "🌻",
+    "You can spell <b>grew</b> when you write about plants and your garden."
+   ],
+   [
+    "✏️",
+    "You can write what you did yesterday: <b>I drew</b>, <b>I blew</b> and <b>I flew</b>."
+   ]
+  ]
+ },
+ "emoji": {
+  "argue": "🗣️",
+  "blew": "🎈",
+  "blue": "🔵",
+  "brew": "☕",
+  "cashew": "🥜",
+  "check": "☑️",
+  "chew": "🦷",
+  "chew toy": "🦴",
+  "clue": "🔍",
+  "crept": "🐾",
+  "crew": "🧑‍✈️",
+  "dread": "😟",
+  "drew": "🎨",
+  "due": "📅",
+  "fed": "🍽️",
+  "few": "🤏",
+  "fled": "🏃",
+  "flew": "🕊️",
+  "glue": "🧴",
+  "grew": "🌻",
+  "hen": "🐔",
+  "jewel": "💎",
+  "nephew": "👦",
+  "net": "🥅",
+  "new": "✨",
+  "newspaper": "📰",
+  "screw": "🔩",
+  "step": "👣",
+  "stew": "🍲",
+  "true": "✅",
+  "view": "🏞️",
+  "web": "🕸️"
+ },
+ "contrastTitle": null
+}

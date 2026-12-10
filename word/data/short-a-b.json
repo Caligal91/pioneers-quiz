@@ -1,0 +1,141 @@
+{
+ "target": {
+  "letter": "a",
+  "name": "short a",
+  "sound": "../vowels/g-short-a.mp3",
+  "letters": [
+   "a"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "plan",
+   "segs": [
+    "pl",
+    "a",
+    "n"
+   ],
+   "def": "A plan is an idea about what you will do before you do it.",
+   "ask": [
+    "What is your plan for the weekend?"
+   ],
+   "sentence": "We made a plan to go to the beach.",
+   "hasWriteImg": true,
+   "adultDef": "A plan is a set of ideas about what you will do and how you will do it. We make a plan before a trip, a party or a big job. A good plan helps us get things done one step at a time.",
+   "emoji": "🗺️"
+  },
+  {
+   "word": "has",
+   "segs": [
+    "h",
+    "a",
+    "s"
+   ],
+   "def": "Has tells us what someone owns or holds, like 'She has a red bag'.",
+   "ask": [
+    "What pet does someone you know have?"
+   ],
+   "sentence": "My cat has a long, fluffy tail.",
+   "hasWriteImg": true,
+   "adultDef": "Has is a word we use to say what a person or animal owns or holds. We use has with he, she and it, like 'He has a ball'. We use have with I, you, we and they.",
+   "emoji": "🤲"
+  },
+  {
+   "word": "grab",
+   "segs": [
+    "gr",
+    "a",
+    "b"
+   ],
+   "def": "To grab is to take hold of something quickly.",
+   "ask": [
+    "What would you grab on your way out to play?"
+   ],
+   "sentence": "Grab your hat before we go outside.",
+   "hasWriteImg": true,
+   "adultDef": "Grab means to take hold of something quickly. You might grab your hat on the way out the door. It is a short, quick action word.",
+   "emoji": "🤏"
+  },
+  {
+   "word": "flat",
+   "segs": [
+    "fl",
+    "a",
+    "t"
+   ],
+   "def": "Flat means smooth and level, with no bumps.",
+   "ask": [
+    "What is something in your house that is flat?"
+   ],
+   "sentence": "The road was long and flat.",
+   "hasWriteImg": true,
+   "adultDef": "Flat means smooth and level, with no hills or bumps. A table top is flat and so is a pancake. We can also have a flat tyre when the air has gone out.",
+   "emoji": "🫓"
+  },
+  {
+   "word": "bats",
+   "segs": [
+    "b",
+    "a",
+    "t",
+    "s"
+   ],
+   "def": "Bats are animals that fly at night.",
+   "ask": [
+    "Why do you think bats come out at night?"
+   ],
+   "sentence": "Bats fly out at night to find food.",
+   "hasWriteImg": true,
+   "adultDef": "Bats are small animals that can fly. They sleep during the day and come out at night to find food. Many bats hang upside down when they rest.",
+   "emoji": "🦇"
+  },
+  {
+   "word": "as",
+   "segs": [
+    "a",
+    "s"
+   ],
+   "def": "As is a small word that can mean 'in the role of' or 'like'.",
+   "ask": [
+    "What would you dress up as?"
+   ],
+   "sentence": "I dressed up as a dinosaur for the party.",
+   "hasWriteImg": true,
+   "adultDef": "As is a small word that does a lot of jobs. In 'I dressed up as a dinosaur', it tells us what someone pretended to be. It can also compare things, like 'as tall as a tree'.",
+   "emoji": "🔗"
+  },
+  {
+   "word": "ran",
+   "segs": [
+    "r",
+    "a",
+    "n"
+   ],
+   "def": "Ran means you moved fast on your feet. It is the past of run.",
+   "ask": [
+    "How fast can you run?"
+   ],
+   "sentence": "Dad ran fast to catch the bus.",
+   "hasWriteImg": true,
+   "adultDef": "Ran means moved quickly on your feet. We say run for now and ran for before, like 'I run today, I ran yesterday'. Running is a great way to stay fit and have fun.",
+   "emoji": "🏃"
+  },
+  {
+   "word": "sat",
+   "segs": [
+    "s",
+    "a",
+    "t"
+   ],
+   "def": "Sat means you rested on a seat. It is the past of sit.",
+   "ask": [
+    "Where do you like to sit when you read?"
+   ],
+   "sentence": "We sat on the mat and read a book.",
+   "hasWriteImg": true,
+   "adultDef": "Sat means you put your bottom on a seat or the ground. We say sit for now and sat for before. You can sit on a chair, a bench or a mat.",
+   "emoji": "🪑"
+  }
+ ]
+}

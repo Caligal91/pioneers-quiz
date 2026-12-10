@@ -1,0 +1,99 @@
+{
+ "target": {
+  "letter": "ear",
+  "name": "air",
+  "sound": "../word/audio/bear.mp3",
+  "letters": [
+   "ear"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "wear",
+   "segs": [
+    "w",
+    "e",
+    "a",
+    "r"
+   ],
+   "def": "Wear means to have clothes or shoes on your body.",
+   "ask": [
+    "What do you wear to school?"
+   ],
+   "sentence": "I wear my hat to school every day.",
+   "hasWriteImg": true,
+   "adultDef": "To wear means to have something on your body, like clothes, shoes or a hat. We wear warm clothes in winter and light clothes in summer. We can also wear glasses or a watch.",
+   "emoji": "👕"
+  },
+  {
+   "word": "tear",
+   "segs": [
+    "t",
+    "e",
+    "a",
+    "r"
+   ],
+   "def": "Tear means to pull something apart, or to rip it.",
+   "ask": [
+    "What would happen if you tear a page?"
+   ],
+   "sentence": "Do not tear the paper when you open it.",
+   "hasWriteImg": true,
+   "adultDef": "To tear means to pull something apart so it rips, like paper or cloth. A tear in your shirt is a rip in the cloth. We try not to tear our books.",
+   "emoji": "📄"
+  },
+  {
+   "word": "swear",
+   "segs": [
+    "s",
+    "w",
+    "e",
+    "a",
+    "r"
+   ],
+   "def": "Swear means to make a very serious promise.",
+   "ask": [
+    "What is a promise you can swear to keep?"
+   ],
+   "sentence": "I swear I will be there on time.",
+   "hasWriteImg": true,
+   "adultDef": "To swear means to make a very serious promise, like \"I swear I will tell the truth\". We should keep every promise that we swear to.",
+   "emoji": "🤞"
+  },
+  {
+   "word": "pear",
+   "segs": [
+    "p",
+    "e",
+    "a",
+    "r"
+   ],
+   "def": "A pear is a sweet fruit that is round at the bottom and thin at the top.",
+   "ask": [
+    "Have you ever eaten a pear?"
+   ],
+   "sentence": "I ate a juicy pear for my snack.",
+   "hasWriteImg": true,
+   "adultDef": "A pear is a sweet, juicy fruit that grows on a tree. It is wide at the bottom and narrow at the top. Pears can be green, yellow or brown.",
+   "emoji": "🍐"
+  },
+  {
+   "word": "bear",
+   "segs": [
+    "b",
+    "e",
+    "a",
+    "r"
+   ],
+   "def": "A bear is a big, strong animal with thick fur.",
+   "ask": [
+    "Where would a bear like to live?"
+   ],
+   "sentence": "The big brown bear sat by the river.",
+   "hasWriteImg": true,
+   "adultDef": "A bear is a large, strong animal with thick fur and sharp claws. Bears live in forests and cold places. A teddy bear is a soft toy that looks like a bear.",
+   "emoji": "🐻"
+  }
+ ]
+}

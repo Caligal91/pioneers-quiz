@@ -1,0 +1,100 @@
+{
+ "target": {
+  "letter": "a",
+  "name": "ar",
+  "sound": "../vowels/g-ar.mp3",
+  "letters": [
+   "a"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "taco",
+   "segs": [
+    "t",
+    "a",
+    "c",
+    "o"
+   ],
+   "def": "A taco is a folded flat bread filled with tasty food.",
+   "ask": [
+    "What would you put in a taco?"
+   ],
+   "sentence": "I put cheese in my taco for lunch.",
+   "hasWriteImg": true,
+   "adultDef": "A taco is a flat round bread that is folded and filled with things like meat, cheese and salad. It comes from Mexico. People often eat tacos with their hands.",
+   "emoji": "🌮"
+  },
+  {
+   "word": "plaza",
+   "segs": [
+    "p",
+    "l",
+    "a",
+    "z",
+    "a"
+   ],
+   "def": "A plaza is an open space where people can meet, often with shops around it.",
+   "ask": [
+    "What would you do at a plaza?"
+   ],
+   "sentence": "We met our friends at the plaza.",
+   "hasWriteImg": true,
+   "adultDef": "A plaza is a wide open space in a town where people can walk, meet and sit. There are often shops or cafes around it. Some plazas have a fountain.",
+   "emoji": "🏛️"
+  },
+  {
+   "word": "lava",
+   "segs": [
+    "l",
+    "a",
+    "v",
+    "a"
+   ],
+   "def": "Lava is hot melted rock that comes out of a volcano.",
+   "ask": [
+    "Would you like to see a volcano?"
+   ],
+   "sentence": "Lava is hot melted rock from a volcano.",
+   "hasWriteImg": true,
+   "adultDef": "Lava is melted rock that flows out of a volcano when it erupts. It is very hot and glows red or orange. When lava cools, it turns into hard rock.",
+   "emoji": "🌋"
+  },
+  {
+   "word": "fast",
+   "segs": [
+    "f",
+    "a",
+    "s",
+    "t"
+   ],
+   "def": "Fast means moving or happening very quickly.",
+   "ask": [
+    "What is the fastest thing you know?"
+   ],
+   "sentence": "A cheetah can run very fast.",
+   "hasWriteImg": true,
+   "adultDef": "Fast means moving at a high speed, like a race car or a runner. It can also mean something that takes only a short time. The opposite of fast is slow.",
+   "emoji": "💨"
+  },
+  {
+   "word": "pasta",
+   "segs": [
+    "p",
+    "a",
+    "s",
+    "t",
+    "a"
+   ],
+   "def": "Pasta is a food made from dough, in shapes like spaghetti.",
+   "ask": [
+    "What is your favourite pasta?"
+   ],
+   "sentence": "We had pasta with sauce for dinner.",
+   "hasWriteImg": true,
+   "adultDef": "Pasta is a food made from flour and water, shaped into things like spaghetti, spirals and tubes. We boil it in water until it is soft. Pasta is often eaten with a sauce.",
+   "emoji": "🍝"
+  }
+ ]
+}

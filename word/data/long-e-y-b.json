@@ -1,0 +1,119 @@
+{
+ "target": {
+  "letter": "y",
+  "name": "long e",
+  "sound": "../vowels/g-long-e.mp3",
+  "letters": [
+   "y"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "candy",
+   "segs": [
+    "c",
+    "a",
+    "n",
+    "d",
+    "y"
+   ],
+   "def": "Candy is a sweet food, like a lolly.",
+   "ask": [
+    "What is your favourite sweet treat?"
+   ],
+   "sentence": "I shared my candy with my little sister.",
+   "hasWriteImg": true,
+   "adultDef": "Candy is a word some people use for sweets. In Australia we usually call them lollies. Candy has a lot of sugar in it, so it is a treat and not an everyday food.",
+   "emoji": "🍬"
+  },
+  {
+   "word": "berry",
+   "segs": [
+    "b",
+    "e",
+    "r",
+    "r",
+    "y"
+   ],
+   "def": "A berry is a small, round, juicy fruit.",
+   "ask": [
+    "Which berry do you like best?"
+   ],
+   "sentence": "A juicy berry fell off the bush.",
+   "hasWriteImg": true,
+   "adultDef": "A berry is a small, soft fruit. Blueberries are berries. Some berries are red, some are blue and some are black. Never eat a wild berry unless a grown-up says it is safe.",
+   "emoji": "🍓"
+  },
+  {
+   "word": "happy",
+   "segs": [
+    "h",
+    "a",
+    "p",
+    "p",
+    "y"
+   ],
+   "def": "Happy means you feel good and glad.",
+   "ask": [
+    "What makes you feel happy?"
+   ],
+   "sentence": "I felt happy when we went to the beach.",
+   "hasWriteImg": true,
+   "adultDef": "Happy means you feel good and cheerful. Things like a hug, a joke or a game can make us happy. We often smile when we are happy.",
+   "emoji": "😊"
+  },
+  {
+   "word": "lady",
+   "segs": [
+    "l",
+    "a",
+    "d",
+    "y"
+   ],
+   "def": "A lady is a grown-up woman.",
+   "ask": [
+    "Who is a kind lady you know?"
+   ],
+   "sentence": "The lady at the shop gave me a smile.",
+   "hasWriteImg": true,
+   "adultDef": "A lady is a polite word for a grown-up woman. We might say a kind lady helped us at the shop. It is nice to say please and thank you to a lady.",
+   "emoji": "👩"
+  },
+  {
+   "word": "empty",
+   "segs": [
+    "e",
+    "m",
+    "p",
+    "t",
+    "y"
+   ],
+   "def": "Empty means there is nothing inside.",
+   "ask": [
+    "What is empty in your house right now?"
+   ],
+   "sentence": "My lunch box was empty after I ate.",
+   "hasWriteImg": true,
+   "adultDef": "Empty means there is nothing inside. An empty cup has no drink in it. The opposite of empty is full.",
+   "emoji": "🥛"
+  },
+  {
+   "word": "only",
+   "segs": [
+    "o",
+    "n",
+    "l",
+    "y"
+   ],
+   "def": "Only means just one and no more.",
+   "ask": [
+    "What is one thing you only do on the weekend?"
+   ],
+   "sentence": "There is only one piece of cake left.",
+   "hasWriteImg": true,
+   "adultDef": "Only means just that and nothing more. If there is only one biscuit left, there are no others. Only is a small word that we use a lot.",
+   "emoji": "☝️"
+  }
+ ]
+}

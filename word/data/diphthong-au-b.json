@@ -1,0 +1,94 @@
+{
+ "target": {
+  "letter": "au",
+  "name": "au",
+  "sound": "../word/audio/sauce.mp3",
+  "letters": [
+   "au"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "pause",
+   "segs": [
+    "p",
+    "au",
+    "se"
+   ],
+   "def": "To pause means to stop for a little while.",
+   "ask": [
+    "When do you pause a game or a song?"
+   ],
+   "sentence": "Please pause the movie so I can get a drink.",
+   "hasWriteImg": true,
+   "adultDef": "To pause means to stop for a short time and then start again. You can pause a video, a song or a game. A pause is also a short rest in the middle of something.",
+   "emoji": "⏸️"
+  },
+  {
+   "word": "haul",
+   "segs": [
+    "h",
+    "au",
+    "l"
+   ],
+   "def": "To haul means to pull or carry something heavy.",
+   "ask": [
+    "What heavy thing have you helped to haul?"
+   ],
+   "sentence": "The truck can haul a big load of sand.",
+   "hasWriteImg": true,
+   "adultDef": "To haul means to pull or carry something heavy from one place to another. A truck can haul sand, and a strong person can haul a box. It takes lots of effort to haul something heavy.",
+   "emoji": "🚚"
+  },
+  {
+   "word": "launch",
+   "segs": [
+    "l",
+    "au",
+    "n",
+    "ch"
+   ],
+   "def": "To launch means to send something up into the air or onto the water.",
+   "ask": [
+    "What would you like to launch, a rocket or a boat?"
+   ],
+   "sentence": "We watched them launch the rocket on TV.",
+   "hasWriteImg": true,
+   "adultDef": "To launch is to send something off to start its journey. People launch rockets into the sky and boats onto the water. You can also launch a paper plane across the room!",
+   "emoji": "🚀"
+  },
+  {
+   "word": "sauce",
+   "segs": [
+    "s",
+    "au",
+    "ce"
+   ],
+   "def": "Sauce is a thick liquid we put on food to give it more flavour.",
+   "ask": [
+    "What sauce do you like on your food?"
+   ],
+   "sentence": "I put tomato sauce on my pie.",
+   "hasWriteImg": true,
+   "adultDef": "Sauce is a thick liquid that we pour or spread on food to add flavour. Tomato sauce, barbecue sauce and pasta sauce are some of them. Many people love sauce on pies and sausage rolls.",
+   "emoji": "🍅"
+  },
+  {
+   "word": "cause",
+   "segs": [
+    "c",
+    "au",
+    "se"
+   ],
+   "def": "To cause means to make something happen.",
+   "ask": [
+    "What can cause a puddle?"
+   ],
+   "sentence": "Rain can cause puddles in the playground.",
+   "hasWriteImg": true,
+   "adultDef": "To cause something means to make it happen. Rain can cause puddles, and a bump can cause a sore knee. A cause is the reason that something happens.",
+   "emoji": "➡️"
+  }
+ ]
+}

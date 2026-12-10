@@ -1,0 +1,134 @@
+{
+ "target": {
+  "letter": "ing",
+  "name": "-ing ending",
+  "sound": "../word/audio/running.mp3",
+  "letters": [
+   "ing"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "running",
+   "segs": [
+    "r",
+    "u",
+    "nn",
+    "ing"
+   ],
+   "def": "Running means moving fast on your feet, with both feet off the ground for a moment.",
+   "ask": [
+    "Where do you like running?"
+   ],
+   "sentence": "I love running on the oval at lunch.",
+   "hasWriteImg": true,
+   "adultDef": "To run is to move quickly on your feet. Running is the word for when someone is doing it now. We double the n before adding ing.",
+   "emoji": "🏃"
+  },
+  {
+   "word": "getting",
+   "segs": [
+    "g",
+    "e",
+    "tt",
+    "ing"
+   ],
+   "def": "Getting means you are about to have or reach something.",
+   "ask": [
+    "What would you like to be getting for your birthday?"
+   ],
+   "sentence": "We are getting a new puppy on Friday.",
+   "hasWriteImg": true,
+   "adultDef": "To get is to receive or to reach something. Getting is the word for when it is happening now. We double the t before adding ing.",
+   "emoji": "🤲"
+  },
+  {
+   "word": "sitting",
+   "segs": [
+    "s",
+    "i",
+    "tt",
+    "ing"
+   ],
+   "def": "Sitting means resting on a seat or on the ground with your bottom down.",
+   "ask": [
+    "Where do you like sitting at school?"
+   ],
+   "sentence": "Dad is sitting on the couch with the cat.",
+   "hasWriteImg": true,
+   "adultDef": "To sit is to rest with your bottom on a seat. Sitting is the word for when someone is doing it now. We double the t before adding ing.",
+   "emoji": "🪑"
+  },
+  {
+   "word": "stopping",
+   "segs": [
+    "s",
+    "t",
+    "o",
+    "pp",
+    "ing"
+   ],
+   "def": "Stopping means you are coming to a halt and not moving any more.",
+   "ask": [
+    "What do you see stopping at the traffic lights?"
+   ],
+   "sentence": "The bus is stopping at the school gate.",
+   "hasWriteImg": true,
+   "adultDef": "To stop is to come to a halt. Stopping is the word for when it is happening now. We double the p before adding ing.",
+   "emoji": "🛑"
+  },
+  {
+   "word": "wrapping",
+   "segs": [
+    "wr",
+    "a",
+    "pp",
+    "ing"
+   ],
+   "def": "Wrapping means covering something with paper or cloth.",
+   "ask": [
+    "What would you like to wrap up as a present?"
+   ],
+   "sentence": "Mum is wrapping a present for my brother.",
+   "hasWriteImg": true,
+   "adultDef": "To wrap is to cover something all around, like a present. The w at the start is silent. We double the p before adding ing.",
+   "emoji": "🎁"
+  },
+  {
+   "word": "winning",
+   "segs": [
+    "w",
+    "i",
+    "nn",
+    "ing"
+   ],
+   "def": "Winning means you are first or ahead in a game.",
+   "ask": [
+    "What game do you like winning?"
+   ],
+   "sentence": "Our team is winning the footy game!",
+   "hasWriteImg": true,
+   "adultDef": "To win is to come first or to score the most. Winning is the word for when it is happening now. We double the n before adding ing.",
+   "emoji": "🏆"
+  },
+  {
+   "word": "clapping",
+   "segs": [
+    "c",
+    "l",
+    "a",
+    "pp",
+    "ing"
+   ],
+   "def": "Clapping means hitting your hands together to make a noise.",
+   "ask": [
+    "When do you like clapping?"
+   ],
+   "sentence": "The crowd is clapping and cheering.",
+   "hasWriteImg": true,
+   "adultDef": "To clap is to hit your hands together. People clap to say well done or to keep the beat. We double the p before adding ing.",
+   "emoji": "👏"
+  }
+ ]
+}

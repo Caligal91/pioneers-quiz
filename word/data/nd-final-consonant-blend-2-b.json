@@ -1,0 +1,127 @@
+{
+ "target": {
+  "letter": "nd",
+  "name": "nd",
+  "sound": "../word/audio/send.mp3",
+  "letters": [
+   "nd"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "lend",
+   "segs": [
+    "l",
+    "e",
+    "nd"
+   ],
+   "def": "To lend is to let someone use your things for a little while.",
+   "ask": [
+    "What would you lend to a friend?"
+   ],
+   "sentence": "Can you lend me a pencil, please?",
+   "hasWriteImg": true,
+   "adultDef": "To lend means to let someone use something of yours for a short time. They give it back when they are finished. When you borrow something, you take it. When you lend, you give it.",
+   "emoji": "🤝"
+  },
+  {
+   "word": "stand",
+   "segs": [
+    "s",
+    "t",
+    "a",
+    "nd"
+   ],
+   "def": "To stand is to be up on your feet.",
+   "ask": [
+    "Where do you stand in a line?"
+   ],
+   "sentence": "Please stand in a line at the door.",
+   "hasWriteImg": true,
+   "adultDef": "To stand means to be on your feet with your body upright. We stand in lines, at bus stops and when we sing. The opposite of stand is sit.",
+   "emoji": "🧍"
+  },
+  {
+   "word": "hand",
+   "segs": [
+    "h",
+    "a",
+    "nd"
+   ],
+   "def": "Your hand is the part at the end of your arm with fingers on it.",
+   "ask": [
+    "What do you do with your hands?"
+   ],
+   "sentence": "Put up your hand if you know the answer.",
+   "hasWriteImg": true,
+   "adultDef": "A hand is the part at the end of your arm. It has four fingers and a thumb. We use our hands to write, to hold things and to wave.",
+   "emoji": "✋"
+  },
+  {
+   "word": "bend",
+   "segs": [
+    "b",
+    "e",
+    "nd"
+   ],
+   "def": "To bend is to curve something or fold your body.",
+   "ask": [
+    "What can you bend?"
+   ],
+   "sentence": "I can bend down and touch my toes.",
+   "hasWriteImg": true,
+   "adultDef": "To bend means to curve or fold something that is not stiff. You can bend your knees and your arms. A bendy straw is made to bend.",
+   "emoji": "🙇"
+  },
+  {
+   "word": "send",
+   "segs": [
+    "s",
+    "e",
+    "nd"
+   ],
+   "def": "To send is to make something go to another place or person.",
+   "ask": [
+    "Who would you send a card to?"
+   ],
+   "sentence": "I will send a card to my nan.",
+   "hasWriteImg": true,
+   "adultDef": "To send means to make something go to someone else, like a letter, a message or a parcel. Send is the word for now and sent is the word for before.",
+   "emoji": "📨"
+  },
+  {
+   "word": "pond",
+   "segs": [
+    "p",
+    "o",
+    "nd"
+   ],
+   "def": "A pond is a small pool of water, smaller than a lake.",
+   "ask": [
+    "What lives in a pond?"
+   ],
+   "sentence": "We saw a frog in the pond.",
+   "hasWriteImg": true,
+   "adultDef": "A pond is a small area of still water. Frogs, ducks, fish and little insects can live in a pond. Some gardens have a pond too.",
+   "emoji": "🏞️"
+  },
+  {
+   "word": "spend",
+   "segs": [
+    "s",
+    "p",
+    "e",
+    "nd"
+   ],
+   "def": "To spend is to use your money to buy something.",
+   "ask": [
+    "What would you spend your pocket money on?"
+   ],
+   "sentence": "I will spend my pocket money on a book.",
+   "hasWriteImg": true,
+   "adultDef": "To spend means to use money to buy something. You can also spend time, like when you spend an hour at the park. Spend is the word for now and spent is the word for before.",
+   "emoji": "💰"
+  }
+ ]
+}

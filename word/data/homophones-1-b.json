@@ -1,0 +1,138 @@
+{
+ "target": {
+  "letter": "homophones",
+  "name": "homophone",
+  "sound": "../word/audio/buy.mp3",
+  "letters": [
+   "uy",
+   "y",
+   "ye",
+   "kn",
+   "oo",
+   "wo"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "buy",
+   "segs": [
+    "b",
+    "uy"
+   ],
+   "def": "To buy is to pay money to get something.",
+   "ask": [
+    "What would you like to buy?"
+   ],
+   "sentence": "I will buy a new pencil case today.",
+   "hasWriteImg": true,
+   "adultDef": "To buy means to pay money to get something. You buy things at a shop. It sounds the same as by and bye, but it means something different.",
+   "emoji": "🛍️"
+  },
+  {
+   "word": "by",
+   "segs": [
+    "b",
+    "y"
+   ],
+   "def": "By means near or next to something.",
+   "ask": [
+    "What is by your bed?"
+   ],
+   "sentence": "We sat by the river and ate lunch.",
+   "hasWriteImg": true,
+   "adultDef": "By is a little word that shows where something is, like by the door. It can also show who did something, like a book by an author. It sounds the same as buy and bye.",
+   "emoji": "📍"
+  },
+  {
+   "word": "bye",
+   "segs": [
+    "b",
+    "ye"
+   ],
+   "def": "Bye is a short way to say goodbye.",
+   "ask": [
+    "Who do you say bye to?"
+   ],
+   "sentence": "I wave and say bye to my nan.",
+   "hasWriteImg": true,
+   "adultDef": "Bye is what we say when we leave or hang up the phone. It is short for goodbye. It sounds the same as buy and by.",
+   "emoji": "👋"
+  },
+  {
+   "word": "know",
+   "segs": [
+    "kn",
+    "ow"
+   ],
+   "def": "To know is to have something in your head, like a fact.",
+   "ask": [
+    "What do you know how to do?"
+   ],
+   "sentence": "Do you know the answer to this one?",
+   "hasWriteImg": true,
+   "adultDef": "To know means to have learned something and to remember it. You know your name and your address. It sounds the same as no, but it starts with a silent k.",
+   "emoji": "🧠"
+  },
+  {
+   "word": "no",
+   "segs": [
+    "n",
+    "o"
+   ],
+   "def": "No is the opposite of yes.",
+   "ask": [
+    "When do you say no?"
+   ],
+   "sentence": "No, thank you, I do not want any.",
+   "hasWriteImg": true,
+   "adultDef": "No is the word we use to say not, or to say that we do not agree. It is the opposite of yes. It sounds the same as know.",
+   "emoji": "🚫"
+  },
+  {
+   "word": "to",
+   "segs": [
+    "t",
+    "o"
+   ],
+   "def": "To is a little word that shows where you are going.",
+   "ask": [
+    "Where do you walk to every day?"
+   ],
+   "sentence": "We walk to school with our dog.",
+   "hasWriteImg": true,
+   "adultDef": "To shows a direction or a place, like walk to school. It is also used before an action word, like to run or to jump. It sounds the same as too and two.",
+   "emoji": "➡️"
+  },
+  {
+   "word": "too",
+   "segs": [
+    "t",
+    "oo"
+   ],
+   "def": "Too means also, or more than you need.",
+   "ask": [
+    "What is too hot to touch?"
+   ],
+   "sentence": "It is too hot to play outside.",
+   "hasWriteImg": true,
+   "adultDef": "Too has two meanings. It can mean also, like in the sentence Me too. It can also mean more than is wanted, like too hot. It sounds the same as to and two.",
+   "emoji": "➕"
+  },
+  {
+   "word": "two",
+   "segs": [
+    "t",
+    "wo"
+   ],
+   "def": "Two is the number 2, one more than one.",
+   "ask": [
+    "What do you have two of?"
+   ],
+   "sentence": "I have two pet fish at home.",
+   "hasWriteImg": true,
+   "adultDef": "Two is the number that comes after one and before three. It is spelt with a w. It sounds the same as to and too.",
+   "emoji": "2️⃣"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "target": {
+  "letter": "oa",
+  "name": "long o",
+  "sound": "../vowels/g-long-o.mp3",
+  "letters": [
+   "oa"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "boat",
+   "segs": [
+    "b",
+    "oa",
+    "t"
+   ],
+   "def": "A boat is a little ship that floats on the water.",
+   "ask": [
+    "Where would you go in a boat?"
+   ],
+   "sentence": "We sailed our little boat across the lake.",
+   "hasWriteImg": true,
+   "adultDef": "A boat is a vehicle that floats on water. Some boats have sails, some have motors, and some you paddle with oars. People use boats to fish, to travel and to have fun on the water.",
+   "emoji": "⛵"
+  },
+  {
+   "word": "toad",
+   "segs": [
+    "t",
+    "oa",
+    "d"
+   ],
+   "def": "A toad is a small animal like a frog, with bumpy skin.",
+   "ask": [
+    "Would you like to hold a toad? Why or why not?"
+   ],
+   "sentence": "A toad hopped across the garden path at night.",
+   "hasWriteImg": true,
+   "adultDef": "A toad looks a lot like a frog, but its skin is dry and bumpy. Toads hop slowly and eat insects. They like to hide in cool, damp places.",
+   "emoji": "🐸"
+  },
+  {
+   "word": "float",
+   "segs": [
+    "f",
+    "l",
+    "oa",
+    "t"
+   ],
+   "def": "To float is to stay on top of the water and not sink.",
+   "ask": [
+    "What things can float in the bath?"
+   ],
+   "sentence": "My toy duck can float on top of the bath.",
+   "hasWriteImg": true,
+   "adultDef": "When something floats, it stays on top of the water and does not sink. Wood and rubber ducks float. A rock sinks, but a boat can float because of its shape.",
+   "emoji": "🛟"
+  },
+  {
+   "word": "cloak",
+   "segs": [
+    "c",
+    "l",
+    "oa",
+    "k"
+   ],
+   "def": "A cloak is a long coat with no sleeves that hangs from your neck.",
+   "ask": [
+    "Who might wear a cloak?"
+   ],
+   "sentence": "The wizard wore a long red cloak to the party.",
+   "hasWriteImg": true,
+   "adultDef": "A cloak is a loose piece of clothing that hangs from the shoulders, like a cape. You see cloaks in stories about wizards, knights and kings. A cloak can keep you warm.",
+   "emoji": "🧥"
+  },
+  {
+   "word": "goat",
+   "segs": [
+    "g",
+    "oa",
+    "t"
+   ],
+   "def": "A goat is a farm animal with a beard and little horns.",
+   "ask": [
+    "What would you feed a goat?"
+   ],
+   "sentence": "The goat ate grass beside the old farm gate.",
+   "hasWriteImg": true,
+   "adultDef": "A goat is an animal that lives on farms. Goats have hooves, short tails and often little horns. They are good at climbing and some goats give milk.",
+   "emoji": "🐐"
+  },
+  {
+   "word": "soap",
+   "segs": [
+    "s",
+    "oa",
+    "p"
+   ],
+   "def": "Soap is what we use with water to wash our hands.",
+   "ask": [
+    "When do you wash your hands with soap?"
+   ],
+   "sentence": "Please use soap to wash your hands before lunch.",
+   "hasWriteImg": true,
+   "adultDef": "Soap is something we rub on our skin with water to get clean. It takes off dirt and germs. We use soap to wash our hands, our faces and our dishes.",
+   "emoji": "🧼"
+  }
+ ]
+}

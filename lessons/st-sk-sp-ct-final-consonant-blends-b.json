@@ -1,0 +1,498 @@
+{
+ "id": "st-sk-sp-ct-final-consonant-blends-b",
+ "sound": "st, sk, sp, ct",
+ "letter": "",
+ "big": "st sk sp ct",
+ "pure": "../word/audio/desk.mp3",
+ "akey": "finalblends",
+ "split": false,
+ "words": [
+  "wasp",
+  "trust",
+  "desk",
+  "act"
+ ],
+ "sentences": [
+  "A wasp flew past our picnic table.",
+  "I trust my best friend to keep a secret.",
+  "I put my books on my desk.",
+  "I want to act in the school play."
+ ],
+ "example": "desk",
+ "exampleHtml": "de<b>sk</b>",
+ "hunt": {
+  "yes": [
+   "wasp",
+   "trust",
+   "desk",
+   "act",
+   "nest",
+   "vest",
+   "mask",
+   "fact",
+   "crisp",
+   "fast"
+  ],
+  "no": {
+   "hat": "no final blend",
+   "pig": "no final blend",
+   "bin": "no final blend",
+   "cup": "no final blend",
+   "pen": "no final blend",
+   "bus": "no final blend",
+   "map": "no final blend",
+   "dog": "no final blend"
+  }
+ },
+ "graphemes": [
+  "sp",
+  "st",
+  "sk",
+  "ct"
+ ],
+ "homehunt": [
+  "desk",
+  "vest",
+  "nest",
+  "mask",
+  "list"
+ ],
+ "learnt": [
+  "final blends: two sounds squished together at the end of a word",
+  "the blends st, sk, sp and ct",
+  "wasp, trust, desk, act",
+  "extra sound on the end? (was, wasp)"
+ ],
+ "contrast": {
+  "a": "plain",
+  "b": "blend",
+  "aLabel": "no blend",
+  "bLabel": "blend",
+  "aName": "no blend at the end",
+  "bName": "a blend at the end",
+  "aSound": "../word/audio/desk.mp3",
+  "bSound": "../word/audio/wasp.mp3",
+  "amouth": "the word stops: was",
+  "bmouth": "one extra sound squished on the end: was-p",
+  "note": "Tap a word to hear it. Listen to the END of the word. A final blend squishes two sounds together: s-p, s-k, s-t, c-t!",
+  "pairs": [
+   [
+    "was",
+    "wasp"
+   ],
+   [
+    "as",
+    "ask"
+   ],
+   [
+    "pot",
+    "post"
+   ],
+   [
+    "fat",
+    "fact"
+   ]
+  ],
+  "listen": [
+   "was",
+   "wasp",
+   "as",
+   "ask",
+   "pot",
+   "post",
+   "fat",
+   "fact"
+  ],
+  "bset": [
+   "wasp",
+   "ask",
+   "post",
+   "fact"
+  ],
+  "read": [
+   [
+    "was",
+    "wasp"
+   ],
+   [
+    "as",
+    "ask"
+   ],
+   [
+    "fat",
+    "fact"
+   ]
+  ],
+  "hlA": "",
+  "hlB": "sp|sk|st|ct",
+  "lq": "Listen to the word. Does it end with a blend?",
+  "rq": "Which word ends with a blend?",
+  "wrongListen": "Listen again… is there an extra sound squished on the end? 👂",
+  "wrongRead": "Look at the end of the word. Are there two letters that make a blend?",
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going camping…",
+   "stem": "I'm going camping and I'm taking",
+   "tip": "Tutor starts: \"I'm going camping and I'm taking a tent.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "tent",
+     "say": "a tent"
+    },
+    {
+     "w": "vest",
+     "say": "a vest"
+    },
+    {
+     "w": "lamp",
+     "say": "a lamp"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "net",
+     "say": "a net"
+    },
+    {
+     "w": "sock",
+     "say": "some socks"
+    },
+    {
+     "w": "map",
+     "say": "a map"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🐝",
+     "What do you think a wasp does all day?"
+    ],
+    [
+     "🐝",
+     "Have you ever seen a wasp? What did you do?"
+    ],
+    [
+     "🐝",
+     "What is the difference between a wasp and a bee?"
+    ]
+   ],
+   [
+    [
+     "🤝",
+     "Who do you trust the most? Why?"
+    ],
+    [
+     "🤝",
+     "How can you show a friend that you can be trusted?"
+    ],
+    [
+     "🤝",
+     "What is something you would trust a friend to look after?"
+    ]
+   ],
+   [
+    [
+     "🪑",
+     "What do you keep on your desk?"
+    ],
+    [
+     "🪑",
+     "What would your dream desk look like?"
+    ],
+    [
+     "🪑",
+     "Do you like to work at a desk or on the floor?"
+    ]
+   ],
+   [
+    [
+     "🎭",
+     "Would you like to act in a play? Who would you be?"
+    ],
+    [
+     "🎭",
+     "What character would you most like to act as?"
+    ],
+    [
+     "🎭",
+     "Have you ever pretended to be an animal?"
+    ]
+   ],
+   [
+    [
+     "🪺",
+     "What do you think is inside a bird nest?"
+    ],
+    [
+     "🪺",
+     "Where have you seen a nest?"
+    ],
+    [
+     "🪺",
+     "If you made a nest, what would you use?"
+    ]
+   ],
+   [
+    [
+     "💨",
+     "What is the fastest animal you know?"
+    ],
+    [
+     "💨",
+     "How fast can you run?"
+    ],
+    [
+     "💨",
+     "What would you do if you could go fast like a rocket?"
+    ]
+   ],
+   [
+    [
+     "🦺",
+     "Have you ever worn a vest? When?"
+    ],
+    [
+     "🦺",
+     "What colour vest would you like to wear?"
+    ],
+    [
+     "🦺",
+     "Why do some people wear a bright vest at work?"
+    ]
+   ],
+   [
+    [
+     "💡",
+     "What is a fun fact you know?"
+    ],
+    [
+     "💡",
+     "What is a fact about your favourite animal?"
+    ],
+    [
+     "💡",
+     "What would you like to learn more facts about?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to sit at my desk and draw.",
+   "I can run really fast.",
+   "A wasp did my homework for me last night."
+  ],
+  "lie": 2
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": "",
+ "letterOpts": [
+  "st sk sp ct",
+  "sh ch th",
+  "ai ee oa"
+ ],
+ "guide": {
+  "nonwords": [
+   "bist",
+   "nask",
+   "delp"
+  ],
+  "dictWords": [
+   "wasp",
+   "desk",
+   "act"
+  ],
+  "dictSentence": "The wasp sat on my desk.",
+  "tricky": [
+   "said",
+   "they",
+   "come"
+  ],
+  "pa": [
+   "/w/ /o/ /s/ /p/ → wasp",
+   "/d/ /e/ /s/ /k/ → desk",
+   "/a/ /c/ /t/ → act"
+  ],
+  "mouth": "say the middle sound, then squish the two end sounds together: s-k, s-p, s-t, c-t",
+  "keyword": "desk",
+  "common": "Leaving the last sound off the end, like des for desk or was for wasp. Tap each sound on your fingers and say the last two sounds quickly together.",
+  "endResult": [
+   "read and spell the 4 words (wasp, trust, desk, act)",
+   "find st sk sp ct in any decodable reader",
+   "tell the words apart and spell them with the right pattern",
+   "All 4 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:wasp",
+     "wordlab:trust",
+     "wordlab:desk"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the final blend sounds and the keyword desk",
+     "Child finds st, sk, sp and ct at the end of words and says both sounds",
+     "Done the 6 small steps on wasp, trust and desk"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (act linked below).",
+    "open": [
+     "warmup",
+     "wordlab:act",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 4 words done with the 6 small steps",
+     "Child can tell was from wasp by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the final blends (st, sk, sp, ct) and you highlight them. (From Level 2 up. Level 1 prints the st sk sp ct in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 4 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 4 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:act",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 4 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "nest",
+   "fact",
+   "bist",
+   "nask"
+  ]
+ },
+ "recapText": "A final blend is two letters that squish together at the END, like <b>sk</b> in de<b>sk</b> and <b>sp</b> in wa<b>sp</b>. Say both sounds! Tap me to hear it!",
+ "title": "Final blends (st, sk, sp, ct)",
+ "warm": [
+  "snake",
+  "trip",
+  "grow",
+  "swing",
+  "tree",
+  "truck"
+ ],
+ "warmNote": "the tr, gr, sn, sw words from the lesson before",
+ "wotd": "desk",
+ "purpose": {
+  "mission": "Learn to read and spell blends at the END of words: st, sk, sp and ct!",
+  "hands": "Today you will learn four blends that squish together at the end of a word.",
+  "cards": [
+   [
+    "🐝",
+    "You can read and spell <b>wasp</b> in bug books and nature signs."
+   ],
+   [
+    "🤝",
+    "You can write <b>trust</b> when you talk about friends and family."
+   ],
+   [
+    "✏️",
+    "You can spell <b>desk</b> when you write about school and your room."
+   ],
+   [
+    "🎭",
+    "You can read <b>act</b> on posters for school plays and shows."
+   ]
+  ]
+ },
+ "emoji": {
+  "wasp": "🐝",
+  "trust": "🤝",
+  "desk": "🪑",
+  "act": "🎭",
+  "fast": "💨",
+  "fact": "💡",
+  "crisp": "🥔",
+  "mask": "😷"
+ },
+ "contrastTitle": null
+}

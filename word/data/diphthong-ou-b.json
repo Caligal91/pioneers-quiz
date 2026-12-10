@@ -1,0 +1,95 @@
+{
+ "target": {
+  "letter": "ou",
+  "name": "ou",
+  "sound": "../word/audio/cloud.mp3",
+  "letters": [
+   "ou"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "couch",
+   "segs": [
+    "c",
+    "ou",
+    "ch"
+   ],
+   "def": "A couch is a soft, long seat for two or more people.",
+   "ask": [
+    "Who sits with you on the couch at home?"
+   ],
+   "sentence": "We all sat on the couch to watch a movie.",
+   "hasWriteImg": true,
+   "adultDef": "A couch is a big, soft seat with a back and arms. Families sit on it to watch television or read a book. It is also called a sofa.",
+   "emoji": "🛋️"
+  },
+  {
+   "word": "cloud",
+   "segs": [
+    "c",
+    "l",
+    "ou",
+    "d"
+   ],
+   "def": "A cloud is a fluffy white or grey shape in the sky.",
+   "ask": [
+    "What shape can you see in a cloud today?"
+   ],
+   "sentence": "A big white cloud floated across the sky.",
+   "hasWriteImg": true,
+   "adultDef": "A cloud is made of tiny drops of water floating high in the sky. Clouds can be white and fluffy or grey and heavy. When the drops get big enough, they fall as rain.",
+   "emoji": "☁️"
+  },
+  {
+   "word": "round",
+   "segs": [
+    "r",
+    "ou",
+    "n",
+    "d"
+   ],
+   "def": "Round means shaped like a circle or a ball.",
+   "ask": [
+    "What round things can you find in the kitchen?"
+   ],
+   "sentence": "A ball is round, and so is the moon.",
+   "hasWriteImg": true,
+   "adultDef": "Round means shaped like a circle or a ball, with no corners. A wheel, a plate and the moon look round. Balls, coins and oranges are round too.",
+   "emoji": "⚪"
+  },
+  {
+   "word": "mouth",
+   "segs": [
+    "m",
+    "ou",
+    "th"
+   ],
+   "def": "Your mouth is the part of your face you use to eat and talk.",
+   "ask": [
+    "What do you use your mouth for?"
+   ],
+   "sentence": "Open your mouth wide when you brush your teeth.",
+   "hasWriteImg": true,
+   "adultDef": "Your mouth is the opening on your face with your lips, teeth and tongue inside. You use it to eat, drink, talk, sing and smile. It is important to brush the teeth in your mouth every day.",
+   "emoji": "👄"
+  },
+  {
+   "word": "house",
+   "segs": [
+    "h",
+    "ou",
+    "se"
+   ],
+   "def": "A house is a building where a family lives.",
+   "ask": [
+    "What is your favourite room in your house?"
+   ],
+   "sentence": "Our house has a red door and a big yard.",
+   "hasWriteImg": true,
+   "adultDef": "A house is a building where people live. It has rooms like a kitchen, bedrooms and a bathroom. Houses can be big or small, and they keep us warm and safe.",
+   "emoji": "🏠"
+  }
+ ]
+}
