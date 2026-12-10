@@ -360,7 +360,7 @@
      "Child can tell pan from pain by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
-    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different pains."
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
    },
    {
     "n": 3,
@@ -397,7 +397,7 @@
    {
     "n": 5,
     "title": "Mini revision and Post-Spelling Challenge",
-    "job": "2 or 3 revision activities (usually one spelling pain). Then the Post-Spelling Challenge, in the same session.",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
     "open": [
      "recap",
      "g:extending:Which Spelling?",
@@ -417,7 +417,7 @@
    {
     "n": 6,
     "title": "Extra practice (only if needed)",
-    "job": "Only if needed. Go back over the words or sound that were missed. Use new pains so it feels fresh.",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
      "wordlab:mail",
@@ -429,7 +429,7 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different pains."
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
@@ -439,5 +439,39 @@
    "fain"
   ]
  },
- "recapText": "We spell the <b>long a</b> sound with <b>ai</b>, like in r<b>ai</b>n. Tap me to hear it!"
+ "recapText": "We spell the <b>long a</b> sound with <b>ai</b>, like in r<b>ai</b>n. Tap me to hear it!",
+ "title": "Long a (ai)",
+ "warm": [
+  "cake",
+  "game",
+  "plate",
+  "cape",
+  "rake",
+  "skate"
+ ],
+ "warmNote": "a_e words from the lesson before",
+ "wotd": "rain",
+ "purpose": {
+  "mission": "Learn a new way to spell the long a!",
+  "hands": "Today you will learn the secret of ai.",
+  "cards": [
+   [
+    "🌧️",
+    "It is hiding in words you see every day: <b>rain, train, paint, mail</b> and <b>paid</b>!"
+   ],
+   [
+    "💌",
+    "You can write <b>mail</b> on an envelope and spell it right when you send a letter to a friend."
+   ],
+   [
+    "🐌",
+    "You can spell <b>snail</b>, <b>tail</b> and <b>brain</b> in your science and animal reports."
+   ],
+   [
+    "🎨",
+    "You can read <b>paint</b> and <b>paid</b> on signs, shop tags and art sets with no help."
+   ]
+  ]
+ },
+ "contrastTitle": null
 }
