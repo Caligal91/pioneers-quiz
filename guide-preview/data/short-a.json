@@ -1,0 +1,256 @@
+{
+ "sound": "short a",
+ "letter": "a",
+ "words": [
+  "hat",
+  "map",
+  "bag",
+  "sad",
+  "cat",
+  "tap"
+ ],
+ "sentences": [
+  "Sarah is wearing a yellow hat.",
+  "I used a map to find the park.",
+  "Mia put her lunch in her bag.",
+  "Sam was sad when his toy broke.",
+  "The cat sat on the mat.",
+  "Please turn off the tap."
+ ],
+ "example": "cat",
+ "hunt": {
+  "yes": [
+   "cat",
+   "hat",
+   "map",
+   "van",
+   "rabbit",
+   "apple",
+   "ladder",
+   "hammer",
+   "kangaroo",
+   "carrot"
+  ],
+  "no": {
+   "pig": "short i",
+   "sun": "short u",
+   "dog": "short o",
+   "snake": "long a: it says its name!",
+   "rain": "long a: it says its name!",
+   "fish": "short i",
+   "egg": "short e",
+   "duck": "short u",
+   "tent": "short e",
+   "octopus": "short o"
+  },
+  "img": "chart"
+ },
+ "homehunt": [
+  "hat",
+  "cat",
+  "map",
+  "pan",
+  "van"
+ ],
+ "learnt": [
+  "the short a sound",
+  "a says /a/ like in apple",
+  "hat, map, bag, sad, cat, tap",
+  "glued sounds: am and an"
+ ],
+ "books": [
+  [
+   "A",
+   "pat-and-the-bat",
+   "Pat and the Bat",
+   "Emerging"
+  ],
+  [
+   "B",
+   "max-and-the-cat",
+   "Max and the Cat",
+   "Emerging"
+  ],
+  [
+   "C",
+   "jack-and-the-damp-camp",
+   "Jack and the Damp Camp",
+   "Consolidating"
+  ],
+  [
+   "D",
+   "sam-and-the-crab",
+   "Sam and the Crab",
+   "Consolidating"
+  ],
+  [
+   "E",
+   "brad-and-the-lost-bag",
+   "Brad and the Lost Bag",
+   "Extending"
+  ],
+  [
+   "F",
+   "tash-and-the-lost-lamb",
+   "Tash and the Lost Lamb",
+   "Extending"
+  ]
+ ],
+ "id": "short-a",
+ "prev": null,
+ "next": "short-e",
+ "nextStory": "Pat and the Bat",
+ "guide": {
+  "nonwords": [
+   "zat",
+   "fap",
+   "vab"
+  ],
+  "dictWords": [
+   "cat",
+   "bag",
+   "tap"
+  ],
+  "dictSentence": "The cat is on the bag.",
+  "tricky": [
+   "the",
+   "is",
+   "on"
+  ],
+  "pa": [
+   "/h/ /a/ /t/ → hat",
+   "/m/ /a/ /p/ → map",
+   "/s/ /a/ /d/ → sad"
+  ],
+  "mouth": "jaw open wide, the biggest mouth, like at the dentist",
+  "keyword": "apple",
+  "common": "Mixing up short a and short e (pan/pen). Slow down on the mouth shape: a = jaw wide open, e = jaw half open.",
+  "endResult": [
+   "read and spell the 6 short a words (hat, map, bag, sad, cat, tap)",
+   "find short a in any decodable reader",
+   "tell short a words from words with other vowel sounds",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:hat",
+     "wordlab:map",
+     "wordlab:bag"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says /a/ and the keyword apple",
+     "Child finds short a words",
+     "Done the 6 small steps on hat, map and bag"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (sad, cat and tap are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:sad",
+     "wordlab:cat",
+     "wordlab:tap",
+     "hunt",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can pick the short a words out of a mix of other sounds (use the sound hunt)",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different games."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup",
+     "book:A",
+     "book:B"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the short a words and you highlight them. (From Level 2 up. Level 1 prints the vowel in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "g:consolidating:Letter Swap"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling game). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new games so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:tap",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "book:C"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different games."
+   }
+  ],
+  "extraRead": [
+   "mat",
+   "jam",
+   "zat",
+   "fap"
+  ]
+ }
+}
