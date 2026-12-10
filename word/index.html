@@ -68,7 +68,7 @@ let cur=null;function play(src){return new Promise(r=>{if(cur)cur.pause();cur=ne
 let ac;function beep(f,d,type='triangle',v=.12){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.value=v;o.connect(g);g.connect(ac.destination);o.start();g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+d);o.stop(ac.currentTime+d)}catch(e){}}
 function confetti(){const em=['🎉','⭐','🎊','✨','🌟'];for(let k=0;k<36;k++){const s=document.createElement('div');s.className='conf';s.textContent=em[k%em.length];s.style.left=Math.random()*100+'vw';s.style.animationDuration=(1.6+Math.random()*1.6)+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3600)}}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-fetch('data/'+LES+'.json',{cache:'no-store'}).then(r=>r.json()).then(D=>{const X=D.words.find(x=>x.word===W)||D.words[0];(MODE==='write'?write:learn)(D,X)});
+fetch('data/'+LES+'.json',{cache:'no-store'}).then(r=>r.json()).then(D=>{const X=D.words.find(x=>x.word===W)||D.words[0];window.EMO=X.emoji;(MODE==='write'?write:learn)(D,X)});
 
 function learn(D,X){const app=$('app');const target=D.target;const segs=X.segs;const SPL=!!target.split;const TL=target.letters||[target.letter],isT=x=>TL.includes(x),LT=target.letter,aIdx=segs.findIndex(isT),eIdx=SPL?segs.length-1:-1;const NS=SPL?segs.length-1:segs.length;const hit=new Set();
  app.innerHTML=`<div class="top"><span class="lab">🔤 WORD LAB</span><div class="dots" id="dots">${['👆','🔍','💬','🗣️'].map(e=>`<span>${e}</span>`).join('')}</div></div>
@@ -76,7 +76,7 @@ function learn(D,X){const app=$('app');const target=D.target;const segs=X.segs;c
  <div class="step on" id="s0"><h2 id="h0">👆 Round 1: Sound it out! Tap each sound as you say it.</h2><div class="fingers" id="fing"></div><div class="say" id="say0">Put your fingers up and get ready…</div><button class="btn alt" id="r2" style="display:none">🔁 Round 2: tap again and check ➜</button></div>
  <div class="step" id="s1"><h2>🔍 ${SPL?`Which <b>two letters</b> work together to make the <span style="color:var(--v)">${esc(target.name)}</span> sound? Tap them both!`:(target.noun==='letters'?`Which <b>letters</b> work together to make the <span style="color:var(--v)">${esc(target.name)}</span> sound? Tap them!`:`Which letter makes the <span style="color:var(--v)">${esc(target.name)}</span> sound? Tap it!`)}</h2><div class="say" id="say1"></div></div>
  <div class="step" id="s2"><h2>💬 What does <b>${esc(X.word)}</b> mean?</h2>
-   <div class="mean"><button class="pic" id="pic" title="Hear the word"><img src="img/${X.word}.jpg" alt="${esc(X.word)}"><div style="font-size:15px;color:#777">🔊 tap to hear</div></button><div class="def" id="def">${esc(X.def)} <span style="font-size:18px">🔊</span></div></div>
+   <div class="mean"><button class="pic" id="pic" title="Hear the word"><img src="img/${X.word}.jpg" alt="${esc(X.word)}" onerror="this.outerHTML='<div style=&quot;font-size:120px;line-height:1.2;width:200px&quot;>'+(window.EMO||'🖼️')+'</div>'"><div style="font-size:15px;color:#777">🔊 tap to hear</div></button><div class="def" id="def">${esc(X.def)} <span style="font-size:18px">🔊</span></div></div>
    <button class="btn alt" id="showdef">📖 Show the meaning</button>
    <div class="qs">${(X.ask||[]).map(q=>`<span class="q">💭 ${esc(q)}</span>`).join('')}</div>
    <button class="btn" id="go3">Next ➜</button></div>

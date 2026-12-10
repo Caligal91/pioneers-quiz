@@ -74,7 +74,7 @@ const CH='https://caligal91.github.io/pioneers-sound-chart/';
 let SET,S,IMG,VOI;const NEED=6;
 const PG=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r}).catch(()=>fetch(new URL(u,location.href.replace(/\/hunt\/.*$/,'/hunt/')).href,{cache:'no-store'}));
 let IMAP={};PG('../games/img/map.json').then(r=>r.json()).catch(()=>({})).then(m=>{IMAP=m;return PG('../lessons/'+LID+'.json')}).then(r=>r.json()).then(J=>{S=J.letter;SPLIT=!!J.split;HLJ=J;SET={name:J.sound,yes:J.hunt.yes,no:J.hunt.no};
- const chart=J.hunt.img==='chart';const NEWPICS=(LID==='short-e')?new Set(['bed','egg','hen','net','web','tent','bell','nest','pen','jet','cat','pig','dog','sun','bee','tree','fish','duck','hat','box']):(LID==='short-a')?new Set(['cat','hat','map','van','rabbit','apple','ladder','hammer','kangaroo','carrot','pig','sun','dog','snake','rain','fish','egg','duck','tent','octopus']):(LID==='short-i')?new Set(['pig','fish','pin','bin','gift','zip','milk','six','lid','kitten','cat','bed','dog','sun','kite','bike','egg','duck','hat','box']):null;IMG=w=>LID==='long-a-ai-b'?new URL('../games/img/'+w+'.png',location.href).href:w==='jug'?new URL('../games/img/jug.svg',location.href).href:(NEWPICS&&NEWPICS.has(w))?new URL('img/'+w+'.png',location.href).href:chart?`${CH}img/${w}.png`:`../games/img/${IMAP[w]||w+'.svg'}`;VOI=w=>chart?`${CH}voice/w-${w}.mp3`:new URL(`../games/audio/w/${w}.mp3`,location.href).href+(w==='hat'?'?v=h4':w==='kite'?'?v=k2':'');init()});
+ const chart=J.hunt.img==='chart';const NEWPICS=(LID==='short-e')?new Set(['bed','egg','hen','net','web','tent','bell','nest','pen','jet','cat','pig','dog','sun','bee','tree','fish','duck','hat','box']):(LID==='short-a')?new Set(['cat','hat','map','van','rabbit','apple','ladder','hammer','kangaroo','carrot','pig','sun','dog','snake','rain','fish','egg','duck','tent','octopus']):(LID==='short-i')?new Set(['pig','fish','pin','bin','gift','zip','milk','six','lid','kitten','cat','bed','dog','sun','kite','bike','egg','duck','hat','box']):null;IMG=w=>/-b$/.test(LID)?new URL('../games/img/'+w+'.png',location.href).href:w==='jug'?new URL('../games/img/jug.svg',location.href).href:(NEWPICS&&NEWPICS.has(w))?new URL('img/'+w+'.png',location.href).href:chart?`${CH}img/${w}.png`:`../games/img/${IMAP[w]||w+'.svg'}`;VOI=w=>chart?`${CH}voice/w-${w}.mp3`:new URL(`../games/audio/w/${w}.mp3`,location.href).href+(w==='hat'?'?v=h4':w==='kite'?'?v=k2':'');init()});
 const $=id=>document.getElementById(id);
 function init(){$('title').textContent=`Find the pictures with the ${SET.name} sound!`;$('snd').textContent=SET.name;$('title2').textContent=`Can you think of words with the ${SET.name} sound?`;
 $('t1').onclick=()=>tab(1);$('t2').onclick=()=>tab(2);$('again').onclick=round;round()}
@@ -85,11 +85,12 @@ function confetti(){const em=['🎉','⭐','🎊','✨','🌟'];for(let k=0;k<40
 const shuf=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
 let SPLIT=false,HLJ={};const gre=()=>HLJ.graphemes?new RegExp('('+HLJ.graphemes.slice().sort((a,b)=>b.length-a.length).join('|')+')','g'):null;const hl=w=>{if(gre())return w.replace(gre(),m=>'<b>'+m+'</b>');const i=w.indexOf(S);if(i<0)return w;if(SPLIT&&new RegExp(S+'[^aeiou]e$').test(w))return w.slice(0,i)+'<b>'+w[i]+'</b>'+w.slice(i+1,-1)+'<b>e</b>';return w.slice(0,i)+'<b>'+w[i]+'</b>'+w.slice(i+1)};
 let found=0;
+function emo(i,w){const d=document.createElement('div');d.style.cssText='font-size:68px;line-height:1;display:flex;align-items:center;justify-content:center;height:100px';d.textContent=(HLJ.emoji&&HLJ.emoji[w])||'❓';i.replaceWith(d)}
 function round(){found=0;$('msg').textContent='';$('stars').innerHTML=Array.from({length:NEED},()=>'<span>⭐</span>').join('');
  const yes=shuf(SET.yes).slice(0,NEED),no=shuf(Object.keys(SET.no)).slice(0,NEED);
  const G=$('grid');G.innerHTML='';
  shuf([...yes.map(w=>[w,1]),...no.map(w=>[w,0])]).forEach(([w,ok])=>{const c=document.createElement('button');c.className='card';
-  c.innerHTML=`<img src="${IMG(w)}" alt=""><div class="w"></div><div class="hint"></div>`;
+  c.innerHTML=`<img src="${IMG(w)}" alt="" onerror="emo(this,'${w}')"><div class="w"></div><div class="hint"></div>`;
   c.onclick=()=>{play(VOI(w));if(c.classList.contains('yes')||c.classList.contains('no'))return;
    setTimeout(()=>{if(ok){c.classList.add('yes','pop');c.querySelector('.w').innerHTML=hl(w);c.insertAdjacentHTML('beforeend','<span class="badge">⭐</span>');found++;
      [...$('stars').children].forEach((s,k)=>s.classList.toggle('on',k<found));[660,880].forEach((f,k)=>setTimeout(()=>beep(f,.15),k*90));
