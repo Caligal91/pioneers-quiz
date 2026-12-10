@@ -1,0 +1,103 @@
+{
+ "target": {
+  "letter": "ai",
+  "name": "long a",
+  "sound": "../vowels/g-long-a.mp3",
+  "letters": [
+   "ai"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "rain",
+   "segs": [
+    "r",
+    "ai",
+    "n"
+   ],
+   "def": "Rain is water that falls from the clouds in little drops.",
+   "ask": [
+    "What is your favourite thing to do on a rainy day?"
+   ],
+   "sentence": "The rain fell on the tin roof all night.",
+   "hasWriteImg": true,
+   "adultDef": "Rain is water that falls from the sky. When the clouds get heavy with water, the drops fall to the ground. Rain makes the grass and flowers grow, and it is fun to splash in with rain boots and an umbrella!"
+  },
+  {
+   "word": "paid",
+   "segs": [
+    "p",
+    "ai",
+    "d"
+   ],
+   "def": "Paid means you gave someone money for something you bought or a job they did.",
+   "ask": [
+    "Have you ever paid for something at a shop?"
+   ],
+   "sentence": "My mum paid for our lunch at the canteen.",
+   "hasWriteImg": true,
+   "adultDef": "Paid means you handed over money for something, like a toy at the shop. People are paid for their work, too. Pay is the word for now, and paid is the word for before."
+  },
+  {
+   "word": "nail",
+   "segs": [
+    "n",
+    "ai",
+    "l"
+   ],
+   "def": "A nail is a thin piece of metal with a sharp point that you hit with a hammer.",
+   "ask": [
+    "What could you build with a hammer and nails?"
+   ],
+   "sentence": "Dad hit the nail with a hammer to fix the fence.",
+   "hasWriteImg": true,
+   "adultDef": "A nail is a small, thin piece of metal with a point at one end and a flat head at the other. We use a hammer to bang nails into wood to hold things together, like when we build a cubby house. You also have nails on your fingers and toes!"
+  },
+  {
+   "word": "pain",
+   "segs": [
+    "p",
+    "ai",
+    "n"
+   ],
+   "def": "Pain is the hurt feeling you get when you bump your knee.",
+   "ask": [
+    "What do you do when you have a pain, like a sore knee?"
+   ],
+   "sentence": "I had a pain in my knee after I fell off my scooter.",
+   "hasWriteImg": true,
+   "adultDef": "Pain is the hurt feeling you get when part of your body is sore, like when you graze your knee or have a toothache. It is your body's way of telling you to be careful or get help."
+  },
+  {
+   "word": "mail",
+   "segs": [
+    "m",
+    "ai",
+    "l"
+   ],
+   "def": "Mail is the letters and parcels that get delivered to your house.",
+   "ask": [
+    "Who would you like to get a letter from?"
+   ],
+   "sentence": "We got a birthday card in the mail today.",
+   "hasWriteImg": true,
+   "adultDef": "Mail is the letters, cards and parcels that people send through the post. You write a note, put it in an envelope and pop it in the postbox, and it is delivered to a friend or family member. Getting mail feels like getting a surprise!"
+  },
+  {
+   "word": "tail",
+   "segs": [
+    "t",
+    "ai",
+    "l"
+   ],
+   "def": "A tail is the part at the back end of an animal's body.",
+   "ask": [
+    "Which animal has the longest tail you can think of?"
+   ],
+   "sentence": "My dog wagged his tail when I got home from school.",
+   "hasWriteImg": true,
+   "adultDef": "A tail is the part at the back end of an animal's body. It can be long or short. Animals use their tails to balance, to say how they feel, or to swish away flies. A kangaroo uses its big tail to balance when it hops!"
+  }
+ ]
+}

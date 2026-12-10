@@ -1,0 +1,442 @@
+{
+ "id": "long-a-ai-b",
+ "sound": "long a",
+ "letter": "a",
+ "big": "ai",
+ "pure": "g-long-a.mp3",
+ "akey": "longa",
+ "split": false,
+ "words": [
+  "rain",
+  "paid",
+  "nail",
+  "pain",
+  "mail",
+  "tail"
+ ],
+ "sentences": [
+  "The rain fell on the tin roof all night.",
+  "My mum paid for our lunch at the canteen.",
+  "Dad hit the nail with a hammer to fix the fence.",
+  "I had a pain in my knee after I fell off my scooter.",
+  "We got a birthday card in the mail today.",
+  "My dog wagged his tail when I got home from school."
+ ],
+ "example": "rain",
+ "exampleHtml": "r<b>ai</b>n",
+ "hunt": {
+  "yes": [
+   "rain",
+   "train",
+   "snail",
+   "mail",
+   "nail",
+   "tail",
+   "paint",
+   "chain",
+   "sail",
+   "brain"
+  ],
+  "no": {
+   "cat": "short a",
+   "hat": "short a",
+   "pig": "short i",
+   "sun": "short u",
+   "bed": "short e",
+   "fish": "short i",
+   "dog": "short o",
+   "duck": "short u"
+  }
+ },
+ "homehunt": [
+  "rain",
+  "train",
+  "snail",
+  "mail",
+  "paint"
+ ],
+ "learnt": [
+  "the long a sound",
+  "the letters a and i work together to say the long a: ai",
+  "rain, paid, nail, pain, mail, tail",
+  "short a or long a? (pan → pain)"
+ ],
+ "contrast": {
+  "a": "a",
+  "b": "ai",
+  "aLabel": "a",
+  "bLabel": "ai",
+  "aName": "short a",
+  "bName": "long a",
+  "split": false,
+  "aSound": "../vowels/g-short-a.mp3",
+  "bSound": "../vowels/g-long-a.mp3",
+  "amouth": "big open mouth, like at the dentist",
+  "bmouth": "starts open, then slides into a smile: ay",
+  "note": "Tap a word to hear it. Adding the letter i next to the a changes the whole word!",
+  "pairs": [
+   [
+    "pan",
+    "pain"
+   ],
+   [
+    "pal",
+    "pail"
+   ],
+   [
+    "man",
+    "main"
+   ],
+   [
+    "bat",
+    "bait"
+   ]
+  ],
+  "listen": [
+   "pan",
+   "pain",
+   "pal",
+   "pail",
+   "man",
+   "main",
+   "bat",
+   "bait"
+  ],
+  "read": [
+   [
+    "ran",
+    "rain"
+   ],
+   [
+    "mat",
+    "mail"
+   ],
+   [
+    "pal",
+    "pail"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a train trip…",
+   "stem": "I'm going on a train trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a train trip and I'm taking a pail.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "pail",
+     "say": "a pail"
+    },
+    {
+     "w": "paint",
+     "say": "some paint"
+    },
+    {
+     "w": "snail",
+     "say": "a snail"
+    },
+    {
+     "w": "mail",
+     "say": "the mail"
+    },
+    {
+     "w": "chain",
+     "say": "a chain"
+    },
+    {
+     "w": "sail",
+     "say": "a sail"
+    },
+    {
+     "w": "brain",
+     "say": "a big brain"
+    },
+    {
+     "w": "nail",
+     "say": "a nail"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🌧️",
+     "What is your favourite thing to do on a rainy day?"
+    ],
+    [
+     "🌧️",
+     "Do you like the sound of rain on the roof? Why?"
+    ],
+    [
+     "🌧️",
+     "If it rained for a whole week, what would you do?"
+    ]
+   ],
+   [
+    [
+     "🚂",
+     "Where would you go on a long train trip?"
+    ],
+    [
+     "🚂",
+     "Have you ever been on a train? What was it like?"
+    ],
+    [
+     "🚂",
+     "If you drove a train, what would you carry?"
+    ]
+   ],
+   [
+    [
+     "🐌",
+     "If you had a pet snail, what would you call it?"
+    ],
+    [
+     "🐌",
+     "Why do you think a snail is so slow?"
+    ],
+    [
+     "🐌",
+     "What would you do if you found a snail on your path?"
+    ]
+   ],
+   [
+    [
+     "🎨",
+     "What would you paint if you could paint anything?"
+    ],
+    [
+     "🎨",
+     "What is your favourite colour of paint?"
+    ],
+    [
+     "🎨",
+     "Have you ever painted a picture for someone?"
+    ]
+   ],
+   [
+    [
+     "📬",
+     "Who would you love to get a letter from?"
+    ],
+    [
+     "📬",
+     "If you wrote a letter to a friend, what would you say?"
+    ],
+    [
+     "📬",
+     "What is the best thing you ever got in the mail?"
+    ]
+   ],
+   [
+    [
+     "🐱",
+     "If you had a tail, what would you do with it?"
+    ],
+    [
+     "🐱",
+     "Which animal has the best tail?"
+    ],
+    [
+     "🐱",
+     "What would it be like to have a tail like a kangaroo?"
+    ]
+   ],
+   [
+    [
+     "🧠",
+     "What is something your brain is really good at?"
+    ],
+    [
+     "🧠",
+     "What is something you learned this week?"
+    ],
+    [
+     "🧠",
+     "What do you do to help your brain feel fresh?"
+    ]
+   ],
+   [
+    [
+     "⛵",
+     "Would you like to sail a boat? Where would you go?"
+    ],
+    [
+     "⛵",
+     "What would you pack for a sailing trip?"
+    ],
+    [
+     "⛵",
+     "Do you like being on the water? Why or why not?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once painted a picture of a train.",
+   "I have a pet snail called Speedy that is faster than a cheetah!",
+   "I love getting mail with my name on it."
+  ],
+  "lie": 1
+ },
+ "prev": "short-u",
+ "next": null,
+ "nextStory": "",
+ "letterOpts": [
+  "ai",
+  "ay",
+  "a_e"
+ ],
+ "guide": {
+  "nonwords": [
+   "zail",
+   "fain",
+   "vaip"
+  ],
+  "dictWords": [
+   "rain",
+   "nail",
+   "tail"
+  ],
+  "dictSentence": "The rain fell on the snail.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/r/ /ay/ /n/ → rain",
+   "/t/ /ay/ /l/ → tail",
+   "/m/ /ay/ /l/ → mail"
+  ],
+  "mouth": "starts open, then slides into a smile: ay",
+  "keyword": "rain",
+  "common": "Reading ai words as short a (pan/pain), or spelling the long a with just a (ran for rain). Point to the two letters: a and i work together as a team to say the long a.",
+  "endResult": [
+   "read and spell the 6 long a words (rain, paid, nail, pain, mail, tail)",
+   "find ai in any decodable reader",
+   "tell short a from long a (pan/pain)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:rain",
+     "wordlab:paid",
+     "wordlab:nail"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long a sound and the keyword rain",
+     "Child finds ai words and says the letters a and i work together to say the long a",
+     "Done the 6 small steps on rain, paid and nail"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (rain, pain and mail are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:rain",
+     "wordlab:pain",
+     "wordlab:mail",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell pan from pain by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different pains."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ai words and you highlight them. (From Level 2 up. Level 1 prints the ai in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling pain). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new pains so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:mail",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different pains."
+   }
+  ],
+  "extraRead": [
+   "train",
+   "snail",
+   "zail",
+   "fain"
+  ]
+ }
+}
