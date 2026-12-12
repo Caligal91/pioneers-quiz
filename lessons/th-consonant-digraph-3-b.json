@@ -3,43 +3,39 @@
  "sound": "th",
  "letter": "",
  "big": "th",
- "pure": "../word/audio/thumb.mp3",
+ "pure": "../word/audio/think.mp3",
  "akey": "th",
  "split": false,
  "words": [
-  "think",
   "three",
-  "with",
-  "thumb",
-  "they",
-  "this",
-  "there",
-  "brother"
+  "think",
+  "teeth",
+  "brother",
+  "thick",
+  "bath"
  ],
  "sentences": [
-  "I think it will rain today.",
   "I have three pencils in my bag.",
-  "I play with my friends at lunch.",
-  "I can wiggle my thumb on its own.",
-  "They went to the park after school.",
-  "This is my favourite book.",
-  "Look over there, I see a bird!",
-  "My brother likes to ride his bike."
+  "I think it will rain today.",
+  "I brush my teeth every morning.",
+  "My brother likes to ride his bike.",
+  "I wore a thick jumper in the cold.",
+  "I had a warm bath before bed."
  ],
- "example": "thumb",
- "exampleHtml": "<b>th</b>umb",
+ "example": "think",
+ "exampleHtml": "<b>th</b>ink",
  "hunt": {
   "yes": [
-   "think",
    "three",
-   "with",
-   "thumb",
-   "they",
-   "this",
-   "there",
+   "think",
+   "teeth",
    "brother",
+   "thick",
+   "bath",
+   "thumb",
    "thin",
-   "bath"
+   "path",
+   "month"
   ],
   "no": {
    "cat": "short a: no th",
@@ -65,7 +61,7 @@
  "learnt": [
   "the sound th",
   "the letters t and h work together to say th",
-  "think, three, with, thumb, they, this, there, brother",
+  "three, think, teeth, brother, thick, bath",
   "f or th? (free → three)"
  ],
  "contrast": {
@@ -194,16 +190,16 @@
    ],
    [
     [
-     "👍",
-     "What can you do with your thumb?"
+     "🧥",
+     "What is the thickest jumper you own?"
     ],
     [
-     "👍",
-     "What do we say when we give a thumbs up?"
+     "🧥",
+     "What do you wear when it is cold?"
     ],
     [
-     "👍",
-     "Can you wiggle your thumb on its own?"
+     "🧥",
+     "What thick things can you find at home?"
     ]
    ],
    [
@@ -293,7 +289,7 @@
   ],
   "truths": [
    "I can think of three animals that live in the sea.",
-   "My thumb is longer than my arm!",
+   "My teeth are bigger than my head!",
    "I like to play with my friends."
   ],
   "lie": 1
@@ -313,29 +309,29 @@
    "thup"
   ],
   "dictWords": [
-   "think",
    "three",
-   "this"
+   "think",
+   "teeth"
   ],
-  "dictSentence": "I think this is number three.",
+  "dictSentence": "I think I have three loose teeth.",
   "tricky": [
    "said",
    "was",
    "you"
   ],
   "pa": [
-   "/th/ /i/ /nk/ → think",
    "/th/ /r/ /ee/ → three",
-   "/th/ /u/ /m/ → thumb"
+   "/th/ /i/ /nk/ → think",
+   "/t/ /ee/ /th/ → teeth"
   ],
   "mouth": "your tongue peeks out between your teeth: th",
-  "keyword": "thumb",
-  "common": "Saying f or d for th, like free for three or dis for this. Put your tongue out between your teeth and then say the word.",
+  "keyword": "think",
+  "common": "Saying f or d for th, like free for three or fink for think. Put your tongue out between your teeth and then say the word.",
   "endResult": [
-   "read and spell the 8 th words (think, three, with, thumb, they, this, there, brother)",
+   "read and spell the 6 th words (three, think, teeth, brother, thick, bath)",
    "find th in any decodable reader",
    "tell f from th (free/three)",
-   "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -347,34 +343,34 @@
      "icebreaker",
      "warmup",
      "hunt",
-     "wordlab:think",
      "wordlab:three",
-     "wordlab:with"
+     "wordlab:think",
+     "wordlab:teeth"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
-     "Child says the th sound and the keyword thumb",
+     "Child says the th sound and the keyword think",
      "Child finds th words and says the letters t and h work together to say th",
-     "Done the 6 small steps on think, three and with"
+     "Done the 6 small steps on three, think and teeth"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (thumb, they and this are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (brother, thick and bath are linked below).",
     "open": [
      "warmup",
-     "wordlab:thumb",
-     "wordlab:they",
-     "wordlab:this",
+     "wordlab:brother",
+     "wordlab:thick",
+     "wordlab:bath",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 8 words done with the 6 small steps",
+     "All 6 words done with the 6 small steps",
      "Child can tell f from th by ear (free/three)",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
@@ -426,11 +422,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 8 words again (Post-Spelling Challenge)",
+     "The child spells the 6 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 8 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -438,7 +434,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:brother",
+     "wordlab:bath",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -447,17 +443,17 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 8 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
+   "thumb",
    "thin",
-   "bath",
    "thop",
    "thib"
   ]
  },
- "recapText": "We spell the sound <b>th</b> with the letters <b>t</b> and <b>h</b>, like in <b>th</b>ink and <b>th</b>umb. Tap me to hear it!",
+ "recapText": "We spell the sound <b>th</b> with the letters <b>t</b> and <b>h</b>, like in <b>th</b>ink and <b>th</b>ree. Tap me to hear it!",
  "title": "TH (consonant digraph)",
  "warm": [
   "shape",
@@ -482,12 +478,12 @@
     "You can read and write numbers, like <b>three</b>, in maths and in stories."
    ],
    [
-    "👍",
-    "You can write about your body and spell <b>thumb</b> right."
+    "🦷",
+    "You can write about healthy <b>teeth</b> and how you clean them."
    ],
    [
     "👦",
-    "You can write about your family, like your <b>brother</b>, and the words <b>they</b>, <b>this</b> and <b>there</b>."
+    "You can write about your <b>brother</b>, a <b>thick</b> jumper and a warm <b>bath</b>."
    ]
   ]
  },
@@ -512,7 +508,17 @@
   "thrill": "🎢",
   "towel": "🧖",
   "wish": "🌠",
-  "with": "🤝"
+  "with": "🤝",
+  "thumb": "👍",
+  "path": "🛤️",
+  "month": "📅",
+  "teeth": "🦷",
+  "thick": "📚",
+  "ball": "⚽",
+  "basket": "🧺",
+  "sandwich": "🥪",
+  "bottle": "🍼",
+  "helmet": "⛑️"
  },
  "contrastTitle": null,
  "graphemes": [

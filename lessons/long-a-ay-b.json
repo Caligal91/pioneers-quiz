@@ -8,34 +8,34 @@
  "split": false,
  "words": [
   "day",
-  "tray",
-  "hay",
-  "sway",
+  "way",
   "play",
-  "say"
+  "spray",
+  "hay",
+  "tray"
  ],
  "sentences": [
-  "It was a hot day, so we went to the beach.",
-  "Mum put the cups on the tray.",
-  "The horse ate hay in the paddock.",
-  "The tall trees sway in the wind.",
+  "It was a hot day, so we swam.",
+  "Do you know the way to the library?",
   "We play cricket at the park after school.",
-  "Can you say your name for me?"
+  "Dad used a spray to water the plants.",
+  "The horse ate hay in the paddock.",
+  "Mum put the cups on the tray."
  ],
  "example": "day",
  "exampleHtml": "d<b>ay</b>",
  "hunt": {
   "yes": [
    "day",
-   "tray",
-   "hay",
-   "sway",
-   "play",
-   "say",
-   "stay",
    "way",
+   "play",
+   "spray",
+   "hay",
+   "tray",
+   "stay",
    "clay",
-   "spray"
+   "say",
+   "sway"
   ],
   "no": {
    "cat": "short a",
@@ -61,7 +61,7 @@
  "learnt": [
   "the long a sound",
   "the letters a and y work together at the end of a word to say the long a: ay",
-  "day, tray, hay, sway, play, say",
+  "day, way, play, spray, hay, tray",
   "ai or ay? (ay is the spelling at the end of a word)"
  ],
  "contrast": {
@@ -107,8 +107,8 @@
   ],
   "read": [
    [
-    "sad",
-    "say"
+    "pat",
+    "play"
    ],
    [
     "bad",
@@ -234,16 +234,16 @@
    ],
    [
     [
-     "🌴",
-     "What do trees do on a windy day?"
+     "🛣️",
+     "Which way do you walk to school?"
     ],
     [
-     "🌴",
-     "Can you sway like a tree? Show me!"
+     "🛣️",
+     "What is the best way to get to the park?"
     ],
     [
-     "🌴",
-     "What sways in the wind at your house?"
+     "🛣️",
+     "If you were lost, who would you ask the way?"
     ]
    ],
    [
@@ -262,16 +262,16 @@
    ],
    [
     [
-     "🗣️",
-     "What would you say to a new friend at school?"
+     "💦",
+     "What do you like to spray with a hose?"
     ],
     [
-     "🗣️",
-     "What is your favourite thing to say?"
+     "💦",
+     "Have you ever felt the spray from a wave?"
     ],
     [
-     "🗣️",
-     "What do you say when you meet someone new?"
+     "💦",
+     "What would you spray to help a plant grow?"
     ]
    ]
   ],
@@ -298,10 +298,10 @@
   ],
   "dictWords": [
    "day",
-   "play",
-   "say"
+   "way",
+   "play"
   ],
-  "dictSentence": "I say we play all day.",
+  "dictSentence": "We play all day on the farm.",
   "tricky": [
    "said",
    "they",
@@ -309,14 +309,14 @@
   ],
   "pa": [
    "/d/ /ay/ → day",
-   "/t/ /r/ /ay/ → tray",
-   "/s/ /ay/ → say"
+   "/w/ /ay/ → way",
+   "/s/ /p/ /r/ /ay/ → spray"
   ],
   "mouth": "starts open, then slides into a smile: ay",
   "keyword": "day",
   "common": "Spelling the long a at the end of a word with ai (dai for day), or reading ay as short a. Remember that ay is the spelling at the end of a word, and ai stays in the middle (rain).",
   "endResult": [
-   "read and spell the 6 long a words (day, tray, hay, sway, play, say)",
+   "read and spell the 6 long a words (day, way, play, spray, hay, tray)",
    "find ay in any decodable reader",
    "tell short a from long a (pan/pay)",
    "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
@@ -333,26 +333,26 @@
      "letter",
      "hunt",
      "wordlab:day",
-     "wordlab:tray",
-     "wordlab:hay"
+     "wordlab:way",
+     "wordlab:play"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the long a sound and the keyword day",
      "Child finds ay words and says the letters a and y work together at the end of a word to say the long a",
-     "Done the 6 small steps on day, tray and hay"
+     "Done the 6 small steps on day, way and play"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (sway, play and say are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (spray, hay and tray are linked below).",
     "open": [
      "warmup",
-     "wordlab:sway",
-     "wordlab:play",
-     "wordlab:say",
+     "wordlab:spray",
+     "wordlab:hay",
+     "wordlab:tray",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
@@ -423,7 +423,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:play",
+     "wordlab:tray",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -437,7 +437,7 @@
   ],
   "extraRead": [
    "clay",
-   "spray",
+   "stay",
    "zay",
    "vay"
   ]
@@ -460,15 +460,15 @@
   "cards": [
    [
     "☀️",
-    "It is hiding in words you say all the time: <b>day</b>, <b>play</b> and <b>say</b>!"
+    "It is hiding in words you say all the time: <b>day</b>, <b>way</b> and <b>play</b>!"
    ],
    [
     "🍽️",
     "You can spell <b>tray</b> and <b>hay</b> when you write about food and farms."
    ],
    [
-    "🌴",
-    "You can read <b>sway</b> in stories, songs and poems with no help."
+    "💦",
+    "You can read <b>spray</b> on garden bottles and in stories, songs and poems with no help."
    ],
    [
     "⚽",

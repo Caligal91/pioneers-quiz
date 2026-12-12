@@ -10,23 +10,6 @@
  },
  "words": [
   {
-   "word": "huge",
-   "segs": [
-    "h",
-    "u",
-    "g",
-    "e"
-   ],
-   "def": "Huge means very, very big.",
-   "ask": [
-    "What is the hugest animal you know?"
-   ],
-   "sentence": "The whale is a huge animal.",
-   "hasWriteImg": true,
-   "adultDef": "Huge means extremely big, much bigger than usual. An elephant is huge. The opposite of huge is tiny.",
-   "emoji": "🐋"
-  },
-  {
    "word": "gym",
    "segs": [
     "g",
@@ -43,39 +26,21 @@
    "emoji": "🤸"
   },
   {
-   "word": "giant",
+   "word": "huge",
    "segs": [
-    "g",
-    "i",
-    "a",
-    "n",
-    "t"
-   ],
-   "def": "A giant is a very, very tall person in stories.",
-   "ask": [
-    "What would a giant eat for lunch?"
-   ],
-   "sentence": "The giant stepped over the hill.",
-   "hasWriteImg": true,
-   "adultDef": "In stories a giant is a person who is much bigger than normal people. Giant can also mean very big, like a giant pumpkin. The opposite of a giant is a tiny elf.",
-   "emoji": "🧌"
-  },
-  {
-   "word": "page",
-   "segs": [
-    "p",
-    "a",
+    "h",
+    "u",
     "g",
     "e"
    ],
-   "def": "A page is one side of a sheet of paper in a book.",
+   "def": "Huge means very, very big.",
    "ask": [
-    "What page are you up to in your book?"
+    "What is the hugest animal you know?"
    ],
-   "sentence": "I turned the page to read more.",
+   "sentence": "The whale is a huge animal.",
    "hasWriteImg": true,
-   "adultDef": "A page is one sheet of paper in a book, or one side of it. Pages have numbers so we can find our place. We turn the page to keep reading.",
-   "emoji": "📄"
+   "adultDef": "Huge means extremely big, much bigger than usual. An elephant is huge. The opposite of huge is tiny.",
+   "emoji": "🐋"
   },
   {
    "word": "danger",
@@ -96,6 +61,24 @@
    "emoji": "⚠️"
   },
   {
+   "word": "giant",
+   "segs": [
+    "g",
+    "i",
+    "a",
+    "n",
+    "t"
+   ],
+   "def": "A giant is a very, very tall person in stories.",
+   "ask": [
+    "What would a giant eat for lunch?"
+   ],
+   "sentence": "The giant stepped over the hill.",
+   "hasWriteImg": true,
+   "adultDef": "In stories a giant is a person who is much bigger than normal people. Giant can also mean very big, like a giant pumpkin. The opposite of a giant is a tiny elf.",
+   "emoji": "🧌"
+  },
+  {
    "word": "gem",
    "segs": [
     "g",
@@ -112,22 +95,22 @@
    "emoji": "💎"
   },
   {
-   "word": "giraffe",
+   "word": "angel",
    "segs": [
-    "g",
-    "i",
-    "r",
     "a",
-    "ffe"
+    "n",
+    "g",
+    "e",
+    "l"
    ],
-   "def": "A giraffe is a tall animal with a very long neck.",
+   "def": "An angel is a kind helper with wings in stories and pictures.",
    "ask": [
-    "What would you ask a giraffe?"
+    "What would an angel look like in a picture?"
    ],
-   "sentence": "The giraffe ate leaves from the tree.",
+   "sentence": "The angel in the play had white wings.",
    "hasWriteImg": true,
-   "adultDef": "A giraffe is the tallest animal in the world, with a very long neck and legs. It lives in Africa and eats leaves from tall trees. A giraffe has spots on its coat.",
-   "emoji": "🦒"
+   "adultDef": "An angel is a kind, gentle being with wings that we see in stories and pictures. People often make angels as decorations at Christmas. In the word angel, the g says j because the letter e comes after it.",
+   "emoji": "👼"
   }
  ]
 }

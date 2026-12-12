@@ -7,37 +7,35 @@
  "akey": "wh",
  "split": false,
  "words": [
-  "when",
-  "which",
-  "why",
-  "what",
-  "where",
   "wheel",
-  "whale"
+  "whale",
+  "which",
+  "whisk",
+  "white",
+  "wheat"
  ],
  "sentences": [
-  "When is your birthday this year?",
-  "Which hat do you like best?",
-  "Why is the sky blue?",
-  "What is your favourite game to play?",
-  "Where did you put your shoes?",
-  "The wheel on my bike is round.",
-  "A whale is the biggest animal in the sea."
+  "My bike has a flat wheel.",
+  "A whale is the biggest animal in the sea.",
+  "Which book do you want to read?",
+  "Mum uses a whisk to mix the eggs.",
+  "The clouds are white and fluffy.",
+  "Bread is made from wheat."
  ],
  "example": "whale",
  "exampleHtml": "<b>wh</b>ale",
  "hunt": {
   "yes": [
-   "when",
-   "which",
-   "why",
-   "what",
-   "where",
    "wheel",
    "whale",
-   "whip",
+   "which",
+   "whisk",
    "white",
-   "wheat"
+   "wheat",
+   "when",
+   "what",
+   "where",
+   "why"
   ],
   "no": {
    "cat": "short a: no wh",
@@ -63,7 +61,7 @@
  "learnt": [
   "the sound w can be spelt wh",
   "wh comes at the start of a word",
-  "when, which, why, what, where, wheel, whale",
+  "wheel, whale, which, whisk, white, wheat",
   "w or wh? (witch → which)"
  ],
  "contrast": {
@@ -79,7 +77,7 @@
    "which",
    "wheel",
    "whale",
-   "whip"
+   "whisk"
   ],
   "aSound": "../word/audio/witch.mp3",
   "bSound": "../word/audio/which.mp3",
@@ -105,7 +103,7 @@
    ],
    [
     "win",
-    "whip"
+    "whisk"
    ]
   ],
   "listen": [
@@ -116,7 +114,7 @@
    "wig",
    "whale",
    "win",
-   "whip"
+   "whisk"
   ],
   "read": [
    [
@@ -178,16 +176,16 @@
   "wheel": [
    [
     [
-     "🕐",
-     "When is your birthday?"
+     "🥣",
+     "What do you like to whisk or stir?"
     ],
     [
-     "🕐",
-     "When do you wake up in the morning?"
+     "🥣",
+     "What would you make with a whisk?"
     ],
     [
-     "🕐",
-     "When is your favourite time of day?"
+     "🥣",
+     "Have you helped mix a cake?"
     ]
    ],
    [
@@ -206,16 +204,16 @@
    ],
    [
     [
-     "❓",
-     "Why do you think the sky is blue?"
+     "🤍",
+     "What white things can you see right now?"
     ],
     [
-     "❓",
-     "Why do we need to sleep?"
+     "🤍",
+     "What is your favourite white food?"
     ],
     [
-     "❓",
-     "Why do you like your favourite toy?"
+     "🤍",
+     "What white animals do you know?"
     ]
    ],
    [
@@ -311,29 +309,29 @@
    "whun"
   ],
   "dictWords": [
-   "when",
+   "wheel",
    "whale",
-   "wheel"
+   "which"
   ],
-  "dictSentence": "When the whale came up, I cheered.",
+  "dictSentence": "Which whale is white?",
   "tricky": [
    "said",
    "was",
    "they"
   ],
   "pa": [
-   "/wh/ /e/ /n/ → when",
+   "/wh/ /ee/ /l/ → wheel",
    "/wh/ /ai/ /l/ → whale",
-   "/wh/ /ee/ /l/ → wheel"
+   "/wh/ /i/ /ch/ → which"
   ],
   "mouth": "your lips make a small round circle: w",
   "keyword": "whale",
-  "common": "Writing w instead of wh, like wen for when. Look for the h after the w at the start of the word.",
+  "common": "Writing w instead of wh, like wale for whale or weel for wheel. Look for the h after the w at the start of the word.",
   "endResult": [
-   "read and spell the 7 wh words (when, which, why, what, where, wheel, whale)",
+   "read and spell the 6 wh words (wheel, whale, which, whisk, white, wheat)",
    "find wh in any decodable reader",
    "pick w or wh at the start of a word",
-   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -345,34 +343,34 @@
      "icebreaker",
      "warmup",
      "hunt",
-     "wordlab:when",
-     "wordlab:which",
-     "wordlab:why"
+     "wordlab:wheel",
+     "wordlab:whale",
+     "wordlab:which"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the wh sound and the keyword whale",
      "Child finds wh words and says the letters w and h work together to say w",
-     "Done the 6 small steps on when, which and why"
+     "Done the 6 small steps on wheel, whale and which"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (what, where and wheel are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (whisk, white and wheat are linked below).",
     "open": [
      "warmup",
-     "wordlab:what",
-     "wordlab:where",
-     "wordlab:wheel",
+     "wordlab:whisk",
+     "wordlab:white",
+     "wordlab:wheat",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 7 words done with the 6 small steps",
+     "All 6 words done with the 6 small steps",
      "Child can pick w or wh for a word by looking at it",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
@@ -424,11 +422,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "The child spells the 6 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -436,7 +434,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:whale",
+     "wordlab:wheat",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -445,12 +443,12 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
-   "whip",
-   "white",
+   "when",
+   "what",
    "whep",
    "whib"
   ]
@@ -472,20 +470,20 @@
   "hands": "Today you will learn the secret of wh.",
   "cards": [
    [
-    "❓",
-    "You can write questions with <b>when</b>, <b>why</b>, <b>what</b>, <b>where</b> and <b>which</b>."
+    "🛞",
+    "You can write about a bike with a round <b>wheel</b>."
    ],
    [
     "🐋",
     "You can read about the biggest animal in the sea, the <b>whale</b>."
    ],
    [
-    "🛞",
-    "You can write about a bike with a round <b>wheel</b>."
+    "🌾",
+    "You can learn that bread is made from <b>wheat</b>."
    ],
    [
-    "📝",
-    "You can ask a friend <b>what</b> they like and <b>why</b> they like it."
+    "🥣",
+    "You can read a recipe that says to <b>whisk</b> the <b>white</b> of an egg, and ask <b>which</b> one to pick."
    ]
   ]
  },
@@ -510,7 +508,13 @@
   "why": "❓",
   "wig": "💇",
   "win": "🏆",
-  "witch": "🧙"
+  "witch": "🧙",
+  "whisk": "🥣",
+  "ball": "⚽",
+  "basket": "🧺",
+  "sandwich": "🥪",
+  "bottle": "🍼",
+  "helmet": "⛑️"
  },
  "contrastTitle": null,
  "graphemes": [

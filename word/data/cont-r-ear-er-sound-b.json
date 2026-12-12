@@ -1,8 +1,8 @@
 {
  "target": {
   "letter": "ear",
-  "name": "air",
-  "sound": "../word/audio/bear.mp3",
+  "name": "er",
+  "sound": "../vowels/g-ur.mp3",
   "letters": [
    "ear"
   ],
@@ -10,90 +10,84 @@
  },
  "words": [
   {
-   "word": "wear",
-   "segs": [
-    "w",
-    "e",
-    "a",
-    "r"
-   ],
-   "def": "Wear means to have clothes or shoes on your body.",
-   "ask": [
-    "What do you wear to school?"
-   ],
-   "sentence": "I wear my hat to school every day.",
-   "hasWriteImg": true,
-   "adultDef": "To wear means to have something on your body, like clothes, shoes or a hat. We wear warm clothes in winter and light clothes in summer. We can also wear glasses or a watch.",
-   "emoji": "👕"
-  },
-  {
-   "word": "tear",
-   "segs": [
-    "t",
-    "e",
-    "a",
-    "r"
-   ],
-   "def": "Tear means to pull something apart, or to rip it.",
-   "ask": [
-    "What would happen if you tear a page?"
-   ],
-   "sentence": "Do not tear the paper when you open it.",
-   "hasWriteImg": true,
-   "adultDef": "To tear means to pull something apart so it rips, like paper or cloth. A tear in your shirt is a rip in the cloth. We try not to tear our books.",
-   "emoji": "📄"
-  },
-  {
-   "word": "swear",
+   "word": "search",
    "segs": [
     "s",
-    "w",
-    "e",
-    "a",
-    "r"
+    "ear",
+    "ch"
    ],
-   "def": "Swear means to make a very serious promise.",
+   "def": "To search is to look carefully for something.",
    "ask": [
-    "What is a promise you can swear to keep?"
+    "What would you search for in a big park?"
    ],
-   "sentence": "I swear I will be there on time.",
+   "sentence": "We search for shells on the beach.",
    "hasWriteImg": true,
-   "adultDef": "To swear means to make a very serious promise, like \"I swear I will tell the truth\". We should keep every promise that we swear to.",
-   "emoji": "🤞"
+   "adultDef": "To search means to look carefully in lots of places for something. You might search for a lost toy or for shells on the beach. The letters e, a and r work together to say er in this word.",
+   "emoji": "🔍"
   },
   {
-   "word": "pear",
+   "word": "learn",
+   "segs": [
+    "l",
+    "ear",
+    "n"
+   ],
+   "def": "To learn is to find out how to do something new.",
+   "ask": [
+    "What would you like to learn this year?"
+   ],
+   "sentence": "I want to learn how to swim.",
+   "hasWriteImg": true,
+   "adultDef": "To learn means to find out something new or to get better at a skill. We learn at school, at home and when we play. You learn to read by practising a little every day.",
+   "emoji": "📚"
+  },
+  {
+   "word": "early",
+   "segs": [
+    "ear",
+    "l",
+    "y"
+   ],
+   "def": "Early means before the usual time.",
+   "ask": [
+    "What do you do early in the morning?"
+   ],
+   "sentence": "I get up early on school days.",
+   "hasWriteImg": true,
+   "adultDef": "Early means near the start of something or before the time you expect. You might get up early in the morning or arrive early for a party. The opposite of early is late.",
+   "emoji": "🌅"
+  },
+  {
+   "word": "pearl",
    "segs": [
     "p",
-    "e",
-    "a",
-    "r"
+    "ear",
+    "l"
    ],
-   "def": "A pear is a sweet fruit that is round at the bottom and thin at the top.",
+   "def": "A pearl is a small, round, shiny gem that grows inside a shell.",
    "ask": [
-    "Have you ever eaten a pear?"
+    "Would you like to wear a pearl necklace?"
    ],
-   "sentence": "I ate a juicy pear for my snack.",
+   "sentence": "The pearl was hiding inside the shell.",
    "hasWriteImg": true,
-   "adultDef": "A pear is a sweet, juicy fruit that grows on a tree. It is wide at the bottom and narrow at the top. Pears can be green, yellow or brown.",
-   "emoji": "🍐"
+   "adultDef": "A pearl is a smooth, round, shiny little gem. It grows inside the shell of an oyster that lives in the sea. People use pearls to make necklaces and rings.",
+   "emoji": "🦪"
   },
   {
-   "word": "bear",
+   "word": "heard",
    "segs": [
-    "b",
-    "e",
-    "a",
-    "r"
+    "h",
+    "ear",
+    "d"
    ],
-   "def": "A bear is a big, strong animal with thick fur.",
+   "def": "Heard means you took in a sound with your ears.",
    "ask": [
-    "Where would a bear like to live?"
+    "What is the best sound you heard today?"
    ],
-   "sentence": "The big brown bear sat by the river.",
+   "sentence": "I heard the birds sing outside my window.",
    "hasWriteImg": true,
-   "adultDef": "A bear is a large, strong animal with thick fur and sharp claws. Bears live in forests and cold places. A teddy bear is a soft toy that looks like a bear.",
-   "emoji": "🐻"
+   "adultDef": "Heard is the past of hear. It sounds just like herd, a group of cows, but it is spelled differently. Your ears help you hear sounds all day long.",
+   "emoji": "👂"
   }
  ]
 }

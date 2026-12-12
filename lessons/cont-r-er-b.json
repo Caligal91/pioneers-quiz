@@ -7,35 +7,33 @@
  "akey": "er",
  "split": false,
  "words": [
+  "herd",
   "fern",
-  "serve",
   "term",
-  "germ",
-  "her",
-  "herd"
+  "serve",
+  "herb"
  ],
  "sentences": [
+  "A herd of cows walked across the paddock.",
   "The fern in our garden is green and soft.",
-  "Mum will serve the dinner on the big plates.",
   "We play footy at school in term three.",
-  "A germ is so tiny that we cannot see it.",
-  "I asked her to come and play with me.",
-  "A herd of cows walked across the paddock."
+  "Mum will serve the dinner on the big plates.",
+  "We grow mint, a tasty herb, in a pot."
  ],
  "example": "fern",
  "exampleHtml": "f<b>er</b>n",
  "hunt": {
   "yes": [
-   "fern",
-   "serve",
-   "term",
-   "germ",
-   "her",
    "herd",
+   "fern",
+   "term",
+   "serve",
+   "herb",
+   "her",
+   "germ",
    "verb",
    "nerve",
-   "perch",
-   "stern"
+   "perch"
   ],
   "no": {
    "car": "ar sound",
@@ -53,7 +51,7 @@
  },
  "homehunt": [
   "fern",
-  "herd",
+  "herb",
   "perch",
   "serve",
   "verb"
@@ -61,8 +59,8 @@
  "learnt": [
   "the er sound",
   "the letters e and r work together to say er",
-  "fern, serve, term, germ, her, herd",
-  "short e or er? (hen → her)"
+  "herd, fern, term, serve, herb",
+  "short e or er? (hen → herd)"
  ],
  "contrast": {
   "split": false,
@@ -80,11 +78,35 @@
   "pairs": [
    [
     "hen",
-    "her"
+    "herd"
    ],
    [
-    "gem",
-    "germ"
+    "fed",
+    "fern"
+   ],
+   [
+    "ten",
+    "term"
+   ],
+   [
+    "set",
+    "serve"
+   ]
+  ],
+  "listen": [
+   "hen",
+   "herd",
+   "fed",
+   "fern",
+   "ten",
+   "term",
+   "set",
+   "serve"
+  ],
+  "read": [
+   [
+    "hen",
+    "herd"
    ],
    [
     "ten",
@@ -95,33 +117,9 @@
     "fern"
    ]
   ],
-  "listen": [
-   "hen",
-   "her",
-   "gem",
-   "germ",
-   "ten",
-   "term",
-   "fed",
-   "fern"
-  ],
-  "read": [
-   [
-    "gem",
-    "germ"
-   ],
-   [
-    "ten",
-    "term"
-   ],
-   [
-    "hen",
-    "her"
-   ]
-  ],
   "bset": [
-   "her",
-   "germ",
+   "herd",
+   "serve",
    "term",
    "fern"
   ],
@@ -216,16 +214,16 @@
    ],
    [
     [
-     "🦠",
-     "How do you wash away germs?"
+     "🌱",
+     "Which herb would you grow in a pot?"
     ],
     [
-     "🦠",
-     "Why do we cover our mouths when we cough?"
+     "🌱",
+     "Have you ever smelled fresh mint or basil?"
     ],
     [
-     "🦠",
-     "How long do you wash your hands for?"
+     "🌱",
+     "What food would you add a herb to?"
     ]
    ],
    [
@@ -288,7 +286,7 @@
   "truths": [
    "I like to look at ferns in the garden.",
    "I once saw a herd of elephants walk down my street!",
-   "I wash my hands to get rid of germs."
+   "I like the smell of herbs in the garden."
   ],
   "lie": 1
  },
@@ -307,29 +305,29 @@
    "nerp"
   ],
   "dictWords": [
+   "herd",
    "fern",
-   "germ",
-   "herd"
+   "term"
   ],
-  "dictSentence": "Her fern was green.",
+  "dictSentence": "A herd walked past the fern.",
   "tricky": [
    "the",
    "was",
    "of"
   ],
   "pa": [
+   "/h/ /er/ /d/ → herd",
    "/f/ /er/ /n/ → fern",
-   "/g/ /er/ /m/ → germ",
-   "/h/ /er/ /d/ → herd"
+   "/t/ /er/ /m/ → term"
   ],
   "mouth": "lips relaxed, tongue pulled back a little: er",
   "keyword": "fern",
-  "common": "Reading er words with the short e, like in hen (her said like hen). The e and r work together as a team to say er, so say them as one sound.",
+  "common": "Reading er words with the short e, like in hen (herd said like \"hed\"). The e and r work together as a team to say er, so say them as one sound.",
   "endResult": [
-   "read and spell the 6 er words (fern, serve, term, germ, her, herd)",
+   "read and spell the 5 er words (herd, fern, term, serve, herb)",
    "find er in any decodable reader",
-   "tell short e from er sound (hen/her)",
-   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "tell short e from er sound (hen/herd)",
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -341,35 +339,34 @@
      "icebreaker",
      "warmup",
      "hunt",
+     "wordlab:herd",
      "wordlab:fern",
-     "wordlab:serve",
      "wordlab:term"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the er sound and the keyword fern",
      "Child finds er words and says the letters e and r work together to say er",
-     "Done the 6 small steps on fern, serve and term"
+     "Done the 6 small steps on herd, fern and term"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (germ, her and herd are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (serve and herb are linked below).",
     "open": [
      "warmup",
-     "wordlab:germ",
-     "wordlab:her",
-     "wordlab:herd",
+     "wordlab:serve",
+     "wordlab:herb",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 6 words done with the 6 small steps",
-     "Child can tell hen from her by ear",
+     "All 5 words done with the 6 small steps",
+     "Child can tell hen from herd by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
     "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
@@ -420,11 +417,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "The child spells the 5 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -432,7 +429,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:herd",
+     "wordlab:herb",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -441,7 +438,7 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
@@ -476,12 +473,12 @@
     "You can read and write <b>term</b> on your school report and calendar."
    ],
    [
-    "🔬",
-    "You can spell <b>germ</b> in your science and health lessons about washing hands."
+    "🌱",
+    "You can spell <b>herb</b> when you cook with mint and parsley from the garden."
    ],
    [
     "🍽️",
-    "You can read <b>serve</b> on a menu and <b>her</b> in every story."
+    "You can read <b>serve</b> on a menu and in your favourite stories."
    ]
   ]
  },
@@ -506,7 +503,8 @@
   "storm": "⛈️",
   "sun": "☀️",
   "term": "📅",
-  "verb": "🏃"
+  "verb": "🏃",
+  "herb": "🌱"
  },
  "contrastTitle": null
 }

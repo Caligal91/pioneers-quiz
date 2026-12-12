@@ -10,84 +10,6 @@
  },
  "words": [
   {
-   "word": "when",
-   "segs": [
-    "wh",
-    "e",
-    "n"
-   ],
-   "def": "When is a word we use to ask about time.",
-   "ask": [
-    "When is your birthday?"
-   ],
-   "sentence": "When is your birthday this year?",
-   "hasWriteImg": true,
-   "adultDef": "When is a word we use to ask what time something happens. We can say when is lunch or when do we go home. It is a question word.",
-   "emoji": "🕐"
-  },
-  {
-   "word": "which",
-   "segs": [
-    "wh",
-    "i",
-    "ch"
-   ],
-   "def": "Which is a word we use to ask about one thing out of a group.",
-   "ask": [
-    "Which is your favourite colour?"
-   ],
-   "sentence": "Which hat do you like best?",
-   "hasWriteImg": true,
-   "adultDef": "Which is a word we use to pick one thing from a few things. We can say which hat or which book. It is a question word.",
-   "emoji": "🤔"
-  },
-  {
-   "word": "why",
-   "segs": [
-    "wh",
-    "y"
-   ],
-   "def": "Why is a word we use to ask the reason for something.",
-   "ask": [
-    "Why do you like your favourite toy?"
-   ],
-   "sentence": "Why is the sky blue?",
-   "hasWriteImg": true,
-   "adultDef": "Why is a word we use to ask for the reason that something happens. We can say why is the sky blue. It is a question word.",
-   "emoji": "❓"
-  },
-  {
-   "word": "what",
-   "segs": [
-    "wh",
-    "a",
-    "t"
-   ],
-   "def": "What is a word we use to ask about a thing.",
-   "ask": [
-    "What is your favourite animal?"
-   ],
-   "sentence": "What is your favourite game to play?",
-   "hasWriteImg": true,
-   "adultDef": "What is a word we use to ask about a thing or an idea. We can say what is that or what do you like. It is a question word.",
-   "emoji": "❔"
-  },
-  {
-   "word": "where",
-   "segs": [
-    "wh",
-    "ere"
-   ],
-   "def": "Where is a word we use to ask about a place.",
-   "ask": [
-    "Where do you like to play?"
-   ],
-   "sentence": "Where did you put your shoes?",
-   "hasWriteImg": true,
-   "adultDef": "Where is a word we use to ask about a place. We can say where is my hat or where do you live. It is a question word.",
-   "emoji": "📍"
-  },
-  {
    "word": "wheel",
    "segs": [
     "wh",
@@ -98,7 +20,7 @@
    "ask": [
     "What things have a wheel?"
    ],
-   "sentence": "The wheel on my bike is round.",
+   "sentence": "My bike has a flat wheel.",
    "hasWriteImg": true,
    "adultDef": "A wheel is a round object that turns around its middle. Bikes, cars and trolleys have wheels. Wheels help things to roll along.",
    "emoji": "🛞"
@@ -118,6 +40,70 @@
    "hasWriteImg": true,
    "adultDef": "A whale is a very large animal that lives in the sea. It breathes air through a hole on the top of its head. A whale is a mammal, not a fish.",
    "emoji": "🐋"
+  },
+  {
+   "word": "which",
+   "segs": [
+    "wh",
+    "i",
+    "ch"
+   ],
+   "def": "Which is a word we use to ask about one thing out of a group.",
+   "ask": [
+    "Which is your favourite colour?"
+   ],
+   "sentence": "Which book do you want to read?",
+   "hasWriteImg": true,
+   "adultDef": "Which is a word we use to pick one thing from a few things. We can say which hat or which book. It is a question word.",
+   "emoji": "🤔"
+  },
+  {
+   "word": "whisk",
+   "segs": [
+    "wh",
+    "i",
+    "sk"
+   ],
+   "def": "A whisk is a kitchen tool made of curly wires that mixes food fast.",
+   "ask": [
+    "What could you mix with a whisk?"
+   ],
+   "sentence": "Mum uses a whisk to mix the eggs.",
+   "hasWriteImg": true,
+   "adultDef": "A whisk is a kitchen tool with thin wires that is used to mix eggs, cream or batter. It can also be a doing word: to whisk is to mix something quickly. The wh at the start says w.",
+   "emoji": "🥣"
+  },
+  {
+   "word": "white",
+   "segs": [
+    "wh",
+    "i",
+    "te"
+   ],
+   "def": "White is the colour of snow and milk.",
+   "ask": [
+    "What white things can you see?"
+   ],
+   "sentence": "The clouds are white and fluffy.",
+   "hasWriteImg": true,
+   "adultDef": "White is a colour, like snow, milk and clouds. It is a very light colour. In the word white, the wh says w, and the i and e work together to say the long i.",
+   "emoji": "🤍"
+  },
+  {
+   "word": "wheat",
+   "segs": [
+    "wh",
+    "ea",
+    "t"
+   ],
+   "def": "Wheat is a plant that farmers grow to make flour and bread.",
+   "ask": [
+    "What foods are made from wheat?"
+   ],
+   "sentence": "Bread is made from wheat.",
+   "hasWriteImg": true,
+   "adultDef": "Wheat is a grass that farmers grow for its seeds, called grains. The grains are ground into flour to make bread, pasta and cakes. A field of ripe wheat looks golden.",
+   "emoji": "🌾"
   }
  ]
 }

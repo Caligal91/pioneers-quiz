@@ -2,137 +2,148 @@
  "target": {
   "letter": "homophones",
   "name": "homophone",
-  "sound": "../word/audio/buy.mp3",
+  "sound": "../word/audio/road.mp3",
   "letters": [
-   "uy",
-   "y",
-   "ye",
-   "kn",
-   "oo",
-   "wo"
+   "oa",
+   "o",
+   "e",
+   "ear",
+   "ere",
+   "ea",
+   "ee",
+   "ai",
+   "a"
   ],
   "noun": "letters"
  },
  "words": [
   {
-   "word": "buy",
+   "word": "road",
    "segs": [
-    "b",
-    "uy"
+    "r",
+    "oa",
+    "d"
    ],
-   "def": "To buy is to pay money to get something.",
+   "def": "A road is a hard path where cars drive.",
    "ask": [
-    "What would you like to buy?"
+    "What can you see on a road?"
    ],
-   "sentence": "I will buy a new pencil case today.",
+   "sentence": "We drive along a long road to the beach.",
    "hasWriteImg": true,
-   "adultDef": "To buy means to pay money to get something. You buy things at a shop. It sounds the same as by and bye, but it means something different.",
-   "emoji": "🛍️"
+   "adultDef": "A road is a hard path for cars, buses and bikes to travel on. Roads join towns and houses. It sounds the same as rode, but it means a different thing.",
+   "emoji": "🛣️"
   },
   {
-   "word": "by",
+   "word": "rode",
    "segs": [
-    "b",
-    "y"
+    "r",
+    "o",
+    "d",
+    "e"
    ],
-   "def": "By means near or next to something.",
+   "def": "Rode means you went along on a bike or a horse.",
    "ask": [
-    "What is by your bed?"
+    "What did you ride last time?"
    ],
-   "sentence": "We sat by the river and ate lunch.",
+   "sentence": "I rode my bike to school today.",
    "hasWriteImg": true,
-   "adultDef": "By is a little word that shows where something is, like by the door. It can also show who did something, like a book by an author. It sounds the same as buy and bye.",
+   "adultDef": "Rode is the past of ride. We say I rode my bike when it already happened. It sounds the same as road, but it is a doing word.",
+   "emoji": "🚴"
+  },
+  {
+   "word": "hear",
+   "segs": [
+    "h",
+    "ear"
+   ],
+   "def": "To hear means to take in sounds with your ears.",
+   "ask": [
+    "What can you hear right now?"
+   ],
+   "sentence": "I can hear the birds sing in the morning.",
+   "hasWriteImg": true,
+   "adultDef": "To hear means to notice sounds with your ears. We hear music, birds and people talking. It sounds the same as here, but it is about your ears.",
+   "emoji": "👂"
+  },
+  {
+   "word": "here",
+   "segs": [
+    "h",
+    "ere"
+   ],
+   "def": "Here means in this place.",
+   "ask": [
+    "What is here on the table?"
+   ],
+   "sentence": "Please put your bag here, on the hook.",
+   "hasWriteImg": true,
+   "adultDef": "Here means in this place, right where you are. We say come here to call someone close. It sounds the same as hear, but it tells where.",
    "emoji": "📍"
   },
   {
-   "word": "bye",
+   "word": "peak",
    "segs": [
-    "b",
-    "ye"
+    "p",
+    "ea",
+    "k"
    ],
-   "def": "Bye is a short way to say goodbye.",
+   "def": "A peak is the pointy top of a mountain.",
    "ask": [
-    "Who do you say bye to?"
+    "Would you like to climb to a peak?"
    ],
-   "sentence": "I wave and say bye to my nan.",
+   "sentence": "We climbed to the peak of the mountain.",
    "hasWriteImg": true,
-   "adultDef": "Bye is what we say when we leave or hang up the phone. It is short for goodbye. It sounds the same as buy and by.",
-   "emoji": "👋"
+   "adultDef": "A peak is the highest point of a mountain. It can also mean the best or top part of something. It sounds the same as peek, but it is a thing, a place.",
+   "emoji": "🏔️"
   },
   {
-   "word": "know",
+   "word": "peek",
    "segs": [
-    "kn",
-    "ow"
+    "p",
+    "ee",
+    "k"
    ],
-   "def": "To know is to have something in your head, like a fact.",
+   "def": "To peek means to take a quick, sneaky look.",
    "ask": [
-    "What do you know how to do?"
+    "What would you peek at?"
    ],
-   "sentence": "Do you know the answer to this one?",
+   "sentence": "I peek through the gap to see the surprise.",
    "hasWriteImg": true,
-   "adultDef": "To know means to have learned something and to remember it. You know your name and your address. It sounds the same as no, but it starts with a silent k.",
-   "emoji": "🧠"
+   "adultDef": "To peek is to take a quick look, often through a small gap. We peek at a surprise. It sounds the same as peak, but it is a doing word.",
+   "emoji": "👀"
   },
   {
-   "word": "no",
+   "word": "mail",
    "segs": [
-    "n",
-    "o"
+    "m",
+    "ai",
+    "l"
    ],
-   "def": "No is the opposite of yes.",
+   "def": "Mail is the letters and parcels that get delivered.",
    "ask": [
-    "When do you say no?"
+    "What would you like to get in the mail?"
    ],
-   "sentence": "No, thank you, I do not want any.",
+   "sentence": "Dad checks the mail in our letterbox.",
    "hasWriteImg": true,
-   "adultDef": "No is the word we use to say not, or to say that we do not agree. It is the opposite of yes. It sounds the same as know.",
-   "emoji": "🚫"
+   "adultDef": "Mail is the letters, cards and parcels that people send. A postie brings the mail to our letterbox. It sounds the same as male, but it is about letters.",
+   "emoji": "📬"
   },
   {
-   "word": "to",
+   "word": "male",
    "segs": [
-    "t",
-    "o"
+    "m",
+    "a",
+    "l",
+    "e"
    ],
-   "def": "To is a little word that shows where you are going.",
+   "def": "Male means a boy or a man, or the dad kind of animal.",
    "ask": [
-    "Where do you walk to every day?"
+    "What is a male animal you know?"
    ],
-   "sentence": "We walk to school with our dog.",
+   "sentence": "The male lion has a big, fluffy mane.",
    "hasWriteImg": true,
-   "adultDef": "To shows a direction or a place, like walk to school. It is also used before an action word, like to run or to jump. It sounds the same as too and two.",
-   "emoji": "➡️"
-  },
-  {
-   "word": "too",
-   "segs": [
-    "t",
-    "oo"
-   ],
-   "def": "Too means also, or more than you need.",
-   "ask": [
-    "What is too hot to touch?"
-   ],
-   "sentence": "It is too hot to play outside.",
-   "hasWriteImg": true,
-   "adultDef": "Too has two meanings. It can mean also, like in the sentence Me too. It can also mean more than is wanted, like too hot. It sounds the same as to and two.",
-   "emoji": "➕"
-  },
-  {
-   "word": "two",
-   "segs": [
-    "t",
-    "wo"
-   ],
-   "def": "Two is the number 2, one more than one.",
-   "ask": [
-    "What do you have two of?"
-   ],
-   "sentence": "I have two pet fish at home.",
-   "hasWriteImg": true,
-   "adultDef": "Two is the number that comes after one and before three. It is spelt with a w. It sounds the same as to and too.",
-   "emoji": "2️⃣"
+   "adultDef": "Male describes a boy, a man, or an animal that can be a dad. The opposite is female. It sounds the same as mail, but it is about people and animals.",
+   "emoji": "👨"
   }
  ]
 }

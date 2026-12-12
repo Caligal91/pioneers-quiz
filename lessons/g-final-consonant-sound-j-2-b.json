@@ -7,34 +7,32 @@
  "akey": "softg",
  "split": false,
  "words": [
-  "huge",
   "gym",
-  "giant",
-  "page",
+  "huge",
   "danger",
+  "giant",
   "gem",
-  "giraffe"
+  "angel"
  ],
  "sentences": [
-  "The whale is a huge animal.",
   "We play games in the gym at school.",
-  "The giant stepped over the hill.",
-  "I turned the page to read more.",
+  "The whale is a huge animal.",
   "The sign said danger, so we stayed back.",
+  "The giant stepped over the hill.",
   "She found a red gem in the sand.",
-  "The giraffe ate leaves from the tree."
+  "The angel in the play had white wings."
  ],
  "example": "giant",
  "exampleHtml": "<b>g</b>iant",
  "hunt": {
   "yes": [
-   "huge",
    "gym",
-   "giant",
-   "page",
+   "huge",
    "danger",
+   "giant",
    "gem",
-   "giraffe",
+   "angel",
+   "page",
    "cage",
    "stage",
    "orange"
@@ -63,7 +61,7 @@
  "learnt": [
   "the letter g can say j (soft g)",
   "g says j when e, i or y comes after it",
-  "huge, gym, giant, page, danger, gem, giraffe",
+  "gym, huge, danger, giant, gem, angel",
   "hard g or soft g? (go → gym)"
  ],
  "contrast": {
@@ -94,7 +92,7 @@
    ],
    [
     "goat",
-    "giraffe"
+    "angel"
    ]
   ],
   "listen": [
@@ -105,7 +103,7 @@
    "gum",
    "giant",
    "goat",
-   "giraffe"
+   "angel"
   ],
   "read": [
    [
@@ -127,7 +125,7 @@
    "gym",
    "gem",
    "giant",
-   "giraffe"
+   "angel"
   ],
   "lq": "Listen to the word. Does the g say g or j?",
   "rq": "Which word has the soft g (the j sound)?",
@@ -139,11 +137,11 @@
   "chain": {
    "title": "I'm going to the zoo…",
    "stem": "I'm going to the zoo and I'm seeing",
-   "tip": "Tutor starts: \"I'm going to the zoo and I'm seeing a giraffe.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "tip": "Tutor starts: \"I'm going to the zoo and I'm seeing a kangaroo.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
    "items": [
     {
-     "w": "giraffe",
-     "say": "a giraffe"
+     "w": "kangaroo",
+     "say": "a kangaroo"
     },
     {
      "w": "lion",
@@ -262,16 +260,16 @@
    ],
    [
     [
-     "🦒",
-     "Why do you think a giraffe has a long neck?"
+     "👼",
+     "What would you wish for if you met an angel?"
     ],
     [
-     "🦒",
-     "What would you feed a giraffe?"
+     "👼",
+     "What shiny things go on a Christmas tree?"
     ],
     [
-     "🦒",
-     "Which animal is your favourite at the zoo?"
+     "👼",
+     "Would you like to be an angel in a play?"
     ]
    ],
    [
@@ -291,7 +289,7 @@
   ],
   "truths": [
    "I have turned a page of a book into a paper plane.",
-   "I once rode a giraffe to school!",
+   "I once rode a giant to school!",
    "I like to play in the gym at school."
   ],
   "lie": 1
@@ -311,29 +309,29 @@
    "gebe"
   ],
   "dictWords": [
-   "huge",
-   "page",
+   "gym",
+   "giant",
    "gem"
   ],
-  "dictSentence": "The giant had a huge gem.",
+  "dictSentence": "The giant found a gem at the gym.",
   "tricky": [
    "said",
    "was",
    "of"
   ],
   "pa": [
-   "/g/ /e/ /m/ → gem",
-   "/p/ /ay/ /j/ → page",
-   "/h/ /ue/ /j/ → huge"
+   "/j/ /i/ /m/ → gym",
+   "/j/ /ie/ /n/ /t/ → giant",
+   "/j/ /e/ /m/ → gem"
   ],
   "mouth": "lips pushed forward, tongue near the roof of the mouth, a buzzy j: j",
   "keyword": "giant",
   "common": "Reading the g as g (guh-ym for gym) or spelling the j sound with the letter j (jym for gym). Check the letter after the g: e, i or y often means the g says j.",
   "endResult": [
-   "read and spell the 7 soft g words (huge, gym, giant, page, danger, gem, giraffe)",
+   "read and spell the 6 soft g words (gym, huge, danger, giant, gem, angel)",
    "find g in any decodable reader",
    "tell hard g (g) from soft g (j) (go/gym)",
-   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -346,34 +344,34 @@
      "warmup",
      "letter",
      "hunt",
-     "wordlab:huge",
      "wordlab:gym",
-     "wordlab:giant"
+     "wordlab:huge",
+     "wordlab:danger"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the soft g sound and the keyword giant",
-     "Child finds g words and says Child finds g words and says g says j when e, i or y comes after it",
-     "Done the 6 small steps on huge, gym and giant"
+     "Child finds g words and says g says j when e, i or y comes after it",
+     "Done the 6 small steps on gym, huge and danger"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (page, danger and gem are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (giant, gem and angel are linked below).",
     "open": [
      "warmup",
-     "wordlab:page",
-     "wordlab:danger",
+     "wordlab:giant",
      "wordlab:gem",
+     "wordlab:angel",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 7 words done with the 6 small steps",
+     "All 6 words done with the 6 small steps",
      "Child can tell go from gym by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
@@ -425,11 +423,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "The child spells the 6 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -437,7 +435,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:giraffe",
+     "wordlab:angel",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -446,12 +444,12 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
+   "page",
    "cage",
-   "stage",
    "gide",
    "gyp"
   ]
@@ -467,18 +465,14 @@
   "snack"
  ],
  "warmNote": "ck words from the lesson before",
- "wotd": "giraffe",
+ "wotd": "giant",
  "purpose": {
   "mission": "Learn when the letter g says j!",
   "hands": "Today you will learn a second sound for the letter g.",
   "cards": [
    [
-    "🦒",
-    "You can spell <b>giraffe</b> when you write about zoo animals."
-   ],
-   [
-    "📖",
-    "You can write <b>page</b> when you tell someone where to read in a book."
+    "🤸",
+    "You can spell <b>gym</b> when you write about sport at school."
    ],
    [
     "⚠️",
@@ -487,6 +481,10 @@
    [
     "💎",
     "You can write about treasure in stories: a shiny <b>gem</b> and a <b>huge</b> chest."
+   ],
+   [
+    "🧌",
+    "You can read about a <b>giant</b> and an <b>angel</b> in stories."
    ]
   ]
  },
@@ -510,7 +508,14 @@
   "sick": "🤒",
   "stage": "🎭",
   "tiger": "🐯",
-  "zebra": "🦓"
+  "zebra": "🦓",
+  "angel": "👼",
+  "kangaroo": "🦘",
+  "ball": "⚽",
+  "basket": "🧺",
+  "sandwich": "🥪",
+  "bottle": "🍼",
+  "helmet": "⛑️"
  },
  "contrastTitle": null
 }

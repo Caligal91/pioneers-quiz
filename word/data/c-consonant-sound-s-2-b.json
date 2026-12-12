@@ -10,57 +10,6 @@
  },
  "words": [
   {
-   "word": "ice",
-   "segs": [
-    "i",
-    "c",
-    "e"
-   ],
-   "def": "Ice is water that is frozen hard and cold.",
-   "ask": [
-    "What do you like to put ice in?"
-   ],
-   "sentence": "I put ice in my cold drink.",
-   "hasWriteImg": true,
-   "adultDef": "Ice is water that has frozen solid. It is very cold and slippery. Ice melts back into water when it gets warm.",
-   "emoji": "🧊"
-  },
-  {
-   "word": "face",
-   "segs": [
-    "f",
-    "a",
-    "c",
-    "e"
-   ],
-   "def": "Your face is the front of your head with your eyes, nose and mouth.",
-   "ask": [
-    "What can you show on your face?"
-   ],
-   "sentence": "She has a big smile on her face.",
-   "hasWriteImg": true,
-   "adultDef": "Your face is the front part of your head. It has your eyes, nose and mouth. We can show how we feel with our face, like a smile.",
-   "emoji": "😀"
-  },
-  {
-   "word": "price",
-   "segs": [
-    "p",
-    "r",
-    "i",
-    "c",
-    "e"
-   ],
-   "def": "The price is how much money you pay for something.",
-   "ask": [
-    "What would you buy if the price was two dollars?"
-   ],
-   "sentence": "The price of the ball is two dollars.",
-   "hasWriteImg": true,
-   "adultDef": "A price is the amount of money you pay for something. Shops show the price on a tag or sign. A cheap price is small and an expensive price is big.",
-   "emoji": "💲"
-  },
-  {
    "word": "pencil",
    "segs": [
     "p",
@@ -112,6 +61,42 @@
    "hasWriteImg": true,
    "adultDef": "Something juicy has a lot of liquid inside it, like a peach or an orange. Juicy fruit can drip when you bite it. Juicy comes from the word juice.",
    "emoji": "🍊"
+  },
+  {
+   "word": "fancy",
+   "segs": [
+    "f",
+    "a",
+    "n",
+    "c",
+    "y"
+   ],
+   "def": "Fancy means special and decorated, not plain.",
+   "ask": [
+    "What would you wear to a fancy party?"
+   ],
+   "sentence": "She wore a fancy dress to the party.",
+   "hasWriteImg": true,
+   "adultDef": "Fancy describes something that is special, decorated or not plain, like a fancy dress or a fancy cake. We use it for things that look extra nice. The c says s because the letter y comes after it.",
+   "emoji": "👗"
+  },
+  {
+   "word": "price",
+   "segs": [
+    "p",
+    "r",
+    "i",
+    "c",
+    "e"
+   ],
+   "def": "The price is how much money you pay for something.",
+   "ask": [
+    "What would you buy if the price was two dollars?"
+   ],
+   "sentence": "The price of the ball is two dollars.",
+   "hasWriteImg": true,
+   "adultDef": "A price is the amount of money you pay for something. Shops show the price on a tag or sign. A cheap price is small and an expensive price is big.",
+   "emoji": "💲"
   },
   {
    "word": "space",

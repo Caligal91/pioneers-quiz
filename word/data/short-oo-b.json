@@ -10,36 +10,20 @@
  },
  "words": [
   {
-   "word": "good",
+   "word": "book",
    "segs": [
-    "g",
-    "oo",
-    "d"
-   ],
-   "def": "Good means nice or well done.",
-   "ask": [
-    "What is something good that happened today?"
-   ],
-   "sentence": "I read a good book at bedtime.",
-   "hasWriteImg": true,
-   "adultDef": "Good is a word we use for something nice or well done, like a good dinner or a good job. It can also mean kind, like a good friend. The opposite of good is bad.",
-   "emoji": "👍"
-  },
-  {
-   "word": "hook",
-   "segs": [
-    "h",
+    "b",
     "oo",
     "k"
    ],
-   "def": "A hook is a bent piece of metal or plastic that you hang things on.",
+   "def": "A book has pages with words or pictures that you read.",
    "ask": [
-    "What do you hang on a hook at your place?"
+    "What is your favourite book?"
    ],
-   "sentence": "Hang your bag on the hook.",
+   "sentence": "I borrowed a new book from the library.",
    "hasWriteImg": true,
-   "adultDef": "A hook is a curved piece of metal or plastic that you can hang things on, like a coat or a bag. A fishing hook is a small hook with a point that catches fish.",
-   "emoji": "🪝"
+   "adultDef": "A book is a set of pages joined together with a cover. It can have a story, facts or pictures. Reading a book is a great way to learn new words and have fun.",
+   "emoji": "📖"
   },
   {
    "word": "cook",
@@ -58,6 +42,22 @@
    "emoji": "👨‍🍳"
   },
   {
+   "word": "good",
+   "segs": [
+    "g",
+    "oo",
+    "d"
+   ],
+   "def": "Good means nice or well done.",
+   "ask": [
+    "What is something good that happened today?"
+   ],
+   "sentence": "I read a good book at bedtime.",
+   "hasWriteImg": true,
+   "adultDef": "Good is a word we use for something nice or well done, like a good dinner or a good job. It can also mean kind, like a good friend. The opposite of good is bad.",
+   "emoji": "👍"
+  },
+  {
    "word": "stood",
    "segs": [
     "s",
@@ -73,6 +73,22 @@
    "hasWriteImg": true,
    "adultDef": "Stood is the past of stand. You stood when you were on your feet, like in a line at school. We say stand for now and stood for before.",
    "emoji": "🧍"
+  },
+  {
+   "word": "hook",
+   "segs": [
+    "h",
+    "oo",
+    "k"
+   ],
+   "def": "A hook is a bent piece of metal or plastic that you hang things on.",
+   "ask": [
+    "What do you hang on a hook at your place?"
+   ],
+   "sentence": "Hang your bag on the hook.",
+   "hasWriteImg": true,
+   "adultDef": "A hook is a curved piece of metal or plastic that you can hang things on, like a coat or a bag. A fishing hook is a small hook with a point that catches fish.",
+   "emoji": "🪝"
   }
  ]
 }

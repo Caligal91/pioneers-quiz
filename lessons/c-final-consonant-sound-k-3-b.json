@@ -7,37 +7,35 @@
  "akey": "finalc",
  "split": false,
  "words": [
-  "magic",
   "music",
-  "disc",
+  "magic",
+  "picnic",
   "toxic",
-  "tonic",
   "fabric",
-  "picnic"
+  "plastic"
  ],
  "sentences": [
-  "The magic show was so much fun.",
   "We sing along to music in class.",
-  "I threw the disc across the park.",
+  "The magic show was so much fun.",
+  "We had a picnic by the river.",
   "Do not drink toxic liquids.",
-  "Grandpa drank a tonic with his lunch.",
   "Mum chose soft fabric for the dress.",
-  "We had a picnic by the river."
+  "This cup is made of plastic."
  ],
  "example": "music",
  "exampleHtml": "musi<b>c</b>",
  "hunt": {
   "yes": [
-   "magic",
    "music",
-   "disc",
-   "toxic",
-   "tonic",
-   "fabric",
+   "magic",
    "picnic",
+   "toxic",
+   "fabric",
+   "plastic",
+   "disc",
    "comic",
    "attic",
-   "plastic"
+   "tonic"
   ],
   "no": {
    "ice": "c says s",
@@ -55,14 +53,14 @@
  },
  "homehunt": [
   "music",
-  "disc",
+  "plastic",
   "comic",
   "fabric",
   "basket"
  ],
  "learnt": [
   "the letter c at the end can say k",
-  "magic, music, disc, toxic, tonic, fabric, picnic",
+  "music, magic, picnic, toxic, fabric, plastic",
   "c at the end of a word without an e says k",
   "c with an e after it says s (ice, face)"
  ],
@@ -78,7 +76,7 @@
   "bSound": "../word/audio/music.mp3",
   "amouth": "teeth together, a thin hiss: sss, like in ice",
   "bmouth": "the back of your tongue pops up: k, like in music",
-  "note": "Tap a word to hear it. A c with an e after it says s (ice, face). A c at the end with no e says k (disc, music).",
+  "note": "Tap a word to hear it. A c with an e after it says s (ice, face). A c at the end with no e says k (music, picnic).",
   "pairs": [
    [
     "ice",
@@ -146,16 +144,16 @@
      "say": "a picnic basket"
     },
     {
-     "w": "disc",
-     "say": "a throwing disc"
+     "w": "plastic",
+     "say": "a plastic cup"
     },
     {
      "w": "comic",
      "say": "a comic"
     },
     {
-     "w": "rug",
-     "say": "a rug"
+     "w": "fabric",
+     "say": "a soft fabric rug"
     },
     {
      "w": "hat",
@@ -206,16 +204,16 @@
    ],
    [
     [
-     "🥏",
-     "Do you like to throw a disc?"
+     "🧺",
+     "What would you pack in a picnic basket?"
     ],
     [
-     "🥏",
-     "Where could you play with a disc?"
+     "🧺",
+     "Who would you take to a picnic?"
     ],
     [
-     "🥏",
-     "How far can you throw?"
+     "🧺",
+     "What game would you play at a picnic?"
     ]
    ],
    [
@@ -234,16 +232,16 @@
    ],
    [
     [
-     "🥤",
-     "What is your favourite drink?"
+     "🧴",
+     "What things at home are made of plastic?"
     ],
     [
-     "🥤",
-     "What drink do you have when it is hot?"
+     "🧴",
+     "Why do we put plastic in the recycling bin?"
     ],
     [
-     "🥤",
-     "What drink would you make up?"
+     "🧴",
+     "What could you make from a plastic bottle?"
     ]
    ],
    [
@@ -262,16 +260,16 @@
    ],
    [
     [
-     "🧺",
-     "Where would you go on a picnic?"
+     "🥏",
+     "Do you like to throw a disc?"
     ],
     [
-     "🧺",
-     "What food would you pack?"
+     "🥏",
+     "Where could you play with a disc?"
     ],
     [
-     "🧺",
-     "Who would you invite?"
+     "🥏",
+     "How far can you throw?"
     ]
    ],
    [
@@ -311,8 +309,8 @@
    "lomic"
   ],
   "dictWords": [
-   "magic",
    "music",
+   "magic",
    "picnic"
   ],
   "dictSentence": "We had a picnic with music.",
@@ -323,17 +321,17 @@
   ],
   "pa": [
    "/m/ /u/ /z/ /i/ /k/ → music",
-   "/d/ /i/ /s/ /k/ → disc",
-   "/m/ /a/ /j/ /i/ /k/ → magic"
+   "/m/ /a/ /j/ /i/ /k/ → magic",
+   "/p/ /i/ /k/ /n/ /i/ /k/ → picnic"
   ],
   "mouth": "the back of your tongue pops up against the roof of your mouth: k",
   "keyword": "music",
   "common": "Spelling the end with k or ck (musik, magick) because we hear k. In longer words with a k sound at the end, we often use c.",
   "endResult": [
-   "read and spell the 7 final c words (magic, music, disc, toxic, tonic, fabric, picnic)",
+   "read and spell the 6 final c words (music, magic, picnic, toxic, fabric, plastic)",
    "find c in any decodable reader",
    "tell c says s from c says k (ice/disc)",
-   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -346,34 +344,34 @@
      "warmup",
      "letter",
      "hunt",
-     "wordlab:magic",
      "wordlab:music",
-     "wordlab:disc"
+     "wordlab:magic",
+     "wordlab:picnic"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the final c sound and the keyword music",
-     "Child finds c words and says Child finds words ending in c and says the c says k",
-     "Done the 6 small steps on magic, music and disc"
+     "Child finds c words and says c at the end says k",
+     "Done the 6 small steps on music, magic and picnic"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (toxic, tonic and fabric are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (toxic, fabric and plastic are linked below).",
     "open": [
      "warmup",
      "wordlab:toxic",
-     "wordlab:tonic",
      "wordlab:fabric",
+     "wordlab:plastic",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 7 words done with the 6 small steps",
+     "All 6 words done with the 6 small steps",
      "Child can tell ice from disc by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
@@ -425,11 +423,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "The child spells the 6 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -437,7 +435,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:picnic",
+     "wordlab:plastic",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -446,7 +444,7 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
@@ -512,7 +510,9 @@
   "rug": "🧶",
   "space": "🚀",
   "tonic": "🥤",
-  "toxic": "☠️"
+  "toxic": "☠️",
+  "basket": "🧺",
+  "sandwich": "🥪"
  },
  "contrastTitle": null
 }

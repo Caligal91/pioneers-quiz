@@ -7,26 +7,28 @@
  "akey": "shortoo",
  "split": false,
  "words": [
-  "good",
-  "hook",
+  "book",
   "cook",
-  "stood"
+  "good",
+  "stood",
+  "hook"
  ],
  "sentences": [
-  "I read a good book at bedtime.",
-  "Hang your bag on the hook.",
+  "I borrowed a new book from the library.",
   "Mum will cook dinner for us tonight.",
-  "We stood in a line at the gate."
+  "I read a good book at bedtime.",
+  "We stood in a line at the gate.",
+  "Hang your bag on the hook."
  ],
- "example": "good",
- "exampleHtml": "g<b>oo</b>d",
+ "example": "book",
+ "exampleHtml": "b<b>oo</b>k",
  "hunt": {
   "yes": [
-   "good",
-   "hook",
-   "cook",
-   "stood",
    "book",
+   "cook",
+   "good",
+   "stood",
+   "hook",
    "foot",
    "wood",
    "look",
@@ -56,8 +58,8 @@
  ],
  "learnt": [
   "the short oo sound",
-  "the letters oo can say the short oo in good, hook, cook and stood",
-  "good, hook, cook, stood",
+  "the letters oo can say the short oo in book, cook, good, stood and hook",
+  "book, cook, good, stood, hook",
   "short oo or long oo? (foot → food)"
  ],
  "contrast": {
@@ -293,9 +295,9 @@
    "frook"
   ],
   "dictWords": [
-   "good",
-   "hook",
-   "cook"
+   "book",
+   "cook",
+   "good"
   ],
   "dictSentence": "Mum will cook a good dinner.",
   "tricky": [
@@ -304,18 +306,18 @@
    "of"
   ],
   "pa": [
+   "/b/ /oo/ /k/ → book",
    "/g/ /oo/ /d/ → good",
-   "/h/ /oo/ /k/ → hook",
    "/s/ /t/ /oo/ /d/ → stood"
   ],
   "mouth": "lips a little round and loose, short and quick: oo",
   "keyword": "book",
   "common": "Reading short oo words with the long oo sound (good said like food), or spelling the short oo with just o or u. Say both sounds out loud and listen: good is short, food is long.",
   "endResult": [
-   "read and spell the 4 short oo words (good, hook, cook, stood)",
+   "read and spell the 5 short oo words (book, cook, good, stood, hook)",
    "find oo saying the short sound in any decodable reader",
    "tell short oo from long oo (foot/food)",
-   "All 4 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -328,32 +330,33 @@
      "warmup",
      "letter",
      "hunt",
-     "wordlab:good",
-     "wordlab:hook",
-     "wordlab:cook"
+     "wordlab:book",
+     "wordlab:cook",
+     "wordlab:good"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the short oo sound and the keyword book",
      "Child finds short oo words and says the letters oo can say the short oo",
-     "Done the 6 small steps on good, hook and cook"
+     "Done the 6 small steps on book, cook and good"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (stood are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (stood and hook are linked below).",
     "open": [
      "warmup",
      "wordlab:stood",
+     "wordlab:hook",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 4 words done with the 6 small steps",
+     "All 5 words done with the 6 small steps",
      "Child can tell food from foot by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
@@ -405,11 +408,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 4 words again (Post-Spelling Challenge)",
+     "The child spells the 5 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 4 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -417,7 +420,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:stood",
+     "wordlab:hook",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -426,12 +429,12 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 4 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
-   "book",
    "foot",
+   "wood",
    "zook",
    "bood"
   ]
@@ -449,12 +452,12 @@
  "warmNote": "long o words from the lesson before",
  "wotd": "cook",
  "purpose": {
-  "mission": "Learn the short oo sound in good, hook and cook!",
+  "mission": "Learn the short oo sound in book, cook and good!",
   "hands": "Today you will learn the short sound of the letters oo.",
   "cards": [
    [
     "📖",
-    "You can read <b>good</b> and <b>book</b> in every story you pick up."
+    "You can read <b>book</b> and <b>good</b> in every story you pick up."
    ],
    [
     "👨‍🍳",

@@ -3,42 +3,42 @@
  "sound": "homophone",
  "letter": "",
  "big": "homophones",
- "pure": "../word/audio/buy.mp3",
+ "pure": "../word/audio/road.mp3",
  "akey": "homophone",
  "split": false,
  "words": [
-  "buy",
-  "by",
-  "bye",
-  "know",
-  "no",
-  "to",
-  "too",
-  "two"
+  "road",
+  "rode",
+  "hear",
+  "here",
+  "peak",
+  "peek",
+  "mail",
+  "male"
  ],
  "sentences": [
-  "I will buy a new pencil case today.",
-  "We sat by the river and ate lunch.",
-  "I wave and say bye to my nan.",
-  "Do you know the answer to this one?",
-  "No, thank you, I do not want any.",
-  "We walk to school with our dog.",
-  "It is too hot to play outside.",
-  "I have two pet fish at home."
+  "We drive along a long road to the beach.",
+  "I rode my bike to school today.",
+  "I can hear the birds sing in the morning.",
+  "Please put your bag here, on the hook.",
+  "We climbed to the peak of the mountain.",
+  "I peek through the gap to see the surprise.",
+  "Dad checks the mail in our letterbox.",
+  "The male lion has a big, fluffy mane."
  ],
- "example": "buy",
- "exampleHtml": "b<b>uy</b>",
+ "example": "road",
+ "exampleHtml": "r<b>oa</b>d",
  "hunt": {
   "yes": [
-   "buy",
-   "by",
-   "bye",
-   "know",
-   "no",
-   "to",
-   "too",
-   "two",
-   "toe",
+   "road",
+   "rode",
+   "hear",
+   "here",
+   "peak",
+   "peek",
+   "mail",
+   "male",
+   "sea",
    "sun"
   ],
   "no": {
@@ -53,82 +53,82 @@
   }
  },
  "homehunt": [
+  "mail",
   "sun",
   "flower",
   "hair",
-  "eye",
   "pair of socks"
  ],
  "learnt": [
   "homophones sound the same but are spelt differently",
-  "buy, by and bye sound the same",
-  "know and no sound the same",
-  "to, too and two sound the same"
+  "road is a street and rode is what you did on a bike",
+  "hear is what ears do and here is a place",
+  "peak/peek and mail/male sound the same too"
  ],
  "contrast": {
-  "a": "long i",
-  "b": "long o",
-  "aLabel": "long i",
-  "bLabel": "long o",
-  "aName": "long i",
-  "bName": "long o",
-  "hlA": "uy|ye|y",
-  "hlB": "ow|o",
+  "a": "long o",
+  "b": "long e",
+  "aLabel": "long o",
+  "bLabel": "long e",
+  "aName": "long o",
+  "bName": "long e",
+  "hlA": "oa|o(?=de)",
+  "hlB": "ea|ee|ere",
   "bset": [
-   "know",
-   "no",
-   "go",
-   "so"
+   "peak",
+   "peek",
+   "hear",
+   "here"
   ],
-  "aSound": "../word/audio/buy.mp3",
-  "bSound": "../word/audio/no.mp3",
-  "amouth": "your mouth opens wide, then closes into a smile: eye",
-  "bmouth": "your lips make a round O shape: oh",
-  "note": "Tap a word to hear it. Buy, by and bye sound exactly the same. Know and no sound the same too!",
-  "lq": "Listen to the word. Do you hear long i or long o?",
-  "rq": "Which word has the long o sound?",
-  "wrongListen": "Listen again… does it say eye or oh? 👂",
-  "wrongRead": "Look at the word. Which one says oh?",
+  "aSound": "../vowels/g-long-o.mp3",
+  "bSound": "../vowels/g-long-e.mp3",
+  "amouth": "your lips make a round O shape: oh",
+  "bmouth": "your lips stretch into a smile: ee",
+  "note": "Tap a word to hear it. Road and rode say long o. Peak, peek, hear and here say long e. Same sound, different spelling!",
+  "lq": "Listen to the word. Do you hear long o or long e?",
+  "rq": "Which word has the long e sound?",
+  "wrongListen": "Listen again… does it say oh or ee? 👂",
+  "wrongRead": "Look at the word. Which one says ee?",
   "pairs": [
    [
-    "buy",
-    "know"
+    "road",
+    "peak"
    ],
    [
-    "by",
-    "no"
+    "rode",
+    "peek"
    ],
    [
-    "bye",
-    "go"
+    "boat",
+    "hear"
    ],
    [
-    "my",
-    "so"
+    "coat",
+    "here"
    ]
   ],
   "listen": [
-   "buy",
-   "know",
-   "bye",
-   "no",
-   "by",
-   "go",
-   "my",
-   "so"
+   "road",
+   "peak",
+   "rode",
+   "peek",
+   "boat",
+   "hear",
+   "coat",
+   "here"
   ],
   "read": [
    [
-    "by",
-    "no"
+    "road",
+    "peak"
    ],
    [
-    "my",
-    "go"
+    "rode",
+    "peek"
    ],
    [
-    "bye",
-    "so"
+    "coat",
+    "here"
    ]
   ],
   "split": false
@@ -177,121 +177,121 @@
   "wheel": [
    [
     [
-     "🛍️",
-     "What would you buy with five dollars?"
+     "🛣️",
+     "What can you see on a road?"
     ],
     [
-     "🛍️",
-     "Where do you go to buy food?"
+     "🛣️",
+     "How do you cross a road safely?"
     ],
     [
-     "🛍️",
-     "What is the best thing you have ever bought?"
+     "🛣️",
+     "Where does your road lead to?"
     ]
    ],
    [
     [
-     "👋",
-     "Who do you say bye to every morning?"
+     "🚴",
+     "Where did you go when you last rode a bike?"
     ],
     [
-     "👋",
-     "What is a fun way to wave bye?"
+     "🚴",
+     "What else could you ride?"
     ],
     [
-     "👋",
-     "How else can you say goodbye?"
+     "🚴",
+     "Who rode with you last time?"
     ]
    ],
    [
     [
-     "🧠",
-     "What is something you know how to do really well?"
+     "👂",
+     "What can you hear right now?"
     ],
     [
-     "🧠",
-     "What do you know about dogs?"
+     "👂",
+     "What is your favourite sound to hear?"
     ],
     [
-     "🧠",
-     "What would you like to know about space?"
-    ]
-   ],
-   [
-    [
-     "🚫",
-     "What is something you say no to?"
-    ],
-    [
-     "🚫",
-     "When is it a good idea to say no?"
-    ],
-    [
-     "🚫",
-     "What would you say no to eating?"
-    ]
-   ],
-   [
-    [
-     "2️⃣",
-     "What do you have two of?"
-    ],
-    [
-     "2️⃣",
-     "What can you do with two hands?"
-    ],
-    [
-     "2️⃣",
-     "What would you do with two wishes?"
-    ]
-   ],
-   [
-    [
-     "➡️",
-     "How do you get to school?"
-    ],
-    [
-     "➡️",
-     "Where would you like to go on holiday?"
-    ],
-    [
-     "➡️",
-     "Who do you like to talk to?"
-    ]
-   ],
-   [
-    [
-     "➕",
-     "What is too hot to eat?"
-    ],
-    [
-     "➕",
-     "What is too big to fit in your bag?"
-    ],
-    [
-     "➕",
-     "What is too heavy for you to lift?"
+     "👂",
+     "What sound do you hear at night?"
     ]
    ],
    [
     [
      "📍",
-     "What is by your bed at night?"
+     "What is here in the room with us?"
     ],
     [
      "📍",
-     "What do you like to sit by?"
+     "Where is your favourite place to be here?"
     ],
     [
      "📍",
-     "What is by your front door?"
+     "What would you like to have here?"
+    ]
+   ],
+   [
+    [
+     "🏔️",
+     "Would you like to climb to a peak?"
+    ],
+    [
+     "🏔️",
+     "What would you see from a peak?"
+    ],
+    [
+     "🏔️",
+     "What do you take on a mountain walk?"
+    ]
+   ],
+   [
+    [
+     "👀",
+     "What would you peek at?"
+    ],
+    [
+     "👀",
+     "Have you ever peeked at a present?"
+    ],
+    [
+     "👀",
+     "Where is a fun place for a peek?"
+    ]
+   ],
+   [
+    [
+     "📬",
+     "What would you like to get in the mail?"
+    ],
+    [
+     "📬",
+     "Who would you send mail to?"
+    ],
+    [
+     "📬",
+     "What is in your letterbox?"
+    ]
+   ],
+   [
+    [
+     "🦁",
+     "What is a male animal you know?"
+    ],
+    [
+     "🦁",
+     "Which male animal has a mane?"
+    ],
+    [
+     "🦁",
+     "How is a male lion different from a female lion?"
     ]
    ]
   ],
   "truths": [
-   "I like to say bye to my friends at school.",
-   "I know a cat that can drive a bus!",
-   "I have two hands."
+   "I like to hear birds in the morning.",
+   "I once rode a mail truck to the moon!",
+   "I get mail on my birthday."
   ],
   "lie": 1
  },
@@ -305,31 +305,31 @@
  ],
  "guide": {
   "nonwords": [
-   "suy",
-   "knoe",
-   "plye"
+   "foad",
+   "zeer",
+   "claip"
   ],
   "dictWords": [
-   "buy",
-   "know",
-   "two"
+   "road",
+   "hear",
+   "mail"
   ],
-  "dictSentence": "I know I can buy two apples.",
+  "dictSentence": "I rode along the road to get the mail.",
   "tricky": [
    "said",
    "was",
    "they"
   ],
   "pa": [
-   "/b/ /uy/ → buy",
-   "/n/ /o/ → no",
-   "/t/ /oo/ → two"
+   "/r/ /oa/ /d/ → road",
+   "/h/ /ear/ → hear",
+   "/m/ /ai/ /l/ → mail"
   ],
-  "mouth": "buy, by and bye all say long i: your mouth opens wide, then smiles. Know and no say long o: your lips make a round O.",
-  "keyword": "buy",
-  "common": "Mixing up the spellings, like writing to when you mean two. Think about what the word means in the sentence before you spell it.",
+  "mouth": "road, rode, hear and here, peak and peek, mail and male: each pair is said exactly the same. Say each one and notice your mouth does not change.",
+  "keyword": "road",
+  "common": "Mixing up the spellings, like writing hear when you mean here. Think about what the word means in the sentence before you spell it.",
   "endResult": [
-   "read and spell the 8 homophone words (buy, by, bye, know, no, to, too, two)",
+   "read and spell the 8 homophone words (road, rode, hear, here, peak, peek, mail, male)",
    "find homophones in any decodable reader",
    "pick the right homophone for the meaning",
    "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
@@ -344,27 +344,29 @@
      "icebreaker",
      "warmup",
      "hunt",
-     "wordlab:buy",
-     "wordlab:by",
-     "wordlab:bye"
+     "wordlab:road",
+     "wordlab:rode",
+     "wordlab:hear"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the homophone sound and the keyword buy",
-     "Child finds homophones words and says words can sound the same but be spelt differently",
-     "Done the 6 small steps on buy, by and bye"
+     "Child finds homophones and says words can sound the same but be spelt differently",
+     "Done the 6 small steps on road, rode and hear"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (know, no and to are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (here, peak, peek, mail and male are linked below).",
     "open": [
      "warmup",
-     "wordlab:know",
-     "wordlab:no",
-     "wordlab:to",
+     "wordlab:here",
+     "wordlab:peak",
+     "wordlab:peek",
+     "wordlab:mail",
+     "wordlab:male",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
@@ -372,7 +374,7 @@
     ],
     "check": [
      "All 8 words done with the 6 small steps",
-     "Child can say which spelling fits the meaning (buy, by, bye)",
+     "Child can say which spelling fits the meaning (road, rode)",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
     "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
@@ -386,7 +388,7 @@
     ],
     "check": [
      "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
-     "Read 2: go sentence by sentence. The child finds the homophones words and you highlight them. (From Level 2 up. Level 1 prints the homophones in red.)",
+     "Read 2: go sentence by sentence. The child finds the homophones and you highlight them. (From Level 2 up. Level 1 prints the homophones in red.)",
      "Ideally the child does both readers.",
      "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
     ],
@@ -435,7 +437,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:two",
+     "wordlab:male",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -448,13 +450,13 @@
    }
   ],
   "extraRead": [
-   "toe",
+   "sea",
    "sun",
-   "suy",
-   "knoe"
+   "foad",
+   "zeer"
   ]
  },
- "recapText": "<b>Homophones</b> are words that sound the same but are spelt differently, like <b>buy</b>, <b>by</b> and <b>bye</b>. Tap me to hear it!",
+ "recapText": "<b>Homophones</b> are words that sound the same but are spelt differently, like <b>road</b> and <b>rode</b>, or <b>hear</b> and <b>here</b>. Tap me to hear it!",
  "title": "Homophones (1)",
  "warm": [
   "song",
@@ -465,26 +467,26 @@
   "hang"
  ],
  "warmNote": "ng words from the lesson before",
- "wotd": "buy",
+ "wotd": "mail",
  "purpose": {
   "mission": "Learn words that sound the same but are spelt differently!",
   "hands": "Today you will learn the secret of homophones.",
   "cards": [
    [
-    "🛍️",
-    "You can write about what you <b>buy</b> at the shops and spell it right."
+    "🛣️",
+    "You can write about a <b>road</b> and how you <b>rode</b> your bike."
    ],
    [
-    "👋",
-    "You can write a card that says <b>bye</b> to a friend who is moving away."
+    "👂",
+    "You can pick <b>hear</b> (ears) or <b>here</b> (a place) every time."
    ],
    [
-    "🧠",
-    "You can write about what you <b>know</b> and pick the right word every time."
+    "🏔️",
+    "You can write about the <b>peak</b> of a mountain and a secret <b>peek</b>."
    ],
    [
-    "2️⃣",
-    "You can tell <b>to</b>, <b>too</b> and <b>two</b> apart when you read and write."
+    "📬",
+    "You can tell <b>mail</b> (letters) from <b>male</b> (a boy or man) when you write."
    ]
   ]
  },
@@ -505,7 +507,18 @@
   "toe": "🦶",
   "too": "➕",
   "two": "2️⃣",
-  "wallet": "👛"
+  "wallet": "👛",
+  "road": "🛣️",
+  "rode": "🚴",
+  "hear": "👂",
+  "here": "📍",
+  "peak": "🏔️",
+  "peek": "👀",
+  "mail": "📬",
+  "male": "👨",
+  "ball": "⚽",
+  "bottle": "🍼",
+  "umbrella": "☂️"
  },
  "contrastTitle": null
 }

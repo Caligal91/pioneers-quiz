@@ -10,21 +10,22 @@
  },
  "words": [
   {
-   "word": "running",
+   "word": "clapping",
    "segs": [
-    "r",
-    "u",
-    "nn",
+    "c",
+    "l",
+    "a",
+    "pp",
     "ing"
    ],
-   "def": "Running means moving fast on your feet, with both feet off the ground for a moment.",
+   "def": "Clapping means hitting your hands together to make a noise.",
    "ask": [
-    "Where do you like running?"
+    "When do you like clapping?"
    ],
-   "sentence": "I love running on the oval at lunch.",
+   "sentence": "The crowd is clapping and cheering.",
    "hasWriteImg": true,
-   "adultDef": "To run is to move quickly on your feet. Running is the word for when someone is doing it now. We double the n before adding ing.",
-   "emoji": "🏃"
+   "adultDef": "To clap is to hit your hands together. People clap to say well done or to keep the beat. We double the p before adding ing.",
+   "emoji": "👏"
   },
   {
    "word": "getting",
@@ -42,23 +43,6 @@
    "hasWriteImg": true,
    "adultDef": "To get is to receive or to reach something. Getting is the word for when it is happening now. We double the t before adding ing.",
    "emoji": "🤲"
-  },
-  {
-   "word": "sitting",
-   "segs": [
-    "s",
-    "i",
-    "tt",
-    "ing"
-   ],
-   "def": "Sitting means resting on a seat or on the ground with your bottom down.",
-   "ask": [
-    "Where do you like sitting at school?"
-   ],
-   "sentence": "Dad is sitting on the couch with the cat.",
-   "hasWriteImg": true,
-   "adultDef": "To sit is to rest with your bottom on a seat. Sitting is the word for when someone is doing it now. We double the t before adding ing.",
-   "emoji": "🪑"
   },
   {
    "word": "stopping",
@@ -79,21 +63,56 @@
    "emoji": "🛑"
   },
   {
-   "word": "wrapping",
+   "word": "sitting",
    "segs": [
-    "wr",
-    "a",
-    "pp",
+    "s",
+    "i",
+    "tt",
     "ing"
    ],
-   "def": "Wrapping means covering something with paper or cloth.",
+   "def": "Sitting means resting on a seat or on the ground with your bottom down.",
    "ask": [
-    "What would you like to wrap up as a present?"
+    "Where do you like sitting at school?"
    ],
-   "sentence": "Mum is wrapping a present for my brother.",
+   "sentence": "Dad is sitting on the couch with the cat.",
    "hasWriteImg": true,
-   "adultDef": "To wrap is to cover something all around, like a present. The w at the start is silent. We double the p before adding ing.",
-   "emoji": "🎁"
+   "adultDef": "To sit is to rest with your bottom on a seat. Sitting is the word for when someone is doing it now. We double the t before adding ing.",
+   "emoji": "🪑"
+  },
+  {
+   "word": "running",
+   "segs": [
+    "r",
+    "u",
+    "nn",
+    "ing"
+   ],
+   "def": "Running means moving fast on your feet, with both feet off the ground for a moment.",
+   "ask": [
+    "Where do you like running?"
+   ],
+   "sentence": "I love running on the oval at lunch.",
+   "hasWriteImg": true,
+   "adultDef": "To run is to move quickly on your feet. Running is the word for when someone is doing it now. We double the n before adding ing.",
+   "emoji": "🏃"
+  },
+  {
+   "word": "swimming",
+   "segs": [
+    "s",
+    "w",
+    "i",
+    "mm",
+    "ing"
+   ],
+   "def": "Swimming means moving through water with your arms and legs.",
+   "ask": [
+    "Where do you like swimming?"
+   ],
+   "sentence": "We are swimming at the pool today.",
+   "hasWriteImg": true,
+   "adultDef": "Swimming is moving through water by using your arms and legs. We go swimming at the pool or the beach. To make swimming, we double the m: swim becomes swimming.",
+   "emoji": "🏊"
   },
   {
    "word": "winning",
@@ -111,24 +130,6 @@
    "hasWriteImg": true,
    "adultDef": "To win is to come first or to score the most. Winning is the word for when it is happening now. We double the n before adding ing.",
    "emoji": "🏆"
-  },
-  {
-   "word": "clapping",
-   "segs": [
-    "c",
-    "l",
-    "a",
-    "pp",
-    "ing"
-   ],
-   "def": "Clapping means hitting your hands together to make a noise.",
-   "ask": [
-    "When do you like clapping?"
-   ],
-   "sentence": "The crowd is clapping and cheering.",
-   "hasWriteImg": true,
-   "adultDef": "To clap is to hit your hands together. People clap to say well done or to keep the beat. We double the p before adding ing.",
-   "emoji": "👏"
   }
  ]
 }

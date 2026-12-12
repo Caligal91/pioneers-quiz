@@ -3,41 +3,39 @@
  "sound": "final k",
  "letter": "",
  "big": "k",
- "pure": "../word/audio/leak.mp3",
+ "pure": "../word/audio/cheek.mp3",
  "akey": "finalk",
  "split": false,
  "words": [
-  "leak",
   "cheek",
   "drink",
   "speak",
-  "week",
+  "shrink",
   "thank",
-  "shrink"
+  "shark"
  ],
  "sentences": [
-  "Water drips from the leak in the roof.",
   "Nan gave me a kiss on the cheek.",
   "I need a drink of water.",
   "Please speak in a clear voice.",
-  "We go to the pool every week.",
+  "Wool can shrink in a hot wash.",
   "I thank Mum for my lunch.",
-  "Wool can shrink in a hot wash."
+  "A shark swims fast in the sea."
  ],
- "example": "week",
- "exampleHtml": "wee<b>k</b>",
+ "example": "cheek",
+ "exampleHtml": "chee<b>k</b>",
  "hunt": {
   "yes": [
-   "leak",
    "cheek",
    "drink",
    "speak",
-   "week",
-   "thank",
    "shrink",
+   "thank",
+   "shark",
    "beak",
-   "seek",
-   "think"
+   "week",
+   "think",
+   "seek"
   ],
   "no": {
    "dog": "no k",
@@ -61,9 +59,9 @@
   "calendar"
  ],
  "learnt": [
-  "k at the end after a long vowel (week, leak)",
-  "k at the end after n (drink, thank)",
-  "leak, cheek, drink, speak, week, thank, shrink",
+  "k at the end after a long vowel (cheek, speak)",
+  "k at the end after n or r (drink, thank, shark)",
+  "cheek, drink, speak, shrink, thank, shark",
   "ck is only after a short vowel (back, duck)"
  ],
  "contrast": {
@@ -75,10 +73,10 @@
   "bName": "k (after a long vowel)",
   "split": false,
   "aSound": "../word/audio/lick.mp3",
-  "bSound": "../word/audio/leak.mp3",
+  "bSound": "../word/audio/cheek.mp3",
   "amouth": "the same k pop, right after a short vowel: ck",
   "bmouth": "the same k pop, right after a long vowel: k",
-  "note": "Tap a word to hear it. After a short vowel we spell the end k sound with ck (back, duck). After a long vowel we use just k (leak, week).",
+  "note": "Tap a word to hear it. After a short vowel we spell the end k sound with ck (back, duck). After a long vowel we use just k (leak, cheek, speak).",
   "pairs": [
    [
     "lick",
@@ -178,16 +176,16 @@
   "wheel": [
    [
     [
-     "💧",
-     "Where could a leak happen in a house?"
+     "🦈",
+     "What would you like to know about a shark?"
     ],
     [
-     "💧",
-     "What would you do if you found a leak?"
+     "🦈",
+     "Where would you see a shark?"
     ],
     [
-     "💧",
-     "Who fixes a leak?"
+     "🦈",
+     "Is a shark big or small?"
     ]
    ],
    [
@@ -234,16 +232,16 @@
    ],
    [
     [
-     "📅",
-     "What is your favourite day of the week?"
+     "🤔",
+     "What do you think about before bed?"
     ],
     [
-     "📅",
-     "What do you do at the weekend?"
+     "🤔",
+     "What do you think is the best day of the year?"
     ],
     [
-     "📅",
-     "What would you do with a whole week off?"
+     "🤔",
+     "What do you think is under the sea?"
     ]
    ],
    [
@@ -311,7 +309,7 @@
    "frik"
   ],
   "dictWords": [
-   "week",
+   "cheek",
    "drink",
    "thank"
   ],
@@ -322,18 +320,18 @@
    "said"
   ],
   "pa": [
-   "/w/ /ee/ /k/ → week",
+   "/ch/ /ee/ /k/ → cheek",
    "/d/ /r/ /i/ /n/ /k/ → drink",
    "/th/ /a/ /n/ /k/ → thank"
   ],
   "mouth": "the back of your tongue pops up against the roof of your mouth: k",
-  "keyword": "week",
-  "common": "Spelling the end with ck after a long vowel (weck for week) or spelling it with c (drinc for drink). Long vowel or n before it? Use just k.",
+  "keyword": "cheek",
+  "common": "Spelling the end with ck after a long vowel (cheeck for cheek) or spelling it with c (drinc for drink). Long vowel, n or r before it? Use just k.",
   "endResult": [
-   "read and spell the 7 final k words (leak, cheek, drink, speak, week, thank, shrink)",
+   "read and spell the 6 final k words (cheek, drink, speak, shrink, thank, shark)",
    "find k in any decodable reader",
    "tell ck (after a short vowel) from k (after a long vowel) (lick/leak)",
-   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -346,34 +344,34 @@
      "warmup",
      "letter",
      "hunt",
-     "wordlab:leak",
      "wordlab:cheek",
-     "wordlab:drink"
+     "wordlab:drink",
+     "wordlab:speak"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
-     "Child says the final k sound and the keyword week",
-     "Child finds k words and says Child finds k words and says k comes after a long vowel or n",
-     "Done the 6 small steps on leak, cheek and drink"
+     "Child says the final k sound and the keyword cheek",
+     "Child finds k words and says k comes after a long vowel, n or r",
+     "Done the 6 small steps on cheek, drink and speak"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (speak, week and thank are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (shrink, thank and shark are linked below).",
     "open": [
      "warmup",
-     "wordlab:speak",
-     "wordlab:week",
+     "wordlab:shrink",
      "wordlab:thank",
+     "wordlab:shark",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 7 words done with the 6 small steps",
+     "All 6 words done with the 6 small steps",
      "Child can tell lick from leak by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
@@ -425,11 +423,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "The child spells the 6 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -437,7 +435,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:shrink",
+     "wordlab:shark",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -446,7 +444,7 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
@@ -456,7 +454,7 @@
    "blank"
   ]
  },
- "recapText": "After a long vowel or the letter n, we spell the k sound at the end with just <b>k</b>, like in wee<b>k</b> and drin<b>k</b>. Tap me to hear it!",
+ "recapText": "After a long vowel or a consonant letter, we spell the k sound at the end with just <b>k</b>, like in chee<b>k</b> and shar<b>k</b>. Tap me to hear it!",
  "title": "Final k",
  "warm": [
   "jacket",
@@ -473,8 +471,8 @@
   "hands": "Today you will learn when we use just k at the end of a word.",
   "cards": [
    [
-    "📅",
-    "You can spell <b>week</b> when you write about the days ahead."
+    "🦈",
+    "You can write about a <b>shark</b> in your animal reports."
    ],
    [
     "🥤",
@@ -494,7 +492,7 @@
   "back": "🎒",
   "beak": "🐦",
   "calendar": "🗓️",
-  "cheek": "😚",
+  "cheek": "😊",
   "drink": "🥤",
   "jacket": "🧥",
   "jar": "🫙",
@@ -513,7 +511,8 @@
   "think": "🤔",
   "torch": "🔦",
   "towel": "🏖️",
-  "week": "📅"
+  "week": "📅",
+  "shark": "🦈"
  },
  "contrastTitle": null
 }

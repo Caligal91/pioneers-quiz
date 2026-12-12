@@ -7,37 +7,35 @@
  "akey": "ck",
  "split": false,
  "words": [
-  "check",
   "track",
-  "back",
-  "duck",
-  "sick",
+  "check",
   "snack",
-  "clock"
+  "clock",
+  "duck",
+  "stick"
  ],
  "sentences": [
-  "Please check that your bag is shut.",
   "The train ran along the track.",
-  "I put my bag on my back.",
-  "A duck swam on the pond.",
-  "I felt sick, so I stayed home.",
+  "Please check that your bag is shut.",
   "We had a snack after school.",
-  "The clock on the wall said four."
+  "The clock on the wall said four.",
+  "A duck swam on the pond.",
+  "I found a long stick in the park."
  ],
  "example": "duck",
  "exampleHtml": "du<b>ck</b>",
  "hunt": {
   "yes": [
-   "check",
    "track",
-   "back",
-   "duck",
-   "sick",
+   "check",
    "snack",
    "clock",
+   "duck",
+   "stick",
+   "back",
+   "sick",
    "sock",
-   "rock",
-   "truck"
+   "rock"
   ],
   "no": {
    "dog": "no ck",
@@ -63,7 +61,7 @@
  "learnt": [
   "the ck at the end says k",
   "ck comes right after a short vowel",
-  "check, track, back, duck, sick, snack, clock",
+  "track, check, snack, clock, duck, stick",
   "k or ck? (leak → lick)"
  ],
  "contrast": {
@@ -206,16 +204,16 @@
    ],
    [
     [
-     "🎒",
-     "What do you carry on your back?"
+     "🪵",
+     "What can you do with a stick?"
     ],
     [
-     "🎒",
-     "What is in your school bag?"
+     "🪵",
+     "What is the longest stick you have found?"
     ],
     [
-     "🎒",
-     "Would you like to carry a backpack on a hike?"
+     "🪵",
+     "What would you build with sticks?"
     ]
    ],
    [
@@ -234,16 +232,16 @@
    ],
    [
     [
-     "🤒",
-     "What do you do when you feel sick?"
+     "🧦",
+     "What colour socks are you wearing?"
     ],
     [
-     "🤒",
-     "What helps you feel better?"
+     "🧦",
+     "Do you like warm socks or no socks?"
     ],
     [
-     "🤒",
-     "What is your favourite thing to do when you stay home?"
+     "🧦",
+     "Have you lost a sock? Where did it go?"
     ]
    ],
    [
@@ -311,7 +309,7 @@
    "vuck"
   ],
   "dictWords": [
-   "back",
+   "track",
    "duck",
    "clock"
   ],
@@ -323,17 +321,17 @@
   ],
   "pa": [
    "/d/ /u/ /ck/ → duck",
-   "/b/ /a/ /ck/ → back",
+   "/t/ /r/ /a/ /ck/ → track",
    "/s/ /n/ /a/ /ck/ → snack"
   ],
   "mouth": "the back of your tongue pops up against the roof of your mouth: k",
   "keyword": "duck",
-  "common": "Spelling the end with just k (duk for duck, bak for back) or using c alone (sic for sick). Short vowel, then a k sound at the end? Use ck.",
+  "common": "Spelling the end with just k (duk for duck, snak for snack) or using c alone (sic for sick). Short vowel, then a k sound at the end? Use ck.",
   "endResult": [
-   "read and spell the 7 ck words (check, track, back, duck, sick, snack, clock)",
+   "read and spell the 6 ck words (track, check, snack, clock, duck, stick)",
    "find ck in any decodable reader",
    "tell k (after a long vowel) from ck (after a short vowel) (leak/lick)",
-   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -346,34 +344,34 @@
      "warmup",
      "letter",
      "hunt",
-     "wordlab:check",
      "wordlab:track",
-     "wordlab:back"
+     "wordlab:check",
+     "wordlab:snack"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the ck sound and the keyword duck",
-     "Child finds ck words and says Child finds ck words and says ck comes after a short vowel",
-     "Done the 6 small steps on check, track and back"
+     "Child finds ck words and says ck comes after a short vowel",
+     "Done the 6 small steps on track, check and snack"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (duck, sick and snack are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (clock, duck and stick are linked below).",
     "open": [
      "warmup",
+     "wordlab:clock",
      "wordlab:duck",
-     "wordlab:sick",
-     "wordlab:snack",
+     "wordlab:stick",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 7 words done with the 6 small steps",
+     "All 6 words done with the 6 small steps",
      "Child can tell leak from lick by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
@@ -425,11 +423,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "The child spells the 6 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -437,7 +435,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:clock",
+     "wordlab:stick",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -446,7 +444,7 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
@@ -485,8 +483,8 @@
     "You can write about food: a healthy <b>snack</b> and a <b>check</b> on your lunch list."
    ],
    [
-    "🎒",
-    "You can spell <b>back</b> and <b>sick</b> when you write your news and notes."
+    "🪵",
+    "You can write about a <b>stick</b> you find in the park, or use it to draw in the sand."
    ]
   ]
  },
@@ -503,7 +501,11 @@
   "price": "💲",
   "seek": "🔍",
   "sick": "🤒",
-  "space": "🚀"
+  "space": "🚀",
+  "stick": "🪵",
+  "sock": "🧦",
+  "rock": "🪨",
+  "truck": "🚚"
  },
  "contrastTitle": null
 }

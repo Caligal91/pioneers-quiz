@@ -7,26 +7,28 @@
  "akey": "longoo",
  "split": false,
  "words": [
-  "food",
+  "moon",
   "spoon",
-  "hoop",
-  "soon"
+  "food",
+  "soon",
+  "hoop"
  ],
  "sentences": [
-  "We packed lots of food for the picnic.",
+  "The bright moon shone over the sea.",
   "I stirred my soup with a big spoon.",
-  "She spun the hoop around her waist ten times.",
-  "Dinner will be ready soon, so wash your hands."
+  "We packed lots of food for the picnic.",
+  "Dinner will be ready soon, so wash your hands.",
+  "She spun the hoop around her waist ten times."
  ],
- "example": "food",
- "exampleHtml": "f<b>oo</b>d",
+ "example": "moon",
+ "exampleHtml": "m<b>oo</b>n",
  "hunt": {
   "yes": [
-   "food",
-   "spoon",
-   "hoop",
-   "soon",
    "moon",
+   "spoon",
+   "food",
+   "soon",
+   "hoop",
    "noon",
    "zoo",
    "pool",
@@ -57,7 +59,7 @@
  "learnt": [
   "the long oo sound",
   "the two o letters work together to say the long oo: oo",
-  "food, spoon, hoop, soon",
+  "moon, spoon, food, soon, hoop",
   "long oo or short oo? (foot → food)"
  ],
  "contrast": {
@@ -293,9 +295,9 @@
    "bloot"
   ],
   "dictWords": [
-   "food",
+   "moon",
    "spoon",
-   "soon"
+   "food"
   ],
   "dictSentence": "Soon we will eat food with a spoon.",
   "tricky": [
@@ -304,18 +306,18 @@
    "you"
   ],
   "pa": [
-   "/f/ /oo/ /d/ → food",
+   "/m/ /oo/ /n/ → moon",
    "/s/ /p/ /oo/ /n/ → spoon",
-   "/h/ /oo/ /p/ → hoop"
+   "/f/ /oo/ /d/ → food"
   ],
   "mouth": "lips make a small, tight circle: ooo",
   "keyword": "moon",
   "common": "Mixing up the long oo (moon) with the short oo (book), because both are spelt oo. Tell the child that oo has two sounds, so they try one, then the other, and pick the one that makes a real word.",
   "endResult": [
-   "read and spell the 4 long oo words (food, spoon, hoop, soon)",
+   "read and spell the 5 long oo words (moon, spoon, food, soon, hoop)",
    "find oo in any decodable reader",
    "tell short oo from long oo (foot/food)",
-   "All 4 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -328,32 +330,33 @@
      "warmup",
      "letter",
      "hunt",
-     "wordlab:food",
+     "wordlab:moon",
      "wordlab:spoon",
-     "wordlab:hoop"
+     "wordlab:food"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the long oo sound and the keyword moon",
      "Child finds oo words and says the two o letters work together to say the long oo",
-     "Done the 6 small steps on food, spoon and hoop"
+     "Done the 6 small steps on moon, spoon and food"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (soon is linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (soon and hoop are linked below).",
     "open": [
      "warmup",
      "wordlab:soon",
+     "wordlab:hoop",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 4 words done with the 6 small steps",
+     "All 5 words done with the 6 small steps",
      "Child can tell foot from food by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
@@ -405,11 +408,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 4 words again (Post-Spelling Challenge)",
+     "The child spells the 5 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 4 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -417,7 +420,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:soon",
+     "wordlab:hoop",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -426,12 +429,12 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 4 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
-   "moon",
    "pool",
+   "zoo",
    "zoop",
    "voon"
   ]
@@ -447,14 +450,14 @@
   "puzzle"
  ],
  "warmNote": "-le words from the lesson before",
- "wotd": "spoon",
+ "wotd": "moon",
  "purpose": {
   "mission": "Learn the long oo sound in oo words!",
   "hands": "Today you will learn the secret of the long oo.",
   "cards": [
    [
     "🥄",
-    "It is hiding in words you see every day: <b>food</b> and <b>spoon</b>!"
+    "It is hiding in words you see every day: <b>moon</b>, <b>food</b> and <b>spoon</b>!"
    ],
    [
     "🌙",

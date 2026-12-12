@@ -10,24 +10,6 @@
  },
  "words": [
   {
-   "word": "magic",
-   "segs": [
-    "m",
-    "a",
-    "g",
-    "i",
-    "c"
-   ],
-   "def": "Magic is the make-believe power to do amazing tricks.",
-   "ask": [
-    "What magic trick would you like to do?"
-   ],
-   "sentence": "The magic show was so much fun.",
-   "hasWriteImg": true,
-   "adultDef": "Magic is the make-believe power to make amazing things happen. A magician does tricks that seem like magic. We read about magic in stories.",
-   "emoji": "✨"
-  },
-  {
    "word": "music",
    "segs": [
     "m",
@@ -46,21 +28,41 @@
    "emoji": "🎵"
   },
   {
-   "word": "disc",
+   "word": "magic",
    "segs": [
-    "d",
+    "m",
+    "a",
+    "g",
     "i",
-    "s",
     "c"
    ],
-   "def": "A disc is a flat, round object.",
+   "def": "Magic is the make-believe power to do amazing tricks.",
    "ask": [
-    "What can you do with a disc?"
+    "What magic trick would you like to do?"
    ],
-   "sentence": "I threw the disc across the park.",
+   "sentence": "The magic show was so much fun.",
    "hasWriteImg": true,
-   "adultDef": "A disc is a flat, round shape like a plate or a coin. A throwing disc flies through the air. Some discs hold music or movies.",
-   "emoji": "🥏"
+   "adultDef": "Magic is the make-believe power to make amazing things happen. A magician does tricks that seem like magic. We read about magic in stories.",
+   "emoji": "✨"
+  },
+  {
+   "word": "picnic",
+   "segs": [
+    "p",
+    "i",
+    "c",
+    "n",
+    "i",
+    "c"
+   ],
+   "def": "A picnic is a meal you eat outside.",
+   "ask": [
+    "Where would you like to have a picnic?"
+   ],
+   "sentence": "We had a picnic by the river.",
+   "hasWriteImg": true,
+   "adultDef": "A picnic is a meal that people pack and eat outside, often in a park. We lay a rug on the grass. A picnic basket holds the food.",
+   "emoji": "🧺"
   },
   {
    "word": "toxic",
@@ -79,24 +81,6 @@
    "hasWriteImg": true,
    "adultDef": "Toxic means poisonous, so it can make people or animals sick. Some cleaning products are toxic. We keep toxic things away from small children.",
    "emoji": "☠️"
-  },
-  {
-   "word": "tonic",
-   "segs": [
-    "t",
-    "o",
-    "n",
-    "i",
-    "c"
-   ],
-   "def": "A tonic is a drink that helps you feel well and strong.",
-   "ask": [
-    "When might someone drink a tonic?"
-   ],
-   "sentence": "Grandpa drank a tonic with his lunch.",
-   "hasWriteImg": true,
-   "adultDef": "A tonic is a drink or medicine that is meant to help someone feel well and strong. It is also the name of a fizzy drink. Tonic is said with the stress on the first part.",
-   "emoji": "🥤"
   },
   {
    "word": "fabric",
@@ -118,23 +102,24 @@
    "emoji": "🧵"
   },
   {
-   "word": "picnic",
+   "word": "plastic",
    "segs": [
     "p",
-    "i",
-    "c",
-    "n",
+    "l",
+    "a",
+    "s",
+    "t",
     "i",
     "c"
    ],
-   "def": "A picnic is a meal you eat outside.",
+   "def": "Plastic is a light, hard material used to make cups and toys.",
    "ask": [
-    "Where would you like to have a picnic?"
+    "What things at home are made of plastic?"
    ],
-   "sentence": "We had a picnic by the river.",
+   "sentence": "This cup is made of plastic.",
    "hasWriteImg": true,
-   "adultDef": "A picnic is a meal that people pack and eat outside, often in a park. We lay a rug on the grass. A picnic basket holds the food.",
-   "emoji": "🧺"
+   "adultDef": "Plastic is a light material that is made in a factory. Many cups, toys and bottles are made of plastic. We can put plastic in the recycling bin.",
+   "emoji": "🧴"
   }
  ]
 }

@@ -7,34 +7,32 @@
  "akey": "er",
  "split": false,
  "words": [
-  "surf",
+  "burn",
   "hurt",
-  "fur",
-  "curl",
+  "surf",
   "turn",
-  "burn"
+  "church"
  ],
  "sentences": [
-  "My big sister likes to surf at the beach.",
+  "Wear a hat so the sun does not burn you.",
   "I hurt my knee when I fell over.",
-  "The kitten has soft white fur.",
-  "She has long hair with a curl at the end.",
+  "My big sister likes to surf at the beach.",
   "Turn left at the corner to get to school.",
-  "Wear a hat so the sun does not burn you."
+  "The church has a tall tower with a bell."
  ],
  "example": "surf",
  "exampleHtml": "s<b>ur</b>f",
  "hunt": {
   "yes": [
-   "surf",
+   "burn",
    "hurt",
+   "surf",
+   "turn",
+   "church",
    "fur",
    "curl",
-   "turn",
-   "burn",
    "nurse",
    "purse",
-   "burst",
    "turtle"
   ],
   "no": {
@@ -61,8 +59,8 @@
  "learnt": [
   "the er sound spelt ur",
   "the letters u and r work together to say er",
-  "surf, hurt, fur, curl, turn, burn",
-  "short u or ur? (fun → fur)"
+  "burn, hurt, surf, turn, church",
+  "short u or ur? (hut → hurt)"
  ],
  "contrast": {
   "split": false,
@@ -87,8 +85,8 @@
     "burn"
    ],
    [
-    "fun",
-    "fur"
+    "sun",
+    "surf"
    ],
    [
     "pup",
@@ -100,8 +98,8 @@
    "hurt",
    "bun",
    "burn",
-   "fun",
-   "fur",
+   "sun",
+   "surf",
    "pup",
    "purr"
   ],
@@ -115,14 +113,14 @@
     "burn"
    ],
    [
-    "fun",
-    "fur"
+    "sun",
+    "surf"
    ]
   ],
   "bset": [
    "hurt",
    "burn",
-   "fur",
+   "surf",
    "purr"
   ],
   "hlA": "u(?!r)",
@@ -188,16 +186,16 @@
    ],
    [
     [
-     "🐱",
-     "What animal has the softest fur?"
+     "⛪",
+     "Have you ever visited a church or a big old building?"
     ],
     [
-     "🐱",
-     "Would you like a pet with lots of fur?"
+     "⛪",
+     "What sound does a bell make?"
     ],
     [
-     "🐱",
-     "What do you like about furry animals?"
+     "⛪",
+     "What is the tallest building you can see from your street?"
     ]
    ],
    [
@@ -216,16 +214,16 @@
    ],
    [
     [
-     "🌀",
-     "Do you have curly or straight hair?"
+     "🌊",
+     "Do you like big waves or small waves at the beach?"
     ],
     [
-     "🌀",
-     "What other things can curl up?"
+     "🌊",
+     "What would you do if a big wave came?"
     ],
     [
-     "🌀",
-     "How would you curl up on a cold day?"
+     "🌊",
+     "What do you like to do in the surf?"
     ]
    ],
    [
@@ -288,7 +286,7 @@
   "truths": [
    "I like going to the beach in summer.",
    "I have a pet turtle that can surf!",
-   "I think soft fur feels nice."
+   "I like to watch the surf at the beach."
   ],
   "lie": 1
  },
@@ -308,28 +306,28 @@
   ],
   "dictWords": [
    "surf",
-   "fur",
-   "turn"
+   "turn",
+   "burn"
   ],
-  "dictSentence": "The kitten has soft fur.",
+  "dictSentence": "I turn to watch the surf.",
   "tricky": [
    "the",
    "was",
    "of"
   ],
   "pa": [
+   "/b/ /ur/ /n/ → burn",
    "/s/ /ur/ /f/ → surf",
-   "/f/ /ur/ → fur",
    "/t/ /ur/ /n/ → turn"
   ],
   "mouth": "lips relaxed, tongue pulled back a little: er",
   "keyword": "surf",
   "common": "Reading ur words with the short u, like in cut (hurt said like hut). The u and r work together as a team to say er, so say them as one sound.",
   "endResult": [
-   "read and spell the 6 ur words (surf, hurt, fur, curl, turn, burn)",
+   "read and spell the 5 ur words (burn, hurt, surf, turn, church)",
    "find ur in any decodable reader",
    "tell short u from er sound (hut/hurt)",
-   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -341,34 +339,33 @@
      "icebreaker",
      "warmup",
      "hunt",
-     "wordlab:surf",
+     "wordlab:burn",
      "wordlab:hurt",
-     "wordlab:fur"
+     "wordlab:surf"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the er sound and the keyword surf",
      "Child finds ur words and says the letters u and r work together to say er",
-     "Done the 6 small steps on surf, hurt and fur"
+     "Done the 6 small steps on burn, hurt and surf"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (curl, turn and burn are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (turn and church are linked below).",
     "open": [
      "warmup",
-     "wordlab:curl",
      "wordlab:turn",
-     "wordlab:burn",
+     "wordlab:church",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 6 words done with the 6 small steps",
+     "All 5 words done with the 6 small steps",
      "Child can tell hut from hurt by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
@@ -420,11 +417,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "The child spells the 5 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -432,7 +429,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:burn",
+     "wordlab:church",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -441,7 +438,7 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
@@ -472,8 +469,8 @@
     "It is hiding in beach words: you can read <b>surf</b> on signs at the beach!"
    ],
    [
-    "🐱",
-    "You can write about a soft cat with <b>fur</b> in your pet stories."
+    "⛪",
+    "You can read <b>church</b> on signs and write about places in your town."
    ],
    [
     "🌡️",
@@ -481,7 +478,7 @@
    ],
    [
     "🚦",
-    "You can read <b>turn</b> on road signs and spell <b>curl</b> in your own writing."
+    "You can read <b>turn</b> on road signs and spell it in your own writing."
    ]
   ]
  },
@@ -508,7 +505,8 @@
   "towel": "🧺",
   "turn": "↪️",
   "turtle": "🐢",
-  "umbrella": "☂️"
+  "umbrella": "☂️",
+  "church": "⛪"
  },
  "contrastTitle": null
 }

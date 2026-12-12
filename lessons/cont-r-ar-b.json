@@ -7,35 +7,33 @@
  "akey": "ar",
  "split": false,
  "words": [
-  "car",
   "hard",
-  "art",
-  "sharp",
   "start",
-  "jar"
+  "mark",
+  "sharp",
+  "spark"
  ],
  "sentences": [
-  "Dad drives the red car to work.",
   "The rock was very hard.",
-  "I love art class on Fridays.",
-  "Be careful, that knife is very sharp.",
   "The race will start when the whistle blows.",
-  "Mum put jam in a jar."
+  "I made a mark on the page with my pencil.",
+  "Be careful, that knife is very sharp.",
+  "A spark jumped out of the campfire."
  ],
- "example": "car",
- "exampleHtml": "c<b>ar</b>",
+ "example": "hard",
+ "exampleHtml": "h<b>ar</b>d",
  "hunt": {
   "yes": [
-   "car",
    "hard",
-   "art",
-   "sharp",
    "start",
+   "mark",
+   "sharp",
+   "spark",
+   "car",
+   "art",
    "jar",
    "park",
-   "farm",
-   "barn",
-   "shark"
+   "farm"
   ],
   "no": {
    "cat": "short a",
@@ -54,13 +52,14 @@
  "homehunt": [
   "car",
   "jar",
-  "car",
-  "star sticker"
+  "scarf",
+  "star sticker",
+  "card"
  ],
  "learnt": [
   "the ar sound, like in car",
   "the letters a and r work together to say one sound: ar",
-  "car, hard, art, sharp, start, jar",
+  "hard, start, mark, sharp, spark",
   "short a or ar? (had → hard)"
  ],
  "contrast": {
@@ -106,16 +105,16 @@
   ],
   "read": [
    [
-    "cap",
-    "car"
+    "mad",
+    "mark"
+   ],
+   [
+    "spat",
+    "spark"
    ],
    [
     "bat",
-    "sharp"
-   ],
-   [
-    "man",
-    "art"
+    "bark"
    ]
   ],
   "hlA": "a",
@@ -203,16 +202,16 @@
    ],
    [
     [
-     "🎨",
-     "What would you make in art class?"
+     "✏️",
+     "What mark can you make with a pencil?"
     ],
     [
-     "🎨",
-     "What is your favourite colour to paint with?"
+     "✏️",
+     "What would you mark on a map?"
     ],
     [
-     "🎨",
-     "Who would you give a piece of art to?"
+     "✏️",
+     "Where have you seen a mark on a wall?"
     ]
    ],
    [
@@ -236,25 +235,25 @@
     ],
     [
      "🏁",
-     "What game would you like to start playing?"
+     "What do you like to start your day with?"
     ],
     [
      "🏁",
-     "What is the best way to start the day?"
+     "What game do you like to start with friends?"
     ]
    ],
    [
     [
-     "🫙",
-     "What do you keep in a jar?"
+     "✨",
+     "Where have you seen a spark?"
     ],
     [
-     "🫙",
-     "What would you put in a jar of treasures?"
+     "✨",
+     "Would you like to hold a sparkler on a special night? Why?"
     ],
     [
-     "🫙",
-     "What jar is in your kitchen?"
+     "✨",
+     "What do you think makes a spark?"
     ]
    ],
    [
@@ -287,9 +286,9 @@
    ]
   ],
   "truths": [
-   "I love to draw in art class.",
+   "I like to make a mark on the path with chalk.",
    "My car can fly to the moon all by itself!",
-   "I have a jar full of shells."
+   "I once saw a spark jump out of a campfire."
   ],
   "lie": 1
  },
@@ -308,9 +307,9 @@
    "frart"
   ],
   "dictWords": [
-   "car",
-   "jar",
-   "hard"
+   "hard",
+   "start",
+   "sharp"
   ],
   "dictSentence": "Dad will start the car.",
   "tricky": [
@@ -319,18 +318,18 @@
    "of"
   ],
   "pa": [
-   "/k/ /ar/ → car",
    "/h/ /ar/ /d/ → hard",
-   "/j/ /ar/ → jar"
+   "/s/ /t/ /ar/ /t/ → start",
+   "/m/ /ar/ /k/ → mark"
   ],
   "mouth": "mouth open wide and relaxed, like at the doctor: ar",
-  "keyword": "car",
+  "keyword": "start",
   "common": "Sounding out ar as two sounds, a then r, so car sounds like \"a-r\". Point to the two letters: a and r work together as a team to say one sound, ar.",
   "endResult": [
-   "read and spell the 6 ar words (car, hard, art, sharp, start, jar)",
+   "read and spell the 5 ar words (hard, start, mark, sharp, spark)",
    "find ar in any decodable reader",
    "tell short a from ar (had/hard)",
-   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -342,34 +341,33 @@
      "icebreaker",
      "warmup",
      "hunt",
-     "wordlab:car",
      "wordlab:hard",
-     "wordlab:art"
+     "wordlab:start",
+     "wordlab:mark"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
-     "Child says the ar sound and the keyword car",
+     "Child says the ar sound and the keyword start",
      "Child finds ar words and says the letters a and r work together to say ar",
-     "Done the 6 small steps on car, hard and art"
+     "Done the 6 small steps on hard, start and mark"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (sharp, start and jar are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (sharp and spark are linked below).",
     "open": [
      "warmup",
      "wordlab:sharp",
-     "wordlab:start",
-     "wordlab:jar",
+     "wordlab:spark",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 6 words done with the 6 small steps",
+     "All 5 words done with the 6 small steps",
      "Child can tell had from hard by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
@@ -421,11 +419,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "The child spells the 5 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -433,7 +431,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:jar",
+     "wordlab:spark",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -442,7 +440,7 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
@@ -452,7 +450,7 @@
    "zarp"
   ]
  },
- "recapText": "We spell the <b>ar</b> sound with <b>ar</b>, like in c<b>ar</b>. Tap me to hear it!",
+ "recapText": "We spell the <b>ar</b> sound with <b>ar</b>, like in h<b>ar</b>d. Tap me to hear it!",
  "title": "Controlled r (ar)",
  "warm": [
   "coin",
@@ -469,15 +467,15 @@
   "hands": "Today you will learn the secret of ar.",
   "cards": [
    [
-    "🚗",
-    "It is hiding in words you see every day: <b>car</b>, <b>jar</b>, <b>start</b> and <b>hard</b>!"
-   ],
-   [
-    "🎨",
-    "You can spell <b>art</b> on your drawings and school work."
-   ],
-   [
     "🏁",
+    "It is hiding in words you see every day: <b>hard</b>, <b>start</b>, <b>mark</b> and <b>spark</b>!"
+   ],
+   [
+    "✏️",
+    "You can write <b>mark</b> on your pages and read it on your school report."
+   ],
+   [
+    "🚦",
     "You can read <b>start</b> on games, races and signs with no help."
    ],
    [
@@ -502,7 +500,11 @@
   "star": "⭐",
   "cake": "🎂",
   "balloon": "🎈",
-  "hat": "🎩"
+  "hat": "🎩",
+  "mark": "✏️",
+  "spark": "✨",
+  "scarf": "🧣",
+  "card": "💌"
  },
  "contrastTitle": null
 }

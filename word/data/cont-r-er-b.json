@@ -10,6 +10,22 @@
  },
  "words": [
   {
+   "word": "herd",
+   "segs": [
+    "h",
+    "er",
+    "d"
+   ],
+   "def": "A herd is a big group of animals that stay together.",
+   "ask": [
+    "What animals live in a herd?"
+   ],
+   "sentence": "A herd of cows walked across the paddock.",
+   "hasWriteImg": true,
+   "adultDef": "A herd is a large group of animals, like cows, sheep or elephants, that live and move together. Being in a herd helps keep them safe.",
+   "emoji": "🐄"
+  },
+  {
    "word": "fern",
    "segs": [
     "f",
@@ -24,22 +40,6 @@
    "hasWriteImg": true,
    "adultDef": "A fern is a plant with lots of small, soft leaves that look like feathers. Ferns like shady, damp places, like a rainforest. They do not have flowers.",
    "emoji": "🌿"
-  },
-  {
-   "word": "serve",
-   "segs": [
-    "s",
-    "er",
-    "ve"
-   ],
-   "def": "Serve means to give food or drink to someone.",
-   "ask": [
-    "Who serves the food at your house?"
-   ],
-   "sentence": "Mum will serve the dinner on the big plates.",
-   "hasWriteImg": true,
-   "adultDef": "Serve means to bring food or drink to people, like a waiter does at a cafe. In tennis, to serve means to hit the ball to start the game. It can also mean to help someone.",
-   "emoji": "🍽️"
   },
   {
    "word": "term",
@@ -58,51 +58,36 @@
    "emoji": "📅"
   },
   {
-   "word": "germ",
+   "word": "serve",
    "segs": [
-    "g",
+    "s",
     "er",
-    "m"
+    "ve"
    ],
-   "def": "A germ is a tiny living thing that can make you sick.",
+   "def": "Serve means to give food or drink to someone.",
    "ask": [
-    "How can you wash germs away?"
+    "Who serves the food at your house?"
    ],
-   "sentence": "A germ is so tiny that we cannot see it.",
+   "sentence": "Mum will serve the dinner on the big plates.",
    "hasWriteImg": true,
-   "adultDef": "A germ is something so small that you cannot see it without a special microscope. Some germs can make us sick, but washing our hands with soap helps to get rid of them.",
-   "emoji": "🦠"
+   "adultDef": "Serve means to bring food or drink to people, like a waiter does at a cafe. In tennis, to serve means to hit the ball to start the game. It can also mean to help someone.",
+   "emoji": "🍽️"
   },
   {
-   "word": "her",
-   "segs": [
-    "h",
-    "er"
-   ],
-   "def": "Her is a word for a girl or a woman.",
-   "ask": [
-    "Who is a her in your family?"
-   ],
-   "sentence": "I asked her to come and play with me.",
-   "hasWriteImg": true,
-   "adultDef": "We use her when we talk about a girl or a woman, like when we say \"I gave her a hug\". It is a small word, but we use it in many sentences.",
-   "emoji": "👩"
-  },
-  {
-   "word": "herd",
+   "word": "herb",
    "segs": [
     "h",
     "er",
-    "d"
+    "b"
    ],
-   "def": "A herd is a big group of animals that stay together.",
+   "def": "A herb is a small leafy plant, like mint, that we add to food.",
    "ask": [
-    "What animals live in a herd?"
+    "Which herb would you grow in a pot?"
    ],
-   "sentence": "A herd of cows walked across the paddock.",
+   "sentence": "We grow mint, a tasty herb, in a pot.",
    "hasWriteImg": true,
-   "adultDef": "A herd is a large group of animals, like cows, sheep or elephants, that live and move together. Being in a herd helps keep them safe.",
-   "emoji": "🐄"
+   "adultDef": "A herb is a small plant with leaves that give food a good smell and taste, like mint and parsley. In Australia we say it as \"erb\", with no h sound. Even though the h is written, we do not say it.",
+   "emoji": "🌱"
   }
  ]
 }

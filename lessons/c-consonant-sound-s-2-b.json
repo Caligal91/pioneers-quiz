@@ -7,37 +7,35 @@
  "akey": "softc",
  "split": false,
  "words": [
-  "ice",
-  "face",
-  "price",
   "pencil",
   "city",
   "juicy",
+  "fancy",
+  "price",
   "space"
  ],
  "sentences": [
-  "I put ice in my cold drink.",
-  "She has a big smile on her face.",
-  "The price of the ball is two dollars.",
   "I wrote my name with a pencil.",
   "We live in a big city near the sea.",
   "The juicy orange dripped on my hands.",
+  "She wore a fancy dress to the party.",
+  "The price of the ball is two dollars.",
   "The rocket flew up into space."
  ],
  "example": "city",
  "exampleHtml": "<b>c</b>ity",
  "hunt": {
   "yes": [
-   "ice",
-   "face",
-   "price",
    "pencil",
    "city",
    "juicy",
+   "fancy",
+   "price",
    "space",
+   "ice",
+   "face",
    "nice",
-   "rice",
-   "mice"
+   "rice"
   ],
   "no": {
    "cat": "hard c (k)",
@@ -63,7 +61,7 @@
  "learnt": [
   "the letter c can say s (soft c)",
   "c says s when e, i or y comes after it",
-  "ice, face, price, pencil, city, juicy, space",
+  "pencil, city, juicy, fancy, price, space",
   "hard c or soft c? (cat → city)"
  ],
  "contrast": {
@@ -178,30 +176,30 @@
   "wheel": [
    [
     [
-     "🧊",
-     "What do you like to put ice in?"
+     "👗",
+     "What would you wear to a fancy party?"
     ],
     [
-     "🧊",
-     "Have you ever made ice at home?"
+     "👗",
+     "What is the fanciest thing you have seen?"
     ],
     [
-     "🧊",
-     "What would you do with a giant block of ice?"
+     "👗",
+     "What would a fancy cake look like?"
     ]
    ],
    [
     [
-     "😀",
-     "What makes you smile?"
+     "😊",
+     "What is the nicest thing you can do for a friend?"
     ],
     [
-     "😀",
-     "Can you pull your funniest face?"
+     "😊",
+     "Who is nice to you?"
     ],
     [
-     "😀",
-     "What face do you make when you taste something sour?"
+     "😊",
+     "What nice thing happened today?"
     ]
    ],
    [
@@ -311,29 +309,29 @@
    "ceb"
   ],
   "dictWords": [
-   "ice",
-   "face",
-   "city"
+   "pencil",
+   "city",
+   "juicy"
   ],
-  "dictSentence": "The city has a nice place.",
+  "dictSentence": "I drew a fancy city with my pencil.",
   "tricky": [
    "the",
    "was",
    "of"
   ],
   "pa": [
-   "/ie/ /s/ → ice",
-   "/f/ /ay/ /s/ → face",
-   "/s/ /i/ /t/ /ee/ → city"
+   "/p/ /e/ /n/ /s/ /i/ /l/ → pencil",
+   "/s/ /i/ /t/ /ee/ → city",
+   "/j/ /oo/ /s/ /ee/ → juicy"
   ],
   "mouth": "teeth close together, tongue behind them, a thin hiss: ssss",
   "keyword": "city",
-  "common": "Reading the c as k (kity for city, kice for ice) or spelling the s sound with the letter s (sity for city). Check the letter after the c: e, i or y means the c says s.",
+  "common": "Reading the c as k (kity for city, kancy for fancy) or spelling the s sound with the letter s (sity for city). Check the letter after the c: e, i or y means the c says s.",
   "endResult": [
-   "read and spell the 7 soft c words (ice, face, price, pencil, city, juicy, space)",
+   "read and spell the 6 soft c words (pencil, city, juicy, fancy, price, space)",
    "find c in any decodable reader",
    "tell hard c (k) from soft c (s) (cat/city)",
-   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
    {
@@ -346,34 +344,34 @@
      "warmup",
      "letter",
      "hunt",
-     "wordlab:ice",
-     "wordlab:face",
-     "wordlab:price"
+     "wordlab:pencil",
+     "wordlab:city",
+     "wordlab:juicy"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the soft c sound and the keyword city",
-     "Child finds c words and says Child finds c words and says c says s when e, i or y comes after it",
-     "Done the 6 small steps on ice, face and price"
+     "Child finds c words and says c says s when e, i or y comes after it",
+     "Done the 6 small steps on pencil, city and juicy"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (pencil, city and juicy are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (fancy, price and space are linked below).",
     "open": [
      "warmup",
-     "wordlab:pencil",
-     "wordlab:city",
-     "wordlab:juicy",
+     "wordlab:fancy",
+     "wordlab:price",
+     "wordlab:space",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
      "g:emerging:Rhyme Balloons"
     ],
     "check": [
-     "All 7 words done with the 6 small steps",
+     "All 6 words done with the 6 small steps",
      "Child can tell cat from city by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
@@ -425,11 +423,11 @@
      "wrap"
     ],
     "check": [
-     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "The child spells the 6 words again (Post-Spelling Challenge)",
      "Compare with the Pre-Spelling score",
      "Update the Reading Grid"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
    },
    {
     "n": 6,
@@ -446,17 +444,17 @@
      "Do the Post-Spelling Challenge again at the end",
      "Use Week 3 homework (word hunt) if needed"
     ],
-    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
    }
   ],
   "extraRead": [
-   "nice",
-   "rice",
+   "ice",
+   "face",
    "cice",
    "cyne"
   ]
  },
- "recapText": "The letter <b>c</b> can say <b>s</b>, like in <b>c</b>ity and fa<b>c</b>e. It happens when e, i or y comes after it. Tap me to hear it!",
+ "recapText": "The letter <b>c</b> can say <b>s</b>, like in <b>c</b>ity and pen<b>c</b>il. It happens when e, i or y comes after it. Tap me to hear it!",
  "title": "Soft c (s)",
  "warm": [
   "six",
@@ -486,7 +484,7 @@
    ],
    [
     "🍊",
-    "You can write about food that is <b>juicy</b> and <b>ice</b> that is cold."
+    "You can write about <b>juicy</b> food, a <b>fancy</b> party and the <b>price</b> of things."
    ]
   ]
  },
@@ -507,7 +505,8 @@
   "soft": "🧸",
   "space": "🚀",
   "spin": "🌀",
-  "sweet": "🍬"
+  "sweet": "🍬",
+  "fancy": "👗"
  },
  "contrastTitle": null
 }

@@ -19,55 +19,25 @@
    "ask": [
     "What is your favourite day of the week?"
    ],
-   "sentence": "It was a hot day, so we went to the beach.",
+   "sentence": "It was a hot day, so we swam.",
    "hasWriteImg": true,
    "adultDef": "A day is one whole turn of the Earth, from one sunrise to the next. There are seven days in a week, like Monday and Saturday. We also say day for the bright part of the day, when the sun is up.",
    "emoji": "☀️"
   },
   {
-   "word": "tray",
+   "word": "way",
    "segs": [
-    "tr",
+    "w",
     "ay"
    ],
-   "def": "A tray is a flat board with a small edge that you use to carry things.",
+   "def": "The way is the path you take to get to a place.",
    "ask": [
-    "What could you carry on a tray?"
+    "Do you know the way to your classroom?"
    ],
-   "sentence": "Mum put the cups on the tray.",
+   "sentence": "Do you know the way to the library?",
    "hasWriteImg": true,
-   "adultDef": "A tray is a flat, shallow board with a raised edge. It helps you carry cups, plates and snacks without spilling. You might pick up a tray at the canteen at school.",
-   "emoji": "🍽️"
-  },
-  {
-   "word": "hay",
-   "segs": [
-    "h",
-    "ay"
-   ],
-   "def": "Hay is dry grass that farm animals eat.",
-   "ask": [
-    "Which animals like to eat hay?"
-   ],
-   "sentence": "The horse ate hay in the paddock.",
-   "hasWriteImg": true,
-   "adultDef": "Hay is grass that a farmer cuts and dries in the sun. It is kept in the shed and fed to horses, cows and sheep when there is not much fresh grass. Hay is often packed into big, tight bundles called bales.",
-   "emoji": "🌾"
-  },
-  {
-   "word": "sway",
-   "segs": [
-    "sw",
-    "ay"
-   ],
-   "def": "To sway is to move slowly from side to side.",
-   "ask": [
-    "What do trees do on a windy day?"
-   ],
-   "sentence": "The tall trees sway in the wind.",
-   "hasWriteImg": true,
-   "adultDef": "To sway means to move gently from one side to the other, like a tree in the wind. People sway when they dance to slow music. It is a smooth, slow movement, not a fast one.",
-   "emoji": "🌴"
+   "adultDef": "Way can mean the path you take to get somewhere, like the way to school. It can also mean how you do something. It is spelled differently from weigh, but sounds the same.",
+   "emoji": "🛣️"
   },
   {
    "word": "play",
@@ -85,19 +55,49 @@
    "emoji": "⚽"
   },
   {
-   "word": "say",
+   "word": "spray",
    "segs": [
-    "s",
+    "spr",
     "ay"
    ],
-   "def": "To say is to speak words out loud.",
+   "def": "Spray is tiny drops of water or liquid that shoot out into the air.",
    "ask": [
-    "What would you say to a new friend?"
+    "What would you like to spray with a hose?"
    ],
-   "sentence": "Can you say your name for me?",
+   "sentence": "Dad used a spray to water the plants.",
    "hasWriteImg": true,
-   "adultDef": "To say means to speak words with your voice. We say hello when we meet someone and thank you when we are given something. Say is the word for now, and said is the word for before.",
-   "emoji": "🗣️"
+   "adultDef": "Spray is a fine mist of tiny drops. You can spray water from a hose or a bottle onto plants. The sea makes spray when big waves crash on the rocks.",
+   "emoji": "💦"
+  },
+  {
+   "word": "hay",
+   "segs": [
+    "h",
+    "ay"
+   ],
+   "def": "Hay is dry grass that farm animals eat.",
+   "ask": [
+    "Which animals like to eat hay?"
+   ],
+   "sentence": "The horse ate hay in the paddock.",
+   "hasWriteImg": true,
+   "adultDef": "Hay is grass that a farmer cuts and dries in the sun. It is kept in the shed and fed to horses, cows and sheep when there is not much fresh grass. Hay is often packed into big, tight bundles called bales.",
+   "emoji": "🌾"
+  },
+  {
+   "word": "tray",
+   "segs": [
+    "tr",
+    "ay"
+   ],
+   "def": "A tray is a flat board with a small edge that you use to carry things.",
+   "ask": [
+    "What could you carry on a tray?"
+   ],
+   "sentence": "Mum put the cups on the tray.",
+   "hasWriteImg": true,
+   "adultDef": "A tray is a flat, shallow board with a raised edge. It helps you carry cups, plates and snacks without spilling. You might pick up a tray at the canteen at school.",
+   "emoji": "🍽️"
   }
  ]
 }

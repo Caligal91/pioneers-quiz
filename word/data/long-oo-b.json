@@ -10,20 +10,20 @@
  },
  "words": [
   {
-   "word": "food",
+   "word": "moon",
    "segs": [
-    "f",
+    "m",
     "oo",
-    "d"
+    "n"
    ],
-   "def": "Food is what we eat to stay strong and healthy.",
+   "def": "The moon is the big round light you see in the sky at night.",
    "ask": [
-    "What is your favourite food?"
+    "Have you ever looked at the moon at night?"
    ],
-   "sentence": "We packed lots of food for the picnic.",
+   "sentence": "The bright moon shone over the sea.",
    "hasWriteImg": true,
-   "adultDef": "Food is anything we eat to give our bodies energy. Fruit, vegetables, bread and pasta are all food. We need food to grow and to run and play.",
-   "emoji": "🍽️"
+   "adultDef": "The moon goes around the Earth. It shines at night because it bounces back light from the sun. Sometimes it looks like a thin curve and sometimes it is big and round.",
+   "emoji": "🌙"
   },
   {
    "word": "spoon",
@@ -43,20 +43,20 @@
    "emoji": "🥄"
   },
   {
-   "word": "hoop",
+   "word": "food",
    "segs": [
-    "h",
+    "f",
     "oo",
-    "p"
+    "d"
    ],
-   "def": "A hoop is a big ring you can spin around your waist.",
+   "def": "Food is what we eat to stay strong and healthy.",
    "ask": [
-    "Can you spin a hoop?"
+    "What is your favourite food?"
    ],
-   "sentence": "She spun the hoop around her waist ten times.",
+   "sentence": "We packed lots of food for the picnic.",
    "hasWriteImg": true,
-   "adultDef": "A hoop is a ring that is round like a circle. You can spin a hula hoop around your waist. In basketball, you shoot the ball through a hoop.",
-   "emoji": "⭕"
+   "adultDef": "Food is anything we eat to give our bodies energy. Fruit, vegetables, bread and pasta are all food. We need food to grow and to run and play.",
+   "emoji": "🍽️"
   },
   {
    "word": "soon",
@@ -73,6 +73,22 @@
    "hasWriteImg": true,
    "adultDef": "Soon means that something will happen in a short time. If Mum says dinner is soon, you do not have to wait long. The opposite of soon is later.",
    "emoji": "⏳"
+  },
+  {
+   "word": "hoop",
+   "segs": [
+    "h",
+    "oo",
+    "p"
+   ],
+   "def": "A hoop is a big ring you can spin around your waist.",
+   "ask": [
+    "Can you spin a hoop?"
+   ],
+   "sentence": "She spun the hoop around her waist ten times.",
+   "hasWriteImg": true,
+   "adultDef": "A hoop is a ring that is round like a circle. You can spin a hula hoop around your waist. In basketball, you shoot the ball through a hoop.",
+   "emoji": "⭕"
   }
  ]
 }

@@ -7,35 +7,35 @@
  "akey": "ingending",
  "split": false,
  "words": [
-  "running",
+  "clapping",
   "getting",
-  "sitting",
   "stopping",
-  "wrapping",
-  "winning",
-  "clapping"
+  "sitting",
+  "running",
+  "swimming",
+  "winning"
  ],
  "sentences": [
-  "I love running on the oval at lunch.",
+  "The crowd is clapping and cheering.",
   "We are getting a new puppy on Friday.",
-  "Dad is sitting on the couch with the cat.",
   "The bus is stopping at the school gate.",
-  "Mum is wrapping a present for my brother.",
-  "Our team is winning the footy game!",
-  "The crowd is clapping and cheering."
+  "Dad is sitting on the couch with the cat.",
+  "I love running on the oval at lunch.",
+  "We are swimming at the pool today.",
+  "Our team is winning the footy game!"
  ],
  "example": "running",
  "exampleHtml": "runn<b>ing</b>",
  "hunt": {
   "yes": [
-   "running",
-   "getting",
-   "sitting",
-   "stopping",
-   "wrapping",
-   "winning",
    "clapping",
+   "getting",
+   "stopping",
+   "sitting",
+   "running",
    "swimming",
+   "winning",
+   "wrapping",
    "hopping",
    "digging"
   ],
@@ -57,13 +57,13 @@
   "running",
   "sitting",
   "clapping",
-  "wrapping",
+  "swimming",
   "stopping"
  ],
  "learnt": [
   "the -ing ending shows something happening now",
   "short words with one vowel and one consonant double the last letter: run → running",
-  "running, getting, sitting, stopping, wrapping, winning, clapping",
+  "clapping, getting, stopping, sitting, running, swimming, winning",
   "one p or two? (hoping → hopping)"
  ],
  "contrast": {
@@ -234,16 +234,16 @@
    ],
    [
     [
-     "🎀",
-     "Have you helped with wrapping a present?"
+     "🐇",
+     "Where have you seen a bunny hopping?"
     ],
     [
-     "🎀",
-     "What paper would you pick for wrapping?"
+     "🐇",
+     "What else goes hopping along?"
     ],
     [
-     "🎀",
-     "Who would you like to give a wrapped present to?"
+     "🐇",
+     "Can you do some hopping on one leg?"
     ]
    ],
    [
@@ -291,7 +291,7 @@
   ],
   "truths": [
    "I like running on the beach.",
-   "I am wrapping a present for a giraffe!",
+   "I once saw a giraffe swimming in my pool!",
    "I love clapping along to music."
   ],
   "lie": 1
@@ -330,7 +330,7 @@
   "keyword": "running",
   "common": "Forgetting to double the last letter (runing for running), or writing in at the end instead of ing (runnin). Say the word slowly, then check: one vowel and one consonant at the end? Double it before ing.",
   "endResult": [
-   "read and spell the 7 -ing ending words (running, getting, sitting, stopping, wrapping, winning, clapping)",
+   "read and spell the 7 -ing ending words (clapping, getting, stopping, sitting, running, swimming, winning)",
    "find ing in any decodable reader",
    "tell long vowel (one consonant) from short vowel (double consonant) (hoping/hopping)",
    "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
@@ -346,26 +346,27 @@
      "warmup",
      "letter",
      "hunt",
-     "wordlab:running",
+     "wordlab:clapping",
      "wordlab:getting",
-     "wordlab:sitting"
+     "wordlab:stopping"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
      "Child says the -ing ending sound and the keyword running",
-     "Child finds ing words and says Child finds ing words and says we double the last letter first (run → running)",
-     "Done the 6 small steps on running, getting and sitting"
+     "Child finds ing words and says we double the last letter first (run → running)",
+     "Done the 6 small steps on clapping, getting and stopping"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (stopping, wrapping and winning are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (sitting, running, swimming and winning are linked below).",
     "open": [
      "warmup",
-     "wordlab:stopping",
-     "wordlab:wrapping",
+     "wordlab:sitting",
+     "wordlab:running",
+     "wordlab:swimming",
      "wordlab:winning",
      "contrast",
      "g:emerging:Picture Match",
@@ -437,7 +438,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:clapping",
+     "wordlab:winning",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -450,8 +451,8 @@
    }
   ],
   "extraRead": [
-   "swimming",
    "hopping",
+   "digging",
    "zunning",
    "vubbing"
   ]
@@ -477,8 +478,8 @@
     "You can write about sport: <b>running</b>, <b>winning</b> and <b>clapping</b>!"
    ],
    [
-    "🎁",
-    "You can write <b>wrapping</b> on a card when you help get a present ready."
+    "🏊",
+    "You can write about <b>swimming</b> at the pool and the beach."
    ],
    [
     "🪑",
@@ -513,7 +514,8 @@
   "taping": "📼",
   "tapping": "👆",
   "winning": "🏆",
-  "wrapping": "🎁"
+  "wrapping": "🎁",
+  "ball": "⚽"
  },
  "contrastTitle": null
 }

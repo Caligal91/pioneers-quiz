@@ -10,20 +10,20 @@
  },
  "words": [
   {
-   "word": "surf",
+   "word": "burn",
    "segs": [
-    "s",
+    "b",
     "ur",
-    "f"
+    "n"
    ],
-   "def": "Surf means to ride a wave on a board.",
+   "def": "Burn means to be hurt by something very hot, or to be on fire.",
    "ask": [
-    "Would you like to learn to surf?"
+    "How do you stay safe near fire?"
    ],
-   "sentence": "My big sister likes to surf at the beach.",
+   "sentence": "Wear a hat so the sun does not burn you.",
    "hasWriteImg": true,
-   "adultDef": "To surf means to stand on a board and ride on a wave in the sea. A surfer needs to be a good swimmer. Surf is also the name for the white foamy waves that crash on the beach.",
-   "emoji": ""
+   "adultDef": "Burn means to be hurt by heat or fire, or to be on fire. The sun can burn our skin if we do not wear a hat and sunscreen. We keep safe by staying away from hot things.",
+   "emoji": "🔥"
   },
   {
    "word": "hurt",
@@ -42,35 +42,20 @@
    "emoji": "🤕"
   },
   {
-   "word": "fur",
+   "word": "surf",
    "segs": [
-    "f",
-    "ur"
-   ],
-   "def": "Fur is the soft hair that covers some animals.",
-   "ask": [
-    "What animal has the softest fur?"
-   ],
-   "sentence": "The kitten has soft white fur.",
-   "hasWriteImg": true,
-   "adultDef": "Fur is the thick, soft hair on animals like cats, dogs and rabbits. It keeps them warm. Fur can be many colours and patterns.",
-   "emoji": "🧸"
-  },
-  {
-   "word": "curl",
-   "segs": [
-    "c",
+    "s",
     "ur",
-    "l"
+    "f"
    ],
-   "def": "A curl is a bend or a ring of hair.",
+   "def": "Surf means to ride a wave on a board.",
    "ask": [
-    "Do you have a curl in your hair?"
+    "Would you like to learn to surf?"
    ],
-   "sentence": "She has long hair with a curl at the end.",
+   "sentence": "My big sister likes to surf at the beach.",
    "hasWriteImg": true,
-   "adultDef": "A curl is a piece of hair that bends into a ring or a spiral. To curl up also means to curl your body into a small ball, like a cat does when it sleeps.",
-   "emoji": "➰"
+   "adultDef": "To surf means to stand on a board and ride on a wave in the sea. A surfer needs to be a good swimmer. Surf is also the name for the white foamy waves that crash on the beach.",
+   "emoji": ""
   },
   {
    "word": "turn",
@@ -89,20 +74,20 @@
    "emoji": "↪️"
   },
   {
-   "word": "burn",
+   "word": "church",
    "segs": [
-    "b",
+    "ch",
     "ur",
-    "n"
+    "ch"
    ],
-   "def": "Burn means to be hurt by something very hot, or to be on fire.",
+   "def": "A church is a building where people come together to pray and sing.",
    "ask": [
-    "How do you stay safe near fire?"
+    "Have you seen a church with a tall tower?"
    ],
-   "sentence": "Wear a hat so the sun does not burn you.",
+   "sentence": "The church has a tall tower with a bell.",
    "hasWriteImg": true,
-   "adultDef": "Burn means to be hurt by heat or fire, or to be on fire. The sun can burn our skin if we do not wear a hat and sunscreen. We keep safe by staying away from hot things.",
-   "emoji": "🔥"
+   "adultDef": "A church is a building where a group of people meet to pray, sing and celebrate. Many churches have a tall tower with a bell. Churches are often found in the middle of a town.",
+   "emoji": "⛪"
   }
  ]
 }

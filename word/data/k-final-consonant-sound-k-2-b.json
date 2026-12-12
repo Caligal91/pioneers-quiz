@@ -2,29 +2,13 @@
  "target": {
   "letter": "k",
   "name": "final k",
-  "sound": "../word/audio/leak.mp3",
+  "sound": "../word/audio/cheek.mp3",
   "letters": [
    "k"
   ],
   "noun": "letters"
  },
  "words": [
-  {
-   "word": "leak",
-   "segs": [
-    "l",
-    "ea",
-    "k"
-   ],
-   "def": "A leak is a small hole where water gets out.",
-   "ask": [
-    "Where could a leak be in a house?"
-   ],
-   "sentence": "Water drips from the leak in the roof.",
-   "hasWriteImg": true,
-   "adultDef": "A leak is a small hole or crack that lets water or air get out. A tap or a roof can have a leak. We fix a leak so things do not get wet.",
-   "emoji": "💧"
-  },
   {
    "word": "cheek",
    "segs": [
@@ -39,7 +23,7 @@
    "sentence": "Nan gave me a kiss on the cheek.",
    "hasWriteImg": true,
    "adultDef": "Your cheek is the soft part on each side of your face, below your eye. Cheeks can turn pink when it is cold. We puff our cheeks out when we blow.",
-   "emoji": "😚"
+   "emoji": "😊"
   },
   {
    "word": "drink",
@@ -77,20 +61,22 @@
    "emoji": "🗣️"
   },
   {
-   "word": "week",
+   "word": "shrink",
    "segs": [
-    "w",
-    "ee",
+    "sh",
+    "r",
+    "i",
+    "n",
     "k"
    ],
-   "def": "A week is seven days.",
+   "def": "To shrink means to get smaller.",
    "ask": [
-    "What day of the week is today?"
+    "What might shrink in a hot wash?"
    ],
-   "sentence": "We go to the pool every week.",
+   "sentence": "Wool can shrink in a hot wash.",
    "hasWriteImg": true,
-   "adultDef": "A week is seven days in a row, from Sunday to Saturday. There are seven days in a week. A week is shorter than a month.",
-   "emoji": "📅"
+   "adultDef": "To shrink is to become smaller. Some clothes shrink if they are washed in hot water. The opposite of shrink is grow.",
+   "emoji": "📉"
   },
   {
    "word": "thank",
@@ -110,22 +96,20 @@
    "emoji": "🙏"
   },
   {
-   "word": "shrink",
+   "word": "shark",
    "segs": [
     "sh",
-    "r",
-    "i",
-    "n",
+    "ar",
     "k"
    ],
-   "def": "To shrink means to get smaller.",
+   "def": "A shark is a big fish with sharp teeth.",
    "ask": [
-    "What might shrink in a hot wash?"
+    "Where does a shark live?"
    ],
-   "sentence": "Wool can shrink in a hot wash.",
+   "sentence": "A shark swims fast in the sea.",
    "hasWriteImg": true,
-   "adultDef": "To shrink is to become smaller. Some clothes shrink if they are washed in hot water. The opposite of shrink is grow.",
-   "emoji": "📉"
+   "adultDef": "A shark is a big fish that lives in the sea. It has sharp teeth and a tall fin on its back. Most sharks swim far away from people.",
+   "emoji": "🦈"
   }
  ]
 }

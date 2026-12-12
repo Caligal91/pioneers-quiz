@@ -2,29 +2,13 @@
  "target": {
   "letter": "th",
   "name": "th",
-  "sound": "../word/audio/thumb.mp3",
+  "sound": "../word/audio/think.mp3",
   "letters": [
    "th"
   ],
   "noun": "letters"
  },
  "words": [
-  {
-   "word": "think",
-   "segs": [
-    "th",
-    "i",
-    "nk"
-   ],
-   "def": "To think is to use your brain to have an idea.",
-   "ask": [
-    "What do you think about before you go to sleep?"
-   ],
-   "sentence": "I think it will rain today.",
-   "hasWriteImg": true,
-   "adultDef": "To think means to use your brain to have an idea, solve a problem or remember something. We think all day long. When you say I think so, you mean you are nearly sure.",
-   "emoji": "💭"
-  },
   {
    "word": "three",
    "segs": [
@@ -42,82 +26,36 @@
    "emoji": "3️⃣"
   },
   {
-   "word": "with",
+   "word": "think",
    "segs": [
-    "w",
+    "th",
     "i",
+    "nk"
+   ],
+   "def": "To think is to use your brain to have an idea.",
+   "ask": [
+    "What do you think about before you go to sleep?"
+   ],
+   "sentence": "I think it will rain today.",
+   "hasWriteImg": true,
+   "adultDef": "To think means to use your brain to have an idea, solve a problem or remember something. We think all day long. When you say I think so, you mean you are nearly sure.",
+   "emoji": "💭"
+  },
+  {
+   "word": "teeth",
+   "segs": [
+    "t",
+    "ee",
     "th"
    ],
-   "def": "With means together, or by using something.",
+   "def": "Teeth are the hard white parts in your mouth that you use to bite and chew.",
    "ask": [
-    "Who do you play with?"
+    "How many times a day do you clean your teeth?"
    ],
-   "sentence": "I play with my friends at lunch.",
+   "sentence": "I brush my teeth every morning.",
    "hasWriteImg": true,
-   "adultDef": "With is a little word that means together, like play with a friend. It can also mean by using something, like write with a pencil. It is a word we use a lot.",
-   "emoji": "🤝"
-  },
-  {
-   "word": "thumb",
-   "segs": [
-    "th",
-    "u",
-    "mb"
-   ],
-   "def": "Your thumb is the short thick finger on the side of your hand.",
-   "ask": [
-    "What can you do with your thumb?"
-   ],
-   "sentence": "I can wiggle my thumb on its own.",
-   "hasWriteImg": true,
-   "adultDef": "The thumb is the short, thick finger on the side of the hand. It helps us to hold and grip things. A thumb is spelt with a b on the end, but we do not say the b.",
-   "emoji": "👍"
-  },
-  {
-   "word": "they",
-   "segs": [
-    "th",
-    "ey"
-   ],
-   "def": "They is a word for more than one person or thing.",
-   "ask": [
-    "What did they do today?"
-   ],
-   "sentence": "They went to the park after school.",
-   "hasWriteImg": true,
-   "adultDef": "They is a word we use to talk about other people or things, not about ourselves. For example, They went to the park. It is also used when we do not say if someone is a boy or a girl.",
-   "emoji": "👫"
-  },
-  {
-   "word": "this",
-   "segs": [
-    "th",
-    "i",
-    "s"
-   ],
-   "def": "This is a word that points to something close to you.",
-   "ask": [
-    "What is this in your hand?"
-   ],
-   "sentence": "This is my favourite book.",
-   "hasWriteImg": true,
-   "adultDef": "This is a word that points to one thing that is near to us. We say this book when the book is close by. The word that points to things far away is that.",
-   "emoji": "👇"
-  },
-  {
-   "word": "there",
-   "segs": [
-    "th",
-    "ere"
-   ],
-   "def": "There is a word that points to a place that is not here.",
-   "ask": [
-    "What can you see over there?"
-   ],
-   "sentence": "Look over there, I see a bird!",
-   "hasWriteImg": true,
-   "adultDef": "There is a word for a place that is not where you are, like over there. It can also begin a sentence, like There is a bird. Do not mix it up with their and they're.",
-   "emoji": "👉"
+   "adultDef": "Teeth are the hard, white parts in the mouth that we use to bite and chew. One of them is a tooth, and more than one are teeth. This word changes in the middle, not by adding an s.",
+   "emoji": "🦷"
   },
   {
    "word": "brother",
@@ -136,6 +74,38 @@
    "hasWriteImg": true,
    "adultDef": "A brother is a boy or man who shares at least one parent with you. Not everyone has a brother. A girl in the family with the same parent is a sister.",
    "emoji": "👦"
+  },
+  {
+   "word": "thick",
+   "segs": [
+    "th",
+    "i",
+    "ck"
+   ],
+   "def": "Thick means wide and chunky, not thin.",
+   "ask": [
+    "What is the thickest thing you can see?"
+   ],
+   "sentence": "I wore a thick jumper in the cold.",
+   "hasWriteImg": true,
+   "adultDef": "Thick describes something that is wide from one side to the other, like a thick book. It can also mean a liquid that does not pour easily, like thick soup. The opposite of thick is thin.",
+   "emoji": "📚"
+  },
+  {
+   "word": "bath",
+   "segs": [
+    "b",
+    "a",
+    "th"
+   ],
+   "def": "A bath is a tub you fill with water to wash yourself.",
+   "ask": [
+    "Do you like a bath or a shower?"
+   ],
+   "sentence": "I had a warm bath before bed.",
+   "hasWriteImg": true,
+   "adultDef": "A bath is a tub filled with water where we sit to wash our bodies. We say we have a bath or take a bath. The th at the end says th, not f.",
+   "emoji": "🛁"
   }
  ]
 }

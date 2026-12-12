@@ -1,296 +1,294 @@
 {
  "id": "cont-r-ear-er-sound-b",
- "sound": "air",
+ "sound": "er",
  "letter": "",
  "big": "ear",
- "pure": "../word/audio/bear.mp3",
- "akey": "air",
+ "pure": "g-ur.mp3",
+ "akey": "er",
  "split": false,
  "words": [
-  "wear",
-  "tear",
-  "swear",
-  "pear",
-  "bear"
+  "search",
+  "learn",
+  "early",
+  "pearl",
+  "heard"
  ],
  "sentences": [
-  "I wear my hat to school every day.",
-  "Do not tear the paper when you open it.",
-  "I swear I will be there on time.",
-  "I ate a juicy pear for my snack.",
-  "The big brown bear sat by the river."
+  "We search for shells on the beach.",
+  "I want to learn how to swim.",
+  "I get up early on school days.",
+  "The pearl was hiding inside the shell.",
+  "I heard the birds sing outside my window."
  ],
- "example": "bear",
- "exampleHtml": "b<b>ear</b>",
+ "example": "learn",
+ "exampleHtml": "l<b>ear</b>n",
  "hunt": {
   "yes": [
-   "wear",
-   "tear",
-   "swear",
-   "pear",
-   "bear",
-   "care",
-   "share",
-   "hair",
-   "chair",
-   "air"
+   "search",
+   "learn",
+   "early",
+   "pearl",
+   "heard",
+   "earth",
+   "earn",
+   "earlier",
+   "searched",
+   "rehearse"
   ],
   "no": {
-   "steer": "eer sound",
-   "cheer": "eer sound",
+   "bear": "ear says air",
+   "pear": "ear says air",
+   "wear": "ear says air",
+   "near": "ear says eer",
+   "hear": "ear says eer",
    "car": "ar sound",
-   "cat": "short a",
-   "sun": "short u",
-   "fish": "short i",
    "fork": "or sound",
-   "boat": "long o"
+   "cat": "short a"
   },
   "graphemes": [
-   "ear",
-   "are",
-   "air"
+   "ear"
   ]
  },
  "homehunt": [
-  "pear",
-  "bear",
-  "chair",
-  "hair",
-  "air"
+  "pearl",
+  "earth",
+  "earthworm",
+  "pearl necklace",
+  "early bird"
  ],
  "learnt": [
-  "the air sound spelt ear",
-  "the letters e, a and r work together to say air: ear",
-  "wear, tear, swear, pear, bear",
-  "ear can say eer (near) or air (bear)"
+  "the er sound spelt ear",
+  "the letters e, a and r work together to say er: ear",
+  "search, learn, early, pearl, heard",
+  "ear can say er (learn) or air (bear)"
  ],
  "contrast": {
   "split": false,
-  "a": "eer",
-  "b": "air",
-  "aLabel": "eer",
-  "bLabel": "air",
-  "aName": "ear says eer",
-  "bName": "ear says air",
-  "aSound": "../word/audio/near.mp3",
-  "bSound": "../word/audio/bear.mp3",
-  "amouth": "lips pulled back in a smile: eer",
-  "bmouth": "mouth open, then a little smile: air",
-  "note": "Tap a word to hear it. Be careful! The letters ear can say eer, like in hear, or air, like in bear. Today we are learning the air one.",
+  "a": "ear",
+  "b": "ear",
+  "aLabel": "ear (air)",
+  "bLabel": "ear (er)",
+  "aName": "ear says air",
+  "bName": "ear says er",
+  "aSound": "../word/audio/bear.mp3",
+  "bSound": "../vowels/g-ur.mp3",
+  "amouth": "mouth open, then a little smile: air",
+  "bmouth": "lips relaxed, tongue pulled back a little: er",
+  "note": "Tap a word to hear it. The letters ear can say air, like in bear, or er, like in learn. Today we are learning the er one.",
   "pairs": [
    [
-    "near",
-    "pear"
+    "pear",
+    "pearl"
    ],
    [
-    "fear",
-    "bear"
+    "bear",
+    "learn"
    ],
    [
-    "dear",
-    "swear"
+    "wear",
+    "earth"
    ],
    [
-    "year",
-    "tear"
+    "swear",
+    "search"
    ]
   ],
   "listen": [
-   "near",
    "pear",
-   "fear",
+   "pearl",
    "bear",
-   "dear",
+   "learn",
+   "wear",
+   "earth",
    "swear",
-   "year",
-   "tear"
+   "search"
   ],
   "read": [
    [
-    "near",
-    "pear"
+    "pear",
+    "pearl"
    ],
    [
-    "fear",
-    "bear"
+    "bear",
+    "learn"
    ],
    [
-    "dear",
-    "swear"
+    "swear",
+    "search"
    ]
   ],
   "bset": [
-   "pear",
-   "bear",
-   "swear",
-   "tear"
+   "pearl",
+   "learn",
+   "search",
+   "early"
   ],
   "hlA": "ear",
   "hlB": "ear",
-  "lq": "Listen to the word. Does ear say eer or air?",
-  "rq": "Which word has ear saying air?",
-  "wrongListen": "Listen again… does it say eer, like hear, or air, like bear? 👂",
-  "wrongRead": "Say both words. Which one has ear saying air, like bear?"
+  "lq": "Listen to the word. Does ear say air or er?",
+  "rq": "Which word has ear saying er?",
+  "wrongListen": "Listen again… does it say air, like bear, or er, like learn? 👂",
+  "wrongRead": "Say both words. Which one has ear saying er, like learn?"
  },
  "books": [],
  "icebreaker": {
   "chain": {
-   "title": "I'm going to the teddy bears' picnic…",
-   "stem": "I'm going to the picnic and I'm bringing",
-   "tip": "Tutor starts: \"I'm going to the picnic and I'm bringing a pear.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "title": "I'm going on a treasure hunt…",
+   "stem": "I'm going on a treasure hunt and I'm looking for",
+   "tip": "Tutor starts: \"I'm going on a treasure hunt and I'm looking for a pearl.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
    "items": [
     {
-     "w": "pear",
-     "say": "a pear"
+     "w": "pearl",
+     "say": "a pearl"
     },
     {
-     "w": "apple",
-     "say": "an apple"
+     "w": "shell",
+     "say": "a shell"
     },
     {
-     "w": "cake",
-     "say": "a cake"
+     "w": "key",
+     "say": "a key"
     },
     {
-     "w": "book",
-     "say": "a book"
+     "w": "map",
+     "say": "a map"
+    },
+    {
+     "w": "coin",
+     "say": "a gold coin"
+    },
+    {
+     "w": "boat",
+     "say": "a boat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
     },
     {
      "w": "hat",
      "say": "a hat"
-    },
-    {
-     "w": "ball",
-     "say": "a ball"
-    },
-    {
-     "w": "bear",
-     "say": "my teddy bear"
-    },
-    {
-     "w": "cheese",
-     "say": "some cheese"
     }
    ]
   },
   "wheel": [
    [
     [
-     "🐻",
-     "What do you think a bear likes to eat?"
+     "🔍",
+     "What would you search for in a big park?"
     ],
     [
-     "🐻",
-     "Where do bears live?"
+     "🔍",
+     "If you could search for treasure, where would you look?"
     ],
     [
-     "🐻",
-     "If you were a bear, where would you sleep?"
+     "🔍",
+     "What do you do when you search for a lost shoe?"
     ]
    ],
    [
+    [
+     "📚",
+     "What would you like to learn this year?"
+    ],
+    [
+     "📚",
+     "Who taught you to ride a bike?"
+    ],
+    [
+     "📚",
+     "What is the best thing you ever learned?"
+    ]
+   ],
+   [
+    [
+     "🌅",
+     "Do you like to get up early? Why or why not?"
+    ],
+    [
+     "🌅",
+     "What do you do early in the morning?"
+    ],
+    [
+     "🌅",
+     "What would you do if you woke up really early?"
+    ]
+   ],
+   [
+    [
+     "🦪",
+     "Have you ever seen a real pearl?"
+    ],
+    [
+     "🦪",
+     "Where do pearls come from?"
+    ],
+    [
+     "🦪",
+     "Would you like to wear a pearl necklace?"
+    ]
+   ],
+   [
+    [
+     "👂",
+     "What is the best sound you heard today?"
+    ],
+    [
+     "👂",
+     "What can you hear at the beach?"
+    ],
+    [
+     "👂",
+     "Have you heard a really loud noise? What was it?"
+    ]
+   ],
+   [
+    [
+     "🌍",
+     "What do you like about planet Earth?"
+    ],
+    [
+     "🌍",
+     "What lives in the earth under the ground?"
+    ],
+    [
+     "🌍",
+     "How can we look after the earth?"
+    ]
+   ],
+   [
+    [
+     "🪱",
+     "Have you ever dug up an earthworm?"
+    ],
+    [
+     "🪱",
+     "What do worms do in the garden?"
+    ],
+    [
+     "🪱",
+     "Would you hold a worm? Why or why not?"
+    ]
+   ],
+   [
+    [
+     "🍐",
+     "Do you like pears? How do you like to eat them?"
+    ],
     [
      "🍐",
      "What is your favourite fruit?"
     ],
     [
      "🍐",
-     "Do you like a pear crunchy or soft?"
-    ],
-    [
-     "🍐",
-     "How could you eat a pear?"
-    ]
-   ],
-   [
-    [
-     "👕",
-     "What do you wear on a cold day?"
-    ],
-    [
-     "👕",
-     "What would you wear to a party?"
-    ],
-    [
-     "👕",
-     "What is your favourite thing to wear?"
-    ]
-   ],
-   [
-    [
-     "📄",
-     "What can you make from a piece of paper?"
-    ],
-    [
-     "📄",
-     "What do you like to draw on paper?"
-    ],
-    [
-     "📄",
-     "What would you do with a big roll of paper?"
-    ]
-   ],
-   [
-    [
-     "🪑",
-     "What is your favourite chair at home?"
-    ],
-    [
-     "🪑",
-     "Would you like a really big chair? Why?"
-    ],
-    [
-     "🪑",
-     "Where do you like to sit and read?"
-    ]
-   ],
-   [
-    [
-     "💇",
-     "How do you like your hair?"
-    ],
-    [
-     "💇",
-     "What would you do with really long hair?"
-    ],
-    [
-     "💇",
-     "Who cuts your hair?"
-    ]
-   ],
-   [
-    [
-     "🧸",
-     "Do you have a teddy bear? What is its name?"
-    ],
-    [
-     "🧸",
-     "What would you do with a giant teddy bear?"
-    ],
-    [
-     "🧸",
-     "Where would you take your teddy bear?"
-    ]
-   ],
-   [
-    [
-     "🪜",
-     "How many stairs are in your house?"
-    ],
-    [
-     "🪜",
-     "What would you find at the top of a very tall stair?"
-    ],
-    [
-     "🪜",
-     "Do you like to walk up the stairs or take the lift?"
+     "What would you make with a big bowl of pears?"
     ]
    ]
   ],
   "truths": [
-   "I once ate a very juicy pear.",
-   "I met a real bear at school and it taught me to read!",
-   "I have a teddy bear in my room."
+   "I like to get up early on weekends.",
+   "I heard a koala singing opera in my garden!",
+   "I want to learn how to surf."
   ],
   "lie": 1
  },
@@ -299,38 +297,38 @@
  "nextStory": null,
  "letterOpts": [
   "ear",
-  "are",
-  "air"
+  "er",
+  "ur"
  ],
  "guide": {
   "nonwords": [
    "frear",
    "glear",
-   "zwear"
+   "zearn"
   ],
   "dictWords": [
-   "wear",
-   "pear",
-   "bear"
+   "learn",
+   "pearl",
+   "early"
   ],
-  "dictSentence": "The bear ate a pear.",
+  "dictSentence": "I learn to search early.",
   "tricky": [
    "the",
    "was",
    "of"
   ],
   "pa": [
-   "/w/ /air/ → wear",
-   "/p/ /air/ → pear",
-   "/b/ /air/ → bear"
+   "/l/ /er/ /n/ → learn",
+   "/p/ /er/ /l/ → pearl",
+   "/s/ /er/ /ch/ → search"
   ],
-  "mouth": "mouth open, then a little smile: air",
-  "keyword": "bear",
-  "common": "Reading ear words with the eer sound, like in hear (bear said like beer). In today's words, ear says air. Say the e, a and r together as one sound.",
+  "mouth": "lips relaxed, tongue pulled back a little: er",
+  "keyword": "learn",
+  "common": "Reading ear words with the air sound, like in bear (learn said like \"lair\"). In today's words, ear says er. Say the e, a and r together as one sound.",
   "endResult": [
-   "read and spell the 5 ear words (wear, tear, swear, pear, bear)",
+   "read and spell the 5 ear words (search, learn, early, pearl, heard)",
    "find ear in any decodable reader",
-   "tell ear says eer from ear says air (near/pear)",
+   "tell ear says air from ear says er (pear/pearl)",
    "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
   ],
   "sessions": [
@@ -343,26 +341,26 @@
      "icebreaker",
      "warmup",
      "hunt",
-     "wordlab:wear",
-     "wordlab:tear",
-     "wordlab:swear"
+     "wordlab:search",
+     "wordlab:learn",
+     "wordlab:early"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
-     "Child says the air sound and the keyword bear",
-     "Child finds ear words and says the letters e, a and r work together to say air",
-     "Done the 6 small steps on wear, tear and swear"
+     "Child says the er sound and the keyword learn",
+     "Child finds ear words and says the letters e, a and r work together to say er",
+     "Done the 6 small steps on search, learn and early"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (pear and bear are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (pearl and heard are linked below).",
     "open": [
      "warmup",
-     "wordlab:pear",
-     "wordlab:bear",
+     "wordlab:pearl",
+     "wordlab:heard",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
@@ -370,7 +368,7 @@
     ],
     "check": [
      "All 5 words done with the 6 small steps",
-     "Child can tell near from pear by ear",
+     "Child can tell pear from pearl by ear",
      "3 to 5 activities done across the lesson. Long ones can wait for the next session."
     ],
     "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
@@ -433,7 +431,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:bear",
+     "wordlab:heard",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -446,14 +444,14 @@
    }
   ],
   "extraRead": [
-   "hair",
-   "chair",
+   "earth",
+   "earn",
    "frear",
    "glear"
   ]
  },
- "recapText": "We spell the <b>air</b> sound with <b>ear</b>, like in b<b>ear</b> and p<b>ear</b>. Tap me to hear it!",
- "title": "air (ear)",
+ "recapText": "We spell the <b>er</b> sound with <b>ear</b>, like in l<b>ear</b>n. Tap me to hear it!",
+ "title": "Cont-R = EAR (er sound)",
  "warm": [
   "dare",
   "stare",
@@ -463,26 +461,26 @@
   "scare"
  ],
  "warmNote": "are words from the lesson before",
- "wotd": "pear",
+ "wotd": "learn",
  "purpose": {
-  "mission": "Learn another way to spell the air sound!",
-  "hands": "Today you will learn the secret of ear.",
+  "mission": "Learn a new way to spell the er sound!",
+  "hands": "Today you will learn the secret of ear when it says er.",
   "cards": [
    [
-    "🐻",
-    "It is hiding in animal and food words: <b>bear</b> and <b>pear</b>!"
+    "🔍",
+    "It is hiding in words you use all the time: <b>search</b>, <b>learn</b> and <b>early</b>!"
    ],
    [
-    "👕",
-    "You can read <b>wear</b> on clothes tags and school uniform lists."
+    "📚",
+    "You can spell <b>learn</b> in your school notes and on your goal charts."
    ],
    [
-    "📄",
-    "You can write <b>tear</b> when you tell someone not to rip a page."
+    "🦪",
+    "You can read <b>pearl</b> in stories about the sea and treasure."
    ],
    [
-    "🤞",
-    "You can spell <b>swear</b> in a promise, like \"I swear I will be there!\""
+    "👂",
+    "You can write <b>heard</b> in your own stories to tell what you heard."
    ]
   ]
  },
@@ -508,7 +506,25 @@
   "sun": "☀️",
   "swear": "🤞",
   "tear": "📄",
-  "wear": "👕"
+  "wear": "👕",
+  "search": "🔍",
+  "learn": "📚",
+  "early": "🌅",
+  "pearl": "🦪",
+  "heard": "👂",
+  "earth": "🌍",
+  "earn": "💰",
+  "earlier": "⏰",
+  "searched": "🔍",
+  "rehearse": "🎭",
+  "near": "📍",
+  "hear": "👂",
+  "coin": "🪙",
+  "earthworm": "🪱",
+  "necklace": "📿"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "graphemes": [
+  "ear"
+ ]
 }

@@ -7,36 +7,36 @@
  "akey": "shortu",
  "split": false,
  "words": [
-  "stuck",
-  "truck",
-  "rugs",
-  "dug",
   "bugs",
   "fun",
-  "under",
+  "dug",
+  "rugs",
+  "drum",
+  "jump",
+  "crust",
   "until"
  ],
  "sentences": [
-  "There is gum stuck to my shoe.",
-  "A big truck drove down our street.",
-  "We put soft rugs on the floor.",
-  "I dug a deep hole in the sand.",
   "There are lots of bugs in the garden.",
   "I think drawing is really fun.",
-  "The mouse is under the table.",
+  "I dug a deep hole in the sand.",
+  "We put soft rugs on the floor.",
+  "My brother plays the drum in the school band.",
+  "I can jump over the puddle.",
+  "I cut the crust off my sandwich.",
   "I cannot wait until my birthday."
  ],
- "example": "truck",
- "exampleHtml": "tr<b>u</b>ck",
+ "example": "drum",
+ "exampleHtml": "dr<b>u</b>m",
  "hunt": {
   "yes": [
-   "stuck",
-   "truck",
-   "rugs",
-   "dug",
    "bugs",
    "fun",
-   "under",
+   "dug",
+   "rugs",
+   "drum",
+   "jump",
+   "crust",
    "until",
    "sun",
    "cup"
@@ -64,8 +64,8 @@
  ],
  "learnt": [
   "the short u sound",
-  "the letter u says /u/ in stuck, truck, bugs and fun",
-  "stuck, truck, rugs, dug, bugs, fun, under, until",
+  "the letter u says /u/ in bugs, fun, dug and drum",
+  "bugs, fun, dug, rugs, drum, jump, crust, until",
   "short u or short a? (cut → cat)"
  ],
  "contrast": {
@@ -144,12 +144,12 @@
      "say": "a jug of juice"
     },
     {
-     "w": "nut",
-     "say": "some nuts"
-    },
-    {
      "w": "drum",
      "say": "a drum"
+    },
+    {
+     "w": "rugs",
+     "say": "a soft rug"
     },
     {
      "w": "muffin",
@@ -168,16 +168,16 @@
   "wheel": [
    [
     [
-     "🚚",
-     "What would you like to carry in a big truck?"
+     "🦘",
+     "What is the highest you can jump?"
     ],
     [
-     "🚚",
-     "Would you like to drive a truck one day? Why?"
+     "🦘",
+     "Do you like to jump on a trampoline?"
     ],
     [
-     "🚚",
-     "What colour would you paint a truck?"
+     "🦘",
+     "Which animal can jump the furthest?"
     ]
    ],
    [
@@ -281,7 +281,7 @@
   ],
   "truths": [
    "I once dug a big hole at the beach.",
-   "I have a pet bug that drives a little truck!",
+   "I have a pet bug that plays the drum in a band!",
    "I think the best thing about summer is the fun."
   ],
   "lie": 1
@@ -305,7 +305,7 @@
    "bugs",
    "fun"
   ],
-  "dictSentence": "The bugs dug under the rugs for fun.",
+  "dictSentence": "The bugs had fun on the rugs.",
   "tricky": [
    "the",
    "was",
@@ -313,14 +313,14 @@
   ],
   "pa": [
    "/d/ /u/ /g/ → dug",
-   "/t/ /r/ /u/ /k/ → truck",
+   "/d/ /r/ /u/ /m/ → drum",
    "/f/ /u/ /n/ → fun"
   ],
   "mouth": "mouth relaxed, jaw drops a little: uh",
-  "keyword": "truck",
-  "common": "Reading short u words as short a (cut as cat), or spelling the short u with another vowel (tronk for truck). Point to the letter u and say its sound slowly, then blend the word.",
+  "keyword": "drum",
+  "common": "Reading short u words as short a (cut as cat), or spelling the short u with another vowel (jomp for jump). Point to the letter u and say its sound slowly, then blend the word.",
   "endResult": [
-   "read and spell the 8 short u words (stuck, truck, rugs, dug, bugs, fun, under, until)",
+   "read and spell the 8 short u words (bugs, fun, dug, rugs, drum, jump, crust, until)",
    "find the letter u saying /u/ in any decodable reader",
    "tell short u from short a (cut/cat)",
    "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
@@ -336,27 +336,29 @@
      "warmup",
      "letter",
      "hunt",
-     "wordlab:stuck",
-     "wordlab:truck",
-     "wordlab:rugs"
+     "wordlab:bugs",
+     "wordlab:fun",
+     "wordlab:dug"
     ],
     "check": [
      "Pre-Spelling scores written down (give no feedback)",
-     "Child says the short u sound and the keyword truck",
+     "Child says the short u sound and the keyword drum",
      "Child finds short u words and says the letter u says /u/",
-     "Done the 6 small steps on stuck, truck and rugs"
+     "Done the 6 small steps on bugs, fun and dug"
     ],
     "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
    },
    {
     "n": 2,
     "title": "Activities",
-    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (dug, bugs and fun are linked below).",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (rugs, drum, jump, crust and until are linked below).",
     "open": [
      "warmup",
-     "wordlab:dug",
-     "wordlab:bugs",
-     "wordlab:fun",
+     "wordlab:rugs",
+     "wordlab:drum",
+     "wordlab:jump",
+     "wordlab:crust",
+     "wordlab:until",
      "contrast",
      "g:emerging:Picture Match",
      "g:emerging:Sound Sort",
@@ -427,7 +429,7 @@
     "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
     "open": [
      "warmup",
-     "wordlab:bugs",
+     "wordlab:until",
      "g:emerging:Picture Match",
      "g:consolidating:Build It",
      "hunt"
@@ -446,7 +448,7 @@
    "frun"
   ]
  },
- "recapText": "The letter <b>u</b> can say the <b>short u</b> sound, like in tr<b>u</b>ck. Tap me to hear it!",
+ "recapText": "The letter <b>u</b> can say the <b>short u</b> sound, like in dr<b>u</b>m. Tap me to hear it!",
  "title": "Short u",
  "warm": [
   "job",
@@ -457,36 +459,36 @@
   "stop"
  ],
  "warmNote": "short o words from the lesson before",
- "wotd": "truck",
+ "wotd": "jump",
  "purpose": {
   "mission": "Learn the short u sound and read new words!",
   "hands": "Today you will meet the letter u and its short sound.",
   "cards": [
    [
-    "🚚",
-    "You can read <b>truck</b> on the side of a big lorry and write about trucks you see."
+    "🥁",
+    "You can read <b>drum</b> in music class and write about the school band."
    ],
    [
     "🐛",
-    "You can write about <b>bugs</b> in science and spell <b>dug</b> and <b>stuck</b> in your stories."
+    "You can write about <b>bugs</b> in science and spell <b>dug</b> in your stories."
    ],
    [
     "🎉",
-    "You can say what is <b>fun</b> and write your own story about it."
+    "You can say what is <b>fun</b> and write about how you <b>jump</b> and play."
    ],
    [
-    "🔍",
-    "You can read the useful words <b>under</b> and <b>until</b> in every book."
+    "🍞",
+    "You can read <b>crust</b> and <b>until</b> in recipes and in every book."
    ]
   ]
  },
  "emoji": {
-  "stuck": "😖",
   "rugs": "🧶",
   "dug": "⛏️",
   "bugs": "🐛",
-  "under": "⬇️",
-  "until": "⏳"
+  "until": "⏳",
+  "crust": "🍞",
+  "jump": "🦘"
  },
  "contrastTitle": null
 }

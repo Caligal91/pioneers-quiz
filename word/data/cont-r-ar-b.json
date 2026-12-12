@@ -10,21 +10,6 @@
  },
  "words": [
   {
-   "word": "car",
-   "segs": [
-    "c",
-    "ar"
-   ],
-   "def": "A car is a vehicle with four wheels that takes people from place to place.",
-   "ask": [
-    "Where do you go in a car?"
-   ],
-   "sentence": "Dad drives the red car to work.",
-   "hasWriteImg": true,
-   "adultDef": "A car is a vehicle with four wheels and an engine. Families use cars to go to school, shops and holidays. Always wear a seatbelt in a car.",
-   "emoji": "🚗"
-  },
-  {
    "word": "hard",
    "segs": [
     "h",
@@ -39,37 +24,6 @@
    "hasWriteImg": true,
    "adultDef": "Hard means firm and not soft. A rock, a table and a brick are all hard. Hard can also mean not easy, like a hard puzzle.",
    "emoji": "🪨"
-  },
-  {
-   "word": "art",
-   "segs": [
-    "ar",
-    "t"
-   ],
-   "def": "Art is making pictures and other things to look at, like paintings and drawings.",
-   "ask": [
-    "What would you make in art class?"
-   ],
-   "sentence": "I love art class on Fridays.",
-   "hasWriteImg": true,
-   "adultDef": "Art is when people make pictures or things to look at. Painting, drawing and clay models are all art. Artists share their ideas with art.",
-   "emoji": "🎨"
-  },
-  {
-   "word": "sharp",
-   "segs": [
-    "sh",
-    "ar",
-    "p"
-   ],
-   "def": "Sharp means having a thin edge or a point that can cut.",
-   "ask": [
-    "What sharp thing do you use in the kitchen?"
-   ],
-   "sentence": "Be careful, that knife is very sharp.",
-   "hasWriteImg": true,
-   "adultDef": "Sharp means having a very thin edge or a tip that can cut or poke. Knives, scissors and pins are sharp. We need to be careful with sharp things.",
-   "emoji": "✂️"
   },
   {
    "word": "start",
@@ -89,19 +43,53 @@
    "emoji": "🏁"
   },
   {
-   "word": "jar",
+   "word": "mark",
    "segs": [
-    "j",
-    "ar"
+    "m",
+    "ar",
+    "k"
    ],
-   "def": "A jar is a glass or plastic container with a lid.",
+   "def": "A mark is a spot, line or scratch left on something.",
    "ask": [
-    "What do you keep in a jar?"
+    "What mark can you make with a pencil?"
    ],
-   "sentence": "Mum put jam in a jar.",
+   "sentence": "I made a mark on the page with my pencil.",
    "hasWriteImg": true,
-   "adultDef": "A jar is a container with a wide mouth and a lid. People keep jam, honey, lollies and coins in jars. Many jars are made of glass.",
-   "emoji": "🫙"
+   "adultDef": "A mark is a line, dot or stain that shows on something, like a pencil mark on paper. Teachers also give marks for schoolwork. Mark can also mean to put a sign on something so you can find it again.",
+   "emoji": "✏️"
+  },
+  {
+   "word": "sharp",
+   "segs": [
+    "sh",
+    "ar",
+    "p"
+   ],
+   "def": "Sharp means having a thin edge or a point that can cut.",
+   "ask": [
+    "What sharp thing do you use in the kitchen?"
+   ],
+   "sentence": "Be careful, that knife is very sharp.",
+   "hasWriteImg": true,
+   "adultDef": "Sharp means having a very thin edge or a tip that can cut or poke. Knives, scissors and pins are sharp. We need to be careful with sharp things.",
+   "emoji": "✂️"
+  },
+  {
+   "word": "spark",
+   "segs": [
+    "s",
+    "p",
+    "ar",
+    "k"
+   ],
+   "def": "A spark is a tiny, bright flash of fire or light.",
+   "ask": [
+    "Have you seen sparks fly from a campfire?"
+   ],
+   "sentence": "A spark jumped out of the campfire.",
+   "hasWriteImg": true,
+   "adultDef": "A spark is a very small bright piece of fire that flies up into the air. You can see sparks from a campfire or a sparkler. Sparks are hot, so we keep a safe distance.",
+   "emoji": "✨"
   }
  ]
 }

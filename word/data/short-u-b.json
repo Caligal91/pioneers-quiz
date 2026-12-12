@@ -10,73 +10,6 @@
  },
  "words": [
   {
-   "word": "stuck",
-   "segs": [
-    "s",
-    "t",
-    "u",
-    "ck"
-   ],
-   "def": "Stuck means you cannot move or come loose.",
-   "ask": [
-    "What would you do if your shoe got stuck in mud?"
-   ],
-   "sentence": "There is gum stuck to my shoe.",
-   "hasWriteImg": true,
-   "adultDef": "Stuck means something cannot move or cannot get free. Gum can get stuck to a shoe and a door can get stuck. The word is the past of stick, like in 'it stuck to my shoe'.",
-   "emoji": "😖"
-  },
-  {
-   "word": "truck",
-   "segs": [
-    "t",
-    "r",
-    "u",
-    "ck"
-   ],
-   "def": "A truck is a big vehicle that carries heavy things.",
-   "ask": [
-    "What would you like to carry in a truck?"
-   ],
-   "sentence": "A big truck drove down our street.",
-   "hasWriteImg": true,
-   "adultDef": "A truck is a big vehicle with wheels that carries heavy loads. There are trucks that carry food, building things and rubbish. Some trucks have a big tray at the back.",
-   "emoji": "🚚"
-  },
-  {
-   "word": "rugs",
-   "segs": [
-    "r",
-    "u",
-    "g",
-    "s"
-   ],
-   "def": "Rugs are soft mats that go on the floor.",
-   "ask": [
-    "What colour rug would you like in your room?"
-   ],
-   "sentence": "We put soft rugs on the floor.",
-   "hasWriteImg": true,
-   "adultDef": "A rug is a soft covering that goes on the floor. It keeps your feet warm and makes a room look nice. More than one rug is rugs.",
-   "emoji": "🧶"
-  },
-  {
-   "word": "dug",
-   "segs": [
-    "d",
-    "u",
-    "g"
-   ],
-   "def": "Dug means you made a hole in the ground. It is the past of dig.",
-   "ask": [
-    "What would you dig a hole for?"
-   ],
-   "sentence": "I dug a deep hole in the sand.",
-   "hasWriteImg": true,
-   "adultDef": "Dug is the past of dig. You dug when you made a hole in the ground with a spade or your hands. We say dig for now and dug for before.",
-   "emoji": "⛏️"
-  },
-  {
    "word": "bugs",
    "segs": [
     "b",
@@ -110,21 +43,89 @@
    "emoji": "🎉"
   },
   {
-   "word": "under",
+   "word": "dug",
    "segs": [
-    "u",
-    "n",
     "d",
-    "er"
+    "u",
+    "g"
    ],
-   "def": "Under means below something.",
+   "def": "Dug means you made a hole in the ground. It is the past of dig.",
    "ask": [
-    "What is under your bed?"
+    "What would you dig a hole for?"
    ],
-   "sentence": "The mouse is under the table.",
+   "sentence": "I dug a deep hole in the sand.",
    "hasWriteImg": true,
-   "adultDef": "Under is a word that says where something is, below something else. A cat can sit under a table. The opposite of under is over or on top.",
-   "emoji": "⬇️"
+   "adultDef": "Dug is the past of dig. You dug when you made a hole in the ground with a spade or your hands. We say dig for now and dug for before.",
+   "emoji": "⛏️"
+  },
+  {
+   "word": "rugs",
+   "segs": [
+    "r",
+    "u",
+    "g",
+    "s"
+   ],
+   "def": "Rugs are soft mats that go on the floor.",
+   "ask": [
+    "What colour rug would you like in your room?"
+   ],
+   "sentence": "We put soft rugs on the floor.",
+   "hasWriteImg": true,
+   "adultDef": "A rug is a soft covering that goes on the floor. It keeps your feet warm and makes a room look nice. More than one rug is rugs.",
+   "emoji": "🧶"
+  },
+  {
+   "word": "drum",
+   "segs": [
+    "d",
+    "r",
+    "u",
+    "m"
+   ],
+   "def": "A drum is an instrument you hit with sticks to make a loud beat.",
+   "ask": [
+    "Can you tap out a beat on a drum?"
+   ],
+   "sentence": "My brother plays the drum in the school band.",
+   "hasWriteImg": true,
+   "adultDef": "A drum is a musical instrument with a tight skin stretched over the top. You hit it with sticks or your hands to make a beat. Drums keep the rhythm in a band.",
+   "emoji": "🥁"
+  },
+  {
+   "word": "jump",
+   "segs": [
+    "j",
+    "u",
+    "m",
+    "p"
+   ],
+   "def": "To jump is to push off the ground and spring up into the air.",
+   "ask": [
+    "What is the highest you can jump?"
+   ],
+   "sentence": "I can jump over the puddle.",
+   "hasWriteImg": true,
+   "adultDef": "Jump means to push your body up off the ground with your legs. Kangaroos, frogs and kids on trampolines all love to jump. You can also jump over a puddle or jump for joy!",
+   "emoji": "🦘"
+  },
+  {
+   "word": "crust",
+   "segs": [
+    "c",
+    "r",
+    "u",
+    "s",
+    "t"
+   ],
+   "def": "The crust is the hard outside part of bread or a pie.",
+   "ask": [
+    "Do you like to eat the crust of your bread?"
+   ],
+   "sentence": "I cut the crust off my sandwich.",
+   "hasWriteImg": true,
+   "adultDef": "The crust is the firm outer layer of bread, a pie or a pizza. It is often crunchy and golden from the oven. Some people love the crust and some like to cut it off!",
+   "emoji": "🍞"
   },
   {
    "word": "until",
