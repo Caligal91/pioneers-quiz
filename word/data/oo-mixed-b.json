@@ -1,0 +1,141 @@
+{
+ "target": {
+  "letter": "oo",
+  "name": "oo",
+  "sound": "../word/audio/moon.mp3",
+  "letters": [
+   "oo"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "moon",
+   "segs": [
+    "m",
+    "oo",
+    "n"
+   ],
+   "def": "The moon is the big round light you see in the sky at night.",
+   "ask": [
+    "What shape is the moon tonight?"
+   ],
+   "sentence": "The moon is bright in the night sky.",
+   "hasWriteImg": true,
+   "adultDef": "The moon travels around the Earth and shines in the night sky. It does not make its own light. It looks bright because the sun lights it up.",
+   "emoji": "🌙"
+  },
+  {
+   "word": "spoon",
+   "segs": [
+    "sp",
+    "oo",
+    "n"
+   ],
+   "def": "A spoon is a tool with a little bowl that you use to eat soup or cereal.",
+   "ask": [
+    "What do you eat with a spoon?"
+   ],
+   "sentence": "I eat my cereal with a spoon.",
+   "hasWriteImg": true,
+   "adultDef": "A spoon has a handle and a small round bowl at the end. We use it to eat things like soup, ice cream and cereal. We also use big spoons for stirring.",
+   "emoji": "🥄"
+  },
+  {
+   "word": "food",
+   "segs": [
+    "f",
+    "oo",
+    "d"
+   ],
+   "def": "Food is what we eat to stay healthy and strong.",
+   "ask": [
+    "What is your favourite food?"
+   ],
+   "sentence": "We bring food to the picnic.",
+   "hasWriteImg": true,
+   "adultDef": "Food is anything we eat and drink to grow and have energy. Fruit, vegetables, bread and milk are all kinds of food. Eating different foods keeps our bodies healthy.",
+   "emoji": "🍎"
+  },
+  {
+   "word": "soon",
+   "segs": [
+    "s",
+    "oo",
+    "n"
+   ],
+   "def": "Soon means in a short time, not long from now.",
+   "ask": [
+    "What are you looking forward to soon?"
+   ],
+   "sentence": "Dinner will be ready very soon.",
+   "hasWriteImg": true,
+   "adultDef": "Soon means it will happen in a short time from now. It is not right this second, but it is not far away. We might say the bus will be here soon.",
+   "emoji": "⏰"
+  },
+  {
+   "word": "book",
+   "segs": [
+    "b",
+    "oo",
+    "k"
+   ],
+   "def": "A book is pages with words or pictures that you can read.",
+   "ask": [
+    "What is your favourite book?"
+   ],
+   "sentence": "I read a book at bedtime.",
+   "hasWriteImg": true,
+   "adultDef": "A book is a set of pages joined together with a cover. It can have words, pictures or both. We read books for fun and to learn new things.",
+   "emoji": "📖"
+  },
+  {
+   "word": "cook",
+   "segs": [
+    "c",
+    "oo",
+    "k"
+   ],
+   "def": "Cook means to make food hot so it is ready to eat. A cook is a person who makes food.",
+   "ask": [
+    "What can you cook?"
+   ],
+   "sentence": "Dad will cook pasta for tea.",
+   "hasWriteImg": true,
+   "adultDef": "To cook means to heat food so it is ready to eat. We can cook in an oven, in a pan or on a barbecue. A cook is also a person who makes meals. Always cook with a grown-up.",
+   "emoji": "🧑‍🍳"
+  },
+  {
+   "word": "good",
+   "segs": [
+    "g",
+    "oo",
+    "d"
+   ],
+   "def": "Good means nice or well done.",
+   "ask": [
+    "What is a good thing you did today?"
+   ],
+   "sentence": "You did a good job today!",
+   "hasWriteImg": true,
+   "adultDef": "Good is a word for something nice, kind or done well. We can have a good day, be a good friend or do a good job. It is the opposite of bad.",
+   "emoji": "👍"
+  },
+  {
+   "word": "hook",
+   "segs": [
+    "h",
+    "oo",
+    "k"
+   ],
+   "def": "A hook is a bent piece of metal or plastic that you hang things on.",
+   "ask": [
+    "What do you hang on a hook?"
+   ],
+   "sentence": "I hang my bag on the hook.",
+   "hasWriteImg": true,
+   "adultDef": "A hook is a curved piece of metal or plastic that holds things up. We hang coats, bags and keys on hooks. A fishing hook is a small, sharp hook used to catch fish, so be careful.",
+   "emoji": "🪝"
+  }
+ ]
+}

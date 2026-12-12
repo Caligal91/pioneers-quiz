@@ -1,0 +1,88 @@
+{
+ "target": {
+  "letter": "air",
+  "name": "air",
+  "sound": "../word/audio/hair.mp3",
+  "letters": [
+   "air"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "fair",
+   "segs": [
+    "f",
+    "air"
+   ],
+   "def": "Fair means kind and the same for everyone. A fair is also a fun place with rides and games.",
+   "ask": [
+    "What is your favourite ride at a fair?"
+   ],
+   "sentence": "We had fun on the rides at the fair.",
+   "hasWriteImg": true,
+   "adultDef": "Fair has a few meanings. It can mean treating everyone the same and being kind. A fair is also a place with rides, games and food. Here we read both meanings.",
+   "emoji": "🎡"
+  },
+  {
+   "word": "stairs",
+   "segs": [
+    "st",
+    "air",
+    "s"
+   ],
+   "def": "Stairs are steps that you walk up or down to go to a different floor.",
+   "ask": [
+    "Where are the stairs in your home or school?"
+   ],
+   "sentence": "I walk up the stairs to my room.",
+   "hasWriteImg": true,
+   "adultDef": "Stairs are a set of steps that take you up or down to another level. We usually say stairs when we mean the whole set. Always hold on and walk carefully on the stairs.",
+   "emoji": "🪜"
+  },
+  {
+   "word": "hair",
+   "segs": [
+    "h",
+    "air"
+   ],
+   "def": "Hair is the soft strands that grow on your head.",
+   "ask": [
+    "What colour is your hair?"
+   ],
+   "sentence": "Mum brushes my hair every morning.",
+   "hasWriteImg": true,
+   "adultDef": "Hair is the soft, thin strands that grow on your head and body. We wash, brush and cut our hair. Animals can have hair too.",
+   "emoji": "💇"
+  },
+  {
+   "word": "chair",
+   "segs": [
+    "ch",
+    "air"
+   ],
+   "def": "A chair is a seat for one person, with a back and four legs.",
+   "ask": [
+    "Where is your favourite chair?"
+   ],
+   "sentence": "Please sit on the chair at the table.",
+   "hasWriteImg": true,
+   "adultDef": "A chair is a seat for one person. It usually has four legs and a back. We sit on a chair at the table or at a desk.",
+   "emoji": "🪑"
+  },
+  {
+   "word": "air",
+   "segs": [
+    "air"
+   ],
+   "def": "Air is what we breathe. You cannot see it, but it is all around us.",
+   "ask": [
+    "Can you feel the air when you wave your hand?"
+   ],
+   "sentence": "The air is fresh after the rain.",
+   "hasWriteImg": true,
+   "adultDef": "Air is the invisible gas all around us that we need to breathe. We cannot see it, but we can feel it when the wind blows. Balloons and tyres are filled with air.",
+   "emoji": "🌬️"
+  }
+ ]
+}

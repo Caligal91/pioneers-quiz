@@ -1,0 +1,512 @@
+{
+ "id": "oo-mixed-b",
+ "sound": "oo",
+ "letter": "",
+ "big": "oo",
+ "pure": "../word/audio/moon.mp3",
+ "akey": "oo",
+ "split": false,
+ "words": [
+  "moon",
+  "spoon",
+  "food",
+  "soon",
+  "book",
+  "cook",
+  "good",
+  "hook"
+ ],
+ "sentences": [
+  "The moon is bright in the night sky.",
+  "I eat my cereal with a spoon.",
+  "We bring food to the picnic.",
+  "Dinner will be ready very soon.",
+  "I read a book at bedtime.",
+  "Dad will cook pasta for tea.",
+  "You did a good job today!",
+  "I hang my bag on the hook."
+ ],
+ "example": "moon",
+ "exampleHtml": "m<b>oo</b>n",
+ "hunt": {
+  "yes": [
+   "moon",
+   "spoon",
+   "food",
+   "soon",
+   "book",
+   "cook",
+   "good",
+   "hook",
+   "zoo",
+   "look"
+  ],
+  "no": {
+   "cat": "no oo",
+   "bed": "no oo",
+   "fish": "no oo",
+   "sun": "no oo",
+   "boat": "no oo",
+   "fork": "no oo",
+   "car": "no oo",
+   "tree": "no oo"
+  },
+  "graphemes": [
+   "oo"
+  ]
+ },
+ "homehunt": [
+  "spoon",
+  "book",
+  "hook",
+  "broom",
+  "stool"
+ ],
+ "learnt": [
+  "the letters oo say two different sounds",
+  "long oo: moon, spoon, food, soon",
+  "short oo: book, cook, good, hook",
+  "listen to the word to know which oo it is (food/foot)"
+ ],
+ "contrast": {
+  "split": false,
+  "a": "oo",
+  "b": "oo",
+  "aLabel": "short oo",
+  "bLabel": "long oo",
+  "aName": "short oo",
+  "bName": "long oo",
+  "aSound": "../vowels/g-short-oo.mp3",
+  "bSound": "../vowels/g-long-oo.mp3",
+  "amouth": "lips a little round and relaxed: oo, like in book",
+  "bmouth": "lips make a small, tight circle: ooo, like in moon",
+  "note": "Tap a word to hear it. The two o letters can say a short oo or a long oo. Listen to the word to tell!",
+  "pairs": [
+   [
+    "foot",
+    "food"
+   ],
+   [
+    "book",
+    "boot"
+   ],
+   [
+    "cook",
+    "cool"
+   ],
+   [
+    "look",
+    "loop"
+   ]
+  ],
+  "listen": [
+   "foot",
+   "food",
+   "book",
+   "boot",
+   "cook",
+   "cool",
+   "look",
+   "loop"
+  ],
+  "read": [
+   [
+    "took",
+    "tool"
+   ],
+   [
+    "stood",
+    "stool"
+   ],
+   [
+    "hook",
+    "hoop"
+   ]
+  ],
+  "bset": [
+   "food",
+   "boot",
+   "cool",
+   "loop"
+  ],
+  "rq": "Which word has the long oo sound, like moon?",
+  "wrongRead": "Say it both ways: short oo like book, then long oo like moon. Which one sounds like a real word?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going camping…",
+   "stem": "I'm going camping and I'm packing",
+   "tip": "Tutor starts: \"I'm going camping and I'm packing a spoon.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "spoon",
+     "say": "a spoon"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "tent",
+     "say": "a tent"
+    },
+    {
+     "w": "boot",
+     "say": "some boots"
+    },
+    {
+     "w": "food",
+     "say": "some food"
+    },
+    {
+     "w": "torch",
+     "say": "a torch"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "sandwich",
+     "say": "a sandwich"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🌙",
+     "What do you see in the sky at night?"
+    ],
+    [
+     "🌙",
+     "Would you like to visit the moon? Why?"
+    ],
+    [
+     "🌙",
+     "What would you do on the moon?"
+    ]
+   ],
+   [
+    [
+     "🥄",
+     "What is your favourite thing to eat with a spoon?"
+    ],
+    [
+     "🥄",
+     "How many spoons are in your kitchen?"
+    ],
+    [
+     "🥄",
+     "What would a giant spoon look like?"
+    ]
+   ],
+   [
+    [
+     "🍕",
+     "What is your favourite food?"
+    ],
+    [
+     "🍕",
+     "What food do you eat for brekkie?"
+    ],
+    [
+     "🍕",
+     "What food would you take on a picnic?"
+    ]
+   ],
+   [
+    [
+     "⏰",
+     "What are you looking forward to soon?"
+    ],
+    [
+     "⏰",
+     "What is something that happens soon after school?"
+    ],
+    [
+     "⏰",
+     "What would you like to do very soon?"
+    ]
+   ],
+   [
+    [
+     "📖",
+     "What is your favourite book?"
+    ],
+    [
+     "📖",
+     "Where do you like to read a book?"
+    ],
+    [
+     "📖",
+     "Who reads books to you?"
+    ]
+   ],
+   [
+    [
+     "🧑‍🍳",
+     "What can you cook?"
+    ],
+    [
+     "🧑‍🍳",
+     "What would you like to cook for your family?"
+    ],
+    [
+     "🧑‍🍳",
+     "Who cooks in your home?"
+    ]
+   ],
+   [
+    [
+     "👍",
+     "What is something good you did this week?"
+    ],
+    [
+     "👍",
+     "What is a good way to help at home?"
+    ],
+    [
+     "👍",
+     "What makes a good friend?"
+    ]
+   ],
+   [
+    [
+     "🪝",
+     "Where is there a hook at home?"
+    ],
+    [
+     "🪝",
+     "What do you hang on a hook?"
+    ],
+    [
+     "🪝",
+     "What would you hang on a very big hook?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to read a book before bed.",
+   "I once cooked dinner on the moon!",
+   "I have a favourite spoon at home."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "oo",
+  "ew",
+  "ue"
+ ],
+ "guide": {
+  "nonwords": [
+   "zoon",
+   "bloob",
+   "trook"
+  ],
+  "dictWords": [
+   "moon",
+   "food",
+   "book"
+  ],
+  "dictSentence": "The cook has good food.",
+  "tricky": [
+   "said",
+   "was",
+   "you"
+  ],
+  "pa": [
+   "/m/ /oo/ /n/ → moon",
+   "/b/ /oo/ /k/ → book",
+   "/s/ /p/ /oo/ /n/ → spoon"
+  ],
+  "mouth": "lips make a small, tight circle for long oo; lips a little round and relaxed for short oo",
+  "keyword": "moon",
+  "common": "Saying every oo word the same way, like book said like boot. If a word does not sound right, try the other oo sound: long as in moon or short as in book.",
+  "endResult": [
+   "read and spell the 8 oo words (moon, spoon, food, soon, book, cook, good, hook)",
+   "find oo in any decodable reader",
+   "tell long oo from short oo (food/foot)",
+   "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:moon",
+     "wordlab:spoon",
+     "wordlab:food",
+     "wordlab:soon"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the oo sound and the keyword moon",
+     "Child finds oo words and says the two o letters can say a long oo or a short oo",
+     "Done the 6 small steps on moon, spoon, food and soon"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (book, cook, good, hook linked below).",
+    "open": [
+     "warmup",
+     "wordlab:book",
+     "wordlab:cook",
+     "wordlab:good",
+     "wordlab:hook",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 8 words done with the 6 small steps",
+     "Child can tell food from foot by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the oo words and you highlight them. (From Level 2 up. Level 1 prints the oo in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 8 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:hook",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "zoo",
+   "look",
+   "zoon",
+   "bloob"
+  ]
+ },
+ "recapText": "We spell two sounds with <b>oo</b>: long oo like in m<b>oo</b>n and short oo like in b<b>oo</b>k. Tap me to hear it!",
+ "title": "OO (long and short)",
+ "warm": [
+  "zoo",
+  "pool",
+  "boot",
+  "room",
+  "hoop",
+  "noon"
+ ],
+ "warmNote": "oo words from the lesson before",
+ "wotd": "spoon",
+ "purpose": {
+  "mission": "Learn the two sounds of oo!",
+  "hands": "Today you will learn the secret of oo.",
+  "cards": [
+   [
+    "🌙",
+    "You can read <b>moon</b> and <b>spoon</b> in space stories and rhymes."
+   ],
+   [
+    "🍽️",
+    "You can write <b>food</b> and <b>cook</b> when you talk about meals."
+   ],
+   [
+    "📚",
+    "You can read <b>book</b> in every library and classroom."
+   ],
+   [
+    "⏰",
+    "You can spell <b>soon</b>, <b>good</b> and <b>hook</b> in your own stories and notes."
+   ]
+  ]
+ },
+ "emoji": {
+  "moon": "🌙",
+  "spoon": "🥄",
+  "food": "🍎",
+  "soon": "⏰",
+  "book": "📖",
+  "cook": "🧑‍🍳",
+  "good": "👍",
+  "hook": "🪝",
+  "zoo": "🦁",
+  "look": "👀",
+  "tent": "⛺",
+  "boot": "🥾",
+  "torch": "🔦",
+  "hat": "🎩",
+  "sandwich": "🥪",
+  "broom": "🧹",
+  "stool": "🪑"
+ },
+ "contrastTitle": null
+}

@@ -1,0 +1,140 @@
+{
+ "target": {
+  "letter": "u_e",
+  "name": "long u",
+  "sound": "../vowels/g-long-u.mp3",
+  "letters": [
+   "u",
+   "e",
+   "ue",
+   "ew"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "cube",
+   "segs": [
+    "c",
+    "u",
+    "b",
+    "e"
+   ],
+   "def": "A cube is a box shape with six sides that are all the same size.",
+   "ask": [
+    "What can you make with a cube?"
+   ],
+   "sentence": "I stacked a big red cube on the table.",
+   "hasWriteImg": true,
+   "adultDef": "A cube is a solid shape with six flat sides. All the sides are squares and are the same size. A dice and a sugar cube are both cubes.",
+   "emoji": "🧊"
+  },
+  {
+   "word": "tune",
+   "segs": [
+    "t",
+    "u",
+    "n",
+    "e"
+   ],
+   "def": "A tune is a bunch of musical notes that make a song.",
+   "ask": [
+    "What tune do you like to hum?"
+   ],
+   "sentence": "Mum hums a happy tune in the car.",
+   "hasWriteImg": true,
+   "adultDef": "A tune is the part of a song that you can hum or sing along to. It is made of musical notes one after another. Many songs have a tune that is easy to remember.",
+   "emoji": "🎵"
+  },
+  {
+   "word": "blue",
+   "segs": [
+    "bl",
+    "ue"
+   ],
+   "def": "Blue is the colour of the sky on a sunny day.",
+   "ask": [
+    "What things are blue?"
+   ],
+   "sentence": "The sky was bright blue over the beach.",
+   "hasWriteImg": true,
+   "adultDef": "Blue is a colour. The sky and the sea often look blue. It is one of the main colours we learn about in art.",
+   "emoji": "🔵"
+  },
+  {
+   "word": "glue",
+   "segs": [
+    "gl",
+    "ue"
+   ],
+   "def": "Glue is sticky stuff that makes things stick together.",
+   "ask": [
+    "What have you stuck together with glue?"
+   ],
+   "sentence": "I used glue to stick the paper onto the card.",
+   "hasWriteImg": true,
+   "adultDef": "Glue is a sticky liquid or stick that holds things together. We use it to stick paper and card in art class. It dries to keep the pieces in place.",
+   "emoji": "🧴"
+  },
+  {
+   "word": "true",
+   "segs": [
+    "tr",
+    "ue"
+   ],
+   "def": "True means right and not made up.",
+   "ask": [
+    "Can you tell me something true about you?"
+   ],
+   "sentence": "It is true that the sun comes up each morning.",
+   "hasWriteImg": true,
+   "adultDef": "True means that something is right and really happened. A true story is not made up. The opposite of true is false.",
+   "emoji": "✅"
+  },
+  {
+   "word": "drew",
+   "segs": [
+    "dr",
+    "ew"
+   ],
+   "def": "Drew means you made a picture with a pencil or pen.",
+   "ask": [
+    "What did you draw last time?"
+   ],
+   "sentence": "I drew a picture of my dog.",
+   "hasWriteImg": true,
+   "adultDef": "Drew is the past tense of draw. It means someone made a picture with a pencil, pen or crayon. We say I draw today and I drew yesterday.",
+   "emoji": "✏️"
+  },
+  {
+   "word": "flew",
+   "segs": [
+    "fl",
+    "ew"
+   ],
+   "def": "Flew means moved through the air with wings or in a plane.",
+   "ask": [
+    "What flew past your window?"
+   ],
+   "sentence": "The bird flew high up into the tree.",
+   "hasWriteImg": true,
+   "adultDef": "Flew is the past tense of fly. It tells us that a bird, a bee or a plane moved through the air. We say I fly today and I flew yesterday.",
+   "emoji": "🐦"
+  },
+  {
+   "word": "chew",
+   "segs": [
+    "ch",
+    "ew"
+   ],
+   "def": "To chew is to crunch your food up with your teeth.",
+   "ask": [
+    "What food is fun to chew?"
+   ],
+   "sentence": "I like to chew my food slowly.",
+   "hasWriteImg": true,
+   "adultDef": "To chew means to bite and crush food with your teeth before you swallow it. It helps your tummy to break the food up. Chewing slowly is a healthy habit.",
+   "emoji": "🍬"
+  }
+ ]
+}

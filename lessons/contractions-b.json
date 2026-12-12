@@ -1,0 +1,515 @@
+{
+ "id": "contractions-b",
+ "title": "Contractions",
+ "sound": "contractions",
+ "letter": "",
+ "big": "'",
+ "pure": "../word/audio/not.mp3",
+ "akey": "contractions",
+ "split": false,
+ "words": [
+  "can't",
+  "don't",
+  "i'll",
+  "wasn't",
+  "i've",
+  "haven't"
+ ],
+ "sentences": [
+  "I can't reach the top shelf.",
+  "Please don't run near the pool.",
+  "I'll help you pack the bag.",
+  "It wasn't raining when we left.",
+  "I've got a new pet fish.",
+  "We haven't eaten our lunch yet."
+ ],
+ "example": "don't",
+ "exampleHtml": "don<b>'</b>t",
+ "graphemes": [
+  "'"
+ ],
+ "hunt": {
+  "yes": [
+   "can't",
+   "don't",
+   "i'll",
+   "wasn't",
+   "i've",
+   "haven't",
+   "isn't",
+   "didn't",
+   "it's",
+   "let's"
+  ],
+  "no": {
+   "do not": "no apostrophe",
+   "was not": "no apostrophe",
+   "have not": "no apostrophe",
+   "is not": "no apostrophe",
+   "will": "no apostrophe",
+   "not": "no apostrophe",
+   "have": "no apostrophe",
+   "cannot": "no apostrophe"
+  },
+  "graphemes": [
+   "'"
+  ]
+ },
+ "homehunt": [
+  "a storybook",
+  "a cereal box",
+  "a note on the fridge",
+  "a toy box",
+  "a magazine"
+ ],
+ "learnt": [
+  "a contraction joins two words into one short word",
+  "the apostrophe ' takes the place of the missing letters",
+  "do not → don't, was not → wasn't, have not → haven't",
+  "I will → I'll, I have → I've, cannot → can't"
+ ],
+ "contrast": {
+  "a": "two",
+  "b": "'",
+  "aLabel": "2 words",
+  "bLabel": "'",
+  "aName": "two words",
+  "bName": "contraction",
+  "split": false,
+  "aSound": "../word/audio/not.mp3",
+  "bSound": "../word/audio/don't.mp3",
+  "amouth": "two words, two beats: do not",
+  "bmouth": "one quick word: don't. The apostrophe takes the place of the missing o",
+  "note": "Tap a word to hear it. A contraction says the same thing as the two words, only shorter. The apostrophe takes the place of the letters that are left out: do not → don't (the o is left out).",
+  "pairs": [
+   [
+    "do not",
+    "don't"
+   ],
+   [
+    "was not",
+    "wasn't"
+   ],
+   [
+    "have not",
+    "haven't"
+   ],
+   [
+    "is not",
+    "isn't"
+   ]
+  ],
+  "listen": [
+   "do not",
+   "don't",
+   "was not",
+   "wasn't",
+   "have not",
+   "haven't",
+   "is not",
+   "isn't"
+  ],
+  "read": [
+   [
+    "do not",
+    "don't"
+   ],
+   [
+    "was not",
+    "wasn't"
+   ],
+   [
+    "have not",
+    "haven't"
+   ]
+  ],
+  "hlA": "",
+  "hlB": "'",
+  "bset": [
+   "don't",
+   "wasn't",
+   "haven't",
+   "isn't"
+  ],
+  "lq": "Listen. Did you hear two words or one short word?",
+  "rq": "Which one is the contraction, with an apostrophe?",
+  "wrongListen": "Listen again… was it two words or one quick word? 👂",
+  "wrongRead": "Look for the apostrophe '. It is the little mark that stands in for missing letters."
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a trip…",
+   "stem": "I'm going on a trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a trip and I'm taking a hat.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "cake",
+     "say": "some cake"
+    },
+    {
+     "w": "boat",
+     "say": "a boat"
+    },
+    {
+     "w": "bike",
+     "say": "a bike"
+    },
+    {
+     "w": "car",
+     "say": "a car"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🚫",
+     "What can't you do yet but want to learn?"
+    ],
+    [
+     "🚫",
+     "What can't you do without help?"
+    ],
+    [
+     "🚫",
+     "What is something you can't wait to do?"
+    ]
+   ],
+   [
+    [
+     "✋",
+     "What is a rule you must follow? Say it with don't."
+    ],
+    [
+     "✋",
+     "What don't you like to eat?"
+    ],
+    [
+     "✋",
+     "What do you never, ever do? Say it with don't."
+    ]
+   ],
+   [
+    [
+     "🙋",
+     "What will you do after school? Start with I'll."
+    ],
+    [
+     "🙋",
+     "What will you do on the weekend? Start with I'll."
+    ],
+    [
+     "🙋",
+     "What will you be when you grow up? Say I'll be…"
+    ]
+   ],
+   [
+    [
+     "⏪",
+     "What wasn't in your lunch box yesterday?"
+    ],
+    [
+     "⏪",
+     "What wasn't fun last week?"
+    ],
+    [
+     "⏪",
+     "Was there a day that wasn't sunny? What did you do?"
+    ]
+   ],
+   [
+    [
+     "🎒",
+     "What pet or toy have you got at home? Say I've got…"
+    ],
+    [
+     "🎒",
+     "What have you got in your school bag? Say I've got…"
+    ],
+    [
+     "🎒",
+     "What is the best thing you've ever eaten?"
+    ]
+   ],
+   [
+    [
+     "🙅",
+     "What haven't you tried yet that you would like to?"
+    ],
+    [
+     "🙅",
+     "Where haven't you been that you want to visit?"
+    ],
+    [
+     "🙅",
+     "What haven't you done today?"
+    ]
+   ],
+   [
+    [
+     "✂️",
+     "Which two words could you squash into one short word?"
+    ],
+    [
+     "✂️",
+     "What is another contraction you know, like it's or let's?"
+    ],
+    [
+     "✂️",
+     "Can you say do not as one short word?"
+    ]
+   ],
+   [
+    [
+     "💬",
+     "What do people say when they're excited?"
+    ],
+    [
+     "💬",
+     "What do you say when you can't find something?"
+    ],
+    [
+     "💬",
+     "What do you say when you're proud of something?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I can't wait for the weekend.",
+   "I've ridden on a rocket to the moon!",
+   "I don't like very loud noises."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "'",
+  ",",
+  "-"
+ ],
+ "guide": {
+  "nonwords": [
+   "zon't",
+   "bim'll",
+   "vub't"
+  ],
+  "dictWords": [
+   "can't",
+   "don't",
+   "haven't"
+  ],
+  "dictSentence": "I can't, but I'll try.",
+  "tricky": [
+   "could",
+   "would",
+   "should"
+  ],
+  "pa": [
+   "/k/ /a/ /n/ /t/ → can't",
+   "/d/ /oe/ /n/ /t/ → don't",
+   "/ie/ /l/ → I'll"
+  ],
+  "mouth": "the apostrophe makes no sound: it just stands in for the missing letters. Say the contraction as one quick word",
+  "keyword": "don't",
+  "common": "Putting the apostrophe in the wrong place (do'nt) or leaving it out (dont). The apostrophe goes exactly where the letters are missing: do not → don't.",
+  "endResult": [
+   "read and spell the 6 contractions (can't, don't, I'll, wasn't, I've, haven't)",
+   "find apostrophes in any decodable reader",
+   "say which letters the apostrophe replaces (do not → don't)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:can't",
+     "wordlab:don't",
+     "wordlab:i'll"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says what the new spelling does and the keyword what a contraction is and the keyword don't",
+     "Child says the apostrophe takes the place of the missing letters (do not → don't)",
+     "Done the 6 small steps on can't, don't, i'll"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (wasn't, i've, haven't are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:wasn't",
+     "wordlab:i've",
+     "wordlab:haven't",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell two words from a contraction by ear (do not / don't)",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the contractions and you highlight them. (From Level 2 up. Level 1 prints them in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:i'll",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "isn't",
+   "didn't",
+   "zon't",
+   "bim'll"
+  ]
+ },
+ "recapText": "A <b>contraction</b> joins two words into one short word. The <b>'</b> (apostrophe) takes the place of the missing letters: do not → don<b>'</b>t. Tap me to hear it!",
+ "warm": [
+  "not",
+  "can",
+  "will",
+  "have",
+  "was",
+  "do"
+ ],
+ "warmNote": "the little words that make contractions",
+ "wotd": "don't",
+ "purpose": {
+  "mission": "Learn the secret of the apostrophe!",
+  "hands": "Today you will learn how an apostrophe stands in for missing letters.",
+  "cards": [
+   [
+    "✂️",
+    "You can write short, speedy sentences with <b>don't</b> and <b>can't</b>."
+   ],
+   [
+    "💬",
+    "You can write what people say in stories: <b>I'll</b> help you!"
+   ],
+   [
+    "📖",
+    "You can read <b>wasn't</b> and <b>haven't</b> in your books without stopping."
+   ],
+   [
+    "✍️",
+    "You can write about yourself: <b>I've</b> got a new pet."
+   ]
+  ]
+ },
+ "emoji": {
+  "can't": "🚫",
+  "don't": "✋",
+  "i'll": "🙋",
+  "wasn't": "⏪",
+  "i've": "🎒",
+  "haven't": "🙅",
+  "isn't": "❌",
+  "didn't": "🙅‍♀️",
+  "it's": "👉",
+  "let's": "🤝",
+  "do not": "⛔",
+  "was not": "⏪",
+  "have not": "🙅",
+  "is not": "❌",
+  "will": "🙋",
+  "not": "🚫",
+  "have": "🎒",
+  "cannot": "🚫"
+ },
+ "contrastTitle": null
+}

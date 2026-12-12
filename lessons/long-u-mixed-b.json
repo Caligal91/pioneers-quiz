@@ -1,0 +1,524 @@
+{
+ "id": "long-u-mixed-b",
+ "sound": "long u",
+ "letter": "u",
+ "big": "u_e, ue, ew",
+ "pure": "g-long-u.mp3",
+ "akey": "longu",
+ "split": false,
+ "words": [
+  "cube",
+  "tune",
+  "blue",
+  "glue",
+  "true",
+  "drew",
+  "flew",
+  "chew"
+ ],
+ "sentences": [
+  "I stacked a big red cube on the table.",
+  "Mum hums a happy tune in the car.",
+  "The sky was bright blue over the beach.",
+  "I used glue to stick the paper onto the card.",
+  "It is true that the sun comes up each morning.",
+  "I drew a picture of my dog.",
+  "The bird flew high up into the tree.",
+  "I like to chew my food slowly."
+ ],
+ "example": "cube",
+ "exampleHtml": "c<b>u</b>b<b>e</b>",
+ "hunt": {
+  "yes": [
+   "cube",
+   "tune",
+   "blue",
+   "glue",
+   "true",
+   "drew",
+   "flew",
+   "chew",
+   "use",
+   "huge"
+  ],
+  "no": {
+   "sun": "short u",
+   "cup": "short u",
+   "bus": "short u",
+   "mud": "short u",
+   "bug": "short u",
+   "duck": "short u",
+   "cat": "short a",
+   "pig": "short i"
+  },
+  "graphemes": [
+   "u",
+   "e",
+   "ue",
+   "ew"
+  ]
+ },
+ "homehunt": [
+  "cube",
+  "blue",
+  "glue",
+  "tube",
+  "tune"
+ ],
+ "learnt": [
+  "the long u sound",
+  "three ways to spell it: u_e, ue and ew",
+  "cube, tune, blue, glue, true, drew, flew, chew",
+  "short u or long u? (cub → cube)"
+ ],
+ "contrast": {
+  "a": "u",
+  "b": "u_e",
+  "aLabel": "u",
+  "bLabel": "u_e",
+  "aName": "short u",
+  "bName": "long u",
+  "split": true,
+  "aSound": "../vowels/g-short-u.mp3",
+  "bSound": "../vowels/g-long-u.mp3",
+  "amouth": "mouth relaxed and a little open: uh",
+  "bmouth": "lips pull back, then round into a circle: you",
+  "note": "Tap a word to hear it. Adding the bossy e changes the whole word! Long u can also be spelt ue or ew.",
+  "pairs": [
+   [
+    "cub",
+    "cube"
+   ],
+   [
+    "cut",
+    "cute"
+   ],
+   [
+    "tub",
+    "tube"
+   ],
+   [
+    "us",
+    "use"
+   ]
+  ],
+  "listen": [
+   "cub",
+   "cube",
+   "cut",
+   "cute",
+   "tub",
+   "tube",
+   "us",
+   "use"
+  ],
+  "read": [
+   [
+    "hug",
+    "huge"
+   ],
+   [
+    "dun",
+    "dune"
+   ],
+   [
+    "plum",
+    "plume"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to a birthday party…",
+   "stem": "I'm going to a birthday party and I'm taking",
+   "tip": "Tutor starts: \"I'm going to a birthday party and I'm taking a cube.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "cube",
+     "say": "a cube of cheese"
+    },
+    {
+     "w": "glue",
+     "say": "some glue"
+    },
+    {
+     "w": "tune",
+     "say": "a tune to play"
+    },
+    {
+     "w": "blue",
+     "say": "a blue balloon"
+    },
+    {
+     "w": "tube",
+     "say": "a tube of icing"
+    },
+    {
+     "w": "cute",
+     "say": "a cute puppy"
+    },
+    {
+     "w": "flute",
+     "say": "a flute"
+    },
+    {
+     "w": "chew",
+     "say": "a chew toy"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🔵",
+     "What blue things can you think of?"
+    ],
+    [
+     "🔵",
+     "Is blue your favourite colour? Why or why not?"
+    ],
+    [
+     "🔵",
+     "What would you paint blue?"
+    ]
+   ],
+   [
+    [
+     "🧊",
+     "What can you build with cubes?"
+    ],
+    [
+     "🧊",
+     "What is the biggest tower of cubes you could make?"
+    ],
+    [
+     "🧊",
+     "Do you like ice cubes in your drink?"
+    ]
+   ],
+   [
+    [
+     "🎵",
+     "What is your favourite tune to hum?"
+    ],
+    [
+     "🎵",
+     "Can you hum a tune for me to guess?"
+    ],
+    [
+     "🎵",
+     "Who sings a tune you love?"
+    ]
+   ],
+   [
+    [
+     "🖇️",
+     "What is the best thing you have ever made with glue?"
+    ],
+    [
+     "🖇️",
+     "What would you stick together if you had lots of glue?"
+    ],
+    [
+     "🖇️",
+     "Why is glue sticky?"
+    ]
+   ],
+   [
+    [
+     "✅",
+     "Can you tell me something true about your family?"
+    ],
+    [
+     "✅",
+     "What is the most amazing true fact you know?"
+    ],
+    [
+     "✅",
+     "How can you tell if a story is true?"
+    ]
+   ],
+   [
+    [
+     "🖍️",
+     "What is the best picture you have ever drawn?"
+    ],
+    [
+     "🖍️",
+     "What would you draw if you had a huge sheet of paper?"
+    ],
+    [
+     "🖍️",
+     "Who do you like to draw pictures for?"
+    ]
+   ],
+   [
+    [
+     "🐦",
+     "If you flew like a bird, where would you go?"
+    ],
+    [
+     "🐦",
+     "What can fly: birds, planes or bees?"
+    ],
+    [
+     "🐦",
+     "Have you ever flown on a plane?"
+    ]
+   ],
+   [
+    [
+     "🍬",
+     "What is your favourite thing to chew?"
+    ],
+    [
+     "🍬",
+     "Why is it good to chew your food slowly?"
+    ],
+    [
+     "🍬",
+     "Have you ever chewed a very big piece of fruit?"
+    ]
+   ]
+  ],
+  "truths": [
+   "My favourite colour is blue.",
+   "I once made a cube out of glue and paper.",
+   "I can hum a tune."
+  ],
+  "lie": 1
+ },
+ "prev": "long-u-ew-b",
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "ue",
+  "u_e",
+  "ew"
+ ],
+ "guide": {
+  "nonwords": [
+   "frue",
+   "zew",
+   "fute"
+  ],
+  "dictWords": [
+   "cube",
+   "glue",
+   "flew"
+  ],
+  "dictSentence": "The blue bird flew over the cube.",
+  "tricky": [
+   "said",
+   "was",
+   "they"
+  ],
+  "pa": [
+   "/k/ /y/ /oo/ /b/ → cube",
+   "/g/ /l/ /oo/ → glue",
+   "/f/ /l/ /oo/ → flew"
+  ],
+  "mouth": "lips pull back, then round into a circle: you",
+  "keyword": "cube",
+  "common": "Reading u_e, ue and ew words as short u (cub/cube, club/clue), or spelling the long u sound the wrong way (bloo for blue). Tell the child that long u has three spellings: u_e, ue and ew. It can say you or just oo.",
+  "endResult": [
+   "read and spell the 8 long u words (cube, tune, blue, glue, true, drew, flew, chew)",
+   "find u_e, ue and ew in any decodable reader",
+   "tell short u from long u (cub/cube)",
+   "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:cube",
+     "wordlab:tune",
+     "wordlab:blue"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long u sound and the keyword cube",
+     "Child finds long u words and says the three spellings: u_e, ue and ew",
+     "Done the 6 small steps on cube, tune and blue"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (glue, true, drew, flew and chew are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:glue",
+     "wordlab:true",
+     "wordlab:drew",
+     "wordlab:flew",
+     "wordlab:chew",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 8 words done with the 6 small steps",
+     "Child can tell cub from cube by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the u_e, ue and ew words and you highlight them. (From Level 2 up. Level 1 prints the long u spelling in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 8 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:blue",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "use",
+   "huge",
+   "new",
+   "grew"
+  ]
+ },
+ "recapText": "We spell the <b>long u</b> sound three ways: <b>u_e</b> like in c<b>u</b>b<b>e</b>, <b>ue</b> like in bl<b>ue</b>, and <b>ew</b> like in dr<b>ew</b>. Tap me to hear it!",
+ "title": "Long u (u_e, ue, ew)",
+ "warm": [
+  "new",
+  "few",
+  "grew",
+  "blew",
+  "flew",
+  "stew"
+ ],
+ "warmNote": "long u words from the lessons before",
+ "wotd": "cube",
+ "purpose": {
+  "mission": "Learn three ways to spell the long u!",
+  "hands": "Today you will learn the secret of u_e, ue and ew.",
+  "cards": [
+   [
+    "🧊",
+    "It is hiding in words you see every day: <b>cube</b>, <b>blue</b> and <b>flew</b>!"
+   ],
+   [
+    "🎵",
+    "You can write <b>tune</b> when you hum your favourite song and spell it right."
+   ],
+   [
+    "🖇️",
+    "You can read <b>glue</b> and <b>blue</b> on art supplies and labels with no help."
+   ],
+   [
+    "✏️",
+    "You can spell <b>drew</b> and <b>chew</b> in your own stories."
+   ]
+  ]
+ },
+ "emoji": {
+  "cube": "🧊",
+  "tune": "🎵",
+  "blue": "🔵",
+  "glue": "🧴",
+  "true": "✅",
+  "drew": "✏️",
+  "flew": "🐦",
+  "chew": "🍬",
+  "use": "🛠️",
+  "huge": "🐘",
+  "cub": "🐻",
+  "tub": "🛁",
+  "tube": "🧪",
+  "cut": "✂️",
+  "cute": "🐶",
+  "us": "👫",
+  "hug": "🤗",
+  "dun": "🟤",
+  "dune": "🏜️",
+  "plum": "🍑",
+  "plume": "🪶",
+  "sun": "☀️",
+  "cup": "🥤",
+  "bus": "🚌",
+  "mud": "🟫",
+  "bug": "🐛",
+  "duck": "🦆",
+  "cat": "🐱",
+  "pig": "🐷",
+  "clue": "🔍",
+  "new": "🆕",
+  "grew": "🌱",
+  "few": "🤏"
+ },
+ "contrastTitle": null
+}

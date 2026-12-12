@@ -1,0 +1,506 @@
+{
+ "id": "cont-r-air-b",
+ "sound": "air",
+ "letter": "",
+ "big": "air",
+ "pure": "../word/audio/hair.mp3",
+ "akey": "air",
+ "split": false,
+ "words": [
+  "fair",
+  "stairs",
+  "hair",
+  "chair",
+  "air"
+ ],
+ "sentences": [
+  "We had fun on the rides at the fair.",
+  "I walk up the stairs to my room.",
+  "Mum brushes my hair every morning.",
+  "Please sit on the chair at the table.",
+  "The air is fresh after the rain."
+ ],
+ "example": "hair",
+ "exampleHtml": "h<b>air</b>",
+ "hunt": {
+  "yes": [
+   "fair",
+   "stairs",
+   "hair",
+   "chair",
+   "air",
+   "pair",
+   "repair",
+   "fairy",
+   "dairy",
+   "airport"
+  ],
+  "no": {
+   "far": "ar sound",
+   "star": "ar sound",
+   "cat": "short a",
+   "bed": "short e",
+   "fish": "short i",
+   "sun": "short u",
+   "fork": "or sound",
+   "boat": "long o"
+  },
+  "graphemes": [
+   "air"
+  ]
+ },
+ "homehunt": [
+  "chair",
+  "stairs",
+  "hair",
+  "pair of socks",
+  "fairy"
+ ],
+ "learnt": [
+  "the air sound",
+  "the letters a, i and r work together to say air: air",
+  "fair, stairs, hair, chair, air",
+  "ar or air? (far → fair)"
+ ],
+ "contrast": {
+  "split": false,
+  "a": "ar",
+  "b": "air",
+  "aLabel": "ar",
+  "bLabel": "air",
+  "aName": "ar sound",
+  "bName": "air sound",
+  "aSound": "../vowels/g-ar.mp3",
+  "bSound": "../word/audio/hair.mp3",
+  "amouth": "mouth wide open and relaxed, like at the doctor: ahh",
+  "bmouth": "mouth open, then a little smile: air",
+  "note": "Tap a word to hear it. The letter i changes the sound! The a, i and r work together to say air.",
+  "pairs": [
+   [
+    "far",
+    "fair"
+   ],
+   [
+    "stars",
+    "stairs"
+   ],
+   [
+    "hard",
+    "hair"
+   ],
+   [
+    "chart",
+    "chair"
+   ]
+  ],
+  "listen": [
+   "far",
+   "fair",
+   "stars",
+   "stairs",
+   "hard",
+   "hair",
+   "chart",
+   "chair"
+  ],
+  "read": [
+   [
+    "far",
+    "fair"
+   ],
+   [
+    "stars",
+    "stairs"
+   ],
+   [
+    "hard",
+    "hair"
+   ]
+  ],
+  "bset": [
+   "fair",
+   "stairs",
+   "hair",
+   "chair"
+  ],
+  "hlA": "ar",
+  "hlB": "air",
+  "rq": "Which word has the air sound?",
+  "wrongRead": "Look in the middle of the word. Is there an i between the a and the r?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the fair…",
+   "stem": "I'm going to the fair and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the fair and I'm taking a hat.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    },
+    {
+     "w": "sandwich",
+     "say": "a sandwich"
+    },
+    {
+     "w": "umbrella",
+     "say": "an umbrella"
+    },
+    {
+     "w": "cupcake",
+     "say": "a cupcake"
+    },
+    {
+     "w": "lollipop",
+     "say": "a lollipop"
+    },
+    {
+     "w": "balloon",
+     "say": "a balloon"
+    },
+    {
+     "w": "camera",
+     "say": "a camera"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🎡",
+     "What is your favourite ride at the fair?"
+    ],
+    [
+     "🎡",
+     "What would you win at a fair?"
+    ],
+    [
+     "🎡",
+     "What food do you like to eat at a fair?"
+    ]
+   ],
+   [
+    [
+     "🪜",
+     "How many stairs are there at your home?"
+    ],
+    [
+     "🪜",
+     "What is at the top of the stairs?"
+    ],
+    [
+     "🪜",
+     "Do you like to jump down the stairs? Is that safe?"
+    ]
+   ],
+   [
+    [
+     "💇",
+     "What colour is your hair?"
+    ],
+    [
+     "💇",
+     "How do you like your hair: long or short?"
+    ],
+    [
+     "💇",
+     "Who brushes your hair at home?"
+    ]
+   ],
+   [
+    [
+     "🪑",
+     "What is your favourite chair at home?"
+    ],
+    [
+     "🪑",
+     "Where is the comfiest chair you know?"
+    ],
+    [
+     "🪑",
+     "Would you like a giant chair? Why?"
+    ]
+   ],
+   [
+    [
+     "🌬️",
+     "What can you do with air? Think of a balloon!"
+    ],
+    [
+     "🌬️",
+     "When do you feel fresh air on your face?"
+    ],
+    [
+     "🌬️",
+     "What does a windy day feel like?"
+    ]
+   ],
+   [
+    [
+     "🧚",
+     "Would you like to meet a fairy?"
+    ],
+    [
+     "🧚",
+     "What would you ask a fairy for?"
+    ],
+    [
+     "🧚",
+     "What would a fairy's house look like?"
+    ]
+   ],
+   [
+    [
+     "🧦",
+     "How many pairs of socks have you got?"
+    ],
+    [
+     "🧦",
+     "What things come in pairs?"
+    ],
+    [
+     "🧦",
+     "Do you wear a pair of shoes or a pair of boots?"
+    ]
+   ],
+   [
+    [
+     "✈️",
+     "Where would you fly from an airport?"
+    ],
+    [
+     "✈️",
+     "What do you see at an airport?"
+    ],
+    [
+     "✈️",
+     "What would you pack in a bag for a plane trip?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to go on rides at the fair.",
+   "I once saw a real fairy sitting in my hair!",
+   "I have a favourite chair at home."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "air",
+  "are",
+  "ear"
+ ],
+ "guide": {
+  "nonwords": [
+   "zair",
+   "gair",
+   "plair"
+  ],
+  "dictWords": [
+   "fair",
+   "hair",
+   "chair"
+  ],
+  "dictSentence": "The chair is by the stairs.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/f/ /air/ → fair",
+   "/h/ /air/ → hair",
+   "/ch/ /air/ → chair"
+  ],
+  "mouth": "mouth open, then a little smile: air",
+  "keyword": "hair",
+  "common": "Reading air words like ar (hair said like har). The a, i and r work together to say air, so say air as one sound.",
+  "endResult": [
+   "read and spell the 5 air words (fair, stairs, hair, chair, air)",
+   "find air in any decodable reader",
+   "tell ar sound from air sound (far/fair)",
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:fair",
+     "wordlab:stairs",
+     "wordlab:hair"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the air sound and the keyword hair",
+     "Child finds air words and says the letters a, i and r work together to say air",
+     "Done the 6 small steps on fair, stairs and hair"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (chair and air linked below).",
+    "open": [
+     "warmup",
+     "wordlab:chair",
+     "wordlab:air",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 5 words done with the 6 small steps",
+     "Child can tell far from fair by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the air words and you highlight them. (From Level 2 up. Level 1 prints the air in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 5 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:air",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "pair",
+   "fairy",
+   "zair",
+   "gair"
+  ]
+ },
+ "recapText": "We spell the <b>air</b> sound with <b>air</b>, like in h<b>air</b> and ch<b>air</b>. Tap me to hear it!",
+ "title": "air (air)",
+ "warm": [
+  "dare",
+  "care",
+  "share",
+  "stare",
+  "glare",
+  "spare"
+ ],
+ "warmNote": "air words from the lesson before",
+ "wotd": "chair",
+ "purpose": {
+  "mission": "Learn a new way to spell the air sound!",
+  "hands": "Today you will learn the secret of air.",
+  "cards": [
+   [
+    "🎡",
+    "You can read <b>fair</b> on signs and posters about the school fair."
+   ],
+   [
+    "🪜",
+    "You can write <b>stairs</b> and <b>chair</b> when you describe a room in a story."
+   ],
+   [
+    "💇",
+    "You can spell <b>hair</b> when you write about yourself or your family."
+   ],
+   [
+    "🌬️",
+    "You can read <b>air</b> in science books about wind and weather."
+   ]
+  ]
+ },
+ "emoji": {
+  "fair": "🎡",
+  "stairs": "🪜",
+  "hair": "💇",
+  "chair": "🪑",
+  "air": "🌬️",
+  "hat": "🎩",
+  "kite": "🪁",
+  "sandwich": "🥪",
+  "umbrella": "☂️",
+  "cupcake": "🧁",
+  "lollipop": "🍭",
+  "balloon": "🎈",
+  "camera": "📷",
+  "pair": "🧦",
+  "repair": "🔧",
+  "fairy": "🧚",
+  "dairy": "🥛",
+  "airport": "✈️"
+ },
+ "contrastTitle": null
+}

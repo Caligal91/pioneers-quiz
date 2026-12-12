@@ -1,0 +1,185 @@
+{
+ "target": {
+  "letter": "s / es",
+  "name": "plural s and es",
+  "sound": "../word/audio/desks.mp3",
+  "letters": [
+   "s",
+   "es"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "desk",
+   "segs": [
+    "d",
+    "e",
+    "sk"
+   ],
+   "def": "A desk is a table where you sit to read and write.",
+   "ask": [
+    "What do you keep in your desk?"
+   ],
+   "sentence": "I put my book on the desk.",
+   "hasWriteImg": true,
+   "adultDef": "A desk is a table for working at, in a classroom or at home. Desk means just one, so it has no ending. Desks means more than one desk.",
+   "emoji": "🪑"
+  },
+  {
+   "word": "desks",
+   "segs": [
+    "d",
+    "e",
+    "sk",
+    "s"
+   ],
+   "def": "Desks means more than one desk. We add s to desk.",
+   "ask": [
+    "How many desks are in your classroom?"
+   ],
+   "sentence": "The desks in our class are blue.",
+   "hasWriteImg": true,
+   "adultDef": "Desks is the plural of desk, which means more than one. Desk ends in k, so we just add s. Say it and listen: the s is a quick hiss on the end.",
+   "emoji": "🪑"
+  },
+  {
+   "word": "dress",
+   "segs": [
+    "dr",
+    "e",
+    "ss"
+   ],
+   "def": "A dress is one piece of clothing with a top and skirt joined together.",
+   "ask": [
+    "What colour is your favourite dress?"
+   ],
+   "sentence": "She wore a red dress to the party.",
+   "hasWriteImg": true,
+   "adultDef": "A dress is one piece of clothing. It ends in ss, but it is only one dress, not a plural. Dresses is the word for more than one.",
+   "emoji": "👗"
+  },
+  {
+   "word": "dresses",
+   "segs": [
+    "dr",
+    "e",
+    "ss",
+    "es"
+   ],
+   "def": "Dresses means more than one dress. We add es because dress ends in ss.",
+   "ask": [
+    "If you had three dresses, what colours would they be?"
+   ],
+   "sentence": "The shop has lots of pretty dresses.",
+   "hasWriteImg": true,
+   "adultDef": "Dresses is the plural of dress. When a word ends in ss, ch, sh, x or z we add es, because just adding s would be hard to say. The es makes an extra beat: dress-iz.",
+   "emoji": "👗"
+  },
+  {
+   "word": "kitten",
+   "segs": [
+    "k",
+    "i",
+    "tt",
+    "e",
+    "n"
+   ],
+   "def": "A kitten is a baby cat.",
+   "ask": [
+    "What would you call a pet kitten?"
+   ],
+   "sentence": "The kitten drank some warm milk.",
+   "hasWriteImg": true,
+   "adultDef": "A kitten is a young cat. Kitten means just one. Kittens means more than one kitten.",
+   "emoji": "🐱"
+  },
+  {
+   "word": "kittens",
+   "segs": [
+    "k",
+    "i",
+    "tt",
+    "e",
+    "n",
+    "s"
+   ],
+   "def": "Kittens means more than one kitten. We add s to kitten.",
+   "ask": [
+    "How many kittens can you see in a picture of a cat family?"
+   ],
+   "sentence": "Three kittens slept in a basket.",
+   "hasWriteImg": true,
+   "adultDef": "Kittens is the plural of kitten. Kitten ends in n, so we just add s. The s on the end sounds like z.",
+   "emoji": "🐱"
+  },
+  {
+   "word": "lunch",
+   "segs": [
+    "l",
+    "u",
+    "n",
+    "ch"
+   ],
+   "def": "Lunch is the meal you eat in the middle of the day.",
+   "ask": [
+    "What is your favourite thing to eat at lunch?"
+   ],
+   "sentence": "I ate my lunch under a tree.",
+   "hasWriteImg": true,
+   "adultDef": "Lunch is the meal in the middle of the day. Lunch means just one meal. It ends in ch, so the plural needs es.",
+   "emoji": "🥪"
+  },
+  {
+   "word": "lunches",
+   "segs": [
+    "l",
+    "u",
+    "n",
+    "ch",
+    "es"
+   ],
+   "def": "Lunches means more than one lunch. We add es because lunch ends in ch.",
+   "ask": [
+    "What would you put in two lunches for a picnic?"
+   ],
+   "sentence": "We pack our lunches in the morning.",
+   "hasWriteImg": true,
+   "adultDef": "Lunches is the plural of lunch. Words ending in ch, like lunch and church, add es. You can hear the extra beat: lunch-iz.",
+   "emoji": "🥪"
+  },
+  {
+   "word": "map",
+   "segs": [
+    "m",
+    "a",
+    "p"
+   ],
+   "def": "A map is a picture that shows where places are.",
+   "ask": [
+    "Where would you like to find on a map?"
+   ],
+   "sentence": "Dad looked at the map to find the beach.",
+   "hasWriteImg": true,
+   "adultDef": "A map is a drawing that shows where places are, like a town or a treasure island. Map means just one. Maps means more than one.",
+   "emoji": "🗺️"
+  },
+  {
+   "word": "maps",
+   "segs": [
+    "m",
+    "a",
+    "p",
+    "s"
+   ],
+   "def": "Maps means more than one map. We add s to map.",
+   "ask": [
+    "What could you put on a map of your school?"
+   ],
+   "sentence": "We drew maps of our school.",
+   "hasWriteImg": true,
+   "adultDef": "Maps is the plural of map. Map ends in p, so we just add s. The s is a quick hiss on the end.",
+   "emoji": "🗺️"
+  }
+ ]
+}

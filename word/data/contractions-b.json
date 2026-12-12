@@ -1,0 +1,120 @@
+{
+ "target": {
+  "letter": "'",
+  "name": "contractions",
+  "sound": "../word/audio/not.mp3",
+  "letters": [
+   "'"
+  ],
+  "noun": "letters"
+ },
+ "words": [
+  {
+   "word": "can't",
+   "segs": [
+    "c",
+    "a",
+    "n",
+    "'",
+    "t"
+   ],
+   "def": "Can't is a short way to say cannot. The apostrophe takes the place of the letters n and o.",
+   "ask": [
+    "What is something you can't do yet?"
+   ],
+   "sentence": "I can't reach the top shelf.",
+   "hasWriteImg": true,
+   "adultDef": "Can't is a contraction of cannot. A contraction squashes two words into one. The apostrophe shows where the letters n and o are missing.",
+   "emoji": "🚫"
+  },
+  {
+   "word": "don't",
+   "segs": [
+    "d",
+    "o",
+    "n",
+    "'",
+    "t"
+   ],
+   "def": "Don't is a short way to say do not. The apostrophe takes the place of the letter o.",
+   "ask": [
+    "What is a rule at your house that uses don't?"
+   ],
+   "sentence": "Please don't run near the pool.",
+   "hasWriteImg": true,
+   "adultDef": "Don't is a contraction of do not. The apostrophe sits where the o is left out. We say it as one quick word.",
+   "emoji": "✋"
+  },
+  {
+   "word": "i'll",
+   "segs": [
+    "i",
+    "'",
+    "ll"
+   ],
+   "def": "I'll is a short way to say I will. The apostrophe takes the place of the letters w and i.",
+   "ask": [
+    "What will you do after school? Start with I'll."
+   ],
+   "sentence": "I'll help you pack the bag.",
+   "hasWriteImg": true,
+   "adultDef": "I'll is a contraction of I will. The apostrophe sits where the w and i are left out. It is always written with a capital I in a sentence.",
+   "emoji": "🙋"
+  },
+  {
+   "word": "wasn't",
+   "segs": [
+    "w",
+    "a",
+    "s",
+    "n",
+    "'",
+    "t"
+   ],
+   "def": "Wasn't is a short way to say was not. The apostrophe takes the place of the letter o.",
+   "ask": [
+    "What wasn't in your lunch box yesterday?"
+   ],
+   "sentence": "It wasn't raining when we left.",
+   "hasWriteImg": true,
+   "adultDef": "Wasn't is a contraction of was not. The apostrophe sits where the o is left out. We use it to talk about something that did not happen.",
+   "emoji": "⏪"
+  },
+  {
+   "word": "i've",
+   "segs": [
+    "i",
+    "'",
+    "ve"
+   ],
+   "def": "I've is a short way to say I have. The apostrophe takes the place of the letters h and a.",
+   "ask": [
+    "What have you got in your bag? Start with I've got."
+   ],
+   "sentence": "I've got a new pet fish.",
+   "hasWriteImg": true,
+   "adultDef": "I've is a contraction of I have. The apostrophe sits where the h and a are left out. It is written with a capital I in a sentence.",
+   "emoji": "🎒"
+  },
+  {
+   "word": "haven't",
+   "segs": [
+    "h",
+    "a",
+    "v",
+    "e",
+    "n",
+    "'",
+    "t"
+   ],
+   "def": "Haven't is a short way to say have not. The apostrophe takes the place of the letter o.",
+   "ask": [
+    "What is something you haven't tried yet?"
+   ],
+   "sentence": "We haven't eaten our lunch yet.",
+   "hasWriteImg": true,
+   "adultDef": "Haven't is a contraction of have not. The apostrophe sits where the o is left out. We use it to say something has not happened yet.",
+   "emoji": "🙅"
+  }
+ ]
+}
