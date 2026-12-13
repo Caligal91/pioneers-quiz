@@ -1,0 +1,517 @@
+{
+ "id": "ed-suffixes-1-b",
+ "sound": "-ed ending",
+ "letter": "",
+ "big": "ed",
+ "pure": "../word/audio/planned.mp3",
+ "akey": "edending",
+ "split": false,
+ "words": [
+  "planned",
+  "tagged",
+  "shipped",
+  "patted",
+  "trapped",
+  "hugged",
+  "grabbed"
+ ],
+ "sentences": [
+  "We planned a picnic at the park.",
+  "Mum tagged me and I had to run.",
+  "The toys were shipped from far away.",
+  "I patted the puppy on his soft head.",
+  "A little bug was trapped in the jar.",
+  "I hugged my nan when she came.",
+  "He grabbed his hat and ran outside."
+ ],
+ "example": "planned",
+ "exampleHtml": "plann<b>ed</b>",
+ "hunt": {
+  "yes": [
+   "planned",
+   "tagged",
+   "shipped",
+   "patted",
+   "trapped",
+   "hugged",
+   "grabbed",
+   "stopped",
+   "clapped",
+   "hopped"
+  ],
+  "no": {
+   "stop": "no -ed",
+   "hug": "no -ed",
+   "clap": "no -ed",
+   "ship": "no -ed",
+   "jump": "no -ed",
+   "run": "no -ed",
+   "sit": "no -ed",
+   "hop": "no -ed"
+  },
+  "graphemes": [
+   "ed"
+  ]
+ },
+ "homehunt": [
+  "hugged",
+  "patted",
+  "clapped",
+  "stopped",
+  "grabbed"
+ ],
+ "learnt": [
+  "the -ed ending shows something already happened",
+  "short words with one vowel and one consonant double the last letter: plan → planned",
+  "planned, tagged, shipped, patted, trapped, hugged, grabbed",
+  "one p or two? (hoped → hopped)"
+ ],
+ "contrast": {
+  "a": "long",
+  "b": "short",
+  "aLabel": "long",
+  "bLabel": "short",
+  "aName": "long vowel (one consonant)",
+  "bName": "short vowel (double consonant)",
+  "split": false,
+  "aSound": "../word/audio/hoped.mp3",
+  "bSound": "../word/audio/hopped.mp3",
+  "amouth": "one consonant before -ed: the vowel says its name, like hoped",
+  "bmouth": "two consonants before -ed: the vowel stays short, like hopped",
+  "note": "Tap a word to hear it. One p keeps the vowel long (hoped). Two p's keep it short (hopped). Doubling the letter changes the whole word!",
+  "pairs": [
+   [
+    "hoped",
+    "hopped"
+   ],
+   [
+    "taped",
+    "tapped"
+   ],
+   [
+    "pined",
+    "pinned"
+   ],
+   [
+    "moped",
+    "mopped"
+   ]
+  ],
+  "listen": [
+   "hoped",
+   "hopped",
+   "taped",
+   "tapped",
+   "pined",
+   "pinned",
+   "moped",
+   "mopped"
+  ],
+  "read": [
+   [
+    "hoped",
+    "hopped"
+   ],
+   [
+    "taped",
+    "tapped"
+   ],
+   [
+    "pined",
+    "pinned"
+   ]
+  ],
+  "hlA": "[a-z]ed$",
+  "hlB": "([a-z])\\1ed$",
+  "bset": [
+   "hopped",
+   "tapped",
+   "pinned",
+   "mopped"
+  ],
+  "lq": "Listen to the word. Is the vowel long (says its name) or short?",
+  "rq": "Which word has the short vowel and the double letter?",
+  "wrongListen": "Listen again… is the vowel long or short? 👂",
+  "wrongRead": "Look for the double letter before ed. Is there one letter or two?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a trip…",
+   "stem": "I'm going on a trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a trip and I'm taking a hat.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "cake",
+     "say": "some cake"
+    },
+    {
+     "w": "boat",
+     "say": "a boat"
+    },
+    {
+     "w": "bike",
+     "say": "a bike"
+    },
+    {
+     "w": "car",
+     "say": "a car"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "📝",
+     "What would you plan if you could plan any day?"
+    ],
+    [
+     "📝",
+     "Have you ever planned a party? What did you plan?"
+    ],
+    [
+     "📝",
+     "What do you plan to do this weekend?"
+    ]
+   ],
+   [
+    [
+     "🏃",
+     "What is your favourite game to play at lunch?"
+    ],
+    [
+     "🏃",
+     "Do you like to be the chaser or the runner in tag?"
+    ],
+    [
+     "🏃",
+     "Where is the best place to play tag?"
+    ]
+   ],
+   [
+    [
+     "🚢",
+     "If you could go on a ship, where would it go?"
+    ],
+    [
+     "🚢",
+     "What would you pack for a trip on a ship?"
+    ],
+    [
+     "🚢",
+     "What do you think it is like to sleep on a ship?"
+    ]
+   ],
+   [
+    [
+     "🐶",
+     "What animal do you like to pat?"
+    ],
+    [
+     "🐶",
+     "How do you pat a pet gently?"
+    ],
+    [
+     "🐶",
+     "What would you call a pet you could pat every day?"
+    ]
+   ],
+   [
+    [
+     "🐞",
+     "What would you do if a bug was trapped in a jar?"
+    ],
+    [
+     "🐞",
+     "Where do you think a bug likes to hide?"
+    ],
+    [
+     "🐞",
+     "What is the smallest bug you have seen?"
+    ]
+   ],
+   [
+    [
+     "🤗",
+     "Who do you like to give a big hug?"
+    ],
+    [
+     "🤗",
+     "When is a good time to give someone a hug?"
+    ],
+    [
+     "🤗",
+     "Have you ever hugged a soft toy? Which one?"
+    ]
+   ],
+   [
+    [
+     "✊",
+     "What do you grab first when you leave the house?"
+    ],
+    [
+     "✊",
+     "What is your favourite snack to grab?"
+    ],
+    [
+     "✊",
+     "What would you grab if you went on an adventure?"
+    ]
+   ],
+   [
+    [
+     "👏",
+     "When do people clap?"
+    ],
+    [
+     "👏",
+     "Have you ever clapped for a friend? Why?"
+    ],
+    [
+     "👏",
+     "What song do you like to clap along to?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once hugged a very big teddy bear.",
+   "I grabbed a shark with my bare hands at the beach!",
+   "I patted a puppy last week."
+  ],
+  "lie": 1
+ },
+ "prev": "ch-consonant-digraph-1-b",
+ "next": "ing-suffixes-2-b",
+ "nextStory": null,
+ "letterOpts": [
+  "ed",
+  "t",
+  "d"
+ ],
+ "guide": {
+  "nonwords": [
+   "zunned",
+   "vubbed",
+   "dopped"
+  ],
+  "dictWords": [
+   "planned",
+   "hugged",
+   "shipped"
+  ],
+  "dictSentence": "We planned it and hugged.",
+  "tricky": [
+   "was",
+   "were",
+   "said"
+  ],
+  "pa": [
+   "/p/ /l/ /a/ /n/ /d/ → planned",
+   "/h/ /u/ /g/ /d/ → hugged",
+   "/sh/ /i/ /p/ /t/ → shipped"
+  ],
+  "mouth": "the -ed at the end can sound like d, t or id: listen to the very end of the word",
+  "keyword": "planned",
+  "common": "Forgetting to double the last letter (planed for planned), or writing just t or d at the end (shipt, hugd). Say the word slowly, then check: one vowel and one consonant at the end? Double it before ed.",
+  "endResult": [
+   "read and spell the 7 -ed ending words (planned, tagged, shipped, patted, trapped, hugged, grabbed)",
+   "find ed in any decodable reader",
+   "tell long vowel (one consonant) from short vowel (double consonant) (hoped/hopped)",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:planned",
+     "wordlab:tagged",
+     "wordlab:shipped"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the -ed ending sound and the keyword planned",
+     "Child finds ed words and says Child finds ed words and says we double the last letter first (plan → planned)",
+     "Done the 6 small steps on planned, tagged and shipped"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (patted, trapped and hugged are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:patted",
+     "wordlab:trapped",
+     "wordlab:hugged",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can tell hoped from hopped by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ed words and you highlight them. (From Level 2 up. Level 1 prints the ed in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:grabbed",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "stopped",
+   "clapped",
+   "zunned",
+   "vubbed"
+  ]
+ },
+ "recapText": "We add <b>ed</b> to say it already happened, like in plann<b>ed</b>. Short words double the last letter first: plan → plann<b>ed</b>. Tap me to hear it!",
+ "title": "Suffix -ed (doubling)",
+ "warm": [
+  "chair",
+  "chase",
+  "rich",
+  "chain",
+  "bench",
+  "cheese"
+ ],
+ "warmNote": "ch words from the lesson before",
+ "wotd": "hugged",
+ "purpose": {
+  "mission": "Learn how to spell words that tell what already happened!",
+  "hands": "Today you will learn the secret of -ed and double letters.",
+  "cards": [
+   [
+    "📝",
+    "You can write about your weekend: <b>planned</b>, <b>hugged</b> and <b>grabbed</b>!"
+   ],
+   [
+    "🚢",
+    "You can spell <b>shipped</b> and <b>trapped</b> in pirate and treasure stories."
+   ],
+   [
+    "🏃",
+    "You can read <b>tagged</b> in a lunchtime game and spell it right in your news."
+   ],
+   [
+    "🐶",
+    "You can write <b>patted</b> when you tell a story about a pet."
+   ]
+  ]
+ },
+ "emoji": {
+  "bench": "🛋️",
+  "chair": "🪑",
+  "chase": "🏃",
+  "clapped": "👏",
+  "grabbed": "🤲",
+  "hoped": "🤞",
+  "hopped": "🐇",
+  "hugged": "🤗",
+  "moped": "🛵",
+  "mopped": "🧹",
+  "patted": "🐕",
+  "pined": "💭",
+  "pinned": "📌",
+  "planned": "📝",
+  "rich": "💰",
+  "shipped": "📦",
+  "stopped": "🛑",
+  "tagged": "🏷️",
+  "taped": "📼",
+  "tapped": "👆",
+  "trapped": "🪤"
+ },
+ "contrastTitle": null
+}

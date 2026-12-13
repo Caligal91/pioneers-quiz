@@ -1,0 +1,516 @@
+{
+ "id": "long-e-y-b",
+ "sound": "long e",
+ "letter": "e",
+ "big": "y",
+ "pure": "g-long-e.mp3",
+ "akey": "longe",
+ "split": false,
+ "words": [
+  "candy",
+  "berry",
+  "happy",
+  "lady",
+  "empty",
+  "only"
+ ],
+ "sentences": [
+  "I shared my candy with my little sister.",
+  "A juicy berry fell off the bush.",
+  "I felt happy when we went to the beach.",
+  "The lady at the shop gave me a smile.",
+  "My lunch box was empty after I ate.",
+  "There is only one piece of cake left."
+ ],
+ "example": "candy",
+ "exampleHtml": "cand<b>y</b>",
+ "hunt": {
+  "yes": [
+   "candy",
+   "berry",
+   "happy",
+   "lady",
+   "empty",
+   "only",
+   "baby",
+   "puppy",
+   "bunny",
+   "sunny"
+  ],
+  "no": {
+   "cry": "long i",
+   "fly": "long i",
+   "sky": "long i",
+   "try": "long i",
+   "dry": "long i",
+   "spy": "long i",
+   "shy": "long i",
+   "fry": "long i"
+  },
+  "graphemes": [
+   "y"
+  ]
+ },
+ "homehunt": [
+  "puppy",
+  "bunny",
+  "teddy",
+  "jelly",
+  "penny"
+ ],
+ "learnt": [
+  "the long e sound",
+  "the letter y at the end of a longer word says the long e: y",
+  "candy, berry, happy, lady, empty, only",
+  "y says long i in short words (fly) and long e in longer words (baby)"
+ ],
+ "contrast": {
+  "a": "y",
+  "b": "y",
+  "aLabel": "y (long i)",
+  "bLabel": "y (long e)",
+  "aName": "long i",
+  "bName": "long e",
+  "split": false,
+  "aSound": "../vowels/g-long-i.mp3",
+  "bSound": "../vowels/g-long-e.mp3",
+  "amouth": "mouth open, then slides up to a smile: eye",
+  "bmouth": "a big smile with the lips pulled wide: ee",
+  "note": "Tap a word to hear it. At the end of a short word y says eye, but at the end of a longer word y says ee!",
+  "pairs": [
+   [
+    "my",
+    "mummy"
+   ],
+   [
+    "by",
+    "baby"
+   ],
+   [
+    "dry",
+    "daddy"
+   ],
+   [
+    "fly",
+    "fluffy"
+   ]
+  ],
+  "listen": [
+   "my",
+   "mummy",
+   "by",
+   "baby",
+   "dry",
+   "daddy",
+   "fly",
+   "fluffy"
+  ],
+  "read": [
+   [
+    "try",
+    "tummy"
+   ],
+   [
+    "cry",
+    "curly"
+   ],
+   [
+    "sky",
+    "sunny"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to a party…",
+   "stem": "I'm going to a party and I'm taking",
+   "tip": "Tutor starts: \"I'm going to a party and I'm taking some candy.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "candy",
+     "say": "some candy"
+    },
+    {
+     "w": "puppy",
+     "say": "a puppy"
+    },
+    {
+     "w": "bunny",
+     "say": "a bunny"
+    },
+    {
+     "w": "teddy",
+     "say": "a teddy"
+    },
+    {
+     "w": "jelly",
+     "say": "some jelly"
+    },
+    {
+     "w": "berry",
+     "say": "a berry"
+    },
+    {
+     "w": "cherry",
+     "say": "a cherry"
+    },
+    {
+     "w": "penny",
+     "say": "a penny"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🍬",
+     "What is your favourite lolly or sweet?"
+    ],
+    [
+     "🍬",
+     "What would you do with a giant bag of candy?"
+    ],
+    [
+     "🍬",
+     "Why should we not eat too many sweets?"
+    ]
+   ],
+   [
+    [
+     "🍓",
+     "Which berry do you like best?"
+    ],
+    [
+     "🍓",
+     "Have you ever picked berries? Where?"
+    ],
+    [
+     "🍓",
+     "What would you make with berries?"
+    ]
+   ],
+   [
+    [
+     "😊",
+     "What makes you happy?"
+    ],
+    [
+     "😊",
+     "What do you do when you feel happy?"
+    ],
+    [
+     "😊",
+     "How can you make a friend happy?"
+    ]
+   ],
+   [
+    [
+     "🐶",
+     "What would you name a puppy?"
+    ],
+    [
+     "🐶",
+     "What would you teach a puppy to do?"
+    ],
+    [
+     "🐶",
+     "Do you like puppies or kittens best?"
+    ]
+   ],
+   [
+    [
+     "🐰",
+     "What do you think a bunny likes to eat?"
+    ],
+    [
+     "🐰",
+     "Have you ever patted a bunny?"
+    ],
+    [
+     "🐰",
+     "If you were a bunny, where would you hop?"
+    ]
+   ],
+   [
+    [
+     "🧸",
+     "Do you have a teddy? What is its name?"
+    ],
+    [
+     "🧸",
+     "Where would you take your teddy?"
+    ],
+    [
+     "🧸",
+     "What is your favourite soft toy?"
+    ]
+   ],
+   [
+    [
+     "🍒",
+     "Do you like cherries? Why or why not?"
+    ],
+    [
+     "🍒",
+     "What colour are cherries?"
+    ],
+    [
+     "🍒",
+     "What would you make with cherries?"
+    ]
+   ],
+   [
+    [
+     "🍇",
+     "What is your favourite flavour of jelly?"
+    ],
+    [
+     "🍇",
+     "Have you ever eaten wobbly jelly at a party?"
+    ],
+    [
+     "🍇",
+     "What would you put in a giant jelly?"
+    ]
+   ]
+  ],
+  "truths": [
+   "My favourite sweet is candy.",
+   "I have a teddy bear that is called Fluffy.",
+   "I ate a whole berry bush for dinner last night!"
+  ],
+  "lie": 2
+ },
+ "prev": "a-ar-b",
+ "next": null,
+ "nextStory": "",
+ "letterOpts": [
+  "y",
+  "ee",
+  "ea"
+ ],
+ "guide": {
+  "nonwords": [
+   "fampy",
+   "vonny",
+   "zendy"
+  ],
+  "dictWords": [
+   "happy",
+   "lady",
+   "candy"
+  ],
+  "dictSentence": "The happy lady gave me candy.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/k/ /a/ /n/ /d/ /ee/ → candy",
+   "/b/ /e/ /r/ /ee/ → berry",
+   "/l/ /ay/ /d/ /ee/ → lady"
+  ],
+  "mouth": "a big smile with the lips pulled wide: ee",
+  "keyword": "candy",
+  "common": "Reading the y at the end as long i (like in fly), or spelling the long e at the end with e or ee (cande for candy). Remind the child that y says ee at the end of a longer word.",
+  "endResult": [
+   "read and spell the 6 long e words (candy, berry, happy, lady, empty, only)",
+   "find y in any decodable reader",
+   "tell long i from long e (my/mummy)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:candy",
+     "wordlab:berry",
+     "wordlab:happy"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long e sound and the keyword candy",
+     "Child finds y words and says the letter y at the end of a longer word says the long e",
+     "Done the 6 small steps on candy, berry and happy"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (lady, empty and only are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:lady",
+     "wordlab:empty",
+     "wordlab:only",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell my from mummy by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the y words and you highlight them. (From Level 2 up. Level 1 prints the y in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:only",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "baby",
+   "puppy",
+   "fampy",
+   "vonny"
+  ]
+ },
+ "recapText": "We spell the <b>long e</b> sound with <b>y</b> at the end of a longer word, like in cand<b>y</b>. Tap me to hear it!",
+ "title": "Long e (y)",
+ "warm": [
+  "taco",
+  "pasta",
+  "plaza",
+  "lava",
+  "fast",
+  "sofa"
+ ],
+ "warmNote": "a words from the lesson before",
+ "wotd": "happy",
+ "purpose": {
+  "mission": "Learn a sneaky way to spell the long e!",
+  "hands": "Today you will learn the secret of y at the end of a word.",
+  "cards": [
+   [
+    "🍬",
+    "It is hiding in words you see every day: <b>candy</b>, <b>berry</b> and <b>happy</b>!"
+   ],
+   [
+    "👩",
+    "You can write <b>lady</b> and <b>baby</b> when you write about people and families."
+   ],
+   [
+    "🥤",
+    "You can read <b>empty</b> on a packet or a bottle and know what it says."
+   ],
+   [
+    "😊",
+    "You can spell <b>only</b> and <b>happy</b> in stories and cards for your friends."
+   ]
+  ]
+ },
+ "emoji": {
+  "baby": "👶",
+  "berry": "🍓",
+  "bunny": "🐰",
+  "by": "📍",
+  "candy": "🍬",
+  "cherry": "🍒",
+  "cry": "😢",
+  "curly": "🌀",
+  "daddy": "👨",
+  "dry": "🏜️",
+  "empty": "🥛",
+  "fast": "💨",
+  "fluffy": "🐑",
+  "fry": "🍳",
+  "happy": "😊",
+  "jelly": "🍮",
+  "lady": "👩",
+  "lava": "🌋",
+  "mummy": "👩",
+  "my": "🙋",
+  "only": "☝️",
+  "pasta": "🍝",
+  "penny": "🪙",
+  "plaza": "🏛️",
+  "puppy": "🐶",
+  "shy": "🙈",
+  "sky": "🌤️",
+  "sofa": "🛋️",
+  "spy": "🕵️",
+  "sunny": "🌞",
+  "taco": "🌮",
+  "teddy": "🧸",
+  "try": "💪",
+  "tummy": "😋"
+ },
+ "contrastTitle": null
+}

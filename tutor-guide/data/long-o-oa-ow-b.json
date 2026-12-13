@@ -1,0 +1,498 @@
+{
+ "id": "long-o-oa-ow-b",
+ "sound": "long o",
+ "letter": "o",
+ "big": "oa/ow",
+ "pure": "g-long-o.mp3",
+ "akey": "longo",
+ "split": false,
+ "words": [
+  "foam",
+  "goat",
+  "mow",
+  "bow",
+  "coat",
+  "boat",
+  "low",
+  "snow"
+ ],
+ "sentences": [
+  "The waves left white foam on the sand.",
+  "The goat ate grass in the paddock.",
+  "Dad will mow the lawn on Saturday.",
+  "She tied a red bow in her hair.",
+  "Put on your coat, it is cold.",
+  "We sailed across the bay in a boat.",
+  "The sun was low in the sky.",
+  "We made a snowman in the deep snow."
+ ],
+ "example": "goat",
+ "exampleHtml": "g<b>oa</b>t",
+ "hunt": {
+  "yes": [
+   "foam",
+   "goat",
+   "mow",
+   "coat",
+   "boat",
+   "low",
+   "snow",
+   "road",
+   "toad",
+   "grow"
+  ],
+  "no": {
+   "cow": "ow as in cow",
+   "town": "ow as in cow",
+   "brown": "ow as in cow",
+   "dog": "short o",
+   "pot": "short o",
+   "moon": "long oo",
+   "rain": "long a",
+   "tree": "long e"
+  }
+ },
+ "graphemes": [
+  "oa",
+  "ow"
+ ],
+ "homehunt": [
+  "boat",
+  "coat",
+  "soap",
+  "rope",
+  "toast"
+ ],
+ "learnt": [
+  "the long o sound",
+  "the letters oa and ow can say the long o: oa, ow",
+  "foam, goat, mow, bow, coat, boat, low, snow",
+  "short o or long o? (got → goat)"
+ ],
+ "contrast": {
+  "a": "o",
+  "b": "oa",
+  "aLabel": "o",
+  "bLabel": "oa / ow",
+  "aName": "short o",
+  "bName": "long o",
+  "split": false,
+  "aSound": "../vowels/g-short-o.mp3",
+  "bSound": "../vowels/g-long-o.mp3",
+  "amouth": "mouth open and round, like a yawn: o",
+  "bmouth": "lips round, then close into a smaller circle: oh",
+  "note": "Tap a word to hear it. Adding the letter a or w next to the o changes the whole word!",
+  "pairs": [
+   [
+    "got",
+    "goat"
+   ],
+   [
+    "cot",
+    "coat"
+   ],
+   [
+    "rod",
+    "road"
+   ],
+   [
+    "lot",
+    "low"
+   ]
+  ],
+  "listen": [
+   "got",
+   "goat",
+   "cot",
+   "coat",
+   "rod",
+   "road",
+   "lot",
+   "low"
+  ],
+  "read": [
+   [
+    "rod",
+    "road"
+   ],
+   [
+    "lot",
+    "low"
+   ],
+   [
+    "got",
+    "goat"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a boat trip…",
+   "stem": "I'm going on a boat trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a boat trip and I'm taking a coat.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "coat",
+     "say": "a coat"
+    },
+    {
+     "w": "rope",
+     "say": "a rope"
+    },
+    {
+     "w": "soap",
+     "say": "some soap"
+    },
+    {
+     "w": "toast",
+     "say": "some toast"
+    },
+    {
+     "w": "goat",
+     "say": "a toy goat"
+    },
+    {
+     "w": "bowl",
+     "say": "a bowl"
+    },
+    {
+     "w": "oats",
+     "say": "some oats"
+    },
+    {
+     "w": "toad",
+     "say": "a toy toad"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🐐",
+     "What would you call a pet goat?"
+    ],
+    [
+     "🐐",
+     "What do you think a goat likes to eat?"
+    ],
+    [
+     "🐐",
+     "Would you like to visit a farm with goats?"
+    ]
+   ],
+   [
+    [
+     "🧥",
+     "What colour is your coat?"
+    ],
+    [
+     "🧥",
+     "When do you wear a coat?"
+    ],
+    [
+     "🧥",
+     "If you could design a coat, what would it look like?"
+    ]
+   ],
+   [
+    [
+     "⛵",
+     "Where would you go on a boat?"
+    ],
+    [
+     "⛵",
+     "Have you ever been on a boat? What was it like?"
+    ],
+    [
+     "⛵",
+     "What would you see from a boat on the sea?"
+    ]
+   ],
+   [
+    [
+     "❄️",
+     "What would you do if it snowed tomorrow?"
+    ],
+    [
+     "❄️",
+     "Have you seen snow? What was it like?"
+    ],
+    [
+     "❄️",
+     "What would you build out of snow?"
+    ]
+   ],
+   [
+    [
+     "🫧",
+     "Do you like playing with foam in the bath?"
+    ],
+    [
+     "🫧",
+     "Where have you seen foam on the beach?"
+    ],
+    [
+     "🫧",
+     "What shapes could you make from foam?"
+    ]
+   ],
+   [
+    [
+     "🎀",
+     "Who would you tie a bow on a present for?"
+    ],
+    [
+     "🎀",
+     "What colour bow would you choose?"
+    ],
+    [
+     "🎀",
+     "Can you tie a bow with your shoelaces?"
+    ]
+   ],
+   [
+    [
+     "🍞",
+     "What do you like to put on your toast?"
+    ],
+    [
+     "🍞",
+     "Who makes toast in your house?"
+    ],
+    [
+     "🍞",
+     "What would be the silliest thing to put on toast?"
+    ]
+   ],
+   [
+    [
+     "🌱",
+     "Does someone mow the lawn at your house?"
+    ],
+    [
+     "🌱",
+     "What would you like to grow in a garden?"
+    ],
+    [
+     "🌱",
+     "How does a lawn look after it has been mown?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once sailed on a boat across the bay.",
+   "I have a pet goat that wears a coat and drives a boat!",
+   "I love toast with butter for breakfast."
+  ],
+  "lie": 1
+ },
+ "prev": "long-e-y-b",
+ "next": "short-oo-b",
+ "nextStory": "",
+ "letterOpts": [
+  "oa",
+  "ow",
+  "o_e"
+ ],
+ "guide": {
+  "nonwords": [
+   "zoat",
+   "frow",
+   "bloam"
+  ],
+  "dictWords": [
+   "goat",
+   "coat",
+   "snow"
+  ],
+  "dictSentence": "The goat wore a coat in the snow.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/g/ /oa/ /t/ → goat",
+   "/b/ /oa/ /t/ → boat",
+   "/s/ /n/ /ow/ → snow"
+  ],
+  "mouth": "lips round, then close into a smaller circle: oh",
+  "keyword": "goat",
+  "common": "Reading oa words as short o (got for goat), or spelling the long o with just o (cot for coat). Point to the two letters: oa or ow work together to say the long o.",
+  "endResult": [
+   "read and spell the 8 long o words (foam, goat, mow, bow, coat, boat, low, snow)",
+   "find oa and ow in any decodable reader",
+   "tell short o from long o (got/goat)",
+   "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:foam",
+     "wordlab:goat",
+     "wordlab:mow"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long o sound and the keyword goat",
+     "Child finds oa and ow words and says the letters work together to say the long o",
+     "Done the 6 small steps on foam, goat and mow"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (bow, coat and boat are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:bow",
+     "wordlab:coat",
+     "wordlab:boat",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 8 words done with the 6 small steps",
+     "Child can tell got from goat by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the oa and ow words and you highlight them. (From Level 2 up. Level 1 prints the oa/ow in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 8 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:coat",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "road",
+   "toad",
+   "zoat",
+   "frow"
+  ]
+ },
+ "recapText": "We spell the <b>long o</b> sound with <b>oa</b> or <b>ow</b>, like in g<b>oa</b>t and sn<b>ow</b>. Tap me to hear it!",
+ "title": "Long o (oa, ow)",
+ "warm": [
+  "candy",
+  "berry",
+  "happy",
+  "lady",
+  "empty",
+  "only"
+ ],
+ "warmNote": "long e words ending in y from the lesson before",
+ "wotd": "boat",
+ "purpose": {
+  "mission": "Learn two new ways to spell the long o!",
+  "hands": "Today you will learn the secret of oa and ow.",
+  "cards": [
+   [
+    "⛵",
+    "You can spell <b>boat</b> and <b>coat</b> when you write about a day at the beach."
+   ],
+   [
+    "❄️",
+    "You can read <b>snow</b> and <b>low</b> in weather reports and stories."
+   ],
+   [
+    "🐐",
+    "You can write about farm animals like a <b>goat</b> and what you see on the farm."
+   ],
+   [
+    "🎀",
+    "You can read <b>bow</b>, <b>mow</b> and <b>foam</b> on signs and in your favourite books."
+   ]
+  ]
+ },
+ "emoji": {
+  "snow": "❄️",
+  "toad": "🐸",
+  "grow": "🌱",
+  "cow": "🐄",
+  "town": "🏘️",
+  "brown": "🟤",
+  "rope": "🪢",
+  "soap": "🧼",
+  "toast": "🍞",
+  "bowl": "🥣",
+  "oats": "🌾"
+ },
+ "contrastTitle": null
+}

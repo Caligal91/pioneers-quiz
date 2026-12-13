@@ -1,0 +1,519 @@
+{
+ "id": "kn-silent-consonant-digraph-b",
+ "sound": "kn (silent k)",
+ "letter": "",
+ "big": "kn",
+ "pure": "../word/audio/knock.mp3",
+ "akey": "kn",
+ "split": false,
+ "words": [
+  "knock",
+  "knife",
+  "knee",
+  "knight",
+  "knit",
+  "knew"
+ ],
+ "sentences": [
+  "Please knock on the door before you come in.",
+  "Use a knife and fork to cut your food.",
+  "I grazed my knee when I fell off my bike.",
+  "The brave knight rode a white horse.",
+  "Nan likes to knit warm socks for winter.",
+  "I knew the answer to the quiz question."
+ ],
+ "example": "knock",
+ "exampleHtml": "<b>kn</b>ock",
+ "hunt": {
+  "yes": [
+   "knock",
+   "knife",
+   "knee",
+   "knight",
+   "knit",
+   "knew",
+   "know",
+   "knot",
+   "knob",
+   "knuckle"
+  ],
+  "no": {
+   "kit": "no kn",
+   "key": "no kn",
+   "kick": "no kn",
+   "kite": "no kn",
+   "nut": "no kn",
+   "net": "no kn",
+   "sock": "no kn",
+   "neck": "no kn"
+  },
+  "graphemes": [
+   "kn"
+  ]
+ },
+ "homehunt": [
+  "knife",
+  "knob",
+  "knee",
+  "knot",
+  "knit"
+ ],
+ "learnt": [
+  "the silent k in kn: we only say n",
+  "the letters k and n work together to say n: kn",
+  "knock, knife, knee, knight, knit, knew",
+  "k or kn? (kit → knit)"
+ ],
+ "contrast": {
+  "split": false,
+  "a": "k",
+  "b": "kn",
+  "aLabel": "k",
+  "bLabel": "kn",
+  "aName": "k says k",
+  "bName": "kn says n",
+  "aSound": "../word/audio/kit.mp3",
+  "bSound": "../word/audio/knock.mp3",
+  "amouth": "the back of your tongue pops up: k",
+  "bmouth": "the k is silent! Tongue behind your top teeth: nnn",
+  "note": "Tap a word to hear it. In kn the k is silent, so we only say n. Kit starts with the k sound, but knit starts with n!",
+  "pairs": [
+   [
+    "kit",
+    "knit"
+   ],
+   [
+    "kick",
+    "knock"
+   ],
+   [
+    "key",
+    "knee"
+   ],
+   [
+    "kid",
+    "knob"
+   ]
+  ],
+  "listen": [
+   "kit",
+   "knit",
+   "kick",
+   "knock",
+   "key",
+   "knee",
+   "kid",
+   "knob"
+  ],
+  "read": [
+   [
+    "kit",
+    "knit"
+   ],
+   [
+    "key",
+    "knee"
+   ],
+   [
+    "kid",
+    "knob"
+   ]
+  ],
+  "bset": [
+   "knit",
+   "knock",
+   "knee",
+   "knob"
+  ],
+  "hlA": "^k",
+  "hlB": "kn",
+  "lq": "Listen to the word. Does it start with k or kn?",
+  "rq": "Which word starts with kn?",
+  "wrongListen": "Listen again… do you hear k or n at the start? 👂",
+  "wrongRead": "Look at the first letters. Is there an n after the k?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a camping trip…",
+   "stem": "I'm going camping and I'm packing",
+   "tip": "Tutor starts: \"I'm going camping and I'm packing a tent.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "tent",
+     "say": "a tent"
+    },
+    {
+     "w": "torch",
+     "say": "a torch"
+    },
+    {
+     "w": "knife",
+     "say": "a butter knife"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "map",
+     "say": "a map"
+    },
+    {
+     "w": "bag",
+     "say": "a sleeping bag"
+    },
+    {
+     "w": "pot",
+     "say": "a pot"
+    },
+    {
+     "w": "rope",
+     "say": "some rope"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🚪",
+     "What would you do if someone knocked at your door?"
+    ],
+    [
+     "🚪",
+     "Who do you like to visit and knock on their door?"
+    ],
+    [
+     "🚪",
+     "Do you knock before you go into a room?"
+    ]
+   ],
+   [
+    [
+     "🍴",
+     "What is your favourite thing to eat with a knife and fork?"
+    ],
+    [
+     "🍴",
+     "How do we stay safe when we use a knife?"
+    ],
+    [
+     "🍴",
+     "Who helps you cut your food?"
+    ]
+   ],
+   [
+    [
+     "🦵",
+     "What can you do with your knees?"
+    ],
+    [
+     "🦵",
+     "What sport do you like that uses your knees?"
+    ],
+    [
+     "🦵",
+     "What do you do if you graze your knee?"
+    ]
+   ],
+   [
+    [
+     "🏰",
+     "Would you like to be a knight? Why?"
+    ],
+    [
+     "🏰",
+     "What would your knight name be?"
+    ],
+    [
+     "🏰",
+     "What would you do for a king or queen?"
+    ]
+   ],
+   [
+    [
+     "🧶",
+     "Would you like to learn to knit? What would you make?"
+    ],
+    [
+     "🧶",
+     "Who in your family knits?"
+    ],
+    [
+     "🧶",
+     "What colour wool would you pick?"
+    ]
+   ],
+   [
+    [
+     "🪢",
+     "Can you tie a knot? What for?"
+    ],
+    [
+     "🪢",
+     "What can you use a rope for?"
+    ],
+    [
+     "🪢",
+     "What would you tie up with a long rope?"
+    ]
+   ],
+   [
+    [
+     "🐴",
+     "What would it be like to ride a horse?"
+    ],
+    [
+     "🐴",
+     "What would you call a horse?"
+    ],
+    [
+     "🐴",
+     "Would you like to meet a knight on a horse?"
+    ]
+   ],
+   [
+    [
+     "🎒",
+     "What would you take camping?"
+    ],
+    [
+     "🎒",
+     "What would you cook while camping?"
+    ],
+    [
+     "🎒",
+     "What do you like about being outside?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I know how to tie a knot.",
+   "I once met a knight who lived in my letterbox!",
+   "I like to knock on the door three times."
+  ],
+  "lie": 1
+ },
+ "prev": "wr-silent-consonant-digraph-b",
+ "next": "mb-silent-consonant-digraph-b",
+ "nextStory": null,
+ "letterOpts": [
+  "kn",
+  "n",
+  "gn"
+ ],
+ "guide": {
+  "nonwords": [
+   "knop",
+   "knet",
+   "knub"
+  ],
+  "dictWords": [
+   "knock",
+   "knee",
+   "knit"
+  ],
+  "dictSentence": "I knock with my knee.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/n/ /o/ /k/ → knock",
+   "/n/ /ee/ → knee",
+   "/n/ /i/ /t/ → knit"
+  ],
+  "mouth": "the k is silent! Tongue behind your top teeth: nnn",
+  "keyword": "knock",
+  "common": "Saying the k at the start, like in kit (knit said like k-nit). In kn the k is silent, so only the n is said.",
+  "endResult": [
+   "read and spell the 6 kn words (knock, knife, knee, knight, knit, knew)",
+   "find kn in any decodable reader",
+   "tell k says k from kn says n (kit/knit)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:knock",
+     "wordlab:knife",
+     "wordlab:knee"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the kn (silent k) sound and the keyword knock",
+     "Child finds kn words and says the k is silent, so we only say n",
+     "Done the 6 small steps on knock, knife and knee"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (knight, knit and knew are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:knight",
+     "wordlab:knit",
+     "wordlab:knew",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell kit from knit by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the kn words and you highlight them. (From Level 2 up. Level 1 prints the kn in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:knew",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "know",
+   "knot",
+   "knop",
+   "knet"
+  ]
+ },
+ "recapText": "In <b>kn</b> the <b>k</b> is silent, so we only say <b>n</b>, like in <b>kn</b>ock and <b>kn</b>ee. Tap me to hear it!",
+ "title": "kn (silent k)",
+ "warm": [
+  "wren",
+  "wrap",
+  "wrong",
+  "wreath",
+  "wreck",
+  "wrist"
+ ],
+ "warmNote": "wr words from the lesson before",
+ "wotd": "knee",
+ "purpose": {
+  "mission": "Learn the silent letter in kn!",
+  "hands": "Today you will learn another letter that makes no sound.",
+  "cards": [
+   [
+    "🚪",
+    "It is hiding in everyday words: you <b>knock</b> on a door!"
+   ],
+   [
+    "🦵",
+    "You can write about your <b>knee</b> in sport and health lessons."
+   ],
+   [
+    "🏰",
+    "You can read <b>knight</b> in castle and dragon stories."
+   ],
+   [
+    "🧶",
+    "You can spell <b>knit</b>, <b>knife</b> and <b>knew</b> in your own stories."
+   ]
+  ]
+ },
+ "emoji": {
+  "key": "🔑",
+  "kick": "🦵",
+  "kit": "🧰",
+  "knee": "🦵",
+  "knew": "💡",
+  "knife": "🔪",
+  "knight": "🛡️",
+  "knit": "🧶",
+  "knob": "🚪",
+  "knock": "✊",
+  "knot": "🪢",
+  "know": "🧠",
+  "knuckle": "👊",
+  "neck": "🦒",
+  "net": "🥅",
+  "nut": "🥜",
+  "rope": "🪢",
+  "sock": "🧦",
+  "tent": "⛺",
+  "torch": "🔦",
+  "wrap": "🎁",
+  "wreath": "🎄",
+  "wreck": "🚢",
+  "wren": "🐦",
+  "wrist": "⌚",
+  "wrong": "❌"
+ },
+ "contrastTitle": null
+}

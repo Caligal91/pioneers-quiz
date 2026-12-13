@@ -1,0 +1,499 @@
+{
+ "id": "long-i-y-b",
+ "sound": "long i",
+ "letter": "i",
+ "big": "y",
+ "pure": "g-long-i.mp3",
+ "akey": "longi",
+ "split": false,
+ "words": [
+  "cry",
+  "shy",
+  "spy",
+  "try",
+  "sky",
+  "dry"
+ ],
+ "sentences": [
+  "The baby began to cry in the night.",
+  "The shy puppy hid behind the couch.",
+  "I spy a red bird in the tree.",
+  "I will try my best at the swimming carnival.",
+  "The sky was blue with no clouds.",
+  "I used a towel to get dry."
+ ],
+ "example": "sky",
+ "exampleHtml": "sk<b>y</b>",
+ "hunt": {
+  "yes": [
+   "cry",
+   "shy",
+   "spy",
+   "try",
+   "sky",
+   "dry",
+   "fly",
+   "my",
+   "fry",
+   "why"
+  ],
+  "no": {
+   "baby": "y says long e",
+   "puppy": "y says long e",
+   "happy": "y says long e",
+   "funny": "y says long e",
+   "cat": "short a",
+   "pig": "short i",
+   "dog": "short o",
+   "cup": "short u"
+  },
+  "graphemes": [
+   "y"
+  ]
+ },
+ "homehunt": [
+  "sky",
+  "fly",
+  "dryer",
+  "frying pan",
+  "butterfly"
+ ],
+ "learnt": [
+  "the long i sound",
+  "the letter y at the end of a short word says the long i: y",
+  "cry, shy, spy, try, sky, dry",
+  "short i or long i? (tip → try)"
+ ],
+ "contrast": {
+  "a": "i",
+  "b": "y",
+  "aLabel": "i",
+  "bLabel": "y",
+  "aName": "short i",
+  "bName": "long i",
+  "split": false,
+  "aSound": "../vowels/g-short-i.mp3",
+  "bSound": "../vowels/g-long-i.mp3",
+  "amouth": "small smile, tongue up near the front: ih",
+  "bmouth": "mouth drops open, then slides into a smile: eye",
+  "note": "Tap a word to hear it. At the end of a short word, y says its name, the long i!",
+  "pairs": [
+   [
+    "tip",
+    "try"
+   ],
+   [
+    "sip",
+    "spy"
+   ],
+   [
+    "fit",
+    "fly"
+   ],
+   [
+    "sit",
+    "sky"
+   ]
+  ],
+  "listen": [
+   "tip",
+   "try",
+   "sip",
+   "spy",
+   "fit",
+   "fly",
+   "sit",
+   "sky"
+  ],
+  "read": [
+   [
+    "dim",
+    "dry"
+   ],
+   [
+    "tin",
+    "try"
+   ],
+   [
+    "him",
+    "shy"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a spy mission…",
+   "stem": "I'm going on a spy mission and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a spy mission and I'm taking a map.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "map",
+     "say": "a map"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "pen",
+     "say": "a pen"
+    },
+    {
+     "w": "book",
+     "say": "a notebook"
+    },
+    {
+     "w": "cup",
+     "say": "a cup"
+    },
+    {
+     "w": "box",
+     "say": "a box"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "😢",
+     "What helps you feel better when you are sad?"
+    ],
+    [
+     "😢",
+     "When did you last see someone cry at a movie?"
+    ],
+    [
+     "😢",
+     "What would you do to cheer up a friend?"
+    ]
+   ],
+   [
+    [
+     "🙈",
+     "What helps you when you feel shy?"
+    ],
+    [
+     "🙈",
+     "Is it okay to feel shy sometimes? Why?"
+    ],
+    [
+     "🙈",
+     "How could you make a shy friend feel welcome?"
+    ]
+   ],
+   [
+    [
+     "🕵️",
+     "What would you spy on if you were a spy?"
+    ],
+    [
+     "🕵️",
+     "What is the best thing you could spy from a tree house?"
+    ],
+    [
+     "🕵️",
+     "Can you spy something blue in the room?"
+    ]
+   ],
+   [
+    [
+     "💪",
+     "What is something new you would like to try?"
+    ],
+    [
+     "💪",
+     "What did you try for the first time this year?"
+    ],
+    [
+     "💪",
+     "What do you say to yourself when something is hard?"
+    ]
+   ],
+   [
+    [
+     "☁️",
+     "What do you like to look at in the sky?"
+    ],
+    [
+     "☁️",
+     "What shapes can you see in the clouds?"
+    ],
+    [
+     "☁️",
+     "Would you rather fly in the sky or swim in the sea?"
+    ]
+   ],
+   [
+    [
+     "🌵",
+     "What is the driest place you can think of?"
+    ],
+    [
+     "🌵",
+     "What do you do to get dry after a swim?"
+    ],
+    [
+     "🌵",
+     "What do plants need if they are too dry?"
+    ]
+   ],
+   [
+    [
+     "🦋",
+     "Which animals can fly?"
+    ],
+    [
+     "🦋",
+     "If you could fly, where would you go?"
+    ],
+    [
+     "🦋",
+     "What would you see if you flew over your house?"
+    ]
+   ],
+   [
+    [
+     "🍳",
+     "What is your favourite thing to fry for breakfast?"
+    ],
+    [
+     "🍳",
+     "Who cooks in your family?"
+    ],
+    [
+     "🍳",
+     "What smells yummy in a frying pan?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once tried to spy on a bird in my garden.",
+   "I can fly if I flap my arms really fast!",
+   "I love looking at the stars in the sky."
+  ],
+  "lie": 1
+ },
+ "prev": "long-a-ay-b",
+ "next": "long-i-igh-b",
+ "nextStory": null,
+ "letterOpts": [
+  "y",
+  "igh",
+  "i_e"
+ ],
+ "guide": {
+  "nonwords": [
+   "zy",
+   "vy",
+   "gly"
+  ],
+  "dictWords": [
+   "try",
+   "sky",
+   "dry"
+  ],
+  "dictSentence": "I try to dry the sky.",
+  "tricky": [
+   "said",
+   "they",
+   "was"
+  ],
+  "pa": [
+   "/s/ /k/ /eye/ → sky",
+   "/t/ /r/ /eye/ → try",
+   "/d/ /r/ /eye/ → dry"
+  ],
+  "mouth": "mouth drops open, then slides into a smile: eye",
+  "keyword": "sky",
+  "common": "Reading y as the sound at the start of yes, or as a short i (sip for spy). At the end of a short word, y is a vowel and says its name: the long i.",
+  "endResult": [
+   "read and spell the 6 long i words (cry, shy, spy, try, sky, dry)",
+   "find y saying long i in any decodable reader",
+   "tell short i from long i (tip/try)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:cry",
+     "wordlab:shy",
+     "wordlab:spy"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long i sound and the keyword sky",
+     "Child finds y words and says the letter y at the end of a short word says the long i",
+     "Done the 6 small steps on cry, shy and spy"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (try, sky and dry are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:try",
+     "wordlab:sky",
+     "wordlab:dry",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell tip from try by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the y words and you highlight them. (From Level 2 up. Level 1 prints the y in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:sky",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "fly",
+   "fry",
+   "zy",
+   "vy"
+  ]
+ },
+ "recapText": "We spell the <b>long i</b> sound with <b>y</b> at the end of a short word, like in sk<b>y</b>. Tap me to hear it!",
+ "title": "Long i (y)",
+ "warm": [
+  "day",
+  "tray",
+  "hay",
+  "sway",
+  "play",
+  "say"
+ ],
+ "warmNote": "ay words from the lesson before",
+ "wotd": "sky",
+ "purpose": {
+  "mission": "Learn how y can say the long i!",
+  "hands": "Today you will learn the secret of y at the end of a word.",
+  "cards": [
+   [
+    "☁️",
+    "It is hiding in words you see every day: <b>sky</b>, <b>try</b> and <b>dry</b>!"
+   ],
+   [
+    "😢",
+    "You can spell <b>cry</b> and <b>shy</b> when you write about feelings in your stories."
+   ],
+   [
+    "🕵️",
+    "You can read <b>spy</b> in mystery books and games with no help."
+   ],
+   [
+    "💪",
+    "You can write <b>try</b> in a note to yourself: 'I will try my best!'"
+   ]
+  ]
+ },
+ "emoji": {
+  "cry": "😢",
+  "shy": "🙈",
+  "spy": "🕵️",
+  "try": "💪",
+  "sky": "☁️",
+  "dry": "🌵",
+  "my": "🙋",
+  "fry": "🍳",
+  "why": "❓",
+  "baby": "👶",
+  "puppy": "🐶",
+  "happy": "😊",
+  "funny": "🤡",
+  "map": "🗺️",
+  "pen": "🖊️",
+  "box": "📦",
+  "book": "📓"
+ },
+ "contrastTitle": null
+}

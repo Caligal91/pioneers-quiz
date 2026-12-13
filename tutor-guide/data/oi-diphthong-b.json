@@ -1,0 +1,510 @@
+{
+ "id": "oi-diphthong-b",
+ "sound": "oi",
+ "letter": "",
+ "big": "oi",
+ "pure": "../word/audio/coin.mp3",
+ "akey": "oi",
+ "split": false,
+ "words": [
+  "coin",
+  "noisy",
+  "soil",
+  "join",
+  "spoil",
+  "point"
+ ],
+ "sentences": [
+  "I found a shiny coin in my pocket.",
+  "The playground gets very noisy at lunchtime.",
+  "We put seeds in the soil and gave them water.",
+  "Can I join your game at lunch?",
+  "Do not leave milk out or it will spoil.",
+  "Please point to the tallest tree."
+ ],
+ "example": "coin",
+ "exampleHtml": "c<b>oi</b>n",
+ "hunt": {
+  "yes": [
+   "coin",
+   "noisy",
+   "soil",
+   "join",
+   "spoil",
+   "point",
+   "oil",
+   "boil",
+   "voice",
+   "noise"
+  ],
+  "no": {
+   "boat": "long o",
+   "moon": "long oo",
+   "bird": "ir",
+   "cat": "short a",
+   "pot": "short o",
+   "fish": "short i",
+   "sun": "short u",
+   "bed": "short e"
+  }
+ },
+ "graphemes": [
+  "oi"
+ ],
+ "homehunt": [
+  "coin",
+  "olive oil",
+  "foil",
+  "soil in a pot",
+  "pencil point"
+ ],
+ "learnt": [
+  "the oy sound, spelt oi",
+  "the letters o and i work together to say the oy sound: oi",
+  "coin, noisy, soil, join, spoil, point",
+  "long o or oi? (so → soil)"
+ ],
+ "contrast": {
+  "a": "o",
+  "b": "oi",
+  "aLabel": "o",
+  "bLabel": "oi",
+  "aName": "long o",
+  "bName": "oi",
+  "split": false,
+  "aSound": "../vowels/g-long-o.mp3",
+  "bSound": "../word/audio/coin.mp3",
+  "amouth": "lips make a small round circle and stay still: oh",
+  "bmouth": "lips start round, then slide into a smile: oy",
+  "note": "Tap a word to hear it. The letters o and i together say the oy sound. It changes the whole word!",
+  "pairs": [
+   [
+    "so",
+    "soil"
+   ],
+   [
+    "coat",
+    "coin"
+   ],
+   [
+    "bone",
+    "boil"
+   ],
+   [
+    "joke",
+    "join"
+   ]
+  ],
+  "listen": [
+   "so",
+   "soil",
+   "coat",
+   "coin",
+   "bone",
+   "boil",
+   "joke",
+   "join"
+  ],
+  "read": [
+   [
+    "go",
+    "spoil"
+   ],
+   [
+    "boat",
+    "noisy"
+   ],
+   [
+    "home",
+    "point"
+   ]
+  ],
+  "hlA": "o",
+  "hlB": "oi",
+  "bset": [
+   "soil",
+   "coin",
+   "boil",
+   "join"
+  ],
+  "lq": "Listen to the word. Which sound do you hear?",
+  "rq": "Which word has the oy sound, spelt oi?",
+  "wrongListen": "Listen again… is it the long o or the oy sound? 👂",
+  "wrongRead": "Look at the middle letters. Is it o on its own, or o and i together?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the garden shop…",
+   "stem": "I'm going to the garden shop and I'm buying",
+   "tip": "Tutor starts: \"I'm going to the garden shop and I'm buying some soil.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "soil",
+     "say": "some soil"
+    },
+    {
+     "w": "pot",
+     "say": "a pot"
+    },
+    {
+     "w": "seed",
+     "say": "some seeds"
+    },
+    {
+     "w": "spade",
+     "say": "a spade"
+    },
+    {
+     "w": "bucket",
+     "say": "a bucket"
+    },
+    {
+     "w": "gloves",
+     "say": "gloves"
+    },
+    {
+     "w": "rake",
+     "say": "a rake"
+    },
+    {
+     "w": "bulb",
+     "say": "a bulb"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🪙",
+     "What would you buy with a shiny coin?"
+    ],
+    [
+     "🪙",
+     "Where do you keep your coins?"
+    ],
+    [
+     "🪙",
+     "If you found a coin, what would you do?"
+    ]
+   ],
+   [
+    [
+     "🔊",
+     "What is the noisiest place you know?"
+    ],
+    [
+     "🔊",
+     "What makes a noisy sound at your house?"
+    ],
+    [
+     "🔊",
+     "When is it good to be noisy?"
+    ]
+   ],
+   [
+    [
+     "🌱",
+     "What would you plant in the soil?"
+    ],
+    [
+     "🌱",
+     "What lives in the soil?"
+    ],
+    [
+     "🌱",
+     "What do plants need to grow?"
+    ]
+   ],
+   [
+    [
+     "🤝",
+     "Which group would you like to join?"
+    ],
+    [
+     "🤝",
+     "What game would you like to join at lunch?"
+    ],
+    [
+     "🤝",
+     "Who do you like to join for a walk?"
+    ]
+   ],
+   [
+    [
+     "🥛",
+     "How can you stop food from going bad?"
+    ],
+    [
+     "🥛",
+     "What food do you keep in the fridge?"
+    ],
+    [
+     "🥛",
+     "What does bad milk smell like?"
+    ]
+   ],
+   [
+    [
+     "👆",
+     "What can you point to in the room?"
+    ],
+    [
+     "👆",
+     "Who do you point to in your family photos?"
+    ],
+    [
+     "👆",
+     "What do you point at when you want something?"
+    ]
+   ],
+   [
+    [
+     "🛢️",
+     "What do we cook with oil?"
+    ],
+    [
+     "🛢️",
+     "What food do you like that is fried in oil?"
+    ],
+    [
+     "🛢️",
+     "Why do we have to be careful with hot oil?"
+    ]
+   ],
+   [
+    [
+     "♨️",
+     "What do you like to boil, an egg or pasta?"
+    ],
+    [
+     "♨️",
+     "Why do we wait for the kettle to boil?"
+    ],
+    [
+     "♨️",
+     "Who cooks at your house?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I can point to my nose.",
+   "I found a coin made of chocolate that grew in the soil like a carrot!",
+   "I like to join my friends at lunch."
+  ],
+  "lie": 1
+ },
+ "prev": "oy-diphthong-b",
+ "next": "cont-r-ar-b",
+ "nextStory": null,
+ "letterOpts": [
+  "oi",
+  "oy",
+  "ou"
+ ],
+ "guide": {
+  "nonwords": [
+   "floin",
+   "groid",
+   "zoip"
+  ],
+  "dictWords": [
+   "coin",
+   "join",
+   "soil"
+  ],
+  "dictSentence": "I will join you to dig the soil.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/k/ /oy/ /n/ → coin",
+   "/j/ /oy/ /n/ → join",
+   "/s/ /oy/ /l/ → soil"
+  ],
+  "mouth": "lips start round, then slide into a smile: oy",
+  "keyword": "coin",
+  "common": "Reading oi as the long o, so coin sounds like \"cone\". Point to the two letters: o and i work together as a team to say oy, just like the oy in toy.",
+  "endResult": [
+   "read and spell the 6 oi words (coin, noisy, soil, join, spoil, point)",
+   "find oi in any decodable reader",
+   "tell long o from oi (so/soil)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:coin",
+     "wordlab:noisy",
+     "wordlab:soil"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the oi sound and the keyword coin",
+     "Child finds oi words and says the letters o and i work together to say oi",
+     "Done the 6 small steps on coin, noisy and soil"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (join, spoil and point are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:join",
+     "wordlab:spoil",
+     "wordlab:point",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell so from soil by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the oi words and you highlight them. (From Level 2 up. Level 1 prints the oi in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:point",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "oil",
+   "boil",
+   "floin",
+   "groid"
+  ]
+ },
+ "recapText": "We spell the <b>oy</b> sound with <b>oi</b>, like in c<b>oi</b>n. Tap me to hear it!",
+ "title": "Diphthong (oi)",
+ "warm": [
+  "toy",
+  "boy",
+  "joy",
+  "cowboy",
+  "enjoy",
+  "annoy"
+ ],
+ "warmNote": "oy words from the lesson before",
+ "wotd": "noisy",
+ "purpose": {
+  "mission": "Learn another way to spell the oy sound!",
+  "hands": "Today you will learn the secret of oi.",
+  "cards": [
+   [
+    "🪙",
+    "It is hiding in words you see every day: <b>coin</b>, <b>point</b>, <b>join</b> and <b>soil</b>!"
+   ],
+   [
+    "🌱",
+    "You can spell <b>soil</b> when you write about plants and gardens."
+   ],
+   [
+    "👆",
+    "You can read <b>point</b> and <b>join</b> on signs and in instructions."
+   ],
+   [
+    "🔊",
+    "You can write <b>noisy</b> to tell how a busy playground sounds."
+   ]
+  ]
+ },
+ "emoji": {
+  "coin": "🪙",
+  "noisy": "🔊",
+  "soil": "🌱",
+  "join": "🤝",
+  "spoil": "🥛",
+  "point": "👆",
+  "oil": "🛢️",
+  "boil": "♨️",
+  "voice": "🗣️",
+  "noise": "📢",
+  "seed": "🌱",
+  "pot": "🪴",
+  "spade": "⛏️",
+  "bucket": "🪣",
+  "gloves": "🧤",
+  "rake": "🍂",
+  "bulb": "🧅"
+ },
+ "contrastTitle": null
+}

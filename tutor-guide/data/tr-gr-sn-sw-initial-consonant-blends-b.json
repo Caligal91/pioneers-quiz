@@ -1,0 +1,495 @@
+{
+ "id": "tr-gr-sn-sw-initial-consonant-blends-b",
+ "sound": "tr, gr, sn, sw",
+ "letter": "",
+ "big": "tr gr sn sw",
+ "pure": "../word/audio/snake.mp3",
+ "akey": "blends",
+ "split": false,
+ "words": [
+  "snake",
+  "trip",
+  "grow",
+  "swing"
+ ],
+ "sentences": [
+  "The snake slid under the log in the sun.",
+  "We went on a trip to the beach with Nan.",
+  "We water the seeds so they can grow into flowers.",
+  "I love to swing high at the park."
+ ],
+ "example": "snake",
+ "exampleHtml": "<b>sn</b>ake",
+ "hunt": {
+  "yes": [
+   "snake",
+   "trip",
+   "grow",
+   "swing",
+   "tree",
+   "truck",
+   "snail",
+   "swim",
+   "swan",
+   "grab"
+  ],
+  "no": {
+   "hat": "no blend",
+   "pig": "no blend",
+   "bin": "no blend",
+   "mud": "no blend",
+   "zip": "no blend",
+   "jam": "no blend",
+   "van": "no blend",
+   "net": "no blend"
+  }
+ },
+ "graphemes": [
+  "tr",
+  "gr",
+  "sn",
+  "sw"
+ ],
+ "homehunt": [
+  "tree",
+  "swing",
+  "truck",
+  "snack",
+  "grapes"
+ ],
+ "learnt": [
+  "more blends: tr, gr, sn and sw",
+  "the blend letters each say their own sound",
+  "snake, trip, grow, swing",
+  "one letter or a blend? (nap, snap)"
+ ],
+ "contrast": {
+  "a": "single",
+  "b": "blend",
+  "aLabel": "one letter",
+  "bLabel": "blend",
+  "aName": "one letter",
+  "bName": "blend",
+  "aSound": "../word/audio/nap.mp3",
+  "bSound": "../word/audio/snap.mp3",
+  "amouth": "just one sound at the start: n",
+  "bmouth": "two sounds squished together: s-n",
+  "note": "Tap a word to hear it. A blend squishes two sounds together. You can still hear both: s-n, s-w, t-r, g-r!",
+  "pairs": [
+   [
+    "nap",
+    "snap"
+   ],
+   [
+    "wing",
+    "swing"
+   ],
+   [
+    "rip",
+    "trip"
+   ],
+   [
+    "row",
+    "grow"
+   ]
+  ],
+  "listen": [
+   "nap",
+   "snap",
+   "wing",
+   "swing",
+   "rip",
+   "trip",
+   "row",
+   "grow"
+  ],
+  "bset": [
+   "snap",
+   "swing",
+   "trip",
+   "grow"
+  ],
+  "read": [
+   [
+    "nap",
+    "snap"
+   ],
+   [
+    "wing",
+    "swing"
+   ],
+   [
+    "rip",
+    "trip"
+   ]
+  ],
+  "hlA": "",
+  "hlB": "tr|gr|sn|sw",
+  "lq": "Listen to the word. Does it start with one letter or a blend?",
+  "rq": "Which word starts with a blend?",
+  "wrongListen": "Listen again… can you hear two sounds squished together at the start? 👂",
+  "wrongRead": "Look at the first letters. Are there two letters that make a blend?",
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a trip…",
+   "stem": "I'm going on a trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a trip and I'm taking a toy truck.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "truck",
+     "say": "a toy truck"
+    },
+    {
+     "w": "snack",
+     "say": "a snack"
+    },
+    {
+     "w": "drum",
+     "say": "a drum"
+    },
+    {
+     "w": "tent",
+     "say": "a tent"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🐍",
+     "Would you like to see a snake at the zoo? Why?"
+    ],
+    [
+     "🐍",
+     "What do you think a snake eats?"
+    ],
+    [
+     "🐍",
+     "If you had a pet snake, what would you call it?"
+    ]
+   ],
+   [
+    [
+     "🧳",
+     "Where would you go on a trip if you could pick anywhere?"
+    ],
+    [
+     "🧳",
+     "What would you pack for a trip to the beach?"
+    ],
+    [
+     "🧳",
+     "What is the best trip you have ever been on?"
+    ]
+   ],
+   [
+    [
+     "🌱",
+     "What would you like to grow in a garden?"
+    ],
+    [
+     "🌱",
+     "How do you think a seed grows into a plant?"
+    ],
+    [
+     "🌱",
+     "What do you want to be when you grow up?"
+    ]
+   ],
+   [
+    [
+     "🛝",
+     "How high can you swing at the park?"
+    ],
+    [
+     "🛝",
+     "Do you like to swing or slide more? Why?"
+    ],
+    [
+     "🛝",
+     "What would you do if you had a swing at home?"
+    ]
+   ],
+   [
+    [
+     "🌳",
+     "Have you ever climbed a tree? How high did you go?"
+    ],
+    [
+     "🌳",
+     "What is your favourite tree?"
+    ],
+    [
+     "🌳",
+     "What animals live in a tree?"
+    ]
+   ],
+   [
+    [
+     "🚚",
+     "What would you carry in a big truck?"
+    ],
+    [
+     "🚚",
+     "Where would you drive a truck if you could?"
+    ],
+    [
+     "🚚",
+     "What sound does a truck make?"
+    ]
+   ],
+   [
+    [
+     "🍎",
+     "What is your favourite snack after school?"
+    ],
+    [
+     "🍎",
+     "What snack would you share with a friend?"
+    ],
+    [
+     "🍎",
+     "What snack would you make if you were a chef?"
+    ]
+   ],
+   [
+    [
+     "🏊",
+     "Can you swim? Where do you like to swim?"
+    ],
+    [
+     "🏊",
+     "What is the best thing about swimming?"
+    ],
+    [
+     "🏊",
+     "What animal do you think swims the best?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I can swing really high at the park.",
+   "I once held a snake at the zoo.",
+   "I grew a tree in my pocket in one day."
+  ],
+  "lie": 2
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": "",
+ "letterOpts": [
+  "tr gr sn sw",
+  "sh ch th",
+  "ai ee oa"
+ ],
+ "guide": {
+  "nonwords": [
+   "trib",
+   "snop",
+   "swub"
+  ],
+  "dictWords": [
+   "snake",
+   "trip",
+   "swing"
+  ],
+  "dictSentence": "The snake went on a trip.",
+  "tricky": [
+   "said",
+   "they",
+   "come"
+  ],
+  "pa": [
+   "/s/ /n/ /a/ /k/ → snake",
+   "/t/ /r/ /i/ /p/ → trip",
+   "/s/ /w/ /i/ /ng/ → swing"
+  ],
+  "mouth": "say the first sound, then slide straight into the next one: s-n, s-w, t-r, g-r",
+  "keyword": "snake",
+  "common": "Leaving out one sound of the blend, like sake for snake or sing for swing. Tap each sound with a finger (s, n, a, k) and say them quickly together.",
+  "endResult": [
+   "read and spell the 4 words (snake, trip, grow, swing)",
+   "find tr gr sn sw in any decodable reader",
+   "tell the words apart and spell them with the right pattern",
+   "All 4 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:snake",
+     "wordlab:trip",
+     "wordlab:grow"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the blend sounds and the keyword snake",
+     "Child finds tr, gr, sn and sw at the start of words and says both sounds",
+     "Done the 6 small steps on snake, trip and grow"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (swing linked below).",
+    "open": [
+     "warmup",
+     "wordlab:swing",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 4 words done with the 6 small steps",
+     "Child can tell nap from snap by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the blends (tr, gr, sn, sw) and you highlight them. (From Level 2 up. Level 1 prints the tr gr sn sw in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 4 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 4 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:swing",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 4 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "tree",
+   "truck",
+   "trib",
+   "snop"
+  ]
+ },
+ "recapText": "A blend is two letters that squish together, like <b>sn</b> in <b>sn</b>ake and <b>tr</b> in <b>tr</b>ip. Say both sounds! Tap me to hear it!",
+ "title": "Blends (tr, gr, sn, sw)",
+ "warm": [
+  "creep",
+  "blow",
+  "float",
+  "brave",
+  "crab",
+  "brush"
+ ],
+ "warmNote": "the bl, fl, cr, br words from the lesson before",
+ "wotd": "grow",
+ "purpose": {
+  "mission": "Learn to read and spell more blends: tr, gr, sn and sw!",
+  "hands": "Today you will learn four more blends that start words.",
+  "cards": [
+   [
+    "🐍",
+    "You can read and spell <b>snake</b> in animal books and zoo signs."
+   ],
+   [
+    "🧳",
+    "You can write <b>trip</b> when you tell a story about a day out."
+   ],
+   [
+    "🌱",
+    "You can spell <b>grow</b> when you write about plants and gardens."
+   ],
+   [
+    "🛝",
+    "You can read <b>swing</b> on playground signs and in storybooks."
+   ]
+  ]
+ },
+ "emoji": {
+  "snake": "🐍",
+  "trip": "🧳",
+  "grow": "🌱",
+  "swing": "🛝",
+  "grab": "🤏"
+ },
+ "contrastTitle": null
+}

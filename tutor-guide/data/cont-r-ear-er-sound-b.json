@@ -1,0 +1,530 @@
+{
+ "id": "cont-r-ear-er-sound-b",
+ "sound": "er",
+ "letter": "",
+ "big": "ear",
+ "pure": "g-ur.mp3",
+ "akey": "er",
+ "split": false,
+ "words": [
+  "search",
+  "learn",
+  "early",
+  "pearl",
+  "heard"
+ ],
+ "sentences": [
+  "We search for shells on the beach.",
+  "I want to learn how to swim.",
+  "I get up early on school days.",
+  "The pearl was hiding inside the shell.",
+  "I heard the birds sing outside my window."
+ ],
+ "example": "learn",
+ "exampleHtml": "l<b>ear</b>n",
+ "hunt": {
+  "yes": [
+   "search",
+   "learn",
+   "early",
+   "pearl",
+   "heard",
+   "earth",
+   "earn",
+   "earlier",
+   "searched",
+   "rehearse"
+  ],
+  "no": {
+   "bear": "ear says air",
+   "pear": "ear says air",
+   "wear": "ear says air",
+   "near": "ear says eer",
+   "hear": "ear says eer",
+   "car": "ar sound",
+   "fork": "or sound",
+   "cat": "short a"
+  },
+  "graphemes": [
+   "ear"
+  ]
+ },
+ "homehunt": [
+  "pearl",
+  "earth",
+  "earthworm",
+  "pearl necklace",
+  "early bird"
+ ],
+ "learnt": [
+  "the er sound spelt ear",
+  "the letters e, a and r work together to say er: ear",
+  "search, learn, early, pearl, heard",
+  "ear can say er (learn) or air (bear)"
+ ],
+ "contrast": {
+  "split": false,
+  "a": "ear",
+  "b": "ear",
+  "aLabel": "ear (air)",
+  "bLabel": "ear (er)",
+  "aName": "ear says air",
+  "bName": "ear says er",
+  "aSound": "../word/audio/bear.mp3",
+  "bSound": "../vowels/g-ur.mp3",
+  "amouth": "mouth open, then a little smile: air",
+  "bmouth": "lips relaxed, tongue pulled back a little: er",
+  "note": "Tap a word to hear it. The letters ear can say air, like in bear, or er, like in learn. Today we are learning the er one.",
+  "pairs": [
+   [
+    "pear",
+    "pearl"
+   ],
+   [
+    "bear",
+    "learn"
+   ],
+   [
+    "wear",
+    "earth"
+   ],
+   [
+    "swear",
+    "search"
+   ]
+  ],
+  "listen": [
+   "pear",
+   "pearl",
+   "bear",
+   "learn",
+   "wear",
+   "earth",
+   "swear",
+   "search"
+  ],
+  "read": [
+   [
+    "pear",
+    "pearl"
+   ],
+   [
+    "bear",
+    "learn"
+   ],
+   [
+    "swear",
+    "search"
+   ]
+  ],
+  "bset": [
+   "pearl",
+   "learn",
+   "search",
+   "early"
+  ],
+  "hlA": "ear",
+  "hlB": "ear",
+  "lq": "Listen to the word. Does ear say air or er?",
+  "rq": "Which word has ear saying er?",
+  "wrongListen": "Listen again… does it say air, like bear, or er, like learn? 👂",
+  "wrongRead": "Say both words. Which one has ear saying er, like learn?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a treasure hunt…",
+   "stem": "I'm going on a treasure hunt and I'm looking for",
+   "tip": "Tutor starts: \"I'm going on a treasure hunt and I'm looking for a pearl.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "pearl",
+     "say": "a pearl"
+    },
+    {
+     "w": "shell",
+     "say": "a shell"
+    },
+    {
+     "w": "key",
+     "say": "a key"
+    },
+    {
+     "w": "map",
+     "say": "a map"
+    },
+    {
+     "w": "coin",
+     "say": "a gold coin"
+    },
+    {
+     "w": "boat",
+     "say": "a boat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🔍",
+     "What would you search for in a big park?"
+    ],
+    [
+     "🔍",
+     "If you could search for treasure, where would you look?"
+    ],
+    [
+     "🔍",
+     "What do you do when you search for a lost shoe?"
+    ]
+   ],
+   [
+    [
+     "📚",
+     "What would you like to learn this year?"
+    ],
+    [
+     "📚",
+     "Who taught you to ride a bike?"
+    ],
+    [
+     "📚",
+     "What is the best thing you ever learned?"
+    ]
+   ],
+   [
+    [
+     "🌅",
+     "Do you like to get up early? Why or why not?"
+    ],
+    [
+     "🌅",
+     "What do you do early in the morning?"
+    ],
+    [
+     "🌅",
+     "What would you do if you woke up really early?"
+    ]
+   ],
+   [
+    [
+     "🦪",
+     "Have you ever seen a real pearl?"
+    ],
+    [
+     "🦪",
+     "Where do pearls come from?"
+    ],
+    [
+     "🦪",
+     "Would you like to wear a pearl necklace?"
+    ]
+   ],
+   [
+    [
+     "👂",
+     "What is the best sound you heard today?"
+    ],
+    [
+     "👂",
+     "What can you hear at the beach?"
+    ],
+    [
+     "👂",
+     "Have you heard a really loud noise? What was it?"
+    ]
+   ],
+   [
+    [
+     "🌍",
+     "What do you like about planet Earth?"
+    ],
+    [
+     "🌍",
+     "What lives in the earth under the ground?"
+    ],
+    [
+     "🌍",
+     "How can we look after the earth?"
+    ]
+   ],
+   [
+    [
+     "🪱",
+     "Have you ever dug up an earthworm?"
+    ],
+    [
+     "🪱",
+     "What do worms do in the garden?"
+    ],
+    [
+     "🪱",
+     "Would you hold a worm? Why or why not?"
+    ]
+   ],
+   [
+    [
+     "🍐",
+     "Do you like pears? How do you like to eat them?"
+    ],
+    [
+     "🍐",
+     "What is your favourite fruit?"
+    ],
+    [
+     "🍐",
+     "What would you make with a big bowl of pears?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to get up early on weekends.",
+   "I heard a koala singing opera in my garden!",
+   "I want to learn how to surf."
+  ],
+  "lie": 1
+ },
+ "prev": "cont-r-are-b",
+ "next": "a-ar-b",
+ "nextStory": null,
+ "letterOpts": [
+  "ear",
+  "er",
+  "ur"
+ ],
+ "guide": {
+  "nonwords": [
+   "frear",
+   "glear",
+   "zearn"
+  ],
+  "dictWords": [
+   "learn",
+   "pearl",
+   "early"
+  ],
+  "dictSentence": "I learn to search early.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/l/ /er/ /n/ → learn",
+   "/p/ /er/ /l/ → pearl",
+   "/s/ /er/ /ch/ → search"
+  ],
+  "mouth": "lips relaxed, tongue pulled back a little: er",
+  "keyword": "learn",
+  "common": "Reading ear words with the air sound, like in bear (learn said like \"lair\"). In today's words, ear says er. Say the e, a and r together as one sound.",
+  "endResult": [
+   "read and spell the 5 ear words (search, learn, early, pearl, heard)",
+   "find ear in any decodable reader",
+   "tell ear says air from ear says er (pear/pearl)",
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:search",
+     "wordlab:learn",
+     "wordlab:early"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the er sound and the keyword learn",
+     "Child finds ear words and says the letters e, a and r work together to say er",
+     "Done the 6 small steps on search, learn and early"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (pearl and heard are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:pearl",
+     "wordlab:heard",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 5 words done with the 6 small steps",
+     "Child can tell pear from pearl by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ear words and you highlight them. (From Level 2 up. Level 1 prints the ear in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 5 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:heard",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "earth",
+   "earn",
+   "frear",
+   "glear"
+  ]
+ },
+ "recapText": "We spell the <b>er</b> sound with <b>ear</b>, like in l<b>ear</b>n. Tap me to hear it!",
+ "title": "Cont-R = EAR (er sound)",
+ "warm": [
+  "dare",
+  "stare",
+  "glare",
+  "share",
+  "care",
+  "scare"
+ ],
+ "warmNote": "are words from the lesson before",
+ "wotd": "learn",
+ "purpose": {
+  "mission": "Learn a new way to spell the er sound!",
+  "hands": "Today you will learn the secret of ear when it says er.",
+  "cards": [
+   [
+    "🔍",
+    "It is hiding in words you use all the time: <b>search</b>, <b>learn</b> and <b>early</b>!"
+   ],
+   [
+    "📚",
+    "You can spell <b>learn</b> in your school notes and on your goal charts."
+   ],
+   [
+    "🦪",
+    "You can read <b>pearl</b> in stories about the sea and treasure."
+   ],
+   [
+    "👂",
+    "You can write <b>heard</b> in your own stories to tell what you heard."
+   ]
+  ]
+ },
+ "emoji": {
+  "air": "💨",
+  "apple": "🍎",
+  "ball": "⚽",
+  "bear": "🐻",
+  "care": "🤗",
+  "chair": "🪑",
+  "cheer": "📣",
+  "cheese": "🧀",
+  "dare": "🎯",
+  "fish": "🐟",
+  "fork": "🍴",
+  "glare": "🌞",
+  "hair": "💇",
+  "pear": "🍐",
+  "scare": "😱",
+  "share": "🤝",
+  "stare": "👀",
+  "steer": "🚗",
+  "sun": "☀️",
+  "swear": "🤞",
+  "tear": "📄",
+  "wear": "👕",
+  "search": "🔍",
+  "learn": "📚",
+  "early": "🌅",
+  "pearl": "🦪",
+  "heard": "👂",
+  "earth": "🌍",
+  "earn": "💰",
+  "earlier": "⏰",
+  "searched": "🔍",
+  "rehearse": "🎭",
+  "near": "📍",
+  "hear": "👂",
+  "coin": "🪙",
+  "earthworm": "🪱",
+  "necklace": "📿"
+ },
+ "contrastTitle": null,
+ "graphemes": [
+  "ear"
+ ]
+}

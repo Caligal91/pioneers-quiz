@@ -1,0 +1,495 @@
+{
+ "id": "long-e-ee-b",
+ "sound": "long e",
+ "letter": "e",
+ "big": "ee",
+ "pure": "g-long-e.mp3",
+ "akey": "longe",
+ "split": false,
+ "words": [
+  "seed",
+  "screen",
+  "feet",
+  "teeth",
+  "sweet",
+  "creek"
+ ],
+ "sentences": [
+  "We planted a seed in the garden.",
+  "I watched a movie on the big screen.",
+  "My feet are wet after the rain.",
+  "I brush my teeth every morning and night.",
+  "The apple was sweet and juicy.",
+  "We walked along the creek and saw a frog."
+ ],
+ "example": "feet",
+ "exampleHtml": "f<b>ee</b>t",
+ "hunt": {
+  "yes": [
+   "seed",
+   "screen",
+   "feet",
+   "teeth",
+   "sweet",
+   "creek",
+   "tree",
+   "green",
+   "sheep",
+   "deep"
+  ],
+  "no": {
+   "bed": "short e",
+   "pen": "short e",
+   "cat": "short a",
+   "pig": "short i",
+   "dog": "short o",
+   "cup": "short u",
+   "bus": "short u",
+   "hat": "short a"
+  },
+  "graphemes": [
+   "ee"
+  ]
+ },
+ "homehunt": [
+  "tree",
+  "seed",
+  "screen",
+  "green leaf",
+  "bee"
+ ],
+ "learnt": [
+  "the long e sound",
+  "two e letters work together to say the long e: ee",
+  "seed, screen, feet, teeth, sweet, creek",
+  "short e or long e? (fed → feed)"
+ ],
+ "contrast": {
+  "a": "e",
+  "b": "ee",
+  "aLabel": "e",
+  "bLabel": "ee",
+  "aName": "short e",
+  "bName": "long e",
+  "split": false,
+  "aSound": "../vowels/g-short-e.mp3",
+  "bSound": "../vowels/g-long-e.mp3",
+  "amouth": "mouth a little open, like a small smile: eh",
+  "bmouth": "a wide smile, like saying cheese: eee",
+  "note": "Tap a word to hear it. Adding a second e changes the whole word!",
+  "pairs": [
+   [
+    "fed",
+    "feed"
+   ],
+   [
+    "met",
+    "meet"
+   ],
+   [
+    "ten",
+    "teen"
+   ],
+   [
+    "fell",
+    "feel"
+   ]
+  ],
+  "listen": [
+   "fed",
+   "feed",
+   "met",
+   "meet",
+   "ten",
+   "teen",
+   "fell",
+   "feel"
+  ],
+  "read": [
+   [
+    "step",
+    "steep"
+   ],
+   [
+    "fell",
+    "feel"
+   ],
+   [
+    "met",
+    "meet"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the creek…",
+   "stem": "I'm going to the creek and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the creek and I'm taking some sweets.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "sweet",
+     "say": "some sweets"
+    },
+    {
+     "w": "cup",
+     "say": "a cup"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "jug",
+     "say": "a jug"
+    },
+    {
+     "w": "pot",
+     "say": "a pot"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🌱",
+     "What would you like to grow from a seed?"
+    ],
+    [
+     "🌱",
+     "What does a seed need to grow?"
+    ],
+    [
+     "🌱",
+     "Have you ever planted a seed? What happened?"
+    ]
+   ],
+   [
+    [
+     "📺",
+     "What is your favourite thing to watch on a screen?"
+    ],
+    [
+     "📺",
+     "What else could you do instead of looking at a screen?"
+    ],
+    [
+     "📺",
+     "Do you like big screens or small screens? Why?"
+    ]
+   ],
+   [
+    [
+     "🦶",
+     "What do you like to do in bare feet?"
+    ],
+    [
+     "🦶",
+     "What shoes do you wear on your feet?"
+    ],
+    [
+     "🦶",
+     "Can you wiggle your toes? Show me!"
+    ]
+   ],
+   [
+    [
+     "🦷",
+     "How many times do you brush your teeth each day?"
+    ],
+    [
+     "🦷",
+     "What foods are good for your teeth?"
+    ],
+    [
+     "🦷",
+     "What do you think a dentist does?"
+    ]
+   ],
+   [
+    [
+     "🍬",
+     "What is your favourite sweet treat?"
+    ],
+    [
+     "🍬",
+     "What is the sweetest thing you have eaten?"
+    ],
+    [
+     "🍬",
+     "Do you like sweet food or salty food more?"
+    ]
+   ],
+   [
+    [
+     "🏞️",
+     "What might you see near a creek?"
+    ],
+    [
+     "🏞️",
+     "What would you do if you found a creek?"
+    ],
+    [
+     "🏞️",
+     "Would you like to splash in a creek? Why?"
+    ]
+   ],
+   [
+    [
+     "🌳",
+     "What is the tallest tree you have seen?"
+    ],
+    [
+     "🌳",
+     "Would you like a tree house? What would it have?"
+    ],
+    [
+     "🌳",
+     "What animals live in trees?"
+    ]
+   ],
+   [
+    [
+     "🐝",
+     "What do bees make?"
+    ],
+    [
+     "🐝",
+     "Have you ever seen a bee on a flower?"
+    ],
+    [
+     "🐝",
+     "Why do you think a bee likes flowers?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I brush my teeth every morning.",
+   "My feet are so big they are the size of a surfboard!",
+   "I once planted a seed that grew into a plant."
+  ],
+  "lie": 1
+ },
+ "prev": "long-u-ew-b",
+ "next": "long-e-ea-b",
+ "nextStory": null,
+ "letterOpts": [
+  "ee",
+  "ea",
+  "y"
+ ],
+ "guide": {
+  "nonwords": [
+   "zeep",
+   "veet",
+   "bleen"
+  ],
+  "dictWords": [
+   "feet",
+   "seed",
+   "teeth"
+  ],
+  "dictSentence": "My feet are by the seed.",
+  "tricky": [
+   "said",
+   "they",
+   "you"
+  ],
+  "pa": [
+   "/f/ /ee/ /t/ → feet",
+   "/s/ /ee/ /d/ → seed",
+   "/t/ /ee/ /th/ → teeth"
+  ],
+  "mouth": "a wide smile, like saying cheese: eee",
+  "keyword": "feet",
+  "common": "Reading ee words as short e (fed for feed), or spelling the long e with just one e (fet for feet). Point to the two letters: the two e's work together to say the long e.",
+  "endResult": [
+   "read and spell the 6 long e words (seed, screen, feet, teeth, sweet, creek)",
+   "find ee in any decodable reader",
+   "tell short e from long e (fed/feed)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:seed",
+     "wordlab:screen",
+     "wordlab:feet"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long e sound and the keyword feet",
+     "Child finds ee words and says the two e letters work together to say the long e",
+     "Done the 6 small steps on seed, screen and feet"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (teeth, sweet and creek are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:teeth",
+     "wordlab:sweet",
+     "wordlab:creek",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell fed from feed by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ee words and you highlight them. (From Level 2 up. Level 1 prints the ee in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:sweet",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "tree",
+   "green",
+   "zeep",
+   "veet"
+  ]
+ },
+ "recapText": "We spell the <b>long e</b> sound with <b>ee</b>, like in f<b>ee</b>t. Tap me to hear it!",
+ "title": "Long e (ee)",
+ "warm": [
+  "drew",
+  "grew",
+  "blew",
+  "chew",
+  "flew",
+  "new"
+ ],
+ "warmNote": "ew words from the lesson before",
+ "wotd": "sweet",
+ "purpose": {
+  "mission": "Learn a new way to spell the long e!",
+  "hands": "Today you will learn the secret of ee.",
+  "cards": [
+   [
+    "🌳",
+    "It is hiding in words you see every day: <b>tree</b>, <b>feet</b> and <b>green</b>!"
+   ],
+   [
+    "🌱",
+    "You can spell <b>seed</b> and <b>creek</b> in your garden and nature stories."
+   ],
+   [
+    "🦷",
+    "You can write about your <b>teeth</b> and <b>feet</b> in health and body lessons."
+   ],
+   [
+    "🍬",
+    "You can read <b>sweet</b> and <b>screen</b> on signs, menus and games with no help."
+   ]
+  ]
+ },
+ "emoji": {
+  "seed": "🌱",
+  "screen": "📺",
+  "feet": "🦶",
+  "teeth": "🦷",
+  "sweet": "🍬",
+  "creek": "🏞️",
+  "green": "💚",
+  "sheep": "🐑",
+  "bee": "🐝",
+  "pen": "🖊️",
+  "book": "📓",
+  "jug": "🫗",
+  "deep": "🌊"
+ },
+ "contrastTitle": null
+}

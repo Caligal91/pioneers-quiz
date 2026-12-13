@@ -1,0 +1,528 @@
+{
+ "id": "es-s-plurals-b",
+ "title": "Plurals (s and es)",
+ "sound": "plural s and es",
+ "letter": "",
+ "big": "s / es",
+ "pure": "../word/audio/desks.mp3",
+ "akey": "pluralsandes",
+ "split": false,
+ "words": [
+  "desk",
+  "desks",
+  "dress",
+  "dresses",
+  "kitten",
+  "kittens",
+  "lunch",
+  "lunches",
+  "map",
+  "maps"
+ ],
+ "sentences": [
+  "I put my book on the desk.",
+  "The desks in our class are blue.",
+  "She wore a red dress to the party.",
+  "The shop has lots of pretty dresses.",
+  "The kitten drank some warm milk.",
+  "Three kittens slept in a basket.",
+  "I ate my lunch under a tree.",
+  "We pack our lunches in the morning.",
+  "Dad looked at the map to find the beach.",
+  "We drew maps of our school."
+ ],
+ "example": "dresses",
+ "exampleHtml": "dress<b>es</b>",
+ "graphemes": [
+  "s",
+  "es"
+ ],
+ "hunt": {
+  "yes": [
+   "desks",
+   "dresses",
+   "lunches",
+   "maps",
+   "kittens",
+   "boxes",
+   "churches",
+   "cats",
+   "wishes",
+   "buses"
+  ],
+  "no": {
+   "bus": "just one",
+   "glass": "just one",
+   "dress": "just one",
+   "this": "just one",
+   "yes": "just one",
+   "gas": "just one",
+   "cat": "just one",
+   "dog": "just one"
+  },
+  "graphemes": [
+   "s",
+   "es"
+  ]
+ },
+ "homehunt": [
+  "pencils",
+  "boxes",
+  "dishes",
+  "glasses",
+  "socks"
+ ],
+ "learnt": [
+  "a plural means more than one",
+  "add s to most words: desk → desks",
+  "add es to words ending in ss, ch, sh, x or z: dress → dresses",
+  "desks, dresses, kittens, lunches, maps"
+ ],
+ "contrast": {
+  "a": "s",
+  "b": "es",
+  "aLabel": "s",
+  "bLabel": "es",
+  "aName": "add s",
+  "bName": "add es",
+  "split": false,
+  "aSound": "../word/audio/desks.mp3",
+  "bSound": "../word/audio/dresses.mp3",
+  "amouth": "s makes a quick hiss on the end: desks, maps",
+  "bmouth": "es adds an extra beat, said like iz: dress-iz, lunch-iz",
+  "note": "Tap a word to hear it. Most words just add s. Words ending in ss, ch, sh, x or z add es, so you can hear an extra beat: dress → dresses.",
+  "pairs": [
+   [
+    "desks",
+    "dresses"
+   ],
+   [
+    "maps",
+    "lunches"
+   ],
+   [
+    "kittens",
+    "boxes"
+   ],
+   [
+    "cats",
+    "churches"
+   ]
+  ],
+  "listen": [
+   "desks",
+   "dresses",
+   "maps",
+   "lunches",
+   "kittens",
+   "boxes",
+   "cats",
+   "churches"
+  ],
+  "read": [
+   [
+    "desks",
+    "dresses"
+   ],
+   [
+    "kittens",
+    "boxes"
+   ],
+   [
+    "cats",
+    "churches"
+   ]
+  ],
+  "hlA": "s$",
+  "hlB": "es$",
+  "bset": [
+   "dresses",
+   "lunches",
+   "boxes",
+   "churches"
+  ],
+  "lq": "Listen to the word. Does it end in s or es? Listen for an extra beat!",
+  "rq": "Which plural word ends in es?",
+  "wrongListen": "Listen again… is there an extra beat at the end? 👂",
+  "wrongRead": "Look at the end of the word before the plural. Does it end in ss, ch, sh or x? Then it needs es."
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a trip…",
+   "stem": "I'm going on a trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a trip and I'm taking a hat.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "map",
+     "say": "a map"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "cup",
+     "say": "a cup"
+    },
+    {
+     "w": "pen",
+     "say": "a pen"
+    },
+    {
+     "w": "box",
+     "say": "a box"
+    },
+    {
+     "w": "kitten",
+     "say": "a kitten"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🪑",
+     "Where is the best place in your classroom to sit?"
+    ],
+    [
+     "🪑",
+     "What do you keep in your desk?"
+    ],
+    [
+     "🪑",
+     "What would your dream desk look like?"
+    ]
+   ],
+   [
+    [
+     "👗",
+     "What do you like to wear to a party?"
+    ],
+    [
+     "👗",
+     "What is your favourite colour of clothes?"
+    ],
+    [
+     "👗",
+     "What would you wear to a fancy dinner?"
+    ]
+   ],
+   [
+    [
+     "🐱",
+     "What would you name a kitten?"
+    ],
+    [
+     "🐱",
+     "What do kittens like to play with?"
+    ],
+    [
+     "🐱",
+     "Do you like cats or dogs best? Why?"
+    ]
+   ],
+   [
+    [
+     "🥪",
+     "What is in your lunch today?"
+    ],
+    [
+     "🥪",
+     "What is your favourite lunch to eat?"
+    ],
+    [
+     "🥪",
+     "What would you put in a picnic lunch?"
+    ]
+   ],
+   [
+    [
+     "🗺️",
+     "Where would you go if you had a map to a treasure?"
+    ],
+    [
+     "🗺️",
+     "What would you draw on a map of your street?"
+    ],
+    [
+     "🗺️",
+     "Have you ever been lost? What did you do?"
+    ]
+   ],
+   [
+    [
+     "📦",
+     "What is the biggest box you have seen?"
+    ],
+    [
+     "📦",
+     "What would you make with an empty box?"
+    ],
+    [
+     "📦",
+     "What would you hide in a box?"
+    ]
+   ],
+   [
+    [
+     "⛪",
+     "What is the tallest building you have seen?"
+    ],
+    [
+     "⛪",
+     "What buildings are near your home?"
+    ],
+    [
+     "⛪",
+     "What building would you like to visit?"
+    ]
+   ],
+   [
+    [
+     "🌠",
+     "What is your best wish?"
+    ],
+    [
+     "🌠",
+     "If you had three wishes, what would they be?"
+    ],
+    [
+     "🌠",
+     "When do people make wishes?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I have a desk at home with lots of pens on it.",
+   "I once ate fifty lunches in one day!",
+   "I like looking at maps."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "s",
+  "es",
+  "z"
+ ],
+ "guide": {
+  "nonwords": [
+   "zobs",
+   "glunches",
+   "frosses"
+  ],
+  "dictWords": [
+   "desks",
+   "dresses",
+   "lunches"
+  ],
+  "dictSentence": "The kittens ate the lunches.",
+  "tricky": [
+   "are",
+   "were",
+   "some"
+  ],
+  "pa": [
+   "/d/ /e/ /sk/ /s/ → desks",
+   "/dr/ /e/ /ss/ /iz/ → dresses",
+   "/l/ /u/ /n/ /ch/ /iz/ → lunches"
+  ],
+  "mouth": "the es at the end says iz: say dress-iz and lunch-iz and listen for the extra beat",
+  "keyword": "dresses",
+  "common": "Adding just s to words that end in ss, ch, sh or x (dresss, lunchs). Say the plural out loud: can you hear an extra beat? Then add es.",
+  "endResult": [
+   "read and spell the 10 plural words (desk, desks, dress, dresses, kitten, kittens, lunch, lunches, map, maps)",
+   "find s and es plurals in any decodable reader",
+   "tell s from es by listening for the extra beat (maps / lunches)",
+   "All 10 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:desk",
+     "wordlab:desks",
+     "wordlab:dress"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says what the new spelling does and the keyword plural s and es and the keyword dresses",
+     "Child says we add s to most words and es to words ending in ss, ch, sh, x or z",
+     "Done the 6 small steps on desk, desks, dress"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (dresses, kitten, kittens, lunch are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:dresses",
+     "wordlab:kitten",
+     "wordlab:kittens",
+     "wordlab:lunch",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 10 words done with the 6 small steps",
+     "Child can tell s from es by ear (maps / lunches)",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the s and es plurals and you highlight them. (From Level 2 up. Level 1 prints them in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 10 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 10 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:lunches",
+     "wordlab:map",
+     "wordlab:maps",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 10 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "boxes",
+   "churches",
+   "zobs",
+   "glunches"
+  ]
+ },
+ "recapText": "We add <b>s</b> to most words to mean more than one: desk → desk<b>s</b>. Words ending in ss, ch, sh, x or z add <b>es</b>: dress → dress<b>es</b>. Tap me to hear it!",
+ "warm": [
+  "cat",
+  "dog",
+  "box",
+  "pen",
+  "book",
+  "bag"
+ ],
+ "warmNote": "singular words you already know",
+ "wotd": "lunches",
+ "purpose": {
+  "mission": "Learn how to spell more than one!",
+  "hands": "Today you will learn when to add s and when to add es.",
+  "cards": [
+   [
+    "🏫",
+    "You can write about your classroom: <b>desks</b> and <b>maps</b> on the wall."
+   ],
+   [
+    "👗",
+    "You can tell how many clothes you packed: two <b>dresses</b>."
+   ],
+   [
+    "🥪",
+    "You can write what you pack: <b>lunches</b> for the whole class."
+   ],
+   [
+    "🐱",
+    "You can tell a story about <b>kittens</b>: one kitten, then lots of kittens."
+   ]
+  ]
+ },
+ "emoji": {
+  "desk": "🪑",
+  "desks": "🪑🪑",
+  "dresses": "👗👗",
+  "kittens": "🐱🐱",
+  "lunch": "🥪",
+  "lunches": "🥪🥪",
+  "maps": "🗺️🗺️",
+  "boxes": "📦📦",
+  "churches": "⛪",
+  "cats": "🐱🐱",
+  "wishes": "🌠",
+  "buses": "🚌🚌",
+  "glass": "🥛",
+  "this": "👉",
+  "yes": "✅",
+  "gas": "⛽",
+  "cat": "🐱",
+  "dog": "🐶"
+ },
+ "contrastTitle": null
+}

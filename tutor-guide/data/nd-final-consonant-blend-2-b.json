@@ -1,0 +1,519 @@
+{
+ "id": "nd-final-consonant-blend-2-b",
+ "sound": "nd",
+ "letter": "",
+ "big": "nd",
+ "pure": "../word/audio/send.mp3",
+ "akey": "nd",
+ "split": false,
+ "words": [
+  "lend",
+  "stand",
+  "hand",
+  "bend",
+  "send",
+  "pond",
+  "spend"
+ ],
+ "sentences": [
+  "Can you lend me a pencil, please?",
+  "Please stand in a line at the door.",
+  "Put up your hand if you know the answer.",
+  "I can bend down and touch my toes.",
+  "I will send a card to my nan.",
+  "We saw a frog in the pond.",
+  "I will spend my pocket money on a book."
+ ],
+ "example": "hand",
+ "exampleHtml": "ha<b>nd</b>",
+ "hunt": {
+  "yes": [
+   "lend",
+   "stand",
+   "hand",
+   "bend",
+   "send",
+   "pond",
+   "spend",
+   "band",
+   "sand",
+   "land"
+  ],
+  "no": {
+   "cat": "short a: no nd",
+   "pig": "short i: no nd",
+   "bed": "short e: no nd",
+   "bus": "short u: no nd",
+   "tent": "nt",
+   "ring": "ng",
+   "bunk": "nk",
+   "stamp": "mp"
+  },
+  "graphemes": [
+   "nd"
+  ]
+ },
+ "homehunt": [
+  "hand",
+  "sand",
+  "wind",
+  "sandwich",
+  "pond"
+ ],
+ "learnt": [
+  "the end sound nd",
+  "the letters n and d work together at the end of a word: nd",
+  "lend, stand, hand, bend, send, pond, spend",
+  "nt or nd? (sent → send)"
+ ],
+ "contrast": {
+  "a": "nt",
+  "b": "nd",
+  "aLabel": "nt",
+  "bLabel": "nd",
+  "aName": "nt",
+  "bName": "nd",
+  "hlA": "nt",
+  "hlB": "nd",
+  "bset": [
+   "send",
+   "bend",
+   "lend",
+   "pond",
+   "spend",
+   "hand"
+  ],
+  "aSound": "../word/audio/sent.mp3",
+  "bSound": "../word/audio/send.mp3",
+  "amouth": "tongue taps behind your top teeth and a quick puff of air comes out: nt",
+  "bmouth": "tongue taps in the same place but your voice stays on: nd",
+  "note": "Tap a word to hear it. t is a quick puff of air. d keeps your voice switched on!",
+  "lq": "Listen to the word. Does it end in nt or nd?",
+  "rq": "Which word ends in nd?",
+  "wrongListen": "Listen again… is your voice on at the end, or a quick puff? 👂",
+  "wrongRead": "Look at the last letters. Is it nt or nd?",
+  "pairs": [
+   [
+    "sent",
+    "send"
+   ],
+   [
+    "bent",
+    "bend"
+   ],
+   [
+    "lent",
+    "lend"
+   ],
+   [
+    "spent",
+    "spend"
+   ]
+  ],
+  "listen": [
+   "sent",
+   "send",
+   "bent",
+   "bend",
+   "lent",
+   "lend",
+   "spent",
+   "spend"
+  ],
+  "read": [
+   [
+    "hunt",
+    "hand"
+   ],
+   [
+    "meant",
+    "mend"
+   ],
+   [
+    "sent",
+    "send"
+   ]
+  ],
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the pond…",
+   "stem": "I'm going to the pond and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the pond and I'm taking a sandwich.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "sandwich",
+     "say": "a sandwich"
+    },
+    {
+     "w": "bucket",
+     "say": "a bucket"
+    },
+    {
+     "w": "net",
+     "say": "a net"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "frog",
+     "say": "a toy frog"
+    },
+    {
+     "w": "duck",
+     "say": "a toy duck"
+    },
+    {
+     "w": "boat",
+     "say": "a boat"
+    },
+    {
+     "w": "umbrella",
+     "say": "an umbrella"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "✋",
+     "What can you do with your hands?"
+    ],
+    [
+     "✋",
+     "What do you use your hands for every day?"
+    ],
+    [
+     "✋",
+     "If you had a third hand, what would you do with it?"
+    ]
+   ],
+   [
+    [
+     "🏞️",
+     "What animals might you see at a pond?"
+    ],
+    [
+     "🏞️",
+     "Would you like to swim in a pond? Why or why not?"
+    ],
+    [
+     "🏞️",
+     "What would you take to a pond for a picnic?"
+    ]
+   ],
+   [
+    [
+     "🙇",
+     "Can you bend and touch your toes? Show me!"
+    ],
+    [
+     "🙇",
+     "What can bend, like a straw or a tree branch?"
+    ],
+    [
+     "🙇",
+     "What is something that can not bend?"
+    ]
+   ],
+   [
+    [
+     "📨",
+     "Who would you like to send a letter to?"
+    ],
+    [
+     "📨",
+     "What would you send in a parcel to a friend?"
+    ],
+    [
+     "📨",
+     "What would you write in a card to send to someone?"
+    ]
+   ],
+   [
+    [
+     "🧍",
+     "Can you stand on one leg? For how long?"
+    ],
+    [
+     "🧍",
+     "When do you have to stand in a line?"
+    ],
+    [
+     "🧍",
+     "What is the best place to stand to watch a parade?"
+    ]
+   ],
+   [
+    [
+     "💰",
+     "What would you spend ten dollars on?"
+    ],
+    [
+     "💰",
+     "What do you like to spend your time on after school?"
+    ],
+    [
+     "💰",
+     "Would you rather spend or save? Why?"
+    ]
+   ],
+   [
+    [
+     "🤝",
+     "What would you lend to a friend?"
+    ],
+    [
+     "🤝",
+     "Is there something you would not lend? Why?"
+    ],
+    [
+     "🤝",
+     "Has a friend ever lent you something?"
+    ]
+   ],
+   [
+    [
+     "🏖️",
+     "What can you build with sand at the beach?"
+    ],
+    [
+     "🏖️",
+     "What do you find in the sand at the beach?"
+    ],
+    [
+     "🏖️",
+     "Do you like the feel of sand on your feet?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to spend my pocket money on books.",
+   "I have a pond in my garden where a crocodile lives!",
+   "I can bend down and touch my toes."
+  ],
+  "lie": 1
+ },
+ "prev": "nk-final-consonant-blend-1-b",
+ "next": "ng-final-consonant-blend-3-b",
+ "nextStory": null,
+ "letterOpts": [
+  "nd",
+  "nt",
+  "ng"
+ ],
+ "guide": {
+  "nonwords": [
+   "glond",
+   "vund",
+   "plend"
+  ],
+  "dictWords": [
+   "lend",
+   "hand",
+   "pond"
+  ],
+  "dictSentence": "I can bend down to touch the pond.",
+  "tricky": [
+   "said",
+   "they",
+   "friend"
+  ],
+  "pa": [
+   "/h/ /a/ /nd/ → hand",
+   "/s/ /e/ /nd/ → send",
+   "/p/ /o/ /nd/ → pond"
+  ],
+  "mouth": "tongue taps behind your top teeth and your voice stays on: nd",
+  "keyword": "hand",
+  "common": "Leaving the d off (han for hand), or spelling the end as nt (sent for send). Tap it out slowly: h-a-nd, and keep your voice on for the d.",
+  "endResult": [
+   "read and spell the 7 nd words (lend, stand, hand, bend, send, pond, spend)",
+   "find nd in any decodable reader",
+   "tell nt from nd (sent/send)",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:lend",
+     "wordlab:stand",
+     "wordlab:hand"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the nd sound and the keyword hand",
+     "Child finds nd words and says the letters n and d work together at the end to say nd",
+     "Done the 6 small steps on lend, stand and hand"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (bend, send and pond are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:bend",
+     "wordlab:send",
+     "wordlab:pond",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can tell sent from send by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the nd words and you highlight them. (From Level 2 up. Level 1 prints the nd in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:spend",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "band",
+   "sand",
+   "glond",
+   "vund"
+  ]
+ },
+ "recapText": "We spell the end sound <b>nd</b> with the letters <b>n</b> and <b>d</b>, like in ha<b>nd</b> and se<b>nd</b>. Tap me to hear it!",
+ "title": "ND (final blend)",
+ "warm": [
+  "sink",
+  "pink",
+  "junk",
+  "think",
+  "chunk",
+  "blink"
+ ],
+ "warmNote": "nk words from the lesson before",
+ "wotd": "spend",
+ "purpose": {
+  "mission": "Learn how to spell the end sound nd!",
+  "hands": "Today you will learn the secret of nd.",
+  "cards": [
+   [
+    "✋",
+    "You can write about your body and spell <b>hand</b> right in your stories."
+   ],
+   [
+    "💌",
+    "You can write a note to <b>send</b> to a friend and spell every word."
+   ],
+   [
+    "🐸",
+    "You can read about animals that live by a <b>pond</b> in nature books."
+   ],
+   [
+    "💰",
+    "You can write about how you <b>spend</b> your pocket money, or <b>lend</b> a toy to a friend."
+   ]
+  ]
+ },
+ "emoji": {
+  "bend": "🙇",
+  "blink": "👁️",
+  "chunk": "🧀",
+  "hunt": "🔍",
+  "junk": "🗑️",
+  "land": "🏞️",
+  "lend": "🤝",
+  "lent": "🤲",
+  "meant": "💭",
+  "mend": "🧵",
+  "pink": "🩷",
+  "pond": "🏞️",
+  "ring": "💍",
+  "sent": "📬",
+  "sink": "🚰",
+  "spend": "💰",
+  "spent": "💸",
+  "stand": "🧍",
+  "think": "💭"
+ },
+ "contrastTitle": null,
+ "graphemes": [
+  "nd"
+ ]
+}

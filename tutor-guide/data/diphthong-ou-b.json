@@ -1,0 +1,503 @@
+{
+ "id": "diphthong-ou-b",
+ "sound": "ou",
+ "letter": "",
+ "big": "ou",
+ "pure": "../word/audio/cloud.mp3",
+ "akey": "ou",
+ "split": false,
+ "words": [
+  "couch",
+  "cloud",
+  "round",
+  "mouth",
+  "house"
+ ],
+ "sentences": [
+  "We all sat on the couch to watch a movie.",
+  "A big white cloud floated across the sky.",
+  "A ball is round, and so is the moon.",
+  "Open your mouth wide when you brush your teeth.",
+  "Our house has a red door and a big yard."
+ ],
+ "example": "cloud",
+ "exampleHtml": "cl<b>ou</b>d",
+ "hunt": {
+  "yes": [
+   "couch",
+   "cloud",
+   "round",
+   "mouth",
+   "house",
+   "mouse",
+   "out",
+   "shout",
+   "sound",
+   "loud"
+  ],
+  "no": {
+   "boat": "long o",
+   "moon": "long oo",
+   "bird": "ir",
+   "cat": "short a",
+   "dog": "short o",
+   "fish": "short i",
+   "sun": "short u",
+   "bed": "short e"
+  }
+ },
+ "graphemes": [
+  "ou"
+ ],
+ "homehunt": [
+  "couch",
+  "round plate",
+  "cloud",
+  "toy mouse",
+  "blouse"
+ ],
+ "learnt": [
+  "the ow sound, like in house",
+  "the letters o and u work together to say the ow sound: ou",
+  "couch, cloud, round, mouth, house",
+  "short o or the ow sound? (rod → round)"
+ ],
+ "contrast": {
+  "a": "o",
+  "b": "ou",
+  "aLabel": "o",
+  "bLabel": "ou",
+  "aName": "short o",
+  "bName": "ou",
+  "split": false,
+  "aSound": "../vowels/g-short-o.mp3",
+  "bSound": "../word/audio/cloud.mp3",
+  "amouth": "mouth open a little, lips relaxed: o, like in pot",
+  "bmouth": "mouth opens wide, then the lips close into a circle: ow, like when you say ouch!",
+  "note": "Tap a word to hear it. The letters o and u together say the ow sound. It changes the whole word!",
+  "pairs": [
+   [
+    "pond",
+    "pound"
+   ],
+   [
+    "rod",
+    "round"
+   ],
+   [
+    "lot",
+    "loud"
+   ],
+   [
+    "cod",
+    "cloud"
+   ]
+  ],
+  "listen": [
+   "pond",
+   "pound",
+   "rod",
+   "round",
+   "lot",
+   "loud",
+   "cod",
+   "cloud"
+  ],
+  "read": [
+   [
+    "hot",
+    "house"
+   ],
+   [
+    "sock",
+    "couch"
+   ],
+   [
+    "box",
+    "mouse"
+   ]
+  ],
+  "hlA": "o",
+  "hlB": "ou",
+  "bset": [
+   "pound",
+   "round",
+   "loud",
+   "cloud"
+  ],
+  "lq": "Listen to the word. Which sound do you hear?",
+  "rq": "Which word has the ow sound, like in house?",
+  "wrongListen": "Listen again… is it the short o or the ow sound? 👂",
+  "wrongRead": "Look at the middle letters. Is it o on its own, or o and u together?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm moving to a new house…",
+   "stem": "I'm moving to a new house and I'm taking",
+   "tip": "Tutor starts: \"I'm moving to a new house and I'm taking a couch.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "couch",
+     "say": "a couch"
+    },
+    {
+     "w": "mouse",
+     "say": "a toy mouse"
+    },
+    {
+     "w": "blouse",
+     "say": "a blouse"
+    },
+    {
+     "w": "pouch",
+     "say": "a pouch"
+    },
+    {
+     "w": "cloud",
+     "say": "a cloud pillow"
+    },
+    {
+     "w": "house",
+     "say": "a doll house"
+    },
+    {
+     "w": "trout",
+     "say": "a toy trout"
+    },
+    {
+     "w": "ball",
+     "say": "a round ball"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🛋️",
+     "Who sits with you on the couch at home?"
+    ],
+    [
+     "🛋️",
+     "What do you like to do on the couch?"
+    ],
+    [
+     "🛋️",
+     "What is the comfiest place in your house?"
+    ]
+   ],
+   [
+    [
+     "☁️",
+     "What shape can you see in the clouds?"
+    ],
+    [
+     "☁️",
+     "If you could sit on a cloud, where would you go?"
+    ],
+    [
+     "☁️",
+     "Do you like a sunny sky or a cloudy sky? Why?"
+    ]
+   ],
+   [
+    [
+     "⚪",
+     "What is your favourite round thing?"
+    ],
+    [
+     "⚪",
+     "What round food do you like to eat?"
+    ],
+    [
+     "⚪",
+     "Which sports use a round ball?"
+    ]
+   ],
+   [
+    [
+     "👄",
+     "What is your favourite food to put in your mouth?"
+    ],
+    [
+     "👄",
+     "What makes your mouth smile?"
+    ],
+    [
+     "👄",
+     "Why do we brush our teeth every day?"
+    ]
+   ],
+   [
+    [
+     "🏠",
+     "What is the best part of your house?"
+    ],
+    [
+     "🏠",
+     "If you could add a room to your house, what would it be?"
+    ],
+    [
+     "🏠",
+     "What do you see out of your window at home?"
+    ]
+   ],
+   [
+    [
+     "🐭",
+     "If you had a pet mouse, what would you call it?"
+    ],
+    [
+     "🐭",
+     "What do you think a mouse likes to eat?"
+    ],
+    [
+     "🐭",
+     "Would you like to be as small as a mouse? Why?"
+    ]
+   ],
+   [
+    [
+     "🔊",
+     "What is the loudest sound you have heard?"
+    ],
+    [
+     "🔊",
+     "When is it good to be loud?"
+    ],
+    [
+     "🔊",
+     "When is it good to be quiet?"
+    ]
+   ],
+   [
+    [
+     "📣",
+     "What would you shout at a footy game?"
+    ],
+    [
+     "📣",
+     "When is it fun to shout with your friends?"
+    ],
+    [
+     "📣",
+     "What do you do if you hear someone shout your name?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once saw a cloud shaped like a dragon.",
+   "My house has a couch as big as a football field!",
+   "I love sitting on the couch with my family."
+  ],
+  "lie": 1
+ },
+ "prev": "diphthong-ow-b",
+ "next": "diphthong-aw-b",
+ "nextStory": null,
+ "letterOpts": [
+  "ou",
+  "ow",
+  "oa"
+ ],
+ "guide": {
+  "nonwords": [
+   "blout",
+   "frouch",
+   "moud"
+  ],
+  "dictWords": [
+   "couch",
+   "cloud",
+   "house"
+  ],
+  "dictSentence": "A cloud floated over the house.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/k/ /ow/ /ch/ → couch",
+   "/k/ /l/ /ow/ /d/ → cloud",
+   "/h/ /ow/ /s/ → house"
+  ],
+  "mouth": "mouth opens wide, then the lips close into a circle: ow, like when you say ouch!",
+  "keyword": "cloud",
+  "common": "Reading ou as a short o, so couch sounds like \"cotch\". Point to the two letters: o and u work together as a team to say the ow sound.",
+  "endResult": [
+   "read and spell the 5 ou words (couch, cloud, round, mouth, house)",
+   "find ou in any decodable reader",
+   "tell short o from the ow sound (rod/round)",
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:couch",
+     "wordlab:cloud",
+     "wordlab:round"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the ou sound and the keyword cloud",
+     "Child finds ou words and says the letters o and u work together to say ou",
+     "Done the 6 small steps on couch, cloud and round"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (mouth and house are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:mouth",
+     "wordlab:house",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 5 words done with the 6 small steps",
+     "Child can tell rod from round by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ou words and you highlight them. (From Level 2 up. Level 1 prints the ou in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 5 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:house",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "mouse",
+   "out",
+   "blout",
+   "frouch"
+  ]
+ },
+ "recapText": "We spell the <b>ow</b> sound with <b>ou</b>, like in cl<b>ou</b>d. Tap me to hear it!",
+ "title": "Diphthong (ou)",
+ "warm": [
+  "brown",
+  "clown",
+  "down",
+  "growl",
+  "crown",
+  "town"
+ ],
+ "warmNote": "ow words from the lesson before",
+ "wotd": "cloud",
+ "purpose": {
+  "mission": "Learn another way to spell the ow sound!",
+  "hands": "Today you will learn the secret of ou.",
+  "cards": [
+   [
+    "☁️",
+    "It is hiding in words you see every day: <b>cloud</b>, <b>house</b>, <b>mouth</b> and <b>round</b>!"
+   ],
+   [
+    "🏠",
+    "You can spell <b>house</b> right when you write your address on a card for a friend."
+   ],
+   [
+    "🛋️",
+    "You can spell <b>couch</b> and <b>mouth</b> in your writing about home and your body."
+   ],
+   [
+    "🌙",
+    "You can read <b>round</b>, <b>loud</b> and <b>sound</b> in stories and on signs with no help."
+   ]
+  ]
+ },
+ "emoji": {
+  "couch": "🛋️",
+  "cloud": "☁️",
+  "round": "⚪",
+  "mouth": "👄",
+  "house": "🏠",
+  "mouse": "🐭",
+  "out": "🚪",
+  "shout": "📣",
+  "sound": "🔊",
+  "loud": "📢",
+  "blouse": "👚",
+  "pouch": "👝",
+  "trout": "🐟"
+ },
+ "contrastTitle": null
+}

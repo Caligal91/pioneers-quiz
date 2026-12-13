@@ -1,0 +1,502 @@
+{
+ "id": "diphthong-ow-b",
+ "sound": "ow",
+ "letter": "",
+ "big": "ow",
+ "pure": "../word/audio/clown.mp3",
+ "akey": "ow",
+ "split": false,
+ "words": [
+  "brown",
+  "clown",
+  "down",
+  "growl",
+  "crown"
+ ],
+ "sentences": [
+  "My brown dog loves to chase the ball.",
+  "The clown made everyone laugh at the party.",
+  "We ran down the hill to the beach.",
+  "The big dog gave a low growl.",
+  "The king wore a gold crown on his head."
+ ],
+ "example": "clown",
+ "exampleHtml": "cl<b>ow</b>n",
+ "hunt": {
+  "yes": [
+   "brown",
+   "clown",
+   "down",
+   "growl",
+   "crown",
+   "cow",
+   "owl",
+   "town",
+   "flower",
+   "shower"
+  ],
+  "no": {
+   "boat": "long o",
+   "moon": "long oo",
+   "bird": "ir",
+   "cat": "short a",
+   "dog": "short o",
+   "fish": "short i",
+   "sun": "short u",
+   "bed": "short e"
+  }
+ },
+ "graphemes": [
+  "ow"
+ ],
+ "homehunt": [
+  "towel",
+  "flower",
+  "shower",
+  "brown shoe",
+  "toy owl"
+ ],
+ "learnt": [
+  "the ow sound, like in cow",
+  "the letters o and w work together to say the ow sound: ow",
+  "brown, clown, down, growl, crown",
+  "the ow in cow or the long o in snow? (low → how)"
+ ],
+ "contrast": {
+  "a": "snow",
+  "b": "cow",
+  "aLabel": "snow",
+  "bLabel": "cow",
+  "aName": "long o",
+  "bName": "ow",
+  "split": false,
+  "aSound": "../vowels/g-long-o.mp3",
+  "bSound": "../word/audio/clown.mp3",
+  "amouth": "lips make a small round circle: oh",
+  "bmouth": "mouth opens wide, then the lips close into a circle: ow, like when you say ouch!",
+  "note": "Tap a word to hear it. The letters ow can say two sounds: the long o in snow, or the ow in cow.",
+  "pairs": [
+   [
+    "low",
+    "how"
+   ],
+   [
+    "show",
+    "cow"
+   ],
+   [
+    "snow",
+    "now"
+   ],
+   [
+    "slow",
+    "down"
+   ]
+  ],
+  "listen": [
+   "low",
+   "how",
+   "show",
+   "cow",
+   "snow",
+   "now",
+   "slow",
+   "down"
+  ],
+  "read": [
+   [
+    "grow",
+    "town"
+   ],
+   [
+    "blow",
+    "crown"
+   ],
+   [
+    "yellow",
+    "owl"
+   ]
+  ],
+  "hlA": "ow",
+  "hlB": "ow",
+  "bset": [
+   "how",
+   "cow",
+   "now",
+   "down"
+  ],
+  "lq": "Listen to the word. Which ow sound do you hear?",
+  "rq": "Which word has the ow sound, like in cow?",
+  "wrongListen": "Listen again… is it like snow or like cow? 👂",
+  "wrongRead": "Try saying it both ways. Which way makes a real word?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to a dress-up party…",
+   "stem": "I'm going to a dress-up party and I'm taking",
+   "tip": "Tutor starts: \"I'm going to a dress-up party and I'm taking a crown.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "crown",
+     "say": "a crown"
+    },
+    {
+     "w": "clown",
+     "say": "a clown"
+    },
+    {
+     "w": "cow",
+     "say": "a cow"
+    },
+    {
+     "w": "owl",
+     "say": "an owl"
+    },
+    {
+     "w": "towel",
+     "say": "a towel"
+    },
+    {
+     "w": "flower",
+     "say": "a flower"
+    },
+    {
+     "w": "tower",
+     "say": "a tall tower"
+    },
+    {
+     "w": "town",
+     "say": "a toy town"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "👑",
+     "If you wore a crown for a day, what would you do?"
+    ],
+    [
+     "👑",
+     "Would you like to be a king or a queen? Why?"
+    ],
+    [
+     "👑",
+     "What would you put on your crown?"
+    ]
+   ],
+   [
+    [
+     "🤡",
+     "What funny thing would a clown do at your party?"
+    ],
+    [
+     "🤡",
+     "Have you ever seen a clown? What was it like?"
+    ],
+    [
+     "🤡",
+     "What would you wear if you were a clown?"
+    ]
+   ],
+   [
+    [
+     "🟤",
+     "What is your favourite brown thing to eat?"
+    ],
+    [
+     "🟤",
+     "Which brown animal would you like to meet?"
+    ],
+    [
+     "🟤",
+     "What can you paint with brown paint?"
+    ]
+   ],
+   [
+    [
+     "🐄",
+     "What do you think a cow says when it is happy?"
+    ],
+    [
+     "🐄",
+     "Would you like to visit a farm with cows? Why?"
+    ],
+    [
+     "🐄",
+     "What do we get from a cow?"
+    ]
+   ],
+   [
+    [
+     "🦉",
+     "Why do you think an owl stays awake at night?"
+    ],
+    [
+     "🦉",
+     "If you had a pet owl, what would you call it?"
+    ],
+    [
+     "🦉",
+     "Which bird would you like to be?"
+    ]
+   ],
+   [
+    [
+     "🌸",
+     "What is your favourite flower?"
+    ],
+    [
+     "🌸",
+     "Who would you give a flower to?"
+    ],
+    [
+     "🌸",
+     "What could you plant in a garden?"
+    ]
+   ],
+   [
+    [
+     "🚿",
+     "Do you like a long shower or a quick one?"
+    ],
+    [
+     "🚿",
+     "What song would you sing in the shower?"
+    ],
+    [
+     "🚿",
+     "What do you do after you have a shower?"
+    ]
+   ],
+   [
+    [
+     "🏘️",
+     "What is your town like?"
+    ],
+    [
+     "🏘️",
+     "What would you build in a town for kids?"
+    ],
+    [
+     "🏘️",
+     "What is the best place in your town?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once saw a clown at a birthday party.",
+   "I have a cow that sleeps in my bedroom and wears a crown!",
+   "My favourite colour is brown."
+  ],
+  "lie": 1
+ },
+ "prev": "long-e-ea-b",
+ "next": "diphthong-ou-b",
+ "nextStory": null,
+ "letterOpts": [
+  "ow",
+  "ou",
+  "oa"
+ ],
+ "guide": {
+  "nonwords": [
+   "fowb",
+   "clowp",
+   "trowm"
+  ],
+  "dictWords": [
+   "brown",
+   "clown",
+   "down"
+  ],
+  "dictSentence": "The clown in the brown hat sat down.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/d/ /ow/ /n/ → down",
+   "/k/ /r/ /ow/ /n/ → crown",
+   "/k/ /l/ /ow/ /n/ → clown"
+  ],
+  "mouth": "mouth opens wide, then the lips close into a circle: ow, like when you say ouch!",
+  "keyword": "clown",
+  "common": "Reading ow as the long o, like in snow, so brown sounds like \"brone\". If it does not sound like a real word, try the ow sound, like in cow.",
+  "endResult": [
+   "read and spell the 5 ow words (brown, clown, down, growl, crown)",
+   "find ow in any decodable reader",
+   "tell the ow in cow from the long o in snow (low/how)",
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:brown",
+     "wordlab:clown",
+     "wordlab:down"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the ow sound and the keyword clown",
+     "Child finds ow words and says the letters o and w work together to say ow",
+     "Done the 6 small steps on brown, clown and down"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (growl and crown are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:growl",
+     "wordlab:crown",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 5 words done with the 6 small steps",
+     "Child can tell low from how by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ow words and you highlight them. (From Level 2 up. Level 1 prints the ow in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 5 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:crown",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "cow",
+   "owl",
+   "fowb",
+   "clowp"
+  ]
+ },
+ "recapText": "We spell the <b>ow</b> sound with <b>ow</b>, like in cl<b>ow</b>n. Tap me to hear it!",
+ "title": "Diphthong (ow)",
+ "warm": [
+  "team",
+  "peach",
+  "cream",
+  "seal",
+  "beak",
+  "teach"
+ ],
+ "warmNote": "ea words from the lesson before",
+ "wotd": "crown",
+ "purpose": {
+  "mission": "Learn to read and spell the ow sound!",
+  "hands": "Today you will learn the secret of ow.",
+  "cards": [
+   [
+    "🤡",
+    "It is hiding in words you see every day: <b>clown</b>, <b>brown</b> and <b>down</b>!"
+   ],
+   [
+    "👑",
+    "You can read <b>crown</b> in stories about kings, queens and princesses."
+   ],
+   [
+    "🐶",
+    "You can write <b>growl</b> to tell how a grumpy dog or bear sounds."
+   ],
+   [
+    "🐄",
+    "You can spell <b>cow</b>, <b>owl</b> and <b>flower</b> in your animal and garden writing."
+   ]
+  ]
+ },
+ "emoji": {
+  "brown": "🟤",
+  "clown": "🤡",
+  "down": "⬇️",
+  "growl": "🐻",
+  "crown": "👑",
+  "cow": "🐄",
+  "owl": "🦉",
+  "town": "🏘️",
+  "flower": "🌸",
+  "shower": "🚿",
+  "towel": "🧺",
+  "tower": "🏰"
+ },
+ "contrastTitle": null
+}

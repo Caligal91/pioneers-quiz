@@ -1,0 +1,512 @@
+{
+ "id": "cont-r-ir-b",
+ "sound": "er",
+ "letter": "",
+ "big": "ir",
+ "pure": "g-ir.mp3",
+ "akey": "er",
+ "split": false,
+ "words": [
+  "bird",
+  "first",
+  "dirt",
+  "skirt",
+  "shirt",
+  "girl"
+ ],
+ "sentences": [
+  "A little bird sat on the fence.",
+  "I came first in the running race.",
+  "We dug in the dirt to plant seeds.",
+  "She wore a red skirt to the party.",
+  "Dad put on a clean shirt for work.",
+  "The girl rode her bike to school."
+ ],
+ "example": "bird",
+ "exampleHtml": "b<b>ir</b>d",
+ "hunt": {
+  "yes": [
+   "bird",
+   "first",
+   "dirt",
+   "skirt",
+   "shirt",
+   "girl",
+   "stir",
+   "third",
+   "twirl",
+   "birth"
+  ],
+  "no": {
+   "car": "ar sound",
+   "fork": "or sound",
+   "cat": "short a",
+   "pen": "short e",
+   "sun": "short u",
+   "dog": "short o",
+   "moon": "oo sound",
+   "boat": "long o"
+  },
+  "graphemes": [
+   "ir"
+  ]
+ },
+ "homehunt": [
+  "bird",
+  "shirt",
+  "skirt",
+  "dirt",
+  "girl"
+ ],
+ "learnt": [
+  "the er sound spelt ir",
+  "the letters i and r work together to say er",
+  "bird, first, dirt, skirt, shirt, girl",
+  "short i or ir? (bid → bird)"
+ ],
+ "contrast": {
+  "split": false,
+  "a": "i",
+  "b": "ir",
+  "aLabel": "i",
+  "bLabel": "ir",
+  "aName": "short i",
+  "bName": "er sound",
+  "aSound": "../vowels/g-short-i.mp3",
+  "bSound": "../vowels/g-ir.mp3",
+  "amouth": "mouth just a little open, a small smile: ih",
+  "bmouth": "lips relaxed, tongue pulled back a little: er",
+  "note": "Tap a word to hear it. The letter r after the i changes the sound! The i and r work together to say er.",
+  "pairs": [
+   [
+    "bid",
+    "bird"
+   ],
+   [
+    "fist",
+    "first"
+   ],
+   [
+    "ship",
+    "shirt"
+   ],
+   [
+    "sit",
+    "stir"
+   ]
+  ],
+  "listen": [
+   "bid",
+   "bird",
+   "fist",
+   "first",
+   "ship",
+   "shirt",
+   "sit",
+   "stir"
+  ],
+  "read": [
+   [
+    "bid",
+    "bird"
+   ],
+   [
+    "fist",
+    "first"
+   ],
+   [
+    "ship",
+    "shirt"
+   ]
+  ],
+  "bset": [
+   "bird",
+   "first",
+   "shirt",
+   "stir"
+  ],
+  "hlA": "i(?!r)",
+  "hlB": "ir",
+  "rq": "Which word has the er sound?",
+  "wrongRead": "Look at the letters after the i. Is there an r?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going shopping for clothes…",
+   "stem": "I'm going shopping and I'm buying",
+   "tip": "Tutor starts: \"I'm going shopping and I'm buying a shirt.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "shirt",
+     "say": "a shirt"
+    },
+    {
+     "w": "skirt",
+     "say": "a skirt"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "sock",
+     "say": "some socks"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "belt",
+     "say": "a belt"
+    },
+    {
+     "w": "dress",
+     "say": "a dress"
+    },
+    {
+     "w": "vest",
+     "say": "a vest"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🐦",
+     "What bird would you like as a pet?"
+    ],
+    [
+     "🐦",
+     "Which bird can fly the highest?"
+    ],
+    [
+     "🐦",
+     "What do you think a bird sees from the sky?"
+    ]
+   ],
+   [
+    [
+     "👕",
+     "What is your favourite shirt?"
+    ],
+    [
+     "👕",
+     "What colour shirt do you wear most?"
+    ],
+    [
+     "👕",
+     "Do you like shirts with pictures on them?"
+    ]
+   ],
+   [
+    [
+     "👗",
+     "What would you wear to a party?"
+    ],
+    [
+     "👗",
+     "What is your favourite thing to wear on a hot day?"
+    ],
+    [
+     "👗",
+     "If you could design a skirt, what would it look like?"
+    ]
+   ],
+   [
+    [
+     "🥇",
+     "What is the first thing you do in the morning?"
+    ],
+    [
+     "🥇",
+     "What was the first thing you learned to ride?"
+    ],
+    [
+     "🥇",
+     "What would you like to do first on the weekend?"
+    ]
+   ],
+   [
+    [
+     "🌱",
+     "What would you plant in the dirt?"
+    ],
+    [
+     "🌱",
+     "Do you like getting dirty? Why or why not?"
+    ],
+    [
+     "🌱",
+     "What do you find in the dirt?"
+    ]
+   ],
+   [
+    [
+     "👧",
+     "What is your favourite thing to play with a friend?"
+    ],
+    [
+     "👧",
+     "What makes a good friend?"
+    ],
+    [
+     "👧",
+     "What do you like to do on the weekend?"
+    ]
+   ],
+   [
+    [
+     "🏃",
+     "Do you like races? Why?"
+    ],
+    [
+     "🏃",
+     "What would you do to win a race?"
+    ],
+    [
+     "🏃",
+     "What race would you like to be in?"
+    ]
+   ],
+   [
+    [
+     "🛍️",
+     "What would you buy if you had five dollars?"
+    ],
+    [
+     "🛍️",
+     "Who do you like to shop with?"
+    ],
+    [
+     "🛍️",
+     "What is your favourite shop?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I have a favourite shirt I wear all the time.",
+   "I once had a pet bird that could read books!",
+   "I like playing in the dirt."
+  ],
+  "lie": 1
+ },
+ "prev": "cont-r-er-b",
+ "next": "cont-r-ur-b",
+ "nextStory": null,
+ "letterOpts": [
+  "ir",
+  "er",
+  "ur"
+ ],
+ "guide": {
+  "nonwords": [
+   "pird",
+   "dirb",
+   "zirt"
+  ],
+  "dictWords": [
+   "bird",
+   "skirt",
+   "girl"
+  ],
+  "dictSentence": "The girl saw a bird.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/b/ /ir/ /d/ → bird",
+   "/d/ /ir/ /t/ → dirt",
+   "/g/ /ir/ /l/ → girl"
+  ],
+  "mouth": "lips relaxed, tongue pulled back a little: er",
+  "keyword": "bird",
+  "common": "Reading ir words with the short i, like in bit (bird said like bid). The i and r work together as a team to say er, so say them as one sound.",
+  "endResult": [
+   "read and spell the 6 ir words (bird, first, dirt, skirt, shirt, girl)",
+   "find ir in any decodable reader",
+   "tell short i from er sound (bid/bird)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:bird",
+     "wordlab:first",
+     "wordlab:dirt"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the er sound and the keyword bird",
+     "Child finds ir words and says the letters i and r work together to say er",
+     "Done the 6 small steps on bird, first and dirt"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (skirt, shirt and girl are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:skirt",
+     "wordlab:shirt",
+     "wordlab:girl",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell bid from bird by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the ir words and you highlight them. (From Level 2 up. Level 1 prints the ir in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:girl",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "stir",
+   "third",
+   "pird",
+   "dirb"
+  ]
+ },
+ "recapText": "We spell the <b>er</b> sound with <b>ir</b>, like in b<b>ir</b>d and sh<b>ir</b>t. Tap me to hear it!",
+ "title": "ir (bird)",
+ "warm": [
+  "fern",
+  "serve",
+  "term",
+  "germ",
+  "her",
+  "perch"
+ ],
+ "warmNote": "er words from the lesson before",
+ "wotd": "bird",
+ "purpose": {
+  "mission": "Learn another way to spell the er sound!",
+  "hands": "Today you will learn the secret of ir.",
+  "cards": [
+   [
+    "🐦",
+    "It is hiding in animal words: <b>bird</b> is one you see every day!"
+   ],
+   [
+    "👕",
+    "You can read <b>shirt</b> and <b>skirt</b> on clothes tags and in shop windows."
+   ],
+   [
+    "🥇",
+    "You can write <b>first</b> when you tell a story or give your steps in order."
+   ],
+   [
+    "🧒",
+    "You can spell <b>girl</b> and <b>dirt</b> in your own stories and garden writing."
+   ]
+  ]
+ },
+ "emoji": {
+  "belt": "👖",
+  "birth": "🎂",
+  "dirt": "🟫",
+  "dress": "👗",
+  "fern": "🌿",
+  "first": "🥇",
+  "fork": "🍴",
+  "germ": "🦠",
+  "girl": "👧",
+  "her": "👩",
+  "perch": "🐦",
+  "serve": "🍽️",
+  "shirt": "👕",
+  "skirt": "👗",
+  "sock": "🧦",
+  "stir": "🥄",
+  "sun": "☀️",
+  "term": "📅",
+  "third": "🥉",
+  "twirl": "💃",
+  "vest": "🦺"
+ },
+ "contrastTitle": null
+}

@@ -1,0 +1,517 @@
+{
+ "id": "schwa-l-final-le-b",
+ "sound": "final -le",
+ "letter": "",
+ "big": "le",
+ "pure": "../word/audio/apple.mp3",
+ "akey": "final-le",
+ "split": false,
+ "words": [
+  "apple",
+  "bubble",
+  "jungle",
+  "little",
+  "middle",
+  "puzzle",
+  "simple"
+ ],
+ "sentences": [
+  "I ate a red apple for lunch.",
+  "I blew a big bubble in the garden.",
+  "A monkey swings through the jungle.",
+  "The little duck swam across the pond.",
+  "Please sit in the middle of the mat.",
+  "We did a big puzzle on the floor.",
+  "This game is simple and easy to learn."
+ ],
+ "example": "apple",
+ "exampleHtml": "app<b>le</b>",
+ "hunt": {
+  "yes": [
+   "apple",
+   "bubble",
+   "jungle",
+   "little",
+   "middle",
+   "puzzle",
+   "simple",
+   "table",
+   "candle",
+   "turtle"
+  ],
+  "no": {
+   "cat": "short a: no le",
+   "pig": "short i: no le",
+   "bed": "short e: no le",
+   "bus": "short u: no le",
+   "hand": "no le",
+   "fish": "no le",
+   "clock": "no le",
+   "drum": "no le"
+  },
+  "graphemes": [
+   "le"
+  ]
+ },
+ "homehunt": [
+  "table",
+  "candle",
+  "bottle",
+  "puzzle",
+  "apple"
+ ],
+ "learnt": [
+  "the end sound ul can be spelt le",
+  "le comes at the end of the word",
+  "apple, bubble, jungle, little, middle, puzzle, simple",
+  "le or el? (apple, camel)"
+ ],
+ "contrast": {
+  "a": "le",
+  "b": "el",
+  "aLabel": "le",
+  "bLabel": "el",
+  "aName": "le",
+  "bName": "el",
+  "hlA": "le$",
+  "hlB": "el$",
+  "bset": [
+   "camel",
+   "towel",
+   "tunnel",
+   "travel"
+  ],
+  "aSound": "../word/audio/apple.mp3",
+  "bSound": "../word/audio/camel.mp3",
+  "amouth": "the tip of your tongue lifts behind your top teeth: ul",
+  "bmouth": "you make the very same sound, ul, but spell it el!",
+  "note": "Tap a word to hear it. Both endings sound the same, a quiet ul. The spelling is what changes. Look at the last two letters!",
+  "lq": "Listen to the word. Is it spelt with le or el at the end?",
+  "rq": "Which word ends in el?",
+  "wrongListen": "Hmm, they sound the same! Think about how you have seen the word spelt. 👂",
+  "wrongRead": "Look at the last two letters. Is it le or el?",
+  "pairs": [
+   [
+    "apple",
+    "camel"
+   ],
+   [
+    "bubble",
+    "towel"
+   ],
+   [
+    "little",
+    "tunnel"
+   ],
+   [
+    "puzzle",
+    "travel"
+   ]
+  ],
+  "listen": [
+   "apple",
+   "camel",
+   "bubble",
+   "towel",
+   "little",
+   "tunnel",
+   "puzzle",
+   "travel"
+  ],
+  "read": [
+   [
+    "simple",
+    "towel"
+   ],
+   [
+    "jungle",
+    "tunnel"
+   ],
+   [
+    "middle",
+    "travel"
+   ]
+  ],
+  "split": false
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a jungle trip…",
+   "stem": "I'm going on a jungle trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a jungle trip and I'm taking a hat.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "hat",
+     "say": "a hat"
+    },
+    {
+     "w": "boots",
+     "say": "some boots"
+    },
+    {
+     "w": "torch",
+     "say": "a torch"
+    },
+    {
+     "w": "map",
+     "say": "a map"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "bottle",
+     "say": "a water bottle"
+    },
+    {
+     "w": "camera",
+     "say": "a camera"
+    },
+    {
+     "w": "sandwich",
+     "say": "a sandwich"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🍎",
+     "What is your favourite kind of apple?"
+    ],
+    [
+     "🍎",
+     "How do you like to eat an apple?"
+    ],
+    [
+     "🍎",
+     "What can you make with apples?"
+    ]
+   ],
+   [
+    [
+     "🫧",
+     "How big a bubble can you blow?"
+    ],
+    [
+     "🫧",
+     "Where do you see bubbles at home?"
+    ],
+    [
+     "🫧",
+     "What would you do if you could live inside a bubble?"
+    ]
+   ],
+   [
+    [
+     "🌴",
+     "What animals might you see in a jungle?"
+    ],
+    [
+     "🌴",
+     "What would you take on a trip to the jungle?"
+    ],
+    [
+     "🌴",
+     "Would you like to visit a jungle? Why or why not?"
+    ]
+   ],
+   [
+    [
+     "🐥",
+     "What is the smallest animal you have seen?"
+    ],
+    [
+     "🐥",
+     "What is something little in your bag?"
+    ],
+    [
+     "🐥",
+     "Who is the littlest person in your family?"
+    ]
+   ],
+   [
+    [
+     "🧩",
+     "Do you like doing puzzles? Why?"
+    ],
+    [
+     "🧩",
+     "What picture would you like on a puzzle?"
+    ],
+    [
+     "🧩",
+     "What do you do when a puzzle is hard?"
+    ]
+   ],
+   [
+    [
+     "🕯️",
+     "When have you seen a candle?"
+    ],
+    [
+     "🕯️",
+     "What do people do with a candle on a birthday cake?"
+    ],
+    [
+     "🕯️",
+     "Why do we need to be careful near a candle?"
+    ]
+   ],
+   [
+    [
+     "🐢",
+     "Why do you think a turtle moves slowly?"
+    ],
+    [
+     "🐢",
+     "Would you like a turtle as a pet? Why?"
+    ],
+    [
+     "🐢",
+     "Where do turtles live?"
+    ]
+   ],
+   [
+    [
+     "🪑",
+     "What do you do at a table every day?"
+    ],
+    [
+     "🪑",
+     "What is on the table at your house?"
+    ],
+    [
+     "🪑",
+     "Who sits at the table with you?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to eat an apple every day.",
+   "I have a little jungle growing in my bath!",
+   "I can do a puzzle."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "le",
+  "el",
+  "al"
+ ],
+ "guide": {
+  "nonwords": [
+   "zimble",
+   "frottle",
+   "plankle"
+  ],
+  "dictWords": [
+   "apple",
+   "little",
+   "puzzle"
+  ],
+  "dictSentence": "The little puzzle is simple.",
+  "tricky": [
+   "said",
+   "the",
+   "was"
+  ],
+  "pa": [
+   "/a/ /p/ /le/ → apple",
+   "/l/ /i/ /t/ /le/ → little",
+   "/p/ /u/ /z/ /le/ → puzzle"
+  ],
+  "mouth": "the tip of your tongue lifts behind your top teeth at the end: ul",
+  "keyword": "apple",
+  "common": "Writing el instead of le at the end, like appel for apple, or leaving off the e. Say the word slowly and remember that le goes at the end.",
+  "endResult": [
+   "read and spell the 7 final -le words (apple, bubble, jungle, little, middle, puzzle, simple)",
+   "find le in any decodable reader",
+   "pick le or el at the end of a word",
+   "All 7 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:apple",
+     "wordlab:bubble",
+     "wordlab:jungle"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the final -le sound and the keyword apple",
+     "Child finds le words and says the letters l and e work together at the end to say ul",
+     "Done the 6 small steps on apple, bubble and jungle"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (little, middle and puzzle are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:little",
+     "wordlab:middle",
+     "wordlab:puzzle",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 7 words done with the 6 small steps",
+     "Child can pick le or el for a word by looking at it",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the le words and you highlight them. (From Level 2 up. Level 1 prints the le in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 7 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:simple",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 7 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "table",
+   "candle",
+   "zimble",
+   "frottle"
+  ]
+ },
+ "recapText": "We spell the end sound <b>ul</b> with <b>le</b> at the end of a word, like in app<b>le</b> and bubb<b>le</b>. Tap me to hear it!",
+ "title": "Final -le",
+ "warm": [
+  "buy",
+  "by",
+  "know",
+  "no",
+  "to",
+  "two"
+ ],
+ "warmNote": "homophones from the lesson before",
+ "wotd": "puzzle",
+ "purpose": {
+  "mission": "Learn how to spell the end sound ul with le!",
+  "hands": "Today you will learn the secret of le at the end of a word.",
+  "cards": [
+   [
+    "🍎",
+    "You can write about food and spell <b>apple</b> right in your stories."
+   ],
+   [
+    "🫧",
+    "You can write about bath time and how to blow a <b>bubble</b>."
+   ],
+   [
+    "🌴",
+    "You can read about animals that live in the <b>jungle</b> in nature books."
+   ],
+   [
+    "🧩",
+    "You can write about games, like a <b>puzzle</b> that is <b>simple</b> or hard."
+   ]
+  ]
+ },
+ "emoji": {
+  "boots": "🥾",
+  "bubble": "🫧",
+  "buy": "🛍️",
+  "camel": "🐪",
+  "camera": "📷",
+  "jungle": "🌴",
+  "know": "🧠",
+  "little": "🐥",
+  "middle": "🎯",
+  "no": "🚫",
+  "simple": "👍",
+  "table": "🪑",
+  "to": "➡️",
+  "torch": "🔦",
+  "towel": "🧖",
+  "travel": "🧳",
+  "tunnel": "🚇",
+  "turtle": "🐢",
+  "two": "2️⃣"
+ },
+ "contrastTitle": null,
+ "graphemes": [
+  "le"
+ ]
+}

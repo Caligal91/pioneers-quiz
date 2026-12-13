@@ -1,0 +1,519 @@
+{
+ "id": "gn-silent-consonant-digraph-b",
+ "sound": "gn (silent g)",
+ "letter": "",
+ "big": "gn",
+ "pure": "../word/audio/gnome.mp3",
+ "akey": "gn",
+ "split": false,
+ "words": [
+  "sign",
+  "gnaw",
+  "gnash",
+  "gnat",
+  "design",
+  "gnome"
+ ],
+ "sentences": [
+  "The sign says the pool is open today.",
+  "A dog likes to gnaw on a bone.",
+  "The angry troll will gnash his teeth.",
+  "A tiny gnat landed on my arm.",
+  "I will design a poster for the school fair.",
+  "The gnome sat by the pond in the garden."
+ ],
+ "example": "gnome",
+ "exampleHtml": "<b>gn</b>ome",
+ "hunt": {
+  "yes": [
+   "sign",
+   "gnaw",
+   "gnash",
+   "gnat",
+   "design",
+   "gnome",
+   "gnu",
+   "gnarl",
+   "resign",
+   "signal"
+  ],
+  "no": {
+   "gap": "no gn",
+   "got": "no gn",
+   "goat": "no gn",
+   "gum": "no gn",
+   "game": "no gn",
+   "nut": "no gn",
+   "nest": "no gn",
+   "pig": "no gn"
+  },
+  "graphemes": [
+   "gn"
+  ]
+ },
+ "homehunt": [
+  "sign",
+  "gnome",
+  "design",
+  "gnat",
+  "gnaw"
+ ],
+ "learnt": [
+  "the silent g in gn: we only say n",
+  "the letters g and n work together to say n: gn",
+  "sign, gnaw, gnash, gnat, design, gnome",
+  "g or gn? (got → gnu)"
+ ],
+ "contrast": {
+  "split": false,
+  "a": "g",
+  "b": "gn",
+  "aLabel": "g",
+  "bLabel": "gn",
+  "aName": "g says g",
+  "bName": "gn says n",
+  "aSound": "../word/audio/got.mp3",
+  "bSound": "../word/audio/gnome.mp3",
+  "amouth": "the back of your tongue pushes up: g",
+  "bmouth": "the g is silent! Tongue behind your top teeth: nnn",
+  "note": "Tap a word to hear it. In gn the g is silent, so we only say n. Gap starts with the g sound, but gnome starts with n!",
+  "pairs": [
+   [
+    "gap",
+    "gnash"
+   ],
+   [
+    "got",
+    "gnu"
+   ],
+   [
+    "goat",
+    "gnome"
+   ],
+   [
+    "gum",
+    "gnarl"
+   ]
+  ],
+  "listen": [
+   "gap",
+   "gnash",
+   "got",
+   "gnu",
+   "goat",
+   "gnome",
+   "gum",
+   "gnarl"
+  ],
+  "read": [
+   [
+    "gap",
+    "gnash"
+   ],
+   [
+    "goat",
+    "gnome"
+   ],
+   [
+    "got",
+    "gnu"
+   ]
+  ],
+  "bset": [
+   "gnash",
+   "gnu",
+   "gnome",
+   "gnarl"
+  ],
+  "hlA": "^g",
+  "hlB": "gn",
+  "lq": "Listen to the word. Does it start with g or gn?",
+  "rq": "Which word starts with gn?",
+  "wrongListen": "Listen again… do you hear g or n at the start? 👂",
+  "wrongRead": "Look at the first letters. Is there an n after the g?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the garden…",
+   "stem": "I'm going to the garden and I'm finding",
+   "tip": "Tutor starts: \"I'm going to the garden and I'm finding a gnome.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "gnome",
+     "say": "a gnome"
+    },
+    {
+     "w": "frog",
+     "say": "a frog"
+    },
+    {
+     "w": "snail",
+     "say": "a snail"
+    },
+    {
+     "w": "bug",
+     "say": "a bug"
+    },
+    {
+     "w": "ant",
+     "say": "an ant"
+    },
+    {
+     "w": "flower",
+     "say": "a flower"
+    },
+    {
+     "w": "worm",
+     "say": "a worm"
+    },
+    {
+     "w": "tree",
+     "say": "a tree"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🪰",
+     "What would you do if a gnat landed on you?"
+    ],
+    [
+     "🪰",
+     "Why do you think gnats are so tiny?"
+    ],
+    [
+     "🪰",
+     "What is the tiniest animal you know?"
+    ]
+   ],
+   [
+    [
+     "🛑",
+     "What does a stop sign tell us to do?"
+    ],
+    [
+     "🛑",
+     "What sign would you make for your bedroom door?"
+    ],
+    [
+     "🛑",
+     "What signs can you see on your way to school?"
+    ]
+   ],
+   [
+    [
+     "🧙",
+     "What would you name a garden gnome?"
+    ],
+    [
+     "🧙",
+     "If a gnome came alive, what would it do?"
+    ],
+    [
+     "🧙",
+     "Where would you put a gnome in your garden?"
+    ]
+   ],
+   [
+    [
+     "🦴",
+     "What do dogs like to gnaw on?"
+    ],
+    [
+     "🦴",
+     "Why do some animals gnaw?"
+    ],
+    [
+     "🦴",
+     "What would you give a pet to gnaw on?"
+    ]
+   ],
+   [
+    [
+     "🎨",
+     "What would you design if you could make anything?"
+    ],
+    [
+     "🎨",
+     "What colours would you use to design a toy?"
+    ],
+    [
+     "🎨",
+     "What would your dream playground look like?"
+    ]
+   ],
+   [
+    [
+     "😬",
+     "When might someone gnash their teeth?"
+    ],
+    [
+     "😬",
+     "What face do you make when you are cross?"
+    ],
+    [
+     "😬",
+     "What do you do when you feel cross?"
+    ]
+   ],
+   [
+    [
+     "🪴",
+     "What would you grow in a garden?"
+    ],
+    [
+     "🪴",
+     "What is your favourite flower?"
+    ],
+    [
+     "🪴",
+     "What small animals live in the garden?"
+    ]
+   ],
+   [
+    [
+     "🐞",
+     "What bug would you like to find?"
+    ],
+    [
+     "🐞",
+     "Do you like bugs? Why or why not?"
+    ],
+    [
+     "🐞",
+     "Which bug would you like to have as a pet?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to draw my own designs.",
+   "I once saw a gnome wave at me from a garden!",
+   "I know what a stop sign looks like."
+  ],
+  "lie": 1
+ },
+ "prev": "mb-silent-consonant-digraph-b",
+ "next": "nk-final-consonant-blend-1-b",
+ "nextStory": null,
+ "letterOpts": [
+  "gn",
+  "n",
+  "kn"
+ ],
+ "guide": {
+  "nonwords": [
+   "gnop",
+   "gnim",
+   "gnub"
+  ],
+  "dictWords": [
+   "sign",
+   "gnat",
+   "gnome"
+  ],
+  "dictSentence": "The gnome made a sign.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/s/ /igh/ /n/ → sign",
+   "/n/ /a/ /t/ → gnat",
+   "/n/ /o/ /m/ → gnome"
+  ],
+  "mouth": "the g is silent! Tongue behind your top teeth: nnn",
+  "keyword": "gnome",
+  "common": "Saying the g, like in gap (gnome said like g-nome). In gn the g is silent, so only the n is said.",
+  "endResult": [
+   "read and spell the 6 gn words (sign, gnaw, gnash, gnat, design, gnome)",
+   "find gn in any decodable reader",
+   "tell g says g from gn says n (gap/gnash)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:sign",
+     "wordlab:gnaw",
+     "wordlab:gnash"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the gn (silent g) sound and the keyword gnome",
+     "Child finds gn words and says the g is silent, so we only say n",
+     "Done the 6 small steps on sign, gnaw and gnash"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (gnat, design and gnome are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:gnat",
+     "wordlab:design",
+     "wordlab:gnome",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell gap from gnash by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the gn words and you highlight them. (From Level 2 up. Level 1 prints the gn in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:gnome",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "gnu",
+   "signal",
+   "gnop",
+   "gnim"
+  ]
+ },
+ "recapText": "In <b>gn</b> the <b>g</b> is silent, so we only say <b>n</b>, like in <b>gn</b>ome and si<b>gn</b>. Tap me to hear it!",
+ "title": "gn (silent g)",
+ "warm": [
+  "lamb",
+  "thumb",
+  "climb",
+  "limb",
+  "comb",
+  "crumb"
+ ],
+ "warmNote": "mb words from the lesson before",
+ "wotd": "gnome",
+ "purpose": {
+  "mission": "Learn the silent letter in gn!",
+  "hands": "Today you will learn a silent g at the start and end of words.",
+  "cards": [
+   [
+    "🪰",
+    "It is hiding in tiny animal words: a <b>gnat</b> is a little biting fly!"
+   ],
+   [
+    "🛑",
+    "You can read <b>sign</b> on stop signs, road signs and shop windows."
+   ],
+   [
+    "🧙",
+    "You can read <b>gnome</b> in garden and fairy-tale stories."
+   ],
+   [
+    "🎨",
+    "You can write <b>design</b> when you plan your own poster or toy."
+   ]
+  ]
+ },
+ "emoji": {
+  "ant": "🐜",
+  "climb": "🧗",
+  "comb": "🪮",
+  "crumb": "🍞",
+  "design": "📐",
+  "flower": "🌸",
+  "frog": "🐸",
+  "gap": "↔️",
+  "gnarl": "🌳",
+  "gnash": "😬",
+  "gnat": "🪰",
+  "gnaw": "🦴",
+  "gnome": "🧙",
+  "gnu": "🐃",
+  "got": "✅",
+  "gum": "🍬",
+  "lamb": "🐑",
+  "limb": "🌳",
+  "nest": "🪺",
+  "nut": "🥜",
+  "resign": "📝",
+  "sign": "🪧",
+  "signal": "🚦",
+  "snail": "🐌",
+  "thumb": "👍",
+  "worm": "🪱"
+ },
+ "contrastTitle": null
+}

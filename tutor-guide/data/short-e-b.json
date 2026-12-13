@@ -1,0 +1,492 @@
+{
+ "id": "short-e-b",
+ "sound": "short e",
+ "letter": "e",
+ "big": "e",
+ "pure": "g-short-e.mp3",
+ "akey": "shorte",
+ "split": false,
+ "words": [
+  "sent",
+  "went",
+  "legs",
+  "pen",
+  "wet",
+  "rest",
+  "left",
+  "end"
+ ],
+ "sentences": [
+  "Mum sent a message to my nan.",
+  "We went to the park after school.",
+  "A spider has eight legs.",
+  "I wrote my name with a blue pen.",
+  "My socks got wet in the puddle.",
+  "Let's rest in the shade for a bit.",
+  "I write with my left hand.",
+  "We walked to the end of the jetty."
+ ],
+ "example": "pen",
+ "exampleHtml": "p<b>e</b>n",
+ "hunt": {
+  "yes": [
+   "sent",
+   "went",
+   "legs",
+   "pen",
+   "wet",
+   "rest",
+   "left",
+   "end",
+   "bed",
+   "red"
+  ],
+  "no": {
+   "cat": "short a",
+   "pig": "short i",
+   "dog": "short o",
+   "sun": "short u",
+   "rain": "long a",
+   "tree": "long e",
+   "fish": "short i",
+   "duck": "short u"
+  }
+ },
+ "graphemes": [
+  "e"
+ ],
+ "homehunt": [
+  "bed",
+  "pen",
+  "tent",
+  "net",
+  "egg"
+ ],
+ "learnt": [
+  "the short e sound",
+  "the letter e says /e/ in pen, wet, rest and left",
+  "sent, went, legs, pen, wet, rest, left, end",
+  "short e or short a? (pen → pan)"
+ ],
+ "contrast": {
+  "a": "a",
+  "b": "e",
+  "aLabel": "a",
+  "bLabel": "e",
+  "aName": "short a",
+  "bName": "short e",
+  "split": false,
+  "aSound": "../vowels/g-short-a.mp3",
+  "bSound": "../vowels/g-short-e.mp3",
+  "amouth": "big open mouth, like at the dentist: a",
+  "bmouth": "mouth a little open, lips stretched sideways: eh",
+  "note": "Tap a word to hear it. Changing just the vowel letter changes the whole word!",
+  "pairs": [
+   [
+    "pan",
+    "pen"
+   ],
+   [
+    "bad",
+    "bed"
+   ],
+   [
+    "man",
+    "men"
+   ],
+   [
+    "sat",
+    "set"
+   ]
+  ],
+  "listen": [
+   "pan",
+   "pen",
+   "bad",
+   "bed",
+   "man",
+   "men",
+   "sat",
+   "set"
+  ],
+  "read": [
+   [
+    "tan",
+    "ten"
+   ],
+   [
+    "pat",
+    "pet"
+   ],
+   [
+    "bag",
+    "beg"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a jet trip…",
+   "stem": "I'm going on a jet trip and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a jet trip and I'm taking a pen.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "pen",
+     "say": "a pen"
+    },
+    {
+     "w": "tent",
+     "say": "a tent"
+    },
+    {
+     "w": "vest",
+     "say": "a vest"
+    },
+    {
+     "w": "belt",
+     "say": "a belt"
+    },
+    {
+     "w": "helmet",
+     "say": "a helmet"
+    },
+    {
+     "w": "net",
+     "say": "a net"
+    },
+    {
+     "w": "egg",
+     "say": "an egg"
+    },
+    {
+     "w": "jet",
+     "say": "a toy jet"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🖊️",
+     "What would you write with a magic pen?"
+    ],
+    [
+     "🖊️",
+     "What colour pen do you like best?"
+    ],
+    [
+     "🖊️",
+     "If you wrote a book, what would it be about?"
+    ]
+   ],
+   [
+    [
+     "🛏️",
+     "What is your favourite thing about your bed?"
+    ],
+    [
+     "🛏️",
+     "Have you ever had a sleepover? What did you do?"
+    ],
+    [
+     "🛏️",
+     "What do you like to do just before bed?"
+    ]
+   ],
+   [
+    [
+     "🥚",
+     "How do you like your eggs?"
+    ],
+    [
+     "🥚",
+     "What baby animals come out of eggs?"
+    ],
+    [
+     "🥚",
+     "If you found a giant egg, what would hatch from it?"
+    ]
+   ],
+   [
+    [
+     "🐔",
+     "What sound does a hen make?"
+    ],
+    [
+     "🐔",
+     "Would you like to have a pet hen? Why?"
+    ],
+    [
+     "🐔",
+     "Why do you think the hen crossed the road?"
+    ]
+   ],
+   [
+    [
+     "🦵",
+     "What is your favourite thing to do with your legs?"
+    ],
+    [
+     "🦵",
+     "Which animal has the most legs?"
+    ],
+    [
+     "🦵",
+     "How far can you hop on one leg?"
+    ]
+   ],
+   [
+    [
+     "💦",
+     "What is the best way to get wet on a hot day?"
+    ],
+    [
+     "💦",
+     "Do you like splashing in puddles? Why?"
+    ],
+    [
+     "💦",
+     "What would you do if you got caught in the rain?"
+    ]
+   ],
+   [
+    [
+     "⛺",
+     "Where would you put up a tent?"
+    ],
+    [
+     "⛺",
+     "What would you take to sleep in a tent?"
+    ],
+    [
+     "⛺",
+     "What sounds can you hear at night when you camp?"
+    ]
+   ],
+   [
+    [
+     "✈️",
+     "Where would you fly in a jet?"
+    ],
+    [
+     "✈️",
+     "What would you look at out the window of a jet?"
+    ],
+    [
+     "✈️",
+     "What would you pack for a long trip?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once slept in a tent in my backyard.",
+   "I have a pet hen that can read a book and write with a pen!",
+   "My left hand is the one I draw with."
+  ],
+  "lie": 1
+ },
+ "prev": "short-a-b",
+ "next": "short-i-b",
+ "nextStory": "",
+ "letterOpts": [
+  "e",
+  "a",
+  "i"
+ ],
+ "guide": {
+  "nonwords": [
+   "zet",
+   "frend",
+   "pleg"
+  ],
+  "dictWords": [
+   "pen",
+   "wet",
+   "left"
+  ],
+  "dictSentence": "The pen is wet on my left leg.",
+  "tricky": [
+   "the",
+   "said",
+   "was"
+  ],
+  "pa": [
+   "/p/ /e/ /n/ → pen",
+   "/w/ /e/ /t/ → wet",
+   "/r/ /e/ /s/ /t/ → rest"
+  ],
+  "mouth": "mouth a little open, lips stretched sideways: eh",
+  "keyword": "pen",
+  "common": "Reading short e words as short a (pen as pan), or spelling the short e with another vowel (pin for pen). Point to the letter e and say its sound slowly, then blend the word.",
+  "endResult": [
+   "read and spell the 8 short e words (sent, went, legs, pen, wet, rest, left, end)",
+   "find the letter e saying /e/ in any decodable reader",
+   "tell short e from short a (pen/pan)",
+   "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:sent",
+     "wordlab:went",
+     "wordlab:legs"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the short e sound and the keyword pen",
+     "Child finds short e words and says the letter e says /e/",
+     "Done the 6 small steps on sent, went and legs"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (pen, wet and rest are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:pen",
+     "wordlab:wet",
+     "wordlab:rest",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 8 words done with the 6 small steps",
+     "Child can tell pan from pen by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the short e words and you highlight them. (From Level 2 up. Level 1 prints the e in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 8 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:wet",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "bed",
+   "red",
+   "zet",
+   "frend"
+  ]
+ },
+ "recapText": "The letter <b>e</b> can say the <b>short e</b> sound, like in p<b>e</b>n. Tap me to hear it!",
+ "title": "Short e",
+ "warm": [
+  "plan",
+  "grab",
+  "flat",
+  "bats",
+  "ran",
+  "sat"
+ ],
+ "warmNote": "short a words from the lesson before",
+ "wotd": "pen",
+ "purpose": {
+  "mission": "Learn the short e sound and read new words!",
+  "hands": "Today you will meet the letter e and its short sound.",
+  "cards": [
+   [
+    "✏️",
+    "You can read and spell <b>pen</b> when you write your name on your work."
+   ],
+   [
+    "🦵",
+    "You can write about your body in science: <b>legs</b>, <b>left</b> and more."
+   ],
+   [
+    "🚶",
+    "You can tell stories about where you <b>went</b> and what you <b>sent</b>."
+   ],
+   [
+    "💦",
+    "You can read <b>wet</b>, <b>rest</b> and <b>end</b> on signs and in storybooks."
+   ]
+  ]
+ },
+ "emoji": {
+  "sent": "📨",
+  "went": "🚶",
+  "legs": "🦵",
+  "rest": "😴",
+  "left": "⬅️",
+  "end": "🏁"
+ },
+ "contrastTitle": null
+}

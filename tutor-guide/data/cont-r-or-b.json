@@ -1,0 +1,509 @@
+{
+ "id": "cont-r-or-b",
+ "sound": "or",
+ "letter": "",
+ "big": "or",
+ "pure": "../vowels/g-or.mp3",
+ "akey": "or",
+ "split": false,
+ "words": [
+  "fork",
+  "storm",
+  "cord",
+  "short",
+  "sport",
+  "corn"
+ ],
+ "sentences": [
+  "I eat my peas with a fork.",
+  "A big storm rolled in last night.",
+  "Pull the cord to turn on the light.",
+  "The pencil is too short to hold.",
+  "My favourite sport is netball.",
+  "We had corn for dinner."
+ ],
+ "example": "fork",
+ "exampleHtml": "f<b>or</b>k",
+ "hunt": {
+  "yes": [
+   "fork",
+   "storm",
+   "cord",
+   "short",
+   "sport",
+   "corn",
+   "horse",
+   "north",
+   "born",
+   "morning"
+  ],
+  "no": {
+   "cat": "short a",
+   "pot": "short o",
+   "fish": "short i",
+   "sun": "short u",
+   "bed": "short e",
+   "boat": "long o",
+   "car": "ar",
+   "bird": "ir"
+  }
+ },
+ "graphemes": [
+  "or"
+ ],
+ "homehunt": [
+  "fork",
+  "corn",
+  "toy horse",
+  "cord",
+  "sports ball"
+ ],
+ "learnt": [
+  "the or sound, like in fork",
+  "the letters o and r work together to say one sound: or",
+  "fork, storm, cord, short, sport, corn",
+  "ar or or? (park → pork)"
+ ],
+ "contrast": {
+  "a": "ar",
+  "b": "or",
+  "aLabel": "ar",
+  "bLabel": "or",
+  "aName": "ar",
+  "bName": "or",
+  "split": false,
+  "aSound": "../vowels/g-ar.mp3",
+  "bSound": "../vowels/g-or.mp3",
+  "amouth": "mouth open wide and relaxed, like at the doctor: ar",
+  "bmouth": "lips make a round shape and stay there: or",
+  "note": "Tap a word to hear it. The ar sound and the or sound are easy to mix up. Listen to the middle of the word!",
+  "pairs": [
+   [
+    "park",
+    "pork"
+   ],
+   [
+    "barn",
+    "born"
+   ],
+   [
+    "farm",
+    "form"
+   ],
+   [
+    "star",
+    "store"
+   ]
+  ],
+  "listen": [
+   "park",
+   "pork",
+   "barn",
+   "born",
+   "farm",
+   "form",
+   "star",
+   "store"
+  ],
+  "read": [
+   [
+    "jar",
+    "fork"
+   ],
+   [
+    "art",
+    "storm"
+   ],
+   [
+    "sharp",
+    "short"
+   ]
+  ],
+  "hlA": "ar",
+  "hlB": "or",
+  "bset": [
+   "pork",
+   "born",
+   "form",
+   "store"
+  ],
+  "lq": "Listen to the word. Which sound do you hear?",
+  "rq": "Which word has the or sound, like in fork?",
+  "wrongListen": "Listen again… is it the ar sound or the or sound? 👂",
+  "wrongRead": "Look at the two letters before the end. Is it ar or or?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to sports day…",
+   "stem": "I'm going to sports day and I'm taking",
+   "tip": "Tutor starts: \"I'm going to sports day and I'm taking a ball.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "ball",
+     "say": "a ball"
+    },
+    {
+     "w": "cap",
+     "say": "a cap"
+    },
+    {
+     "w": "bottle",
+     "say": "a drink bottle"
+    },
+    {
+     "w": "shoes",
+     "say": "my shoes"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "fork",
+     "say": "a fork"
+    },
+    {
+     "w": "corn",
+     "say": "some corn"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🍴",
+     "What food do you eat with a fork?"
+    ],
+    [
+     "🍴",
+     "What do you eat with a spoon and not a fork?"
+    ],
+    [
+     "🍴",
+     "What is the tricky food to eat with a fork?"
+    ]
+   ],
+   [
+    [
+     "⛈️",
+     "What do you do at home when there is a storm?"
+    ],
+    [
+     "⛈️",
+     "What sounds can you hear in a storm?"
+    ],
+    [
+     "⛈️",
+     "What do you like to do on a rainy day?"
+    ]
+   ],
+   [
+    [
+     "🔌",
+     "What do you use a cord for?"
+    ],
+    [
+     "🔌",
+     "Why do we have to be careful with electric cords?"
+    ],
+    [
+     "🔌",
+     "What can you tie with a cord?"
+    ]
+   ],
+   [
+    [
+     "📏",
+     "What is something short in your classroom?"
+    ],
+    [
+     "📏",
+     "Who is the shortest in your family?"
+    ],
+    [
+     "📏",
+     "What would you do with a very short pencil?"
+    ]
+   ],
+   [
+    [
+     "⚽",
+     "What sport do you like to play?"
+    ],
+    [
+     "⚽",
+     "Who do you play sport with?"
+    ],
+    [
+     "⚽",
+     "What sport would you like to try?"
+    ]
+   ],
+   [
+    [
+     "🌽",
+     "How do you like to eat corn?"
+    ],
+    [
+     "🌽",
+     "What do you think grows with the corn in a field?"
+    ],
+    [
+     "🌽",
+     "What is your favourite vegetable?"
+    ]
+   ],
+   [
+    [
+     "🐴",
+     "Would you like to ride a horse? Why?"
+    ],
+    [
+     "🐴",
+     "What do horses eat?"
+    ],
+    [
+     "🐴",
+     "What would you call a pet horse?"
+    ]
+   ],
+   [
+    [
+     "🌅",
+     "What do you do in the morning?"
+    ],
+    [
+     "🌅",
+     "What is the first thing you eat in the morning?"
+    ],
+    [
+     "🌅",
+     "What time do you wake up in the morning?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to eat corn on the cob.",
+   "I once got a storm in a jar and kept it in my bedroom!",
+   "My favourite sport is swimming."
+  ],
+  "lie": 1
+ },
+ "prev": "cont-r-ar-b",
+ "next": "cont-r-er-b",
+ "nextStory": null,
+ "letterOpts": [
+  "or",
+  "ar",
+  "ur"
+ ],
+ "guide": {
+  "nonwords": [
+   "blork",
+   "zorp",
+   "frort"
+  ],
+  "dictWords": [
+   "fork",
+   "corn",
+   "short"
+  ],
+  "dictSentence": "The corn is on the fork.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/f/ /or/ /k/ → fork",
+   "/k/ /or/ /n/ → corn",
+   "/sh/ /or/ /t/ → short"
+  ],
+  "mouth": "lips make a round shape and stay there: or",
+  "keyword": "fork",
+  "common": "Sounding out or as two sounds, o then r, so fork sounds like \"fo-rk\". Or mixing up ar and or. Point to the two letters: o and r work together as a team to say one sound, or.",
+  "endResult": [
+   "read and spell the 6 or words (fork, storm, cord, short, sport, corn)",
+   "find or in any decodable reader",
+   "tell ar from or (park/pork)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:fork",
+     "wordlab:storm",
+     "wordlab:cord"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the or sound and the keyword fork",
+     "Child finds or words and says the letters o and r work together to say or",
+     "Done the 6 small steps on fork, storm and cord"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (short, sport and corn are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:short",
+     "wordlab:sport",
+     "wordlab:corn",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell park from pork by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the or words and you highlight them. (From Level 2 up. Level 1 prints the or in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:corn",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "horse",
+   "north",
+   "blork",
+   "zorp"
+  ]
+ },
+ "recapText": "We spell the <b>or</b> sound with <b>or</b>, like in f<b>or</b>k. Tap me to hear it!",
+ "title": "Controlled r (or)",
+ "warm": [
+  "car",
+  "hard",
+  "art",
+  "sharp",
+  "start",
+  "jar"
+ ],
+ "warmNote": "ar words from the lesson before",
+ "wotd": "sport",
+ "purpose": {
+  "mission": "Learn how the letter r changes the o!",
+  "hands": "Today you will learn the secret of or.",
+  "cards": [
+   [
+    "🍴",
+    "It is hiding in words you see every day: <b>fork</b>, <b>corn</b>, <b>short</b> and <b>sport</b>!"
+   ],
+   [
+    "⛈️",
+    "You can spell <b>storm</b> when you write about wild weather."
+   ],
+   [
+    "⚽",
+    "You can read and spell <b>sport</b> in stories about footy, netball and swimming."
+   ],
+   [
+    "🌽",
+    "You can read <b>corn</b> on menus and food packets with no help."
+   ]
+  ]
+ },
+ "emoji": {
+  "fork": "🍴",
+  "storm": "⛈️",
+  "cord": "🔌",
+  "short": "📏",
+  "sport": "⚽",
+  "corn": "🌽",
+  "horse": "🐴",
+  "north": "🧭",
+  "born": "👶",
+  "morning": "🌅",
+  "ball": "⚽",
+  "hat": "🎩",
+  "bag": "🎒",
+  "cap": "🧢",
+  "bottle": "🧴",
+  "shoes": "👟"
+ },
+ "contrastTitle": null
+}

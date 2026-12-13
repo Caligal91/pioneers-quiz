@@ -1,0 +1,490 @@
+{
+ "id": "short-o-b",
+ "sound": "short o",
+ "letter": "o",
+ "big": "o",
+ "pure": "g-short-o.mp3",
+ "akey": "shorto",
+ "split": false,
+ "words": [
+  "job",
+  "lot",
+  "box",
+  "not",
+  "top",
+  "drop",
+  "stop",
+  "spot"
+ ],
+ "sentences": [
+  "My uncle has a job at the bakery.",
+  "There is a lot of food on the table.",
+  "We put the toys in the box.",
+  "I am not as tall as my sister.",
+  "We got to the top of the hill.",
+  "Please do not drop the tray of food.",
+  "Cars stop at the red light.",
+  "My puppy has a black spot on his ear."
+ ],
+ "example": "spot",
+ "exampleHtml": "sp<b>o</b>t",
+ "hunt": {
+  "yes": [
+   "job",
+   "lot",
+   "box",
+   "not",
+   "top",
+   "drop",
+   "stop",
+   "spot",
+   "dog",
+   "pot"
+  ],
+  "no": {
+   "cat": "short a",
+   "bed": "short e",
+   "pig": "short i",
+   "sun": "short u",
+   "rain": "long a",
+   "boat": "long o",
+   "moon": "long oo",
+   "tree": "long e"
+  }
+ },
+ "graphemes": [
+  "o"
+ ],
+ "homehunt": [
+  "box",
+  "pot",
+  "mop",
+  "sock",
+  "clock"
+ ],
+ "learnt": [
+  "the short o sound",
+  "the letter o says /o/ in job, lot, box and top",
+  "job, lot, box, not, top, drop, stop, spot",
+  "short o or short u? (hot → hut)"
+ ],
+ "contrast": {
+  "a": "u",
+  "b": "o",
+  "aLabel": "u",
+  "bLabel": "o",
+  "aName": "short u",
+  "bName": "short o",
+  "split": false,
+  "aSound": "../vowels/g-short-u.mp3",
+  "bSound": "../vowels/g-short-o.mp3",
+  "amouth": "mouth relaxed and half open: uh",
+  "bmouth": "mouth open and round, like a yawn: o",
+  "note": "Tap a word to hear it. Changing just the vowel letter changes the whole word!",
+  "pairs": [
+   [
+    "hut",
+    "hot"
+   ],
+   [
+    "cut",
+    "cot"
+   ],
+   [
+    "dug",
+    "dog"
+   ],
+   [
+    "nut",
+    "not"
+   ]
+  ],
+  "listen": [
+   "hut",
+   "hot",
+   "cut",
+   "cot",
+   "dug",
+   "dog",
+   "nut",
+   "not"
+  ],
+  "read": [
+   [
+    "luck",
+    "lock"
+   ],
+   [
+    "hug",
+    "hog"
+   ],
+   [
+    "pup",
+    "pop"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm packing a big box…",
+   "stem": "I'm packing a big box and I'm putting in",
+   "tip": "Tutor starts: \"I'm packing a big box and I'm putting in a sock.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "sock",
+     "say": "a sock"
+    },
+    {
+     "w": "clock",
+     "say": "a clock"
+    },
+    {
+     "w": "rock",
+     "say": "a rock"
+    },
+    {
+     "w": "frog",
+     "say": "a toy frog"
+    },
+    {
+     "w": "mop",
+     "say": "a mop"
+    },
+    {
+     "w": "pot",
+     "say": "a pot"
+    },
+    {
+     "w": "hotdog",
+     "say": "a hotdog"
+    },
+    {
+     "w": "box",
+     "say": "a small box"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "📦",
+     "What would you like to find in a big box?"
+    ],
+    [
+     "📦",
+     "What would you do with a giant empty box?"
+    ],
+    [
+     "📦",
+     "What is the best thing you ever got in a box?"
+    ]
+   ],
+   [
+    [
+     "🛑",
+     "What does a red light tell cars to do?"
+    ],
+    [
+     "🛑",
+     "Where do you see a stop sign?"
+    ],
+    [
+     "🛑",
+     "Why is it important to stop and look before you cross?"
+    ]
+   ],
+   [
+    [
+     "🐶",
+     "What would you call a pet dog?"
+    ],
+    [
+     "🐶",
+     "What tricks can a dog learn?"
+    ],
+    [
+     "🐶",
+     "Would you like a big dog or a small dog? Why?"
+    ]
+   ],
+   [
+    [
+     "🍲",
+     "What is your favourite thing to cook in a pot?"
+    ],
+    [
+     "🍲",
+     "Have you ever helped cook a meal?"
+    ],
+    [
+     "🍲",
+     "What would you put in a soup pot?"
+    ]
+   ],
+   [
+    [
+     "🧦",
+     "Do you like odd socks or matching socks?"
+    ],
+    [
+     "🧦",
+     "Where do all the odd socks go?"
+    ],
+    [
+     "🧦",
+     "What colour socks are you wearing?"
+    ]
+   ],
+   [
+    [
+     "🐸",
+     "What sound does a frog make?"
+    ],
+    [
+     "🐸",
+     "Would you like to hop like a frog?"
+    ],
+    [
+     "🐸",
+     "Where do frogs live?"
+    ]
+   ],
+   [
+    [
+     "⏰",
+     "What time do you wake up?"
+    ],
+    [
+     "⏰",
+     "What is your favourite time of the day?"
+    ],
+    [
+     "⏰",
+     "If you could stop the clock, what would you do?"
+    ]
+   ],
+   [
+    [
+     "⛰️",
+     "What would you see at the top of a hill?"
+    ],
+    [
+     "⛰️",
+     "Have you been to the top of a big hill? Tell me about it."
+    ],
+    [
+     "⛰️",
+     "How would you feel at the top of a tall tower?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once climbed to the top of a big hill.",
+   "I have a pet frog that does a job at the shops!",
+   "My favourite sock has a spot on it."
+  ],
+  "lie": 1
+ },
+ "prev": "short-i-b",
+ "next": "short-u-b",
+ "nextStory": "",
+ "letterOpts": [
+  "o",
+  "u",
+  "a"
+ ],
+ "guide": {
+  "nonwords": [
+   "zob",
+   "plon",
+   "frot"
+  ],
+  "dictWords": [
+   "job",
+   "box",
+   "stop"
+  ],
+  "dictSentence": "Stop and put the box on top.",
+  "tricky": [
+   "the",
+   "of",
+   "to"
+  ],
+  "pa": [
+   "/j/ /o/ /b/ → job",
+   "/s/ /t/ /o/ /p/ → stop",
+   "/d/ /r/ /o/ /p/ → drop"
+  ],
+  "mouth": "mouth open and round, like a yawn: o",
+  "keyword": "spot",
+  "common": "Reading short o words as short u (hot as hut), or spelling the short o with another vowel (stup for stop). Point to the letter o and say its sound slowly, then blend the word.",
+  "endResult": [
+   "read and spell the 8 short o words (job, lot, box, not, top, drop, stop, spot)",
+   "find the letter o saying /o/ in any decodable reader",
+   "tell short o from short u (hot/hut)",
+   "All 8 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:job",
+     "wordlab:lot",
+     "wordlab:box"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the short o sound and the keyword spot",
+     "Child finds short o words and says the letter o says /o/",
+     "Done the 6 small steps on job, lot and box"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (not, top and drop are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:not",
+     "wordlab:top",
+     "wordlab:drop",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 8 words done with the 6 small steps",
+     "Child can tell hut from hot by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the short o words and you highlight them. (From Level 2 up. Level 1 prints the o in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 8 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:top",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 8 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "dog",
+   "pot",
+   "zob",
+   "plon"
+  ]
+ },
+ "recapText": "The letter <b>o</b> can say the <b>short o</b> sound, like in sp<b>o</b>t. Tap me to hear it!",
+ "title": "Short o",
+ "warm": [
+  "slip",
+  "kick",
+  "did",
+  "flip",
+  "digs",
+  "wins"
+ ],
+ "warmNote": "short i words from the lesson before",
+ "wotd": "spot",
+ "purpose": {
+  "mission": "Learn the short o sound and read new words!",
+  "hands": "Today you will meet the letter o and its short sound.",
+  "cards": [
+   [
+    "🛑",
+    "You can read <b>stop</b> on road signs and follow the rules."
+   ],
+   [
+    "📦",
+    "You can write about what is in a <b>box</b> and what is on the <b>top</b>."
+   ],
+   [
+    "👷",
+    "You can write about the <b>job</b> you would like to do one day."
+   ],
+   [
+    "🐶",
+    "You can read and write about a puppy with a <b>spot</b> on its ear."
+   ]
+  ]
+ },
+ "emoji": {
+  "job": "👷",
+  "lot": "➕",
+  "not": "🚫",
+  "spot": "🔴"
+ },
+ "contrastTitle": null
+}

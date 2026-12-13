@@ -1,0 +1,504 @@
+{
+ "id": "diphthong-au-b",
+ "sound": "au",
+ "letter": "",
+ "big": "au",
+ "pure": "../word/audio/sauce.mp3",
+ "akey": "au",
+ "split": false,
+ "words": [
+  "pause",
+  "haul",
+  "launch",
+  "sauce",
+  "cause"
+ ],
+ "sentences": [
+  "Please pause the movie so I can get a drink.",
+  "The truck can haul a big load of sand.",
+  "We watched them launch the rocket on TV.",
+  "I put tomato sauce on my pie.",
+  "Rain can cause puddles in the playground."
+ ],
+ "example": "sauce",
+ "exampleHtml": "s<b>au</b>ce",
+ "hunt": {
+  "yes": [
+   "pause",
+   "haul",
+   "launch",
+   "sauce",
+   "cause",
+   "august",
+   "author",
+   "fault",
+   "saucer",
+   "laundry"
+  ],
+  "no": {
+   "boat": "long o",
+   "moon": "long oo",
+   "bird": "ir",
+   "cat": "short a",
+   "pot": "short o",
+   "fish": "short i",
+   "sun": "short u",
+   "bed": "short e"
+  }
+ },
+ "graphemes": [
+  "au"
+ ],
+ "homehunt": [
+  "sauce bottle",
+  "saucer",
+  "laundry basket",
+  "calendar (August)",
+  "toy rocket"
+ ],
+ "learnt": [
+  "the aw sound, spelt au",
+  "the letters a and u work together to say the aw sound: au",
+  "pause, haul, launch, sauce, cause",
+  "short a or au? (pan → pause)"
+ ],
+ "contrast": {
+  "a": "a",
+  "b": "au",
+  "aLabel": "a",
+  "bLabel": "au",
+  "aName": "short a",
+  "bName": "au",
+  "split": false,
+  "aSound": "../vowels/g-short-a.mp3",
+  "bSound": "../word/audio/sauce.mp3",
+  "amouth": "big open mouth, like at the dentist: a, like in cat",
+  "bmouth": "mouth open wide with the lips a little round: aw",
+  "note": "Tap a word to hear it. Adding the letter u next to the a changes the whole word!",
+  "pairs": [
+   [
+    "cat",
+    "cause"
+   ],
+   [
+    "sat",
+    "sauce"
+   ],
+   [
+    "fat",
+    "fault"
+   ],
+   [
+    "pan",
+    "pause"
+   ]
+  ],
+  "listen": [
+   "cat",
+   "cause",
+   "sat",
+   "sauce",
+   "fat",
+   "fault",
+   "pan",
+   "pause"
+  ],
+  "read": [
+   [
+    "bag",
+    "fault"
+   ],
+   [
+    "man",
+    "launch"
+   ],
+   [
+    "mat",
+    "cause"
+   ]
+  ],
+  "hlA": "a",
+  "hlB": "au",
+  "bset": [
+   "cause",
+   "sauce",
+   "fault",
+   "pause"
+  ],
+  "lq": "Listen to the word. Which sound do you hear?",
+  "rq": "Which word has the aw sound, spelt au?",
+  "wrongListen": "Listen again… is it the short a or the aw sound? 👂",
+  "wrongRead": "Look at the middle letters. Is it a on its own, or a and u together?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm setting the table…",
+   "stem": "I'm setting the table and I'm putting out",
+   "tip": "Tutor starts: \"I'm setting the table and I'm putting out the sauce.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "sauce",
+     "say": "the sauce"
+    },
+    {
+     "w": "saucer",
+     "say": "a saucer"
+    },
+    {
+     "w": "cup",
+     "say": "a cup"
+    },
+    {
+     "w": "spoon",
+     "say": "a spoon"
+    },
+    {
+     "w": "plate",
+     "say": "a plate"
+    },
+    {
+     "w": "bowl",
+     "say": "a bowl"
+    },
+    {
+     "w": "fork",
+     "say": "a fork"
+    },
+    {
+     "w": "pie",
+     "say": "a pie"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🍅",
+     "What sauce do you like on your food?"
+    ],
+    [
+     "🍅",
+     "What food do you love to dip in sauce?"
+    ],
+    [
+     "🍅",
+     "Have you ever made your own sauce?"
+    ]
+   ],
+   [
+    [
+     "⏸️",
+     "What do you pause when you want to stop for a bit?"
+    ],
+    [
+     "⏸️",
+     "When do you need a pause during the day?"
+    ],
+    [
+     "⏸️",
+     "What do you do in a pause between games?"
+    ]
+   ],
+   [
+    [
+     "🚀",
+     "If you could launch a rocket, where would it go?"
+    ],
+    [
+     "🚀",
+     "What would you launch off a wharf, a boat or a ball?"
+    ],
+    [
+     "🚀",
+     "Would you like to be an astronaut? Why?"
+    ]
+   ],
+   [
+    [
+     "🚚",
+     "What heavy thing have you helped to carry?"
+    ],
+    [
+     "🚚",
+     "What would you haul on a big truck?"
+    ],
+    [
+     "🚚",
+     "Would you like to drive a truck? Why?"
+    ]
+   ],
+   [
+    [
+     "🌧️",
+     "What can cause a puddle?"
+    ],
+    [
+     "🌧️",
+     "What can cause you to smile?"
+    ],
+    [
+     "🌧️",
+     "What did you do today that caused a laugh?"
+    ]
+   ],
+   [
+    [
+     "🍽️",
+     "What do you put on a saucer?"
+    ],
+    [
+     "🍽️",
+     "Who helps you set the table at home?"
+    ],
+    [
+     "🍽️",
+     "What is on your plate at dinner?"
+    ]
+   ],
+   [
+    [
+     "🧺",
+     "Who does the laundry at your house?"
+    ],
+    [
+     "🧺",
+     "What is your favourite thing to wear?"
+    ],
+    [
+     "🧺",
+     "Where do you put your dirty clothes?"
+    ]
+   ],
+   [
+    [
+     "📅",
+     "What do you like doing in August?"
+    ],
+    [
+     "📅",
+     "What is your favourite month? Why?"
+    ],
+    [
+     "📅",
+     "What month is your birthday?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I put sauce on my pie.",
+   "I once launched a rocket to the moon from my backyard!",
+   "I like to pause my favourite show to get a snack."
+  ],
+  "lie": 1
+ },
+ "prev": "diphthong-aw-b",
+ "next": "oy-diphthong-b",
+ "nextStory": null,
+ "letterOpts": [
+  "au",
+  "aw",
+  "or"
+ ],
+ "guide": {
+  "nonwords": [
+   "blause",
+   "fauch",
+   "traud"
+  ],
+  "dictWords": [
+   "pause",
+   "sauce",
+   "cause"
+  ],
+  "dictSentence": "Rain can cause a pause in the game.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/p/ /aw/ /z/ → pause",
+   "/s/ /aw/ /s/ → sauce",
+   "/h/ /aw/ /l/ → haul"
+  ],
+  "mouth": "mouth open wide with the lips a little round: aw",
+  "keyword": "sauce",
+  "common": "Reading au as a short a, so haul sounds like \"hal\". Point to the two letters: a and u work together as a team to say aw, just like the aw in paw.",
+  "endResult": [
+   "read and spell the 5 au words (pause, haul, launch, sauce, cause)",
+   "find au in any decodable reader",
+   "tell short a from au (pan/pause)",
+   "All 5 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:pause",
+     "wordlab:haul",
+     "wordlab:launch"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the au sound and the keyword sauce",
+     "Child finds au words and says the letters a and u work together to say au",
+     "Done the 6 small steps on pause, haul and launch"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (sauce and cause are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:sauce",
+     "wordlab:cause",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 5 words done with the 6 small steps",
+     "Child can tell pan from pause by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the au words and you highlight them. (From Level 2 up. Level 1 prints the au in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 5 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:cause",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 5 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "author",
+   "fault",
+   "blause",
+   "fauch"
+  ]
+ },
+ "recapText": "We spell the <b>aw</b> sound with <b>au</b>, like in s<b>au</b>ce. Tap me to hear it!",
+ "title": "Diphthong (au)",
+ "warm": [
+  "draw",
+  "paw",
+  "yawn",
+  "lawn",
+  "claw",
+  "saw"
+ ],
+ "warmNote": "aw words from the lesson before",
+ "wotd": "sauce",
+ "purpose": {
+  "mission": "Learn another way to spell the aw sound!",
+  "hands": "Today you will learn the secret of au.",
+  "cards": [
+   [
+    "🚀",
+    "It is hiding in words you see every day: <b>launch</b>, <b>sauce</b>, <b>pause</b> and <b>haul</b>!"
+   ],
+   [
+    "🍅",
+    "You can read <b>sauce</b> on a menu or a bottle and know just what it says."
+   ],
+   [
+    "⏸️",
+    "You can spell <b>pause</b> and <b>cause</b> when you write about games and videos."
+   ],
+   [
+    "🚚",
+    "You can spell <b>haul</b> in your stories about trucks and strong helpers."
+   ]
+  ]
+ },
+ "emoji": {
+  "pause": "⏸️",
+  "haul": "🚚",
+  "launch": "🚀",
+  "sauce": "🍅",
+  "cause": "➡️",
+  "august": "📅",
+  "author": "📚",
+  "fault": "🙋",
+  "saucer": "🍽️",
+  "laundry": "🧺",
+  "plate": "🍽️",
+  "bowl": "🥣",
+  "pie": "🥧",
+  "spoon": "🥄"
+ },
+ "contrastTitle": null
+}

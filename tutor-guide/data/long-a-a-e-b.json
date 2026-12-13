@@ -1,0 +1,489 @@
+{
+ "id": "long-a-a-e-b",
+ "sound": "long a",
+ "letter": "a",
+ "big": "a_e",
+ "pure": "g-long-a.mp3",
+ "akey": "longa",
+ "split": true,
+ "words": [
+  "made",
+  "tape",
+  "plate",
+  "flame",
+  "shake",
+  "cake"
+ ],
+ "sentences": [
+  "Mum made a big pot of soup for dinner.",
+  "I used sticky tape to wrap the present.",
+  "Put the sandwich on the plate, please.",
+  "The candle flame was hot and bright.",
+  "Please shake the bottle before you pour.",
+  "We ate chocolate cake at the party."
+ ],
+ "example": "cake",
+ "exampleHtml": "c<b>a</b>k<b>e</b>",
+ "hunt": {
+  "yes": [
+   "made",
+   "tape",
+   "plate",
+   "flame",
+   "shake",
+   "cake",
+   "snake",
+   "game",
+   "lake",
+   "wave"
+  ],
+  "no": {
+   "cat": "short a",
+   "pig": "short i",
+   "bed": "short e",
+   "dog": "short o",
+   "cup": "short u",
+   "bus": "short u",
+   "hat": "short a",
+   "pen": "short e"
+  }
+ },
+ "homehunt": [
+  "cake",
+  "plate",
+  "tape",
+  "rake",
+  "vase"
+ ],
+ "learnt": [
+  "the long a sound",
+  "a bossy e at the end makes the a say its name: a_e",
+  "made, tape, plate, flame, shake, cake",
+  "short a or long a? (tap → tape)"
+ ],
+ "contrast": {
+  "a": "a",
+  "b": "a_e",
+  "aLabel": "a",
+  "bLabel": "a_e",
+  "aName": "short a",
+  "bName": "long a",
+  "split": true,
+  "aSound": "../vowels/g-short-a.mp3",
+  "bSound": "../vowels/g-long-a.mp3",
+  "amouth": "big open mouth, like at the dentist",
+  "bmouth": "starts open, then slides into a smile: ay",
+  "note": "Tap a word to hear it. Only one letter is added, the bossy e, and it changes the whole word!",
+  "pairs": [
+   [
+    "cap",
+    "cape"
+   ],
+   [
+    "tap",
+    "tape"
+   ],
+   [
+    "mad",
+    "made"
+   ],
+   [
+    "plan",
+    "plane"
+   ]
+  ],
+  "listen": [
+   "cap",
+   "cape",
+   "tap",
+   "tape",
+   "mad",
+   "made",
+   "plan",
+   "plane"
+  ],
+  "read": [
+   [
+    "can",
+    "cane"
+   ],
+   [
+    "hat",
+    "hate"
+   ],
+   [
+    "at",
+    "ate"
+   ]
+  ]
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going on a picnic…",
+   "stem": "I'm going on a picnic and I'm taking",
+   "tip": "Tutor starts: \"I'm going on a picnic and I'm taking a plate.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "plate",
+     "say": "a plate"
+    },
+    {
+     "w": "cake",
+     "say": "a cake"
+    },
+    {
+     "w": "grapes",
+     "say": "some grapes"
+    },
+    {
+     "w": "game",
+     "say": "a game"
+    },
+    {
+     "w": "kite",
+     "say": "a kite"
+    },
+    {
+     "w": "cup",
+     "say": "a cup"
+    },
+    {
+     "w": "bag",
+     "say": "a bag"
+    },
+    {
+     "w": "hat",
+     "say": "a hat"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🎂",
+     "What is your favourite kind of cake?"
+    ],
+    [
+     "🎂",
+     "If you could bake any cake, what would it look like?"
+    ],
+    [
+     "🎂",
+     "Who would you share a cake with?"
+    ]
+   ],
+   [
+    [
+     "🍽️",
+     "What is your favourite food to put on a plate?"
+    ],
+    [
+     "🍽️",
+     "Have you ever dropped a plate? What happened?"
+    ],
+    [
+     "🍽️",
+     "What colour is your favourite plate at home?"
+    ]
+   ],
+   [
+    [
+     "🥛",
+     "What flavour milkshake would you pick?"
+    ],
+    [
+     "🥛",
+     "What do you like to shake, like a rattle or a bottle?"
+    ],
+    [
+     "🥛",
+     "Can you shake your whole body like a wobbly jelly?"
+    ]
+   ],
+   [
+    [
+     "🕯️",
+     "When have you seen a candle flame?"
+    ],
+    [
+     "🕯️",
+     "Why do we keep away from a flame?"
+    ],
+    [
+     "🕯️",
+     "What is a safe thing that gives light?"
+    ]
+   ],
+   [
+    [
+     "📼",
+     "What would you stick together with tape?"
+    ],
+    [
+     "📼",
+     "What is the stickiest thing you have used?"
+    ],
+    [
+     "📼",
+     "What could you wrap with paper and tape?"
+    ]
+   ],
+   [
+    [
+     "🎲",
+     "What is your favourite game to play?"
+    ],
+    [
+     "🎲",
+     "Do you like board games or outside games more?"
+    ],
+    [
+     "🎲",
+     "If you could invent a game, what would it be called?"
+    ]
+   ],
+   [
+    [
+     "🐍",
+     "What do you know about snakes?"
+    ],
+    [
+     "🐍",
+     "Would you like to see a snake at the zoo? Why?"
+    ],
+    [
+     "🐍",
+     "Why do you think a snake has no legs?"
+    ]
+   ],
+   [
+    [
+     "🏞️",
+     "Have you ever been to a lake?"
+    ],
+    [
+     "🏞️",
+     "What would you do at a lake on a hot day?"
+    ],
+    [
+     "🏞️",
+     "What animals might live near a lake?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I once baked a cake with my family.",
+   "I can shake hands with a snake and it says hello!",
+   "My favourite game is cricket."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "a_e",
+  "ai",
+  "ay"
+ ],
+ "guide": {
+  "nonwords": [
+   "zake",
+   "vame",
+   "blape"
+  ],
+  "dictWords": [
+   "made",
+   "plate",
+   "cake"
+  ],
+  "dictSentence": "Mum made a cake on a plate.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/m/ /ay/ /d/ → made",
+   "/t/ /ay/ /p/ → tape",
+   "/k/ /ay/ /k/ → cake"
+  ],
+  "mouth": "starts open, then slides into a smile: ay",
+  "keyword": "cake",
+  "common": "Reading a_e words as short a (tap for tape), or leaving off the bossy e (tap for tape, cak for cake). Point to the e at the end: it is silent, but it makes the a say its name.",
+  "endResult": [
+   "read and spell the 6 long a words (made, tape, plate, flame, shake, cake)",
+   "find a_e in any decodable reader",
+   "tell short a from long a (tap/tape)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "letter",
+     "hunt",
+     "wordlab:made",
+     "wordlab:tape",
+     "wordlab:plate"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the long a sound and the keyword cake",
+     "Child finds a_e words and says the bossy e at the end makes the a say its name",
+     "Done the 6 small steps on made, tape and plate"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (flame, shake and cake are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:flame",
+     "wordlab:shake",
+     "wordlab:cake",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell cap from cape by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the a_e words and you highlight them. (From Level 2 up. Level 1 prints the a_e in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:shake",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "snake",
+   "game",
+   "zake",
+   "vame"
+  ]
+ },
+ "recapText": "We spell the <b>long a</b> sound with <b>a_e</b>, like in c<b>a</b>k<b>e</b>. Tap me to hear it!",
+ "title": "Long a (a_e)",
+ "warm": [
+  "truck",
+  "dug",
+  "bugs",
+  "fun",
+  "stuck",
+  "rugs"
+ ],
+ "warmNote": "short u words from the lesson before",
+ "wotd": "shake",
+ "purpose": {
+  "mission": "Learn how a bossy e makes the a say its name!",
+  "hands": "Today you will learn the secret of a_e.",
+  "cards": [
+   [
+    "🎂",
+    "It is hiding in words you love: <b>cake</b> and <b>plate</b>!"
+   ],
+   [
+    "📼",
+    "You can spell <b>tape</b> when you write a list of things to wrap a present."
+   ],
+   [
+    "🔥",
+    "You can read <b>flame</b> and <b>shake</b> in stories and safety signs with no help."
+   ],
+   [
+    "✏️",
+    "You can write <b>made</b> in your own stories, like 'I made a cake!'"
+   ]
+  ]
+ },
+ "emoji": {
+  "made": "✅",
+  "tape": "📼",
+  "plate": "🍽️",
+  "flame": "🔥",
+  "shake": "🥛",
+  "snake": "🐍",
+  "lake": "🏞️",
+  "wave": "🌊",
+  "vase": "💐",
+  "grapes": "🍇"
+ },
+ "contrastTitle": null
+}

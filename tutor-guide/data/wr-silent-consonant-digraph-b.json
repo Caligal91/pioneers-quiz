@@ -1,0 +1,521 @@
+{
+ "id": "wr-silent-consonant-digraph-b",
+ "sound": "wr (silent w)",
+ "letter": "",
+ "big": "wr",
+ "pure": "../word/audio/write.mp3",
+ "akey": "wr",
+ "split": false,
+ "words": [
+  "write",
+  "wrap",
+  "wrong",
+  "wreath",
+  "wreck",
+  "wrist"
+ ],
+ "sentences": [
+  "I like to write stories at school.",
+  "Mum will wrap the present in shiny paper.",
+  "He called the wrong number by mistake.",
+  "We hung a wreath on the front door.",
+  "The old ship was a wreck on the sand.",
+  "She wears a watch on her wrist."
+ ],
+ "example": "write",
+ "exampleHtml": "<b>wr</b>ite",
+ "hunt": {
+  "yes": [
+   "write",
+   "wrap",
+   "wrong",
+   "wreath",
+   "wreck",
+   "wrist",
+   "wren",
+   "wrinkle",
+   "wrestle",
+   "wrote"
+  ],
+  "no": {
+   "wet": "no wr",
+   "wing": "no wr",
+   "west": "no wr",
+   "win": "no wr",
+   "wax": "no wr",
+   "rap": "no wr",
+   "rest": "no wr",
+   "ring": "no wr"
+  },
+  "graphemes": [
+   "wr"
+  ]
+ },
+ "homehunt": [
+  "wrist",
+  "wreath",
+  "wrap",
+  "pencil",
+  "wrinkle"
+ ],
+ "learnt": [
+  "the silent w in wr: we only say r",
+  "the letters w and r work together to say r: wr",
+  "write, wrap, wrong, wreath, wreck, wrist",
+  "w or wr? (wet → wren)"
+ ],
+ "contrast": {
+  "split": false,
+  "a": "w",
+  "b": "wr",
+  "aLabel": "w",
+  "bLabel": "wr",
+  "aName": "w says w",
+  "bName": "wr says r",
+  "aSound": "../word/audio/wet.mp3",
+  "bSound": "../word/audio/write.mp3",
+  "amouth": "lips make a small round circle: w",
+  "bmouth": "the w is silent! Just tuck your tongue back: rrr",
+  "note": "Tap a word to hear it. In wr the w is silent, so we only say r. Wet starts with the w sound, but wren starts with r!",
+  "pairs": [
+   [
+    "wet",
+    "wren"
+   ],
+   [
+    "woke",
+    "wrote"
+   ],
+   [
+    "win",
+    "wrist"
+   ],
+   [
+    "wed",
+    "wreck"
+   ]
+  ],
+  "listen": [
+   "wet",
+   "wren",
+   "woke",
+   "wrote",
+   "win",
+   "wrist",
+   "wed",
+   "wreck"
+  ],
+  "read": [
+   [
+    "wet",
+    "wren"
+   ],
+   [
+    "woke",
+    "wrote"
+   ],
+   [
+    "win",
+    "wrist"
+   ]
+  ],
+  "bset": [
+   "wren",
+   "wrote",
+   "wrist",
+   "wreck"
+  ],
+  "hlA": "^w",
+  "hlB": "wr",
+  "lq": "Listen to the word. Does it start with w or wr?",
+  "rq": "Which word starts with wr?",
+  "wrongListen": "Listen again… do you hear w or r at the start? 👂",
+  "wrongRead": "Look at the first letters. Is there an r after the w?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to school…",
+   "stem": "I'm going to school and I'm taking",
+   "tip": "Tutor starts: \"I'm going to school and I'm taking a pencil.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "pencil",
+     "say": "a pencil"
+    },
+    {
+     "w": "book",
+     "say": "a book"
+    },
+    {
+     "w": "bag",
+     "say": "my bag"
+    },
+    {
+     "w": "lunch",
+     "say": "my lunch"
+    },
+    {
+     "w": "hat",
+     "say": "my hat"
+    },
+    {
+     "w": "crayon",
+     "say": "some crayons"
+    },
+    {
+     "w": "brush",
+     "say": "a paint brush"
+    },
+    {
+     "w": "ruler",
+     "say": "a ruler"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "✏️",
+     "What do you like to write about?"
+    ],
+    [
+     "✏️",
+     "What is the longest thing you have written?"
+    ],
+    [
+     "✏️",
+     "Who would you like to write a letter to?"
+    ]
+   ],
+   [
+    [
+     "🎁",
+     "What is the best present you have ever got?"
+    ],
+    [
+     "🎁",
+     "How do you wrap a present?"
+    ],
+    [
+     "🎁",
+     "What colour wrapping paper do you like?"
+    ]
+   ],
+   [
+    [
+     "⌚",
+     "Do you wear a watch? Why or why not?"
+    ],
+    [
+     "⌚",
+     "What can you do with your wrist?"
+    ],
+    [
+     "⌚",
+     "How do you stretch your wrist?"
+    ]
+   ],
+   [
+    [
+     "🎄",
+     "Have you ever seen a wreath on a door?"
+    ],
+    [
+     "🎄",
+     "What would you put on a wreath?"
+    ],
+    [
+     "🎄",
+     "What do you like about Christmas time?"
+    ]
+   ],
+   [
+    [
+     "🚢",
+     "Would you like to explore a shipwreck? Why?"
+    ],
+    [
+     "🚢",
+     "What do you think lives in a shipwreck?"
+    ],
+    [
+     "🚢",
+     "What treasure would you hope to find?"
+    ]
+   ],
+   [
+    [
+     "❌",
+     "What do you do when you make a mistake?"
+    ],
+    [
+     "❌",
+     "Is it okay to be wrong sometimes? Why?"
+    ],
+    [
+     "❌",
+     "What is something you were wrong about, then learned?"
+    ]
+   ],
+   [
+    [
+     "🐦",
+     "Have you ever seen a tiny bird like a wren?"
+    ],
+    [
+     "🐦",
+     "What is the smallest animal you know?"
+    ],
+    [
+     "🐦",
+     "Where would a small bird build a nest?"
+    ]
+   ],
+   [
+    [
+     "🏫",
+     "What is your favourite thing to do at school?"
+    ],
+    [
+     "🏫",
+     "What would make school even better?"
+    ],
+    [
+     "🏫",
+     "Who is your favourite person at school?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I like to write stories in my book.",
+   "I once wrapped a present in a giant cabbage leaf!",
+   "I wear a watch on my wrist."
+  ],
+  "lie": 1
+ },
+ "prev": "cont-r-ur-b",
+ "next": "kn-silent-consonant-digraph-b",
+ "nextStory": null,
+ "letterOpts": [
+  "wr",
+  "r",
+  "rh"
+ ],
+ "guide": {
+  "nonwords": [
+   "wrip",
+   "wrem",
+   "wrup"
+  ],
+  "dictWords": [
+   "write",
+   "wrap",
+   "wrist"
+  ],
+  "dictSentence": "I will wrap it and write.",
+  "tricky": [
+   "the",
+   "was",
+   "of"
+  ],
+  "pa": [
+   "/r/ /igh/ /t/ → write",
+   "/r/ /a/ /p/ → wrap",
+   "/r/ /i/ /s/ /t/ → wrist"
+  ],
+  "mouth": "the w is silent! Just tuck your tongue back: rrr",
+  "keyword": "write",
+  "common": "Saying a w at the start, like in wet (wrap said like w-rap). In wr the w is silent, so only the r is said. Say it as one sound: rrr.",
+  "endResult": [
+   "read and spell the 6 wr words (write, wrap, wrong, wreath, wreck, wrist)",
+   "find wr in any decodable reader",
+   "tell w says w from wr says r (wet/wren)",
+   "All 6 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet the sound. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:write",
+     "wordlab:wrap",
+     "wordlab:wrong"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says the wr (silent w) sound and the keyword write",
+     "Child finds wr words and says the w is silent, so we only say r",
+     "Done the 6 small steps on write, wrap and wrong"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (wreath, wreck and wrist are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:wreath",
+     "wordlab:wreck",
+     "wordlab:wrist",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 6 words done with the 6 small steps",
+     "Child can tell wet from wren by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the sound.",
+     "Read 2: go sentence by sentence. The child finds the wr words and you highlight them. (From Level 2 up. Level 1 prints the wr in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 6 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words or sound that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:wrist",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 6 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "wren",
+   "wrote",
+   "wrip",
+   "wrem"
+  ]
+ },
+ "recapText": "In <b>wr</b> the <b>w</b> is silent, so we only say <b>r</b>, like in <b>wr</b>ite and <b>wr</b>ap. Tap me to hear it!",
+ "title": "wr (silent w)",
+ "warm": [
+  "surf",
+  "hurt",
+  "fur",
+  "curl",
+  "turn",
+  "burn"
+ ],
+ "warmNote": "ur words from the lesson before",
+ "wotd": "wrist",
+ "purpose": {
+  "mission": "Learn the silent letter in wr!",
+  "hands": "Today you will learn a letter that makes no sound.",
+  "cards": [
+   [
+    "✏️",
+    "It is hiding in school words: you <b>write</b> every single day!"
+   ],
+   [
+    "🎁",
+    "You can spell <b>wrap</b> on a gift tag or a birthday card."
+   ],
+   [
+    "⌚",
+    "You can write about your <b>wrist</b> and your watch in a health or science lesson."
+   ],
+   [
+    "🎄",
+    "You can read <b>wreath</b> on a door at Christmas, and spell <b>wrong</b> and <b>wreck</b> in your own stories."
+   ]
+  ]
+ },
+ "emoji": {
+  "brush": "🖌️",
+  "burn": "🔥",
+  "crayon": "🖍️",
+  "curl": "➰",
+  "fur": "🧸",
+  "hurt": "🤕",
+  "lunch": "🥪",
+  "pencil": "✏️",
+  "rap": "🎤",
+  "rest": "😴",
+  "ring": "💍",
+  "ruler": "📏",
+  "turn": "↪️",
+  "wax": "🕯️",
+  "west": "🧭",
+  "wet": "💦",
+  "win": "🏆",
+  "wing": "🪽",
+  "wrap": "🎁",
+  "wreath": "🎄",
+  "wreck": "🚢",
+  "wren": "🐦",
+  "wrestle": "🤼",
+  "wrinkle": "👵",
+  "wrist": "⌚",
+  "write": "✏️",
+  "wrong": "❌",
+  "wrote": "📝"
+ },
+ "contrastTitle": null
+}
