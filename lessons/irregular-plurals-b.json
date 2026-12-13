@@ -1,0 +1,632 @@
+{
+ "id": "irregular-plurals-b",
+ "title": "Irregular plurals",
+ "sound": "irregular plural",
+ "letter": "",
+ "big": "irregular plurals",
+ "pure": "../word/audio/children.mp3",
+ "akey": "irregularplurals",
+ "split": false,
+ "words": [
+  "child",
+  "children",
+  "man",
+  "men",
+  "woman",
+  "women",
+  "foot",
+  "feet",
+  "tooth",
+  "teeth",
+  "mouse",
+  "mice",
+  "goose",
+  "geese",
+  "sheep"
+ ],
+ "sentences": [
+  "One child ran to the swing.",
+  "Many children played in the park.",
+  "One man walked his dog.",
+  "Two men fixed the road.",
+  "One woman sat on the bench.",
+  "Three women sang a song.",
+  "I have one sore foot.",
+  "My two feet are cold.",
+  "I lost one tooth today.",
+  "I lost two teeth today.",
+  "A little mouse hid in the barn.",
+  "Three mice ran under the door.",
+  "One goose swam on the lake.",
+  "Six geese flew in a big V.",
+  "The sheep ate grass in the paddock."
+ ],
+ "example": "children",
+ "exampleHtml": "child → <b>children</b>",
+ "graphemes": [],
+ "hunt": {
+  "yes": [
+   "children",
+   "men",
+   "women",
+   "feet",
+   "teeth",
+   "mice",
+   "geese",
+   "people",
+   "leaves"
+  ],
+  "no": {
+   "child": "just one",
+   "man": "just one",
+   "woman": "just one",
+   "foot": "just one",
+   "tooth": "just one",
+   "mouse": "just one",
+   "goose": "just one",
+   "leaf": "just one"
+  },
+  "graphemes": []
+ },
+ "homehunt": [
+  "feet",
+  "teeth",
+  "children",
+  "mice",
+  "geese"
+ ],
+ "learnt": [
+  "a plural means more than one",
+  "some plurals do not add s: they change into a new word",
+  "child → children, man → men, woman → women, foot → feet, tooth → teeth, mouse → mice, goose → geese",
+  "sheep stays the same: one sheep, two sheep"
+ ],
+ "contrast": {
+  "a": "1",
+  "b": "2+",
+  "aLabel": "1",
+  "bLabel": "2+",
+  "aName": "just one",
+  "bName": "more than one",
+  "split": false,
+  "aSound": "../word/audio/child.mp3",
+  "bSound": "../word/audio/children.mp3",
+  "amouth": "just one: a child, a man, a foot",
+  "bmouth": "more than one: children, men, feet. The word changes!",
+  "note": "Tap a word to hear it. Most plurals add s or es. But some words change into a new word: child → children, man → men, foot → feet. And sheep stays the same!",
+  "pairs": [
+   [
+    "child",
+    "children"
+   ],
+   [
+    "man",
+    "men"
+   ],
+   [
+    "foot",
+    "feet"
+   ],
+   [
+    "tooth",
+    "teeth"
+   ]
+  ],
+  "listen": [
+   "mouse",
+   "mice",
+   "goose",
+   "geese",
+   "woman",
+   "women",
+   "child",
+   "children"
+  ],
+  "read": [
+   [
+    "woman",
+    "women"
+   ],
+   [
+    "mouse",
+    "mice"
+   ],
+   [
+    "goose",
+    "geese"
+   ]
+  ],
+  "hlA": "^$",
+  "hlB": "^$",
+  "bset": [
+   "children",
+   "men",
+   "women",
+   "feet",
+   "teeth",
+   "mice",
+   "geese"
+  ],
+  "lq": "Listen to the word. Does it mean just one (1) or more than one (2+)?",
+  "rq": "Which word means more than one?",
+  "yes": "Yes! \"{w}\" means {n}! ⭐",
+  "wrongListen": "Listen again… does the word mean just one, or more than one? 👂",
+  "wrongRead": "One of these words is for just one. The other changes to mean more than one. Which one changed?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the farm…",
+   "stem": "I'm going to the farm and I can see",
+   "tip": "Tutor starts: \"I'm going to the farm and I can see a sheep.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "sheep",
+     "say": "a sheep"
+    },
+    {
+     "w": "goose",
+     "say": "a goose"
+    },
+    {
+     "w": "mouse",
+     "say": "a mouse"
+    },
+    {
+     "w": "pig",
+     "say": "a pig"
+    },
+    {
+     "w": "hen",
+     "say": "a hen"
+    },
+    {
+     "w": "horse",
+     "say": "a horse"
+    },
+    {
+     "w": "duck",
+     "say": "a duck"
+    },
+    {
+     "w": "child",
+     "say": "a child"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "🧒",
+     "What do children like to do at the park?"
+    ],
+    [
+     "🧒",
+     "What is your favourite game to play with other children?"
+    ],
+    [
+     "🧒",
+     "What would you teach a younger child?"
+    ]
+   ],
+   [
+    [
+     "👨",
+     "What do you like to do with the men in your family?"
+    ],
+    [
+     "👨",
+     "What is a job that a man could do?"
+    ],
+    [
+     "👨",
+     "What is the kindest thing a man has done for you?"
+    ]
+   ],
+   [
+    [
+     "👩",
+     "What do you like to do with the women in your family?"
+    ],
+    [
+     "👩",
+     "What is a job that a woman could do?"
+    ],
+    [
+     "👩",
+     "What is the kindest thing a woman has done for you?"
+    ]
+   ],
+   [
+    [
+     "🦶",
+     "What do you do with your feet?"
+    ],
+    [
+     "🦶",
+     "What shoes do you like to wear on your feet?"
+    ],
+    [
+     "🦶",
+     "How big are your feet?"
+    ]
+   ],
+   [
+    [
+     "🦷",
+     "How do you look after your teeth?"
+    ],
+    [
+     "🦷",
+     "What happens when you lose a tooth?"
+    ],
+    [
+     "🦷",
+     "What foods are good for your teeth?"
+    ]
+   ],
+   [
+    [
+     "🐭",
+     "Where would a mouse hide?"
+    ],
+    [
+     "🐭",
+     "What do mice like to eat?"
+    ],
+    [
+     "🐭",
+     "Would you like a pet mouse? Why?"
+    ]
+   ],
+   [
+    [
+     "🦆",
+     "Where have you seen geese?"
+    ],
+    [
+     "🦆",
+     "What sound does a goose make?"
+    ],
+    [
+     "🦆",
+     "Why do geese fly in a V?"
+    ]
+   ],
+   [
+    [
+     "🐑",
+     "What do we get from sheep?"
+    ],
+    [
+     "🐑",
+     "What does a sheep eat?"
+    ],
+    [
+     "🐑",
+     "Would you like to visit a sheep farm?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I brush my teeth two times every day.",
+   "I once saw a hundred geese in my backyard.",
+   "I like watching mice in cartoons."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "children",
+  "childs",
+  "childen"
+ ],
+ "txt": {
+  "title": "Find the pictures that mean more than one!",
+  "sub": "Tap a picture to hear it. Does it mean <b>more than one</b>?",
+  "title2": "Can you think of words that mean more than one?",
+  "yes": "Yes! {w} means more than one! 🎉",
+  "no": "Good listening! {w} means just one. Keep looking! 👂",
+  "allNo": true,
+  "sp": {
+   "children": "child → children",
+   "men": "man → men",
+   "women": "woman → women",
+   "feet": "foot → feet",
+   "teeth": "tooth → teeth",
+   "mice": "mouse → mice",
+   "geese": "goose → geese",
+   "people": "person → people",
+   "leaves": "leaf → leaves"
+  },
+  "q1": "Which is the plural of child (more than one child)?",
+  "ok1": "children",
+  "good1": "Yes! One child, two children!",
+  "medal": "Plural Star!",
+  "medalSub": "You know the tricky plurals!",
+  "wrongPic": "Listen: {w}. Does it mean more than one? Try again!",
+  "qPic": "Which picture means more than one?",
+  "qWord": "Which word means more than one?",
+  "goodWord": "Yes! {w} means more than one!"
+ },
+ "recapText": "Most plurals add <b>s</b>. But some words change a lot: child → <b>children</b>, foot → <b>feet</b>, mouse → <b>mice</b>. And <b>sheep</b> stays the same! Tap me to hear it!",
+ "warm": [
+  "desks",
+  "dresses",
+  "kittens",
+  "lunches",
+  "maps",
+  "boxes"
+ ],
+ "warmNote": "plural words from the last lesson",
+ "wotd": "children",
+ "purpose": {
+  "mission": "Learn the tricky plurals!",
+  "hands": "Today you will learn words that change in a special way when there is more than one.",
+  "cards": [
+   [
+    "🧒",
+    "You can talk about your friends: lots of <b>children</b> at the park."
+   ],
+   [
+    "🦷",
+    "You can say it right: two <b>feet</b> and lots of <b>teeth</b>, never foots or tooths!"
+   ],
+   [
+    "🐭",
+    "You can write about animals: three <b>mice</b> and a flock of <b>geese</b>."
+   ],
+   [
+    "🐑",
+    "You can spot the tricky one: one <b>sheep</b>, two <b>sheep</b>. It never changes!"
+   ]
+  ]
+ },
+ "emoji": {
+  "children": "🧒🧒",
+  "men": "👨👨",
+  "women": "👩👩",
+  "feet": "🦶🦶",
+  "teeth": "🦷🦷",
+  "mice": "🐭🐭",
+  "geese": "🦆🦆",
+  "people": "🧑‍🤝‍🧑",
+  "leaves": "🍃🍂",
+  "child": "🧒",
+  "man": "👨",
+  "woman": "👩",
+  "foot": "🦶",
+  "tooth": "🦷",
+  "mouse": "🐭",
+  "goose": "🦆",
+  "leaf": "🍃",
+  "sheep": "🐑"
+ },
+ "contrastTitle": "Just one or more than one? Compare",
+ "writeLines": [
+  "Write it 3 times and underline",
+  "the tricky part of the word"
+ ],
+ "writeAlt": false,
+ "huntTitle": "Find the words that mean more than one",
+ "huntBanner": [
+  "Which words mean more than one?",
+  "Some words change completely, like <strong>child → children</strong>!"
+ ],
+ "huntTutor": [
+  "Start with <strong>Our Word Wall</strong>: ask the child for words that mean more than one and type them in (or write them on the whiteboard). Ask for the ones that change, not just add s.",
+  "Then play <strong>Sound Detective</strong>: they tap each picture, listen, and decide if it means more than one. Stars for every one they find.",
+  "<strong>If they say a plural that adds s</strong> (cats, dogs): \"Yes, that is a plural too! Today we are hunting for the tricky ones that change into a new word, like feet and mice.\"",
+  "<strong>If they get stuck</strong>, give a clue: \"One foot, two…\" and let them finish it."
+ ],
+ "wordTutor": [
+  "Fingers up! The child taps each sound as they say it, then finds the <strong>tricky part</strong> of the word: <strong>{sgs}</strong>.",
+  "Tap the picture to hear the word, talk about what it means, then show the meaning.",
+  "Ask them for their own sentence before showing the example. At Grade 2 they can usually say a full sentence with the word in it."
+ ],
+ "wordWrong": [
+  "<strong>Wrong number of sounds</strong>: \"Good counting! Let's tap it together: {sgs}. How many taps?\"",
+  "<strong>They add s (foots, mouses, childs)</strong>: \"Good thinking, most plurals add s! But this word changes. Listen: {w}. Say it with me.\"",
+  "<strong>They say the letter names</strong>: \"Yes, those are the letter names! What sound do they make together?\"",
+  "<strong>Their sentence doesn't use the word correctly:</strong> \"I love that idea! Can we fit the word <em>{w}</em> in? Let's try together…\" then let them say it again on their own."
+ ],
+ "writeTutor": [
+  "Share your screen. The writing pad is optional: the child presses <strong>✏️ Use the writing pad</strong> to open it. Then they trace the dotted word on line 1, trace the faint word on line 2, then write it on their own on line 3. They press ⭐ Done after each one.",
+  "<strong>Writing in a book instead?</strong> No problem: they leave the pad closed, write the word three times in their book or on paper and hold it up to the camera.",
+  "Then they underline the <strong>tricky part</strong> of the word."
+ ],
+ "writeWrong": [
+  "<strong>They add s (foots, mouses, childs)</strong>: \"Most plurals add s, good thinking! This word is a tricky one that changes. Look at the word on the screen.\"",
+  "<strong>A letter is missing</strong>: \"You got the first and last sounds, awesome! Say it slowly with me: {sgs}. What do you hear in the middle?\"",
+  "<strong>They forget to underline</strong>: \"Great writing! Now find the tricky part and give it a line.\"",
+  "Let them fix it themselves, then praise the fix: \"You noticed that and fixed it, that's what good spellers do!\""
+ ],
+ "contrastTutor": [
+  "Share your screen. Play the <strong>listen</strong> round first: the child hears a word and decides if it means <strong>just one (1)</strong> or <strong>more than one (2+)</strong>.",
+  "Then the <strong>read</strong> round: they read each pair out loud and pick the word that means more than one.",
+  "Say it plainly: \"Most plurals add s. These words change into a new word: child → children.\""
+ ],
+ "contrastWrong": [
+  "<strong>They pick the wrong word:</strong> \"Good listening! Say both words. Which one means more than one? Which one changed?\"",
+  "<strong>They read it as the other word:</strong> \"Nice try! Look at the whole word. Is it the one that changed?\""
+ ],
+ "finalTutor": [
+  "Recap: \"So remember, some plurals do not add s. They change into a new word, like <strong>child → children</strong>, <strong>foot → feet</strong> and <strong>mouse → mice</strong>. And <strong>sheep</strong> stays the same.\" Have the child say one of each.",
+  "Do the quick 4-question check together. If they pick a wrong picture, it says the word, so have them listen and think about how many.",
+  "When they earn the star, move on to the activities."
+ ],
+ "homeMission": [
+  "Tricky plural talk",
+  "Say a sentence for 5 of today's words: <strong>children, men, women, feet, teeth, mice, geese</strong>. Tell someone at home!"
+ ],
+ "week3": "find 10 words that mean more than one",
+ "wrapLearn": "Some <strong>plurals change</strong>: child → children, foot → feet, mouse → mice. Sheep stays the same.",
+ "wrapSay": "Say the recap with the child: \"Today we learnt that some plurals change into a new word, like child → children, and sheep stays the same.\"",
+ "whyHeading": "Why learn tricky plurals? Pick your favourite reason!",
+ "whyName": "irregular plurals",
+ "guide": {
+  "nonwords": [
+   "zeet",
+   "gleeth",
+   "pice"
+  ],
+  "dictWords": [
+   "children",
+   "feet",
+   "mice"
+  ],
+  "dictSentence": "The geese and the sheep saw the children.",
+  "tricky": [
+   "are",
+   "were",
+   "some"
+  ],
+  "pa": [
+   "/f/ /ee/ /t/ → feet",
+   "/t/ /ee/ /th/ → teeth",
+   "/m/ /igh/ /s/ → mice"
+  ],
+  "mouth": "say the word for one, then the word for more than one, and listen for how it changes: foot... feet",
+  "keyword": "feet",
+  "common": "Adding s to a word that changes (foots, tooths, mouses, childs). Say it out loud: one foot, two... feet! These words change, so we learn them by heart.",
+  "endResult": [
+   "read and spell the 15 words (child, children, man, men, woman, women, foot, feet, tooth, teeth, mouse, mice, goose, geese, sheep)",
+   "say and write the plural for each word that changes",
+   "know that sheep stays the same for one and many",
+   "All 15 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "extraRead": [
+   "people",
+   "leaves",
+   "child",
+   "children"
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the words",
+    "job": "Test first. Meet irregular plurals. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:child",
+     "wordlab:children",
+     "wordlab:man"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says what an irregular plural is and the keyword feet",
+     "Child says some plurals change into a new word, they do not add s",
+     "Done the 6 small steps on child, children, man"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (men, woman, women, foot, feet are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:men",
+     "wordlab:woman",
+     "wordlab:women",
+     "wordlab:foot",
+     "wordlab:feet",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 15 words done with the 6 small steps (carry on in Session 3 if needed)",
+     "Child can tell just one from more than one by ear",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup",
+     "wordlab:tooth",
+     "wordlab:teeth",
+     "wordlab:mouse"
+    ],
+    "check": [
+     "Finish any words not done yet (tooth, teeth, mouse are linked above)",
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the plurals.",
+     "Read 2: go sentence by sentence. The child finds the plural words that change and you highlight them. (From Level 2 up. Level 1 prints them in red.)",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "wordlab:mice",
+     "wordlab:goose",
+     "wordlab:geese",
+     "wordlab:sheep",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Finish any words not done yet (mice, goose, geese, sheep are linked above)",
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion. The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 15 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 15 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:foot",
+     "wordlab:feet",
+     "wordlab:mouse",
+     "wordlab:mice",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 15 words are spelt right. Still not? Keep practising with different words."
+   }
+  ]
+ }
+}

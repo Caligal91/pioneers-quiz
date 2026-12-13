@@ -76,14 +76,14 @@ const PG=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r}).cat
 let IMAP={};PG('../games/img/map.json').then(r=>r.json()).catch(()=>({})).then(m=>{IMAP=m;return PG('../lessons/'+LID+'.json')}).then(r=>r.json()).then(J=>{S=J.letter;SPLIT=!!J.split;HLJ=J;SET={name:J.sound,yes:J.hunt.yes,no:J.hunt.no};
  const chart=J.hunt.img==='chart';const NEWPICS=(LID==='short-e')?new Set(['bed','egg','hen','net','web','tent','bell','nest','pen','jet','cat','pig','dog','sun','bee','tree','fish','duck','hat','box']):(LID==='short-a')?new Set(['cat','hat','map','van','rabbit','apple','ladder','hammer','kangaroo','carrot','pig','sun','dog','snake','rain','fish','egg','duck','tent','octopus']):(LID==='short-i')?new Set(['pig','fish','pin','bin','gift','zip','milk','six','lid','kitten','cat','bed','dog','sun','kite','bike','egg','duck','hat','box']):null;IMG=w=>/-b$/.test(LID)?new URL('../games/img/'+w+'.png',location.href).href:w==='jug'?new URL('../games/img/jug.svg',location.href).href:(NEWPICS&&NEWPICS.has(w))?new URL('img/'+w+'.png',location.href).href:chart?`${CH}img/${w}.png`:`../games/img/${IMAP[w]||w+'.svg'}`;VOI=w=>chart?`${CH}voice/w-${w}.mp3`:new URL(`../games/audio/w/${w}.mp3`,location.href).href+(w==='hat'?'?v=h4':w==='kite'?'?v=k2':'');init()});
 const $=id=>document.getElementById(id);
-function init(){$('title').textContent=`Find the pictures with the ${SET.name} sound!`;$('snd').textContent=SET.name;$('title2').textContent=`Can you think of words with the ${SET.name} sound?`;
+function init(){$('title').textContent=(HLJ.txt&&HLJ.txt.title)||`Find the pictures with the ${SET.name} sound!`;$('snd').textContent=SET.name;if(HLJ.txt&&HLJ.txt.sub)$('snd').parentElement.innerHTML=HLJ.txt.sub;$('title2').textContent=(HLJ.txt&&HLJ.txt.title2)||`Can you think of words with the ${SET.name} sound?`;
 $('t1').onclick=()=>tab(1);$('t2').onclick=()=>tab(2);$('again').onclick=round;round()}
 function tab(n){[1,2].forEach(i=>{$('t'+i).classList.toggle('on',i===n);$('p'+i).classList.toggle('on',i===n)})}
 let cur=null;function play(src){if(cur)cur.pause();cur=new Audio(src);cur.play().catch(()=>{})}
 let ac;function beep(f,d,type='triangle',v=.12){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.value=v;o.connect(g);g.connect(ac.destination);o.start();g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+d);o.stop(ac.currentTime+d)}catch(e){}}
 function confetti(){const em=['🎉','⭐','🎊','✨','🌟'];for(let k=0;k<40;k++){const s=document.createElement('div');s.className='conf';s.textContent=em[k%em.length];s.style.left=Math.random()*100+'vw';s.style.animationDuration=(1.6+Math.random()*1.6)+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3600)}}
 const shuf=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
-let SPLIT=false,HLJ={};const gre=()=>HLJ.graphemes?new RegExp('('+HLJ.graphemes.slice().sort((a,b)=>b.length-a.length).join('|')+')','g'):null;const hl=w=>{if(gre())return w.replace(gre(),m=>'<b>'+m+'</b>');const i=w.indexOf(S);if(i<0)return w;if(SPLIT&&new RegExp(S+'[^aeiou]e$').test(w))return w.slice(0,i)+'<b>'+w[i]+'</b>'+w.slice(i+1,-1)+'<b>e</b>';return w.slice(0,i)+'<b>'+w[i]+'</b>'+w.slice(i+1)};
+let SPLIT=false,HLJ={};const gre=()=>HLJ.graphemes?new RegExp('('+HLJ.graphemes.slice().sort((a,b)=>b.length-a.length).join('|')+')','g'):null;const hl=w=>{if(HLJ.hunt&&HLJ.hunt.hlm)return HLJ.hunt.hlm[w]||w;if(gre())return w.replace(gre(),m=>'<b>'+m+'</b>');const i=w.indexOf(S);if(i<0)return w;if(SPLIT&&new RegExp(S+'[^aeiou]e$').test(w))return w.slice(0,i)+'<b>'+w[i]+'</b>'+w.slice(i+1,-1)+'<b>e</b>';return w.slice(0,i)+'<b>'+w[i]+'</b>'+w.slice(i+1)};
 let found=0;
 function emo(i,w){const d=document.createElement('div');d.style.cssText='font-size:68px;line-height:1;display:flex;align-items:center;justify-content:center;height:100px';d.textContent=(HLJ.emoji&&HLJ.emoji[w])||'❓';i.replaceWith(d)}
 function round(){found=0;$('msg').textContent='';$('stars').innerHTML=Array.from({length:NEED},()=>'<span>⭐</span>').join('');
@@ -94,14 +94,14 @@ function round(){found=0;$('msg').textContent='';$('stars').innerHTML=Array.from
   c.onclick=()=>{play(VOI(w));if(c.classList.contains('yes')||c.classList.contains('no'))return;
    setTimeout(()=>{if(ok){c.classList.add('yes','pop');c.querySelector('.w').innerHTML=hl(w);c.insertAdjacentHTML('beforeend','<span class="badge">⭐</span>');found++;
      [...$('stars').children].forEach((s,k)=>s.classList.toggle('on',k<found));[660,880].forEach((f,k)=>setTimeout(()=>beep(f,.15),k*90));
-     $('msg').textContent=found<NEED?`Yes! ${w} has the ${SET.name} sound! 🎉`:`You found them all! Super sound detective! 🕵️`;if(found===NEED)confetti()}
+     $('msg').textContent=found<NEED?(HLJ.txt&&HLJ.txt.yes?HLJ.txt.yes.replace('{w}',w):`Yes! ${w} has the ${SET.name} sound! 🎉`):`You found them all! Super sound detective! 🕵️`;if(found===NEED)confetti()}
     else{c.classList.add('no','shake');c.querySelector('.w').textContent=w;c.querySelector('.hint').textContent=SET.no[w];beep(220,.2,'sawtooth',.06);
-     $('msg').textContent=`Good listening! ${w} has the ${SET.no[w].split(':')[0]} sound. Keep looking! 👂`}},700)};
+     $('msg').textContent=(HLJ.txt&&HLJ.txt.no?HLJ.txt.no.replace('{w}',w).replace('{n}',SET.no[w]):`Good listening! ${w} has the ${SET.no[w].split(':')[0]} sound. Keep looking! 👂`)}},700)};
   G.appendChild(c)})}
 const COLS=['#fff3a8','#ffd6e7','#d6f2f3','#e6dcff','#dff7d6','#ffe1c4'];let nn=0;
 function addWord(){const w=$('inp').value.trim().toLowerCase();if(!w)return;$('inp').value='';$('inp').focus();
  const n=document.createElement('div');n.className='note';n.style.background=COLS[nn++%COLS.length];n.style.setProperty('--r',((Math.random()-.5)*8)+'deg');
- n.innerHTML=(gre()?w.replace(/[<>&]/g,'').replace(gre(),m=>'<b>'+m+'</b>'):[...w].map((c,k)=>(c===S||(SPLIT&&new RegExp(S+'[^aeiou]e$').test(w)&&k===w.length-1&&c==='e'))?'<b>'+c+'</b>':c.replace(/[<>&]/g,'')).join(''))+'<button class="x" title="Remove">✕</button>';
+ n.innerHTML=(HLJ.hunt&&HLJ.hunt.hlm?(HLJ.hunt.hlm[w]||w.replace(/[<>&]/g,'')):gre()?w.replace(/[<>&]/g,'').replace(gre(),m=>'<b>'+m+'</b>'):[...w].map((c,k)=>(c===S||(SPLIT&&new RegExp(S+'[^aeiou]e$').test(w)&&k===w.length-1&&c==='e'))?'<b>'+c+'</b>':c.replace(/[<>&]/g,'')).join(''))+'<button class="x" title="Remove">✕</button>';
  n.querySelector('.x').onclick=()=>n.remove();$('wall').appendChild(n);beep(700,.12)}
 $('addb').onclick=addWord;$('inp').addEventListener('keydown',e=>{if(e.key==='Enter')addWord()});
 </script>

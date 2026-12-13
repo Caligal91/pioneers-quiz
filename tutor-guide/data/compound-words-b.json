@@ -1,0 +1,646 @@
+{
+ "id": "compound-words-b",
+ "title": "Compound words",
+ "sound": "compound words",
+ "letter": "",
+ "big": "compound words",
+ "pure": "../word/audio/sunshine.mp3",
+ "akey": "compoundword",
+ "split": false,
+ "words": [
+  "sunshine",
+  "cupcake",
+  "popcorn",
+  "football",
+  "rainbow",
+  "bedroom",
+  "notebook",
+  "sandbox",
+  "playground",
+  "butterfly"
+ ],
+ "sentences": [
+  "We played outside in the warm sunshine.",
+  "Mum made a pink cupcake for my birthday.",
+  "We ate popcorn at the movies.",
+  "Dad kicked the football across the oval.",
+  "I saw a bright rainbow after the rain.",
+  "I keep my toys in my bedroom.",
+  "I wrote a story in my notebook.",
+  "The kids dug a hole in the sandbox.",
+  "We slid down the slide at the playground.",
+  "A yellow butterfly landed on the flower."
+ ],
+ "example": "sunshine",
+ "exampleHtml": "<b>sun</b> + <b>shine</b>",
+ "graphemes": [],
+ "hunt": {
+  "yes": [
+   "sunshine",
+   "cupcake",
+   "popcorn",
+   "football",
+   "rainbow",
+   "bedroom",
+   "toothbrush",
+   "snowman",
+   "raincoat",
+   "starfish"
+  ],
+  "no": {
+   "apple": "one word",
+   "tree": "one word",
+   "puppy": "one word",
+   "kitten": "one word",
+   "pencil": "one word",
+   "hat": "one word",
+   "bus": "one word",
+   "book": "one word"
+  },
+  "graphemes": [],
+  "hlm": {
+   "sunshine": "<b>sun</b>shine",
+   "cupcake": "<b>cup</b>cake",
+   "popcorn": "<b>pop</b>corn",
+   "football": "<b>foot</b>ball",
+   "rainbow": "<b>rain</b>bow",
+   "bedroom": "<b>bed</b>room",
+   "notebook": "<b>note</b>book",
+   "sandbox": "<b>sand</b>box",
+   "playground": "<b>play</b>ground",
+   "butterfly": "<b>butter</b>fly",
+   "toothbrush": "<b>tooth</b>brush",
+   "snowman": "<b>snow</b>man",
+   "raincoat": "<b>rain</b>coat",
+   "starfish": "<b>star</b>fish"
+  }
+ },
+ "homehunt": [
+  "toothbrush",
+  "bedroom",
+  "raincoat",
+  "football",
+  "cupcake"
+ ],
+ "learnt": [
+  "a compound word is two little words joined together",
+  "sun + shine = sunshine",
+  "we can read a long word by finding the two little words",
+  "sunshine, cupcake, popcorn, football, rainbow, bedroom, notebook, sandbox, playground, butterfly"
+ ],
+ "contrast": {
+  "a": "1",
+  "b": "2",
+  "aLabel": "1",
+  "bLabel": "2",
+  "aName": "one word",
+  "bName": "two little words joined",
+  "split": false,
+  "aSound": "../word/audio/table.mp3",
+  "bSound": "../word/audio/sunshine.mp3",
+  "amouth": "one word on its own, like table or happy",
+  "bmouth": "two little words joined, like sun + shine",
+  "note": "Tap a word to hear it. A compound word is made of two little words joined together: sun + shine = sunshine. Look for the two little words inside.",
+  "pairs": [
+   [
+    "table",
+    "sunshine"
+   ],
+   [
+    "happy",
+    "cupcake"
+   ],
+   [
+    "puppy",
+    "popcorn"
+   ],
+   [
+    "banana",
+    "football"
+   ]
+  ],
+  "listen": [
+   "table",
+   "sunshine",
+   "happy",
+   "cupcake",
+   "puppy",
+   "football",
+   "garden",
+   "notebook"
+  ],
+  "read": [
+   [
+    "table",
+    "rainbow"
+   ],
+   [
+    "kitten",
+    "bedroom"
+   ],
+   [
+    "garden",
+    "sandbox"
+   ]
+  ],
+  "hlA": "^$",
+  "hlB": "^$",
+  "bset": [
+   "sunshine",
+   "cupcake",
+   "popcorn",
+   "football",
+   "rainbow",
+   "bedroom",
+   "notebook",
+   "sandbox",
+   "playground",
+   "butterfly"
+  ],
+  "lq": "Listen to the word. Is it 1 word on its own, or 2 little words joined together?",
+  "rq": "Which one is a compound word (two little words joined)?",
+  "yes": "Yes! \"{w}\" is {n}! ⭐",
+  "wrongListen": "Listen again… can you hear two little words joined together? 👂",
+  "wrongRead": "Look for two little words inside the word. Can you see them?"
+ },
+ "books": [],
+ "icebreaker": {
+  "chain": {
+   "title": "I'm going to the playground…",
+   "stem": "I'm going to the playground and I'm taking",
+   "tip": "Tutor starts: \"I'm going to the playground and I'm taking a football.\" Tap the picture, then the child repeats the whole list and adds one more. Use 🙈 Hide the list to make it a real memory challenge, and 👀 to check. Keep it light and let the child win the last round!",
+   "items": [
+    {
+     "w": "football",
+     "say": "a football"
+    },
+    {
+     "w": "cupcake",
+     "say": "a cupcake"
+    },
+    {
+     "w": "popcorn",
+     "say": "some popcorn"
+    },
+    {
+     "w": "notebook",
+     "say": "a notebook"
+    },
+    {
+     "w": "sandbox",
+     "say": "a bucket for the sandbox"
+    },
+    {
+     "w": "rainbow",
+     "say": "a rainbow umbrella"
+    },
+    {
+     "w": "butterfly",
+     "say": "a butterfly net"
+    },
+    {
+     "w": "sunshine",
+     "say": "my sunhat for the sunshine"
+    }
+   ]
+  },
+  "wheel": [
+   [
+    [
+     "☀️",
+     "What do you like to do when it is sunny?"
+    ],
+    [
+     "☀️",
+     "What is your favourite thing about sunshine?"
+    ],
+    [
+     "☀️",
+     "What do you wear on a sunny day?"
+    ]
+   ],
+   [
+    [
+     "🧁",
+     "What would you put on top of a cupcake?"
+    ],
+    [
+     "🧁",
+     "What is your favourite flavour of cake?"
+    ],
+    [
+     "🧁",
+     "Who would you make a cupcake for?"
+    ]
+   ],
+   [
+    [
+     "🍿",
+     "When do you like to eat popcorn?"
+    ],
+    [
+     "🍿",
+     "Do you like sweet or salty popcorn?"
+    ],
+    [
+     "🍿",
+     "What movie would you watch with popcorn?"
+    ]
+   ],
+   [
+    [
+     "🏈",
+     "What is your favourite game to play with a ball?"
+    ],
+    [
+     "🏈",
+     "Who do you play football with?"
+    ],
+    [
+     "🏈",
+     "What other sports do you like?"
+    ]
+   ],
+   [
+    [
+     "🌈",
+     "What is your favourite colour in a rainbow?"
+    ],
+    [
+     "🌈",
+     "Where have you seen a rainbow?"
+    ],
+    [
+     "🌈",
+     "What would be at the end of a rainbow?"
+    ]
+   ],
+   [
+    [
+     "🛏️",
+     "What is in your bedroom?"
+    ],
+    [
+     "🛏️",
+     "What is your favourite thing in your bedroom?"
+    ],
+    [
+     "🛏️",
+     "How would you decorate your dream bedroom?"
+    ]
+   ],
+   [
+    [
+     "🛝",
+     "What is your favourite thing at the playground?"
+    ],
+    [
+     "🛝",
+     "What game do you play at the playground?"
+    ],
+    [
+     "🛝",
+     "What would you add to a playground?"
+    ]
+   ],
+   [
+    [
+     "🦋",
+     "Where have you seen a butterfly?"
+    ],
+    [
+     "🦋",
+     "What colour is your favourite butterfly?"
+    ],
+    [
+     "🦋",
+     "What do butterflies eat?"
+    ]
+   ]
+  ],
+  "truths": [
+   "I have a notebook where I write my ideas.",
+   "I once ate popcorn for breakfast.",
+   "I like playing in the sandbox."
+  ],
+  "lie": 1
+ },
+ "prev": null,
+ "next": null,
+ "nextStory": null,
+ "letterOpts": [
+  "sunshine",
+  "table",
+  "happy"
+ ],
+ "txt": {
+  "title": "Find the compound words!",
+  "sub": "Tap a picture to hear it. Is it a <b>compound word</b> (two little words joined together)?",
+  "title2": "Can you think of compound words?",
+  "yes": "Yes! {w} is a compound word! 🎉",
+  "no": "Good listening! {w} is just one word, not two little words joined. Keep looking! 👂",
+  "allNo": true,
+  "sp": {
+   "sunshine": "sun + shine",
+   "cupcake": "cup + cake",
+   "popcorn": "pop + corn",
+   "football": "foot + ball",
+   "rainbow": "rain + bow",
+   "bedroom": "bed + room",
+   "notebook": "note + book",
+   "sandbox": "sand + box",
+   "playground": "play + ground",
+   "butterfly": "butter + fly",
+   "toothbrush": "tooth + brush",
+   "snowman": "snow + man",
+   "raincoat": "rain + coat",
+   "starfish": "star + fish"
+  },
+  "q1": "Which one is a compound word?",
+  "ok1": "sunshine",
+  "good1": "Yes! sun + shine = sunshine!",
+  "medal": "Compound Word Star!",
+  "medalSub": "You can find the two little words!",
+  "wrongPic": "Listen: {w}. Is it two little words joined together? Try again!",
+  "qPic": "Which picture is a compound word?",
+  "qWord": "Which one is a compound word?",
+  "goodWord": "Yes! {w} is a compound word!"
+ },
+ "recapText": "A <b>compound word</b> is two little words joined together: sun + shine = <b>sunshine</b>. Look for the two little words inside a long word. Tap me to hear it!",
+ "warm": [
+  "sun",
+  "cup",
+  "bed",
+  "book",
+  "box",
+  "pig"
+ ],
+ "warmNote": "little words you already know",
+ "wotd": "rainbow",
+ "purpose": {
+  "mission": "Learn to read and spell compound words!",
+  "hands": "Today you will find the two little words inside a big word.",
+  "cards": [
+   [
+    "📖",
+    "You can read long words by spotting the <b>two little words</b> inside."
+   ],
+   [
+    "✏️",
+    "You can spell big words like <b>playground</b> one little word at a time."
+   ],
+   [
+    "🌈",
+    "You can write about your day: a <b>rainbow</b>, a <b>football</b> and a <b>cupcake</b>."
+   ],
+   [
+    "🦋",
+    "You can make up your own funny compound words, like a <b>butterfly</b> that eats <b>popcorn</b>."
+   ]
+  ]
+ },
+ "emoji": {
+  "sunshine": "☀️",
+  "cupcake": "🧁",
+  "popcorn": "🍿",
+  "football": "🏈",
+  "rainbow": "🌈",
+  "bedroom": "🛏️",
+  "notebook": "📓",
+  "sandbox": "🏖️",
+  "playground": "🛝",
+  "butterfly": "🦋",
+  "toothbrush": "🪥",
+  "snowman": "⛄",
+  "raincoat": "🧥",
+  "starfish": "⭐",
+  "puppy": "🐶",
+  "kitten": "🐱",
+  "pencil": "✏️",
+  "apple": "🍎",
+  "tree": "🌳",
+  "hat": "👒",
+  "bus": "🚌",
+  "sun": "☀️",
+  "book": "📖"
+ },
+ "contrastTitle": "One word or two little words? Compare",
+ "writeLines": [
+  "Write it 3 times. The two little words",
+  "are in different colours: word + word"
+ ],
+ "writeAlt": true,
+ "huntBanner": [
+  "Which words are compound words?",
+  "A compound word is <strong>two little words joined together</strong>, like <strong>sun + shine</strong>!"
+ ],
+ "huntTutor": [
+  "Start with <strong>Our Word Wall</strong>: ask the child for compound words they know and type them in (or write them on the whiteboard). Give a clue if needed: \"A word for a ball game you play with your foot.\"",
+  "Then play <strong>Sound Detective</strong>: they tap each picture, listen, and decide if it is a compound word (two little words joined). Stars for every one they find.",
+  "<strong>If they say a word that is just one word</strong>: \"Great word! Can you find two little words inside it? Say it in two parts.\" If they cannot, it is not a compound word.",
+  "<strong>If they get stuck</strong>, say the word slowly in two parts and ask: \"Can both parts be words on their own?\""
+ ],
+ "wordTutor": [
+  "Fingers up! The child taps each little word as they say it. A compound word is <strong>two little words joined together</strong>: <strong>{sgs}</strong>.",
+  "Tap the picture to hear the word, talk about what it means, then show the meaning.",
+  "Ask them for their own sentence before showing the example. At Grade 2 they can usually say a full sentence with the word in it."
+ ],
+ "wordWrong": [
+  "<strong>They say it as one chunk</strong>: \"Good saying it! Let's break it in two: {sgs}. How many little words can you hear?\"",
+  "<strong>They cannot find the first little word</strong>: \"Say the word slowly. What word do you hear at the start of <em>{w}</em>?\"",
+  "<strong>They say the letter names</strong>: \"Yes, those are the letter names! Now say the whole little word.\"",
+  "<strong>Their sentence doesn't use the word correctly:</strong> \"I love that idea! Can we fit the word <em>{w}</em> in? Let's try together…\" then let them say it again on their own."
+ ],
+ "writeTutor": [
+  "Share your screen. The writing pad is optional: the child presses <strong>✏️ Use the writing pad</strong> to open it. Then they trace the dotted word on line 1, trace the faint word on line 2, then write it on their own on line 3. They press ⭐ Done after each one.",
+  "<strong>Writing in a book instead?</strong> No problem: they leave the pad closed, write the word three times in their book or on paper and hold it up to the camera.",
+  "Then they draw a line between the two little words: <strong>{sgs}</strong>."
+ ],
+ "writeWrong": [
+  "<strong>They leave a gap or a dash between the little words</strong>: \"Good thinking! A compound word is joined up, so we write it as one word: {w}.\"",
+  "<strong>A letter is missing</strong>: \"You got the first little word, awesome! Say the second little word slowly. What do you hear?\"",
+  "<strong>They forget to draw the line</strong>: \"Great writing! Now draw a line to show the two little words inside.\"",
+  "Let them fix it themselves, then praise the fix: \"You noticed that and fixed it, that's what good spellers do!\""
+ ],
+ "contrastTutor": [
+  "Share your screen. Play the <strong>listen</strong> round first: the child hears a word and decides if it is <strong>1 word</strong> on its own or <strong>2 little words</strong> joined together.",
+  "Then the <strong>read</strong> round: they read each pair out loud and pick the compound word.",
+  "Say it plainly: \"A compound word is two little words joined together. Look for the two little words inside.\""
+ ],
+ "contrastWrong": [
+  "<strong>They pick the wrong word:</strong> \"Good listening! Say the word slowly in two parts. Are both parts words on their own?\"",
+  "<strong>They read it as one chunk:</strong> \"Nice try! Look for the two little words. Point to where the first one stops.\""
+ ],
+ "finalTutor": [
+  "Recap: \"So remember, a compound word is <strong>two little words joined together</strong>, like <strong>sun + shine = sunshine</strong>.\" Have the child tap the big <strong>word + word</strong> and say a compound word with it.",
+  "Do the quick 4-question check together. If they pick a wrong picture, it says the word, so have them say it slowly in two parts.",
+  "When they earn the star, move on to the activities."
+ ],
+ "homeMission": [
+  "Compound word hunt",
+  "Find <strong>5 things at home</strong> that are compound words: <strong>toothbrush, bedroom, raincoat, football, cupcake</strong>. Draw them or tell someone the two little words!"
+ ],
+ "huntTitle": "Find the compound words",
+ "week3": "find 10 compound words (two little words joined together)",
+ "wrapLearn": "A <strong>compound word</strong> is two little words joined together, like sun + shine.",
+ "wrapSay": "Say the recap with the child: \"Today we learnt that a compound word is two little words joined together, like sun + shine = sunshine.\"",
+ "whyHeading": "Why learn compound words? Pick your favourite reason!",
+ "whyName": "compound words",
+ "guide": {
+  "nonwords": [
+   "moonpop",
+   "fishbed",
+   "cupsand"
+  ],
+  "dictWords": [
+   "sunshine",
+   "football",
+   "bedroom"
+  ],
+  "dictSentence": "We played football in the sunshine.",
+  "tricky": [
+   "are",
+   "were",
+   "some"
+  ],
+  "pa": [
+   "/s/ /u/ /n/ + /sh/ /igh/ /n/ → sun + shine → sunshine",
+   "/k/ /u/ /p/ + /k/ /ay/ /k/ → cup + cake → cupcake",
+   "/b/ /e/ /d/ + /r/ /oo/ /m/ → bed + room → bedroom"
+  ],
+  "mouth": "say the two little words slowly, then say them together as one word: sun... shine... sunshine",
+  "keyword": "sunshine",
+  "common": "Putting a gap or a dash between the little words (sun shine). A compound word is joined up into one word. Say each little word, then write them side by side with no gap.",
+  "endResult": [
+   "read and spell the 10 compound words (sunshine, cupcake, popcorn, football, rainbow, bedroom, notebook, sandbox, playground, butterfly)",
+   "find the two little words inside a compound word",
+   "read long words in a decodable reader by spotting the little words",
+   "All 10 words spelt right in the Post-Spelling Challenge means ready for the next lesson."
+  ],
+  "sessions": [
+   {
+    "n": 1,
+    "title": "Pre-Spelling Challenge and meet the sound",
+    "job": "Test first. Meet compound words. Teach the first 3 words.",
+    "open": [
+     "spelling",
+     "icebreaker",
+     "warmup",
+     "hunt",
+     "wordlab:sunshine",
+     "wordlab:cupcake",
+     "wordlab:popcorn"
+    ],
+    "check": [
+     "Pre-Spelling scores written down (give no feedback)",
+     "Child says what a compound word is and the keyword sunshine",
+     "Child says a compound word is two little words joined together",
+     "Done the 6 small steps on sunshine, cupcake, popcorn"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 1 homework once the words have been taught."
+   },
+   {
+    "n": 2,
+    "title": "Activities",
+    "job": "Do the lesson activities. Words not finished in Session 1? Finish them first (football, rainbow, bedroom are linked below).",
+    "open": [
+     "warmup",
+     "wordlab:football",
+     "wordlab:rainbow",
+     "wordlab:bedroom",
+     "contrast",
+     "g:emerging:Picture Match",
+     "g:emerging:Sound Sort",
+     "g:emerging:Rhyme Balloons"
+    ],
+    "check": [
+     "All 10 words done with the 6 small steps",
+     "Child can find the two little words in a compound word",
+     "3 to 5 activities done across the lesson. Long ones can wait for the next session."
+    ],
+    "up": "Anything unfinished carries through to the next session. Activities felt hard? Repeat them with different words."
+   },
+   {
+    "n": 3,
+    "title": "Decodables",
+    "job": "Up to 2 decodable readers. Finish reader 1 before reader 2.",
+    "open": [
+     "warmup"
+    ],
+    "check": [
+     "Read 1: the child reads the whole reader aloud. Don't stop to find the compound words.",
+     "Read 2: go sentence by sentence. The child finds the compound words and you highlight them. (From Level 2 up. Level 1 prints them in red.)",
+     "Ideally the child does both readers.",
+     "Very reluctant reader, and one reader takes lots of energy? It is your call to move to the next step. Ask training for advice if needed."
+    ],
+    "up": "Anything unfinished carries through to the next session. Accurate reading matters more than getting to the end of the reader."
+   },
+   {
+    "n": 4,
+    "title": "Writing practice",
+    "job": "At least 3 writing practices.",
+    "open": [
+     "warmup",
+     "g:consolidating:Spelling Bee",
+     "g:consolidating:Word Whack",
+     "contrast2"
+    ],
+    "check": [
+     "Do them in this order: Spelling Practice (quiz), Unscramble the Sentences, Alphabetical Order",
+     "Extras if there is time: Let's Make Sentences, Sentence Completion",
+     "The child writes in their workbook"
+    ],
+    "up": "Anything unfinished carries through to the next session. Give Week 2 homework."
+   },
+   {
+    "n": 5,
+    "title": "Mini revision and Post-Spelling Challenge",
+    "job": "2 or 3 revision activities (usually one spelling sound). Then the Post-Spelling Challenge, in the same session.",
+    "open": [
+     "recap",
+     "g:extending:Which Spelling?",
+     "g:extending:Build It",
+     "g:extending:Fill the Gap",
+     "spelling",
+     "homework",
+     "wrap"
+    ],
+    "check": [
+     "The child spells the 10 words again (Post-Spelling Challenge)",
+     "Compare with the Pre-Spelling score",
+     "Update the Reading Grid"
+    ],
+    "up": "Ready for the next lesson when all 10 words are spelt right. If not, carry on into Session 6."
+   },
+   {
+    "n": 6,
+    "title": "Extra practice (only if needed)",
+    "job": "Only if needed. Go back over the words that were missed. Use new words so it feels fresh.",
+    "open": [
+     "warmup",
+     "wordlab:notebook",
+     "wordlab:sandbox",
+     "wordlab:playground",
+     "g:emerging:Picture Match",
+     "g:consolidating:Build It",
+     "hunt"
+    ],
+    "check": [
+     "Do the Post-Spelling Challenge again at the end",
+     "Use Week 3 homework (word hunt) if needed"
+    ],
+    "up": "Ready for the next lesson when all 10 words are spelt right. Still not? Keep practising with different words."
+   }
+  ],
+  "extraRead": [
+   "toothbrush",
+   "snowman",
+   "raincoat",
+   "starfish"
+  ],
+  "sub": "One topic. About 3 to 6 sessions. 30 minutes each.",
+  "nw": 10,
+  "step3": "Says the two little words inside the compound word",
+  "hunt3": "Word hunt. Find 10 compound words at home or in a book. Write them. Draw a line between the two little words."
+ }
+}

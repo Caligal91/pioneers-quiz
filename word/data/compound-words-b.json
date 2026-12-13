@@ -1,0 +1,216 @@
+{
+ "target": {
+  "letter": "word + word",
+  "name": "compound word",
+  "sound": "../word/audio/sunshine.mp3",
+  "letters": [
+   "sun",
+   "cup",
+   "pop",
+   "foot",
+   "rain",
+   "bed",
+   "note",
+   "sand",
+   "play",
+   "butter"
+  ],
+  "noun": "letters",
+  "unit": "little word",
+  "q0": "Say the word, then tap each little word as you say it.",
+  "q1": "Which little word comes <b>first</b>? Tap it!",
+  "ok1": "Yes! <b>{seg}</b> is the first little word in <b>{word}</b>! ⭐"
+ },
+ "words": [
+  {
+   "word": "sunshine",
+   "segs": [
+    "sun",
+    "shine"
+   ],
+   "letters": [
+    "sun"
+   ],
+   "sound": "audio/sunshine.mp3",
+   "def": "Sunshine is the warm light from the sun.",
+   "ask": [
+    "What do you like to do on a sunny day?"
+   ],
+   "sentence": "We played outside in the warm sunshine.",
+   "hasWriteImg": true,
+   "adultDef": "Sunshine is a compound word. It is made from two little words joined together: sun and shine. Say each little word, then say them together: sun-shine, sunshine.",
+   "emoji": "☀️"
+  },
+  {
+   "word": "cupcake",
+   "segs": [
+    "cup",
+    "cake"
+   ],
+   "letters": [
+    "cup"
+   ],
+   "sound": "audio/cupcake.mp3",
+   "def": "A cupcake is a small cake baked in a paper cup.",
+   "ask": [
+    "What flavour cupcake would you make?"
+   ],
+   "sentence": "Mum made a pink cupcake for my birthday.",
+   "hasWriteImg": true,
+   "adultDef": "Cupcake is a compound word. It is made from two little words joined together: cup and cake. Say each little word, then say them together: cup-cake, cupcake.",
+   "emoji": "🧁"
+  },
+  {
+   "word": "popcorn",
+   "segs": [
+    "pop",
+    "corn"
+   ],
+   "letters": [
+    "pop"
+   ],
+   "sound": "audio/popcorn.mp3",
+   "def": "Popcorn is corn that puffs up and pops when it is heated.",
+   "ask": [
+    "When do you like to eat popcorn?"
+   ],
+   "sentence": "We ate popcorn at the movies.",
+   "hasWriteImg": true,
+   "adultDef": "Popcorn is a compound word. It is made from two little words joined together: pop and corn. Say each little word, then say them together: pop-corn, popcorn.",
+   "emoji": "🍿"
+  },
+  {
+   "word": "football",
+   "segs": [
+    "foot",
+    "ball"
+   ],
+   "letters": [
+    "foot"
+   ],
+   "sound": "audio/football.mp3",
+   "def": "A football is a big ball you kick or throw in a game.",
+   "ask": [
+    "Who do you like to play football with?"
+   ],
+   "sentence": "Dad kicked the football across the oval.",
+   "hasWriteImg": true,
+   "adultDef": "Football is a compound word. It is made from two little words joined together: foot and ball. Say each little word, then say them together: foot-ball, football.",
+   "emoji": "🏈"
+  },
+  {
+   "word": "rainbow",
+   "segs": [
+    "rain",
+    "bow"
+   ],
+   "letters": [
+    "rain"
+   ],
+   "sound": "audio/rainbow.mp3",
+   "def": "A rainbow is a curved band of colours in the sky after rain.",
+   "ask": [
+    "How many colours can you name in a rainbow?"
+   ],
+   "sentence": "I saw a bright rainbow after the rain.",
+   "hasWriteImg": true,
+   "adultDef": "Rainbow is a compound word. It is made from two little words joined together: rain and bow. Say each little word, then say them together: rain-bow, rainbow.",
+   "emoji": "🌈"
+  },
+  {
+   "word": "bedroom",
+   "segs": [
+    "bed",
+    "room"
+   ],
+   "letters": [
+    "bed"
+   ],
+   "sound": "audio/bedroom.mp3",
+   "def": "A bedroom is the room where you sleep.",
+   "ask": [
+    "What is your favourite thing in your bedroom?"
+   ],
+   "sentence": "I keep my toys in my bedroom.",
+   "hasWriteImg": true,
+   "adultDef": "Bedroom is a compound word. It is made from two little words joined together: bed and room. Say each little word, then say them together: bed-room, bedroom.",
+   "emoji": "🛏️"
+  },
+  {
+   "word": "notebook",
+   "segs": [
+    "note",
+    "book"
+   ],
+   "letters": [
+    "note"
+   ],
+   "sound": "audio/notebook.mp3",
+   "def": "A notebook is a book of blank pages for writing in.",
+   "ask": [
+    "What would you write in a new notebook?"
+   ],
+   "sentence": "I wrote a story in my notebook.",
+   "hasWriteImg": true,
+   "adultDef": "Notebook is a compound word. It is made from two little words joined together: note and book. Say each little word, then say them together: note-book, notebook.",
+   "emoji": "📓"
+  },
+  {
+   "word": "sandbox",
+   "segs": [
+    "sand",
+    "box"
+   ],
+   "letters": [
+    "sand"
+   ],
+   "sound": "audio/sandbox.mp3",
+   "def": "A sandbox is a box or pit filled with sand for playing in.",
+   "ask": [
+    "What would you build in a sandbox?"
+   ],
+   "sentence": "The kids dug a hole in the sandbox.",
+   "hasWriteImg": true,
+   "adultDef": "Sandbox is a compound word. It is made from two little words joined together: sand and box. Say each little word, then say them together: sand-box, sandbox.",
+   "emoji": "🏖️"
+  },
+  {
+   "word": "playground",
+   "segs": [
+    "play",
+    "ground"
+   ],
+   "letters": [
+    "play"
+   ],
+   "sound": "audio/playground.mp3",
+   "def": "A playground is an outdoor place with swings and slides.",
+   "ask": [
+    "What is the best thing at the playground?"
+   ],
+   "sentence": "We slid down the slide at the playground.",
+   "hasWriteImg": true,
+   "adultDef": "Playground is a compound word. It is made from two little words joined together: play and ground. Say each little word, then say them together: play-ground, playground.",
+   "emoji": "🛝"
+  },
+  {
+   "word": "butterfly",
+   "segs": [
+    "butter",
+    "fly"
+   ],
+   "letters": [
+    "butter"
+   ],
+   "sound": "audio/butterfly.mp3",
+   "def": "A butterfly is an insect with big colourful wings.",
+   "ask": [
+    "Where have you seen a butterfly?"
+   ],
+   "sentence": "A yellow butterfly landed on the flower.",
+   "hasWriteImg": true,
+   "adultDef": "Butterfly is a compound word. It is made from two little words joined together: butter and fly. Say each little word, then say them together: butter-fly, butterfly.",
+   "emoji": "🦋"
+  }
+ ]
+}

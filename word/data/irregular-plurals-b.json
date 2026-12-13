@@ -1,0 +1,330 @@
+{
+ "target": {
+  "letter": "irregular plurals",
+  "name": "irregular plural",
+  "sound": "../word/audio/children.mp3",
+  "letters": [
+   "i",
+   "oo",
+   "ee"
+  ],
+  "noun": "letters",
+  "q1": "Which letters are the <b>tricky part</b> of this word? Tap them!",
+  "ok1": "Yes! <b>{seg}</b> is the tricky part of <b>{word}</b>! ⭐"
+ },
+ "words": [
+  {
+   "word": "child",
+   "segs": [
+    "ch",
+    "i",
+    "l",
+    "d"
+   ],
+   "letters": [
+    "i"
+   ],
+   "sound": "audio/child.mp3",
+   "def": "A child is a young person.",
+   "ask": [
+    "What is your favourite game to play with a child?"
+   ],
+   "sentence": "One child ran to the swing.",
+   "hasWriteImg": true,
+   "adultDef": "Child means just one. The word for more than one is children, not childs. It is an irregular plural: the word changes, so we learn it by heart.",
+   "emoji": "🧒"
+  },
+  {
+   "word": "children",
+   "segs": [
+    "ch",
+    "i",
+    "l",
+    "d",
+    "ren"
+   ],
+   "letters": [
+    "ren"
+   ],
+   "sound": "audio/children.mp3",
+   "def": "Children means more than one child.",
+   "ask": [
+    "What do children like to play at the park?"
+   ],
+   "sentence": "Many children played in the park.",
+   "hasWriteImg": true,
+   "adultDef": "Children is the plural of child, which means more than one. We do not add s: the word changes from child to children. It is an irregular plural, so we learn it by heart.",
+   "emoji": "🧒🧒"
+  },
+  {
+   "word": "man",
+   "segs": [
+    "m",
+    "a",
+    "n"
+   ],
+   "letters": [
+    "a"
+   ],
+   "sound": "audio/man.mp3",
+   "def": "A man is a grown-up male person.",
+   "ask": [
+    "What is the man in your family like?"
+   ],
+   "sentence": "One man walked his dog.",
+   "hasWriteImg": true,
+   "adultDef": "Man means just one. The word for more than one is men, not mans. It is an irregular plural: the word changes, so we learn it by heart.",
+   "emoji": "👨"
+  },
+  {
+   "word": "men",
+   "segs": [
+    "m",
+    "e",
+    "n"
+   ],
+   "letters": [
+    "e"
+   ],
+   "sound": "audio/men.mp3",
+   "def": "Men means more than one man.",
+   "ask": [
+    "What jobs do men do?"
+   ],
+   "sentence": "Two men fixed the road.",
+   "hasWriteImg": true,
+   "adultDef": "Men is the plural of man, which means more than one. We do not add s: the word changes from man to men. It is an irregular plural, so we learn it by heart.",
+   "emoji": "👨👨"
+  },
+  {
+   "word": "woman",
+   "segs": [
+    "w",
+    "o",
+    "m",
+    "a",
+    "n"
+   ],
+   "letters": [
+    "o",
+    "a"
+   ],
+   "sound": "audio/woman.mp3",
+   "def": "A woman is a grown-up female person.",
+   "ask": [
+    "What is a woman in your family good at?"
+   ],
+   "sentence": "One woman sat on the bench.",
+   "hasWriteImg": true,
+   "adultDef": "Woman means just one. The word for more than one is women, not womans. It is an irregular plural: the word changes, so we learn it by heart.",
+   "emoji": "👩"
+  },
+  {
+   "word": "women",
+   "segs": [
+    "w",
+    "o",
+    "m",
+    "e",
+    "n"
+   ],
+   "letters": [
+    "o",
+    "e"
+   ],
+   "sound": "audio/women.mp3",
+   "def": "Women means more than one woman.",
+   "ask": [
+    "What do the women in your family like to do?"
+   ],
+   "sentence": "Three women sang a song.",
+   "hasWriteImg": true,
+   "adultDef": "Women is the plural of woman, which means more than one. We do not add s: the word changes from woman to women. It is an irregular plural, so we learn it by heart.",
+   "emoji": "👩👩"
+  },
+  {
+   "word": "foot",
+   "segs": [
+    "f",
+    "oo",
+    "t"
+   ],
+   "letters": [
+    "oo"
+   ],
+   "sound": "audio/foot.mp3",
+   "def": "A foot is the part of your body you stand on.",
+   "ask": [
+    "What can you do with your foot?"
+   ],
+   "sentence": "I have one sore foot.",
+   "hasWriteImg": true,
+   "adultDef": "Foot means just one. The word for more than one is feet, not foots. It is an irregular plural: the word changes, so we learn it by heart.",
+   "emoji": "🦶",
+   "defAudio": "foot-ip-def"
+  },
+  {
+   "word": "feet",
+   "segs": [
+    "f",
+    "ee",
+    "t"
+   ],
+   "letters": [
+    "ee"
+   ],
+   "sound": "audio/feet.mp3",
+   "def": "Feet means more than one foot.",
+   "ask": [
+    "What do you wear on your feet?"
+   ],
+   "sentence": "My two feet are cold.",
+   "hasWriteImg": true,
+   "adultDef": "Feet is the plural of foot, which means more than one. We do not add s: the word changes from foot to feet. It is an irregular plural, so we learn it by heart.",
+   "emoji": "🦶🦶",
+   "defAudio": "feet-ip-def"
+  },
+  {
+   "word": "tooth",
+   "segs": [
+    "t",
+    "oo",
+    "th"
+   ],
+   "letters": [
+    "oo"
+   ],
+   "sound": "audio/tooth.mp3",
+   "def": "A tooth is a hard white part in your mouth for biting.",
+   "ask": [
+    "Have you lost a tooth?"
+   ],
+   "sentence": "I lost one tooth today.",
+   "hasWriteImg": true,
+   "adultDef": "Tooth means just one. The word for more than one is teeth, not tooths. It is an irregular plural: the word changes, so we learn it by heart.",
+   "emoji": "🦷"
+  },
+  {
+   "word": "teeth",
+   "segs": [
+    "t",
+    "ee",
+    "th"
+   ],
+   "letters": [
+    "ee"
+   ],
+   "sound": "audio/teeth.mp3",
+   "def": "Teeth means more than one tooth.",
+   "ask": [
+    "What do you do to keep your teeth clean?"
+   ],
+   "sentence": "I lost two teeth today.",
+   "hasWriteImg": true,
+   "adultDef": "Teeth is the plural of tooth, which means more than one. We do not add s: the word changes from tooth to teeth. It is an irregular plural, so we learn it by heart.",
+   "emoji": "🦷🦷",
+   "defAudio": "teeth-ip-def"
+  },
+  {
+   "word": "mouse",
+   "segs": [
+    "m",
+    "ou",
+    "se"
+   ],
+   "letters": [
+    "ou"
+   ],
+   "sound": "audio/mouse.mp3",
+   "def": "A mouse is a small furry animal with a long tail.",
+   "ask": [
+    "Where would a mouse hide?"
+   ],
+   "sentence": "A little mouse hid in the barn.",
+   "hasWriteImg": true,
+   "adultDef": "Mouse means just one. The word for more than one is mice, not mouses. It is an irregular plural: the word changes, so we learn it by heart.",
+   "emoji": "🐭"
+  },
+  {
+   "word": "mice",
+   "segs": [
+    "m",
+    "i",
+    "ce"
+   ],
+   "letters": [
+    "i"
+   ],
+   "sound": "audio/mice.mp3",
+   "def": "Mice means more than one mouse.",
+   "ask": [
+    "What do mice like to eat?"
+   ],
+   "sentence": "Three mice ran under the door.",
+   "hasWriteImg": true,
+   "adultDef": "Mice is the plural of mouse, which means more than one. We do not add s: the word changes from mouse to mice. It is an irregular plural, so we learn it by heart.",
+   "emoji": "🐭🐭"
+  },
+  {
+   "word": "goose",
+   "segs": [
+    "g",
+    "oo",
+    "se"
+   ],
+   "letters": [
+    "oo"
+   ],
+   "sound": "audio/goose.mp3",
+   "def": "A goose is a big bird with a long neck.",
+   "ask": [
+    "Where have you seen a goose?"
+   ],
+   "sentence": "One goose swam on the lake.",
+   "hasWriteImg": true,
+   "adultDef": "Goose means just one. The word for more than one is geese, not gooses. It is an irregular plural: the word changes, so we learn it by heart.",
+   "emoji": "🦆"
+  },
+  {
+   "word": "geese",
+   "segs": [
+    "g",
+    "ee",
+    "se"
+   ],
+   "letters": [
+    "ee"
+   ],
+   "sound": "audio/geese.mp3",
+   "def": "Geese means more than one goose.",
+   "ask": [
+    "Why do geese fly in a V?"
+   ],
+   "sentence": "Six geese flew in a big V.",
+   "hasWriteImg": true,
+   "adultDef": "Geese is the plural of goose, which means more than one. We do not add s: the word changes from goose to geese. It is an irregular plural, so we learn it by heart.",
+   "emoji": "🦆🦆"
+  },
+  {
+   "word": "sheep",
+   "segs": [
+    "sh",
+    "ee",
+    "p"
+   ],
+   "letters": [
+    "ee"
+   ],
+   "sound": "audio/sheep.mp3",
+   "def": "Sheep means one sheep or many sheep. The word stays the same!",
+   "ask": [
+    "What do we get from a sheep?"
+   ],
+   "sentence": "The sheep ate grass in the paddock.",
+   "hasWriteImg": true,
+   "adultDef": "Sheep is the same for one and for many: one sheep, two sheep. The word does not change. It is an irregular plural, so we learn it by heart.",
+   "emoji": "🐑",
+   "defAudio": "sheep-ip-def"
+  }
+ ]
+}

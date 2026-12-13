@@ -70,11 +70,11 @@ function confetti(){const em=['🎉','⭐','🎊','✨','🌟'];for(let k=0;k<36
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 fetch('data/'+LES+'.json',{cache:'no-store'}).then(r=>r.json()).then(D=>{const X=D.words.find(x=>x.word===W)||D.words[0];window.EMO=X.emoji;(MODE==='write'?write:learn)(D,X)});
 
-function learn(D,X){const app=$('app');const target=D.target;const segs=X.segs;const SPL=!!target.split;const TL=target.letters||[target.letter],isT=x=>TL.includes(x),LT=target.letter,aIdx=segs.findIndex(isT),eIdx=SPL?segs.length-1:-1;const NS=SPL?segs.length-1:segs.length;const hit=new Set();
+function learn(D,X){const app=$('app');const target=D.target;const segs=X.segs;const SPL=!!target.split;const UN=target.unit||'sound';const TL=X.letters||target.letters||[target.letter],isT=x=>TL.includes(x),LT=target.letter,aIdx=segs.findIndex(isT),eIdx=SPL?segs.length-1:-1;const NS=SPL?segs.length-1:segs.length;const hit=new Set();
  app.innerHTML=`<div class="top"><span class="lab">🔤 WORD LAB</span><div class="dots" id="dots">${['👆','🔍','💬','🗣️'].map(e=>`<span>${e}</span>`).join('')}</div></div>
  <div class="tiles ${SPL?'spl':''}" id="tiles">${segs.map((s,i)=>`<button class="tile ${(SPL?(i===aIdx):isT(s))?'v':''} ${i===eIdx?'silent':''}" data-i="${i}">${esc(s)}</button>`).join('')}</div>
- <div class="step on" id="s0"><h2 id="h0">👆 Round 1: Sound it out! Tap each sound as you say it.</h2><div class="fingers" id="fing"></div><div class="say" id="say0">Put your fingers up and get ready…</div><button class="btn alt" id="r2" style="display:none">🔁 Round 2: tap again and check ➜</button></div>
- <div class="step" id="s1"><h2>🔍 ${SPL?`Which <b>two letters</b> work together to make the <span style="color:var(--v)">${esc(target.name)}</span> sound? Tap them both!`:(target.noun==='letters'?`Which <b>letters</b> work together to make the <span style="color:var(--v)">${esc(target.name)}</span> sound? Tap them!`:`Which letter makes the <span style="color:var(--v)">${esc(target.name)}</span> sound? Tap it!`)}</h2><div class="say" id="say1"></div></div>
+ <div class="step on" id="s0"><h2 id="h0">👆 Round 1: ${target.q0||'Sound it out! Tap each sound as you say it.'}</h2><div class="fingers" id="fing"></div><div class="say" id="say0">Put your fingers up and get ready…</div><button class="btn alt" id="r2" style="display:none">🔁 Round 2: tap again and check ➜</button></div>
+ <div class="step" id="s1"><h2>🔍 ${target.q1?target.q1:SPL?`Which <b>two letters</b> work together to make the <span style="color:var(--v)">${esc(target.name)}</span> sound? Tap them both!`:(target.noun==='letters'?`Which <b>letters</b> work together to make the <span style="color:var(--v)">${esc(target.name)}</span> sound? Tap them!`:`Which letter makes the <span style="color:var(--v)">${esc(target.name)}</span> sound? Tap it!`)}</h2><div class="say" id="say1"></div></div>
  <div class="step" id="s2"><h2>💬 What does <b>${esc(X.word)}</b> mean?</h2>
    <div class="mean"><button class="pic" id="pic" title="Hear the word"><img src="img/${X.word}.jpg" alt="${esc(X.word)}" onerror="this.outerHTML='<div style=&quot;font-size:120px;line-height:1.2;width:200px&quot;>'+(window.EMO||'🖼️')+'</div>'"><div style="font-size:15px;color:#777">🔊 tap to hear</div></button><div class="def" id="def">${esc(X.def)} <span style="font-size:18px">🔊</span></div></div>
    <button class="btn alt" id="showdef">📖 Show the meaning</button>
@@ -85,27 +85,28 @@ function learn(D,X){const app=$('app');const target=D.target;const segs=X.segs;c
    <button class="btn alt" id="showsent">👀 Show an example</button> <button class="btn" id="fin">I did it! ⭐</button>
    <div class="done" id="done"></div></div>`;
  const tiles=[...document.querySelectorAll('.tile')];let step=0,tapped=0,round=1;
+ const fitTiles=()=>{tiles.forEach(t=>{t.style.width='';t.style.height='';t.style.fontSize='';t.style.padding='';t.style.minWidth=''});if(!tiles.some(t=>t.scrollWidth>t.clientWidth+1))return;const tot=segs.join('').length;if(segs.length>=5)$('tiles').style.gap='6px';const fs=Math.max(26,Math.min(96,Math.floor((innerWidth-24-segs.length*10)/(tot*.58+segs.length*.5))));tiles.forEach(t=>{t.style.width='auto';t.style.minWidth='min(120px,'+Math.floor((innerWidth-24-segs.length*8)/segs.length)+'px)';t.style.padding='0 .22em';t.style.fontSize=fs+'px';t.style.height=Math.round(fs*1.45)+'px'})};fitTiles();addEventListener('resize',fitTiles);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitTiles);
  const dots=[...$('dots').children];const setStep=n=>{step=n;[0,1,2,3].forEach(i=>{$('s'+i).classList.toggle('on',i===n);dots[i].classList.toggle('cur',i===n)});dots.forEach((d,i)=>d.classList.toggle('on',i<n))};setStep(0);
  tiles.forEach((t,i)=>t.onclick=()=>{
   if(step===0){if(SPL&&i===eIdx){t.classList.add('shake');setTimeout(()=>t.classList.remove('shake'),450);$('say0').innerHTML='Shh… the <b style="color:#e0457b">e</b> is silent! Only tap the sounds you can hear.';return}
    if(i!==tapped){t.classList.add('shake');setTimeout(()=>t.classList.remove('shake'),450);return}
-   t.classList.add('lit');tapped++;if(isT(segs[i]))play(target.sound);else beep(440+i*80,.12);
-   if(round===1){$('say0').innerHTML=tapped<NS?'Keep going…':'How many sounds did you say? Tell your tutor! 🗣️';if(tapped===NS)$('r2').style.display='inline-block';return}
-   $('fing').textContent='☝️'.repeat(tapped);$('say0').innerHTML=tapped<NS?`${tapped} sound${tapped>1?'s':''}…`:(SPL?`<b>${X.word}</b> has <b>${segs.length}</b> letters but only <b>${NS}</b> sounds! The <b style="color:#e0457b">e</b> is silent. 🎉`:`<b>${X.word}</b> has <b>${segs.length}</b> sounds! 🎉`);
+   t.classList.add('lit');tapped++;if(isT(segs[i]))play(X.sound||target.sound);else beep(440+i*80,.12);
+   if(round===1){$('say0').innerHTML=tapped<NS?'Keep going…':'How many '+UN+'s did you say? Tell your tutor! 🗣️';if(tapped===NS)$('r2').style.display='inline-block';return}
+   $('fing').textContent='☝️'.repeat(tapped);$('say0').innerHTML=tapped<NS?`${tapped} ${UN}${tapped>1?'s':''}…`:(SPL?`<b>${X.word}</b> has <b>${segs.length}</b> letters but only <b>${NS}</b> sounds! The <b style="color:#e0457b">e</b> is silent. 🎉`:`<b>${X.word}</b> has <b>${segs.length}</b> ${UN}s! 🎉`);
    if(tapped===NS)setTimeout(()=>{tiles.forEach(x=>x.classList.remove('lit'));setStep(1)},SPL?2200:1500)}
   else if(step===1&&SPL){if(i===aIdx||i===eIdx){if(hit.has(i))return;hit.add(i);t.classList.add('glow');beep(660+hit.size*120,.12);
-    if(hit.size===2){play(target.sound);loopArc();$('say1').innerHTML=`Yes! The bossy <b style="color:#e0457b">e</b> makes the <b>${LT}</b> say its name in <b>${X.word}</b>! ⭐`;[660,880].forEach((f,k)=>setTimeout(()=>beep(f,.15),k*90));setTimeout(()=>setStep(2),2600)}
+    if(hit.size===2){play(X.sound||target.sound);loopArc();$('say1').innerHTML=`Yes! The bossy <b style="color:#e0457b">e</b> makes the <b>${LT}</b> say its name in <b>${X.word}</b>! ⭐`;[660,880].forEach((f,k)=>setTimeout(()=>beep(f,.15),k*90));setTimeout(()=>setStep(2),2600)}
     else $('say1').innerHTML=`Good! Now find its partner…`}
    else{t.classList.add('shake');setTimeout(()=>t.classList.remove('shake'),450);beep(220,.18,'sawtooth',.05);$('say1').innerHTML=`Good try! Look for the <b>${LT}</b> and the bossy <b>e</b> on the end: ${segs.map((s,k)=>(k===aIdx||k===eIdx)?'<b>'+s+'</b>':s).join('-')}`}}
-  else if(step===1){if(isT(segs[i])){t.classList.add('glow');play(target.sound);[660,880].forEach((f,k)=>setTimeout(()=>beep(f,.15),k*90));$('say1').innerHTML=`Yes! <b>${esc(segs[i])}</b> makes the ${esc(target.name)} sound in <b>${X.word}</b>! ⭐`;setTimeout(()=>setStep(2),1600)}
+  else if(step===1){if(isT(segs[i])){t.classList.add('glow');play(X.sound||target.sound);[660,880].forEach((f,k)=>setTimeout(()=>beep(f,.15),k*90));$('say1').innerHTML=(target.ok1?target.ok1.replace('{seg}',esc(segs[i])).replace('{word}',X.word):`Yes! <b>${esc(segs[i])}</b> makes the ${esc(target.name)} sound in <b>${X.word}</b>! ⭐`);setTimeout(()=>setStep(2),1600)}
    else{t.classList.add('shake');setTimeout(()=>t.classList.remove('shake'),450);beep(220,.18,'sawtooth',.05);$('say1').innerHTML=`Good try! Listen again: ${segs.map(s=>isT(s)?'<b>'+s+'</b>':s).join('-')}`}}
-  else if(SPL?i===aIdx:isT(segs[i]))play(target.sound)});
+  else if(SPL?i===aIdx:isT(segs[i]))play(X.sound||target.sound)});
  function loopArc(){const c=$('tiles');c.style.position='relative';const cr=c.getBoundingClientRect(),a=tiles[aIdx].getBoundingClientRect(),e=tiles[eIdx].getBoundingClientRect();const x1=e.left+e.width/2-cr.left,x2=a.left+a.width/2-cr.left,y=a.top-cr.top;
   c.insertAdjacentHTML('beforeend',`<svg style="position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible"><path d="M${x1} ${y} C ${x1} ${y-84}, ${x2} ${y-84}, ${x2} ${y-6}" fill="none" stroke="#e0457b" stroke-width="6" stroke-linecap="round" stroke-dasharray="700" stroke-dashoffset="700"><animate attributeName="stroke-dashoffset" to="0" dur=".9s" fill="freeze"/></path><path d="M${x2-11} ${y-16} L${x2} ${y-3} L${x2+11} ${y-16}" fill="none" stroke="#e0457b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`)}
- $('r2').onclick=()=>{round=2;tapped=0;tiles.forEach(x=>x.classList.remove('lit'));$('r2').style.display='none';$('fing').textContent='';$('h0').textContent='👆 Round 2: Tap each sound again and watch the sounds add up!';$('say0').innerHTML='Put your fingers up and get ready…'};
+ $('r2').onclick=()=>{round=2;tapped=0;tiles.forEach(x=>x.classList.remove('lit'));$('r2').style.display='none';$('fing').textContent='';$('h0').textContent='👆 Round 2: Tap each '+UN+' again and watch them add up!';$('say0').innerHTML='Put your fingers up and get ready…'};
  $('pic').onclick=()=>play('audio/'+X.word+'.mp3');
- $('showdef').onclick=()=>{$('def').style.display='block';$('showdef').style.display='none';play('audio/'+X.word+'-def.mp3')};
- $('def').onclick=()=>play('audio/'+X.word+'-def.mp3');
+ $('showdef').onclick=()=>{$('def').style.display='block';$('showdef').style.display='none';play('audio/'+(X.defAudio||X.word+'-def')+'.mp3')};
+ $('def').onclick=()=>play('audio/'+(X.defAudio||X.word+'-def')+'.mp3');
  $('go3').onclick=()=>setStep(3);
  $('showsent').onclick=()=>{$('sent').style.display='block';$('showsent').style.display='none'};
  $('fin').onclick=()=>{dots.forEach(d=>d.classList.add('on'));$('done').textContent=`Amazing! You learnt the word ${X.word}! 🌟`;confetti();[523,659,784,1047].forEach((f,k)=>setTimeout(()=>beep(f,.2),k*110))};

@@ -118,7 +118,7 @@ const j=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
  const L=await j(`data/${ID}.json`),G=await j(`data/games-${ID}.json`);
  if(!L){document.getElementById('out').innerHTML='<section>Lesson not found.</section>';return}
  const g=L.guide||{};const snd=L.sound,letter=L.letter;
- document.getElementById('ttl').textContent=`Tutor Guide: ${cap(snd)}${L.big&&L.big!==snd?' ('+L.big+')':''}`;
+ if(g.sub)document.getElementById('sub').textContent=g.sub;document.getElementById('ttl').textContent=`Tutor Guide: ${cap(snd)}${L.big&&L.big!==snd?' ('+L.big+')':''}`;
  const SITE='https://pioneers-training-quiz.vercel.app/guide/';const lk=(t,u,alt)=>`<a class="go${alt?' alt':''}" href="${new URL(u,SITE).href}" target="_blank" rel="noopener">${t}</a>`;
  const chips=a=>'<span class="chips">'+a.map(w=>`<span>${w}</span>`).join('')+'</span>';
  const list=(a,c)=>`<ul class="${c||'ck'}">`+(Array.isArray(a)?a:[a]).map(x=>`<li>${x}</li>`).join('')+'</ul>';
@@ -179,7 +179,7 @@ ${g.common?`<div class="warn"><b>Watch for:</b> ${g.common}</div>`:''}
 <div class="six">
 <div><span>🗣️</span>1. Child sounds out the word</div>
 <div><span>🔢</span>2. Counts the sounds</div>
-<div><span>🔤</span>3. Says which letters make the focus sound</div>
+<div><span>🔤</span>3. ${g.step3||'Says which letters make the focus sound'}</div>
 <div><span>💬</span>4. Says what the word means</div>
 <div><span>🗨️</span>5. Says a sentence with the word</div>
 <div><span>✍️</span>6. Writes the word 3 times</div>
@@ -220,15 +220,15 @@ ${sessions}
 <p>Do it in the same session as the mini revision.</p>
 ${list(['The child spells the same '+L.words.length+' words again, each from a sentence: '+chips(L.words),'Write down the score.','Compare it with the Pre-Spelling Challenge.'])}
 <p>${lk('Spelling recorder (Pre / Post)',spellUrl)}</p>
-<div class="card g"><p class="up">All 6 words right: ready for the next lesson${L.next?` (${L.next.replace(/-/g,' ')})`:''}. Update the Reading Grid.</p></div>
+<div class="card g"><p class="up">All ${g.nw||6} words right: ready for the next lesson${L.next?` (${L.next.replace(/-/g,' ')})`:''}. Update the Reading Grid.</p></div>
 <div class="card rd" style="margin-top:10px"><p class="down">Not all right: carry on with Session 6. Do the challenge again at the end. Still not? Keep practising with different games.</p></div>
 <p class="small">Extra, if you like: the child reads ${chips(g.extraRead||[])} Two are made-up words. They test sounding out, not memory.</p>
 </section>
 
 <section id="scripts"><h2>What to say</h2>
 <div class="say"><b class="h">Pre-Spelling Challenge</b>"I'm now going to read out your spelling words and give you a sentence for each one. Write down in your book how you think each word is spelt. It is important not to change what you have written. At the end, I will ask you to read out how you spelt each word."</div>
-<div class="say"><b class="h">Sound game</b>"Listen: ${(g.pa&&g.pa[0])||''}. Say it fast. What word?" The child moves a counter for each sound. Keep the letters in view.</div>
-<div class="say"><b class="h">🆕 New sound (I do, we do, you do)</b>"Today's sound is /${letter}/ as in ${g.keyword||L.example}. It's written <b>${letter}</b>. Say it with me."<br>Mouth shape: ${g.mouth||''}.</div>
+<div class="say"><b class="h">${letter?'Sound game':'Word game'}</b>"Listen: ${(g.pa&&g.pa[0])||''}. Say it fast. What word?" The child moves a counter for each sound. Keep the letters in view.</div>
+${letter?`<div class="say"><b class="h">🆕 New sound (I do, we do, you do)</b>"Today's sound is /${letter}/ as in ${g.keyword||L.example}. It's written <b>${letter}</b>. Say it with me."<br>Mouth shape: ${g.mouth||''}.</div>`:`<div class="say"><b class="h">🆕 New words (I do, we do, you do)</b>"Today we are learning ${snd}, like ${g.keyword||L.example}. Say it with me."<br>How to say it: ${g.mouth||''}.</div>`}
 <div class="say"><b class="h">Reading a word</b>"Point under each letter. Sound it out, then say it fast." After each word, give the meaning.</div>
 <div class="say"><b class="h">Spelling a word</b>"Say the word. Tap the sounds. Write one sound at a time. Read it back."</div>
 <div class="say"><b class="h">Reading the book</b>Wait 3 seconds before you help. Praise the try. Don't ask the child to guess from the picture.</div>
@@ -278,8 +278,8 @@ ${list(['The child spells the same '+L.words.length+' words again, each from a s
 <h3>Homework: once a week, a full week to do it</h3>
 <div class="grid">
 <div class="card"><h3>Week 1</h3><p>Give it once the words have been taught. Use only words from your first session.</p><p>Write each word 3 times. Write a sentence for each. (A short story for Grade 3 and up.)</p></div>
-<div class="card"><h3>Week 2</h3><p>Write out sentences. Fill in the blanks using the 6 words.</p></div>
-<div class="card"><h3>Week 3 (if needed)</h3><p>Word hunt. Find 10 words with the sound at home or in a book. Write them. Underline the sound.</p></div>
+<div class="card"><h3>Week 2</h3><p>Write out sentences. Fill in the blanks using the ${g.nw||6} words.</p></div>
+<div class="card"><h3>Week 3 (if needed)</h3><p>${g.hunt3||'Word hunt. Find 10 words with the sound at home or in a book. Write them. Underline the sound.'}</p></div>
 </div>
 <p class="small">Other ideas: definition match-up, or a Wordwall set as an assignment with the leaderboard on.</p>
 <p>${lk('Homework page',`../homework/?l=${ID}`)} Put it in your session notes.</p>

@@ -60,23 +60,23 @@ h2{margin:6px 0 10px;font-size:min(26px,5.2vw)}
 const P=new URLSearchParams(location.search);const LID=P.get('l')||('short-'+(P.get('s')||'a'));
 const CH='https://caligal91.github.io/pioneers-sound-chart/';
 let IMAP={};fetch('../games/img/map.json').then(r=>r.json()).catch(()=>({})).then(m=>{IMAP=m;return fetch('../lessons/'+LID+'.json',{cache:'no-store'})}).then(r=>r.json()).then(J=>{
-const S=J.letter,BIG=J.big||S,SND='../vowels/'+(J.pure||('g-short-'+S+'.mp3'));let Q;
+const T=J.txt||{};const S=J.letter,BIG=J.big||S,SND='../vowels/'+(J.pure||('g-short-'+S+'.mp3'));let Q;
 if(LID==='short-a'){Q=[
  {q:'Which letter makes the short a sound?',o:[{L:'e'},{L:'a',ok:1},{L:'o'}],good:'Yes! a makes the short a sound!',snd:SND},
  {q:'Which picture has the short a sound?',o:[{img:CH+'img/dog.png',w:'dog',a:CH+'voice/w-dog.mp3'},{img:CH+'img/pig.png',w:'pig',a:CH+'voice/w-pig.mp3'},{img:CH+'img/cat.png',w:'cat',a:CH+'voice/w-cat.mp3',ok:1}],good:'Yes! c-a-t, cat!',snd:CH+'voice/w-cat.mp3'},
  {q:'Which picture has the short a sound?',o:[{img:CH+'img/map.png',w:'map',a:CH+'voice/w-map.mp3',ok:1},{img:CH+'img/sun.png',w:'sun',a:CH+'voice/w-sun.mp3'},{img:CH+'img/fish.png',w:'fish',a:CH+'voice/w-fish.mp3'}],good:'Yes! m-a-p, map!',snd:CH+'voice/w-map.mp3'},
  {q:'Which glued sound is in "van"?',o:[{L:'am',g:1},{L:'an',g:1,ok:1}],good:'Yes! v + an = van!',snd:'../glued/audio/van.mp3'}]}
 else{const GI=w=>'../games/img/'+(IMAP[w]||w+'.svg'),GA=w=>'../games/audio/w/'+w+'.mp3';const V='aeiou'.split('').filter(x=>x!==S);
- const shortNo=Object.entries(J.hunt.no).filter(([w,r])=>r.startsWith('short')).map(([w])=>w);
+ const shortNo=Object.entries(J.hunt.no).filter(([w,r])=>T.allNo||r.startsWith('short')).map(([w])=>w);
  const pick=(ok,k)=>{const d=shortNo.slice(k*2,k*2+2);const o=[...d.map(w=>({img:GI(w),w,a:GA(w)})),{img:GI(ok),w:ok,a:GA(ok),ok:1}];return o.sort(()=>Math.random()-.5)};
- const y=J.hunt.yes,sp=w=>[...w].join('-');const c=J.contrast,pr=c.read[0];
- Q=[{q:J.letterOpts?`Which spelling makes the ${J.sound} sound?`:`Which letter makes the ${J.sound} sound?`,o:(J.letterOpts?J.letterOpts.map(L=>({L,ok:L===BIG?1:0})):[{L:V[0]},{L:S,ok:1},{L:V[2]}]).sort(()=>Math.random()-.5),good:`Yes! ${BIG} makes the ${J.sound} sound!`,snd:SND},
-  {q:`Which picture has the ${J.sound} sound?`,o:pick(y[0],0),good:`Yes! ${sp(y[0])}, ${y[0]}!`,snd:GA(y[0])},
-  {q:`Which picture has the ${J.sound} sound?`,o:pick(y[1],1),good:`Yes! ${sp(y[1])}, ${y[1]}!`,snd:GA(y[1])},
-  {q:`Which word has the ${J.sound}?`,o:[{L:pr[0],g:1,a:GA(pr[0])},{L:pr[1],g:1,ok:1,a:GA(pr[1])}],good:`Yes! ${pr[1]} has the ${J.sound}!`,snd:GA(pr[1])}]}
-document.getElementById('big').textContent=BIG;if(BIG.length>1)document.getElementById('big').style.fontSize=BIG.length>8?'min(26px,6vw)':BIG.length>5?'min(36px,8vw)':'min(52px,10vw)';document.getElementById('ttl').textContent=`Today we learnt the ${J.sound} sound!`;
+ const y=J.hunt.yes,sp=w=>(T.sp&&T.sp[w])||[...w].join('-');const c=J.contrast,pr=c.read[0];
+ Q=[{q:T.q1?T.q1:J.letterOpts?`Which spelling makes the ${J.sound} sound?`:`Which letter makes the ${J.sound} sound?`,o:(J.letterOpts?J.letterOpts.map(L=>({L,ok:L===(T.ok1||BIG)?1:0})):[{L:V[0]},{L:S,ok:1},{L:V[2]}]).sort(()=>Math.random()-.5),good:T.good1||`Yes! ${BIG} makes the ${J.sound} sound!`,snd:SND},
+  {q:T.qPic||`Which picture has the ${J.sound} sound?`,o:pick(y[0],0),good:`Yes! ${sp(y[0])}, ${y[0]}!`,snd:GA(y[0])},
+  {q:T.qPic||`Which picture has the ${J.sound} sound?`,o:pick(y[1],1),good:`Yes! ${sp(y[1])}, ${y[1]}!`,snd:GA(y[1])},
+  {q:T.qWord||`Which word has the ${J.sound}?`,o:[{L:pr[0],g:1,a:GA(pr[0])},{L:pr[1],g:1,ok:1,a:GA(pr[1])}],good:T.goodWord?T.goodWord.replace('{w}',pr[1]):`Yes! ${pr[1]} has the ${J.sound}!`,snd:GA(pr[1])}]}
+document.getElementById('big').textContent=BIG;if(BIG.length>1)document.getElementById('big').style.fontSize=BIG.length>8?'min(26px,6vw)':BIG.length>5?'min(36px,8vw)':'min(52px,10vw)';document.getElementById('ttl').textContent=T.title||`Today we learnt the ${J.sound} sound!`;
 document.getElementById('rp').innerHTML=J.recapText?J.recapText:J.exampleHtml?`We spell the <b>${J.sound}</b> sound with <b>${BIG}</b>: a bossy e at the end, like in ${J.exampleHtml}. Tap me to hear it!`:`We spell the <b>${J.sound}</b> sound with the letter <b>${S}</b>, like in ${J.example.replace(S,'<b>'+S+'</b>')}. Tap me to hear it!`;
-document.getElementById('medal').innerHTML=`${J.sound[0].toUpperCase()+J.sound.slice(1)} Star!<small>You know your ${J.sound} sound!</small>`;
+document.getElementById('medal').innerHTML=T.medal?`${T.medal}<small>${T.medalSub}</small>`:`${J.sound[0].toUpperCase()+J.sound.slice(1)} Star!<small>You know your ${J.sound} sound!</small>`;
 const mi=document.querySelector('.medal img');mi.onerror=()=>{mi.src='https://pioneers-training-quiz.vercel.app/letter/img/a-small.png'};mi.src=`https://pioneers-training-quiz.vercel.app/letter/img/${J.mon||S}-small.png`;
 const $=id=>document.getElementById(id);
 let cur=null;function play(src){return new Promise(r=>{if(cur)cur.pause();cur=new Audio(src);cur.onended=cur.onerror=r;cur.play().catch(r)})}
@@ -89,7 +89,7 @@ function show(){const x=Q[i];lock=false;$('msg').textContent='';
  $('q').innerHTML=`<h2>${x.q}</h2><div class="opts">${x.o.map((o,k)=>`<button class="opt" data-k="${k}">${o.img?`<img src="${o.img}" alt=""><div class="w">${o.w}</div>`:`<div class="L" style="${o.g?'color:var(--p)':''}">${o.L}</div>`}</button>`).join('')}</div>`;
  document.querySelectorAll('.opt').forEach(b=>b.onclick=async()=>{if(lock)return;const o=x.o[+b.dataset.k];
   if(o.ok){lock=true;b.classList.add('ok');$('prog').children[i].classList.add('on');$('msg').textContent=x.good+' ⭐';[660,880].forEach((f,k)=>setTimeout(()=>beep(f,.15),k*90));await play(x.snd);await new Promise(r=>setTimeout(r,700));i++;if(i<Q.length)show();else done()}
-  else{b.classList.add('no');setTimeout(()=>b.classList.remove('no'),450);if(o.a)play(o.a);$('msg').textContent=o.w?`Listen: ${o.w}. Does it have the ${J.sound} sound? Try again!`:'Good try! Have another go 👂'}})}
+  else{b.classList.add('no');setTimeout(()=>b.classList.remove('no'),450);if(o.a)play(o.a);$('msg').textContent=o.w?(T.wrongPic?T.wrongPic.replace('{w}',o.w):`Listen: ${o.w}. Does it have the ${J.sound} sound? Try again!`):'Good try! Have another go 👂'}})}
 function done(){$('q').innerHTML='';$('msg').textContent='';$('badge').classList.add('on');confetti();[523,659,784,1047].forEach((f,k)=>setTimeout(()=>beep(f,.2),k*110))}
 $('next').onclick=()=>{confetti();$('next').textContent='Great! Your tutor will open the activities 🎮'};
 show();

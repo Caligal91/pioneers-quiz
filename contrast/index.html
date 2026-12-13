@@ -91,7 +91,7 @@ fetch('../lessons/'+LID+'.json',{cache:'no-store'}).then(r=>r.json()).then(J=>{c
  if(C.lq)$('lq').textContent=C.lq;else if(C.split)$('lq').textContent=`Listen to the word. Is the ${LET} short or long?`;
  const lplay=()=>W(LQ[li]);$('ear').onclick=lplay;
  document.querySelectorAll('.ch').forEach(b=>b.onclick=async()=>{if(lock||li>=LQ.length)return;const w=LQ[li];
-  if(b.dataset.v===vowelOf(w)){lock=true;b.classList.add('ok');beep(660,.1);setTimeout(()=>beep(880,.12),90);$('lprog').children[li].classList.add('on');$('lmsg').textContent=`Yes! "${w}" has the ${b.dataset.v===A?AN:BN}! ⭐`;await wait(1100);b.classList.remove('ok');li++;lock=false;
+  if(b.dataset.v===vowelOf(w)){lock=true;b.classList.add('ok');beep(660,.1);setTimeout(()=>beep(880,.12),90);$('lprog').children[li].classList.add('on');$('lmsg').textContent=C.yes?C.yes.replace('{w}',w).replace('{n}',b.dataset.v===A?AN:BN):`Yes! "${w}" has the ${b.dataset.v===A?AN:BN}! ⭐`;await wait(1100);b.classList.remove('ok');li++;lock=false;
    if(li<LQ.length){$('lmsg').textContent='';lplay()}else{$('lmsg').textContent='You did it! Super listening! 🎉';confetti()}}
   else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');beep(200,.2,'sawtooth',.05);$('lmsg').textContent=C.wrongListen||(C.split?'Listen again… is there a bossy e on the end? 👂':'Listen again… watch the mouth: big or small? 👂');await wait(500);lplay()}});
  // read
