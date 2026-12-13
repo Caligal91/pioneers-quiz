@@ -1,11 +1,11 @@
 /* Shared data + helpers for the v2 Level B game style previews (short a, GRADE 2 level).
-   Pictures are emoji for the preview only; the built version uses the kids' picture set and the Lexi voice. */
+   Words keep an emoji key; PICMAP swaps it for the ChatGPT picture (img/) on screen, and an emoji with no picture yet stays as the emoji. */
 const SHORT_A={bat:'🦇',crab:'🦀',hat:'🎩',map:'🗺️',van:'🚐',flag:'🚩',ant:'🐜',bag:'👜',pan:'🍳',ham:'🍖',jam:'🍓',backpack:'🎒',snack:'🥨',plant:'🪴',camp:'🏕️',splash:'💦',basket:'🧺',magnet:'🧲',cactus:'🌵',hammer:'🔨',lamp:'💡',ladder:'🪜',rabbit:'🐰',stamp:'📮',trash:'🗑️',track:'🛤️',grandma:'👵',sandwich:'🥪'};
 const NOT_A={bed:'🛏️',pig:'🐷',dog:'🐶',sun:'☀️',fish:'🐟',cup:'🥤',frog:'🐸',bus:'🚌',duck:'🦆',log:'🪵',tent:'⛺',drum:'🥁',sock:'🧦',ship:'🚢',nest:'🪹',jet:'✈️',truck:'🚚',bell:'🔔'};
 /* Level B Short a lesson spelling words (8) + similar extras. Pictures are emoji only. */
 const SPELL=[{w:'as',e:'🦕',s:'I dressed up as a dinosaur for the party.'},{w:'bats',e:'🦇',s:'Bats fly out at night to find food.'},{w:'flat',e:'🫓',s:'The road was long and flat.'},{w:'grab',e:'🤏',s:'Grab your hat before we go outside.'},{w:'has',e:'🤲',s:'My cat has a long, fluffy tail.'},{w:'plan',e:'📋',s:'We made a plan to go to the beach.'},{w:'ran',e:'🏃',s:'Dad ran fast to catch the bus.'},{w:'sat',e:'🪑',s:'We sat on the mat and read a book.'}];
 const EXTRA_S=[{w:'map',e:'🗺️',s:'We looked at the map to find the park.'},{w:'jam',e:'🍓',s:'I like jam on my toast.'},{w:'tap',e:'🚰',s:'Turn off the tap when you finish.'},{w:'clap',e:'👏',s:'Clap your hands to the beat.'}];
-const EXTRA_L=[{w:'hand',e:'✋',s:'Hold my hand and cross the road.'},{w:'black',e:'⚫',s:'The cat has soft black fur.'},{w:'crab',e:'🦀',s:'A crab can walk on the sand.'},{w:'flag',e:'🚩',s:'The flag waves in the wind.'},{w:'snack',e:'🥨',s:'I had a snack at camp.'},{w:'camp',e:'⛺',s:'We set up camp by the lake.'}];
+const EXTRA_L=[{w:'hand',e:'✋',s:'Hold my hand and cross the road.'},{w:'black',e:'⚫',s:'The cat has soft black fur.'},{w:'crab',e:'🦀',s:'A crab can walk on the sand.'},{w:'flag',e:'🚩',s:'The flag waves in the wind.'},{w:'snack',e:'🥨',s:'I had a snack at camp.'},{w:'camp',e:'🏕️',s:'We set up camp by the lake.'}];
 /* Fill the gap: read the sentence, pick the short a word */
 const GAPS=[
  {s:'The crab ran across the ___ sand.',a:'black',o:['black','block','blink']},
@@ -37,3 +37,27 @@ const sayWord=w=>play('w-'+w),saySent=w=>play('s-'+w),instr=k=>play('i-'+k);
 const cheer=()=>play('fx/c'+Math.floor(Math.random()*5)),retry=()=>play('fx/t'+Math.floor(Math.random()*4));
 /* Modern confetti: small coloured rounded shapes (no emoji) */
 function confetti(colors=['#7c5cff','#22d3a6','#ffb020','#ff5c7a','#3ab0ff'],n=70){for(let k=0;k<n;k++){const s=document.createElement('i');const w=6+Math.random()*8;s.style.cssText=`position:fixed;top:-14px;left:${Math.random()*100}vw;width:${w}px;height:${w*(Math.random()>.5?1:.45)}px;background:${colors[k%colors.length]};border-radius:${Math.random()>.5?'50%':'2px'};pointer-events:none;z-index:999;opacity:.95;transition:transform ${1.6+Math.random()*1.6}s cubic-bezier(.2,.6,.3,1),opacity 2.8s;`;document.body.appendChild(s);requestAnimationFrame(()=>requestAnimationFrame(()=>{s.style.transform=`translate(${(Math.random()-.5)*160}px,${95+Math.random()*15}vh) rotate(${Math.random()*900}deg)`;s.style.opacity=.0}));setTimeout(()=>s.remove(),3400)}}
+
+/* ChatGPT pictures: swap each mapped emoji for its picture wherever it is drawn (any game, flying clones included). Unmapped emoji, or a picture that fails to load, stay as the emoji. */
+const PICMAP={'🦇': 'bat', '🦀': 'crab', '🎩': 'hat', '🗺': 'map', '🚐': 'van', '🚩': 'flag', '🐜': 'ant', '👜': 'bag', '🍳': 'pan', '🍖': 'ham', '🍓': 'jam', '🎒': 'backpack', '🥨': 'snack', '🪴': 'plant', '🏕': 'camp', '🧺': 'basket', '🧲': 'magnet', '🌵': 'cactus', '🔨': 'hammer', '💡': 'lamp', '🪜': 'ladder', '🐰': 'rabbit', '📮': 'stamp', '🛤': 'track', '🥪': 'sandwich', '🛏': 'bed', '🐷': 'pig', '🐶': 'dog', '☀': 'sun', '🐟': 'fish', '🥤': 'cup', '🐸': 'frog', '🚌': 'bus', '🦆': 'duck', '🪵': 'log', '⛺': 'tent', '🥁': 'drum', '🧦': 'sock', '🚢': 'ship', '\u{1fab9}': 'nest', '✈': 'jet', '🚚': 'truck', '🔔': 'bell', '🤏': 'grab', '🏃': 'run', '🚰': 'tap', '👏': 'clap', '✋': 'hand', '🦕': 'as', '🫓': 'flat', '🤲': 'has', '📋': 'plan', '⚫': 'black', '🪑': 'sat', '💦': 'splash', '🗑': 'trash', '👵': 'grandma'};
+(function(){
+ const norm=s=>s.replace(/\uFE0F/g,'');
+ const keys=Object.keys(PICMAP).sort((a,b)=>b.length-a.length);
+ const re=new RegExp('('+keys.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\uFE0F?','g');
+ const base=(document.currentScript&&document.currentScript.src||location.href).replace(/[^\/]*$/,'')+'img/';
+ keys.forEach(k=>{const i=new Image();i.src=base+PICMAP[k]+'.png'});
+ const SKIP={SCRIPT:1,STYLE:1,TEXTAREA:1,INPUT:1,TITLE:1,NOSCRIPT:1};
+ function fix(n){
+  if(n.nodeType===3){
+   const p=n.parentNode;if(!p||SKIP[p.nodeName]||!n.nodeValue||!re.test(n.nodeValue)){re.lastIndex=0;return}re.lastIndex=0;
+   const f=document.createDocumentFragment();let last=0,v=n.nodeValue,m;
+   while((m=re.exec(v))){if(m.index>last)f.appendChild(document.createTextNode(v.slice(last,m.index)));
+    const k=norm(m[1]),im=document.createElement('img');im.className='gp';im.alt='';im.draggable=false;im.src=base+PICMAP[k]+'.png';
+    im.style.cssText='width:1em;height:1em;object-fit:contain;vertical-align:-.12em;display:inline-block;pointer-events:none;user-select:none';
+    im.onerror=()=>{im.replaceWith(document.createTextNode(m0))};const m0=m[0];f.appendChild(im);last=m.index+m[0].length}
+   if(last<v.length)f.appendChild(document.createTextNode(v.slice(last)));p.replaceChild(f,n);return}
+  if(n.nodeType===1&&!SKIP[n.nodeName]&&n.nodeName!=='IMG'){for(const c of [...n.childNodes])fix(c)}
+ }
+ function run(){fix(document.body);new MutationObserver(ms=>{for(const m of ms){if(m.type==='characterData')fix(m.target);else m.addedNodes.forEach(fix)}}).observe(document.body,{childList:true,subtree:true,characterData:true})}
+ if(document.body)run();else document.addEventListener('DOMContentLoaded',run);
+})();
