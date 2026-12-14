@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-AU">
+<head><base href="https://pioneers-training-quiz.vercel.app/homework/"><script src="https://caligal91.github.io/pioneers-quiz/li-pages/shim.js?v=1214"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Homework Missions – Pioneers</title>
+<style>
+@font-face{font-family:Andika;src:url(../fonts/Andika-Regular.ttf)}
+@font-face{font-family:Andika;font-weight:700;src:url(../fonts/Andika-Bold.ttf)}
+:root{--o:#f47817;--t:#68ccd1;--ink:#222230;--ok:#3a9d3a;--v:#e8231f;--p:#7c4dff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Andika,"Segoe UI",sans-serif;color:var(--ink);background:#fff8f0;text-align:center}
+.wrap{max-width:980px;margin:0 auto;padding:12px}
+.banner{background:linear-gradient(135deg,#3a9d3a,#68ccd1);border-radius:26px;padding:14px 20px;color:#fff;box-shadow:0 5px 0 #2a772a}
+.banner small{display:block;font-size:18px;font-weight:700;letter-spacing:1px}.banner h1{margin:2px 0 0;font-size:min(30px,6vw)}
+.cards{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:16px 0 6px;perspective:900px}
+.card{width:min(280px,90vw);height:230px;position:relative;cursor:pointer;border:0;background:none;padding:0;font:inherit}
+.inner{position:absolute;inset:0;transition:transform .6s;transform-style:preserve-3d}
+.card.flip .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:24px;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;box-shadow:0 6px 0 rgba(0,0,0,.1)}
+.front{color:#fff;font-size:24px;font-weight:700}
+.front .e{font-size:64px;line-height:1.1}
+.front small{font-size:15px;opacity:.9;font-weight:400}
+.back{background:#fff;transform:rotateY(180deg);font-size:18px;color:var(--ink)}
+.back b{color:var(--v)}
+.hint{display:flex;gap:6px;margin-top:8px;justify-content:center}.hint img{width:40px}
+.done{margin-top:8px;font-size:15px;color:#777}
+.tutor{background:#fff;border-left:6px solid var(--t);border-radius:16px;padding:12px 16px;margin-top:14px;text-align:left;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.tutor h3{margin:0 0 8px;font-size:18px}
+.weeks{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.weeks button{font:inherit;font-weight:700;font-size:15px;border:2px solid #ccd;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}
+.weeks button.on{background:var(--o);border-color:var(--o);color:#fff}
+textarea{width:100%;min-height:150px;font:inherit;font-size:15px;border:2px dashed #ccd;border-radius:12px;padding:10px;resize:vertical}
+.btn{font:inherit;font-weight:700;font-size:17px;border:0;border-radius:999px;padding:9px 20px;cursor:pointer;color:#fff;background:var(--o);box-shadow:0 4px 0 #c85d0b;margin-top:8px}
+.ok{color:var(--ok);font-weight:700;margin-left:10px;opacity:0;transition:opacity .2s}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="banner"><small>🏠 HOMEWORK</small><h1>Your missions for this week! Tap a card to open it.</h1></div>
+  <div class="cards" id="cards"></div>
+  <div class="tutor">
+    <h3>📝 Tutor: homework note for the Pioneers Hub (once a week, with a full week to do it)</h3>
+    <div class="weeks" id="weeks"><button data-w="1" class="on">Week 1</button><button data-w="2">Week 2</button><button data-w="3">Week 3 (if still on this sound)</button></div>
+    <textarea id="note"></textarea>
+    <button class="btn" id="copy">📋 Copy for the Pioneers Hub</button><span class="ok" id="ok">Copied!</span>
+  </div>
+</div>
+<script>
+const P=new URLSearchParams(location.search);const LID=P.get('l')||'short-a';const cap=s=>s[0].toUpperCase()+s.slice(1);
+let IMAP={};fetch('../games/img/map.json').then(r=>r.json()).catch(()=>({})).then(m=>{IMAP=m;return fetch('../lessons/'+LID+'.json',{cache:'no-store'})}).then(r=>r.json()).then(J=>{const D={sound:J.sound,letter:J.letter,words:J.words,sent:J.sentences};
+
+const GI='../games/img/';const HW=J.hw||{};
+const M=[{e:'✏️',t:'Practice time',s:'Mission 1',c:'#f47817',b:`Do this lesson's <b>practice activities</b> on the Hub. A little bit each day is perfect!`},
+ {e:HW.huntEmoji||'🔍',t:HW.huntTitle||`${cap(D.sound)} hunt`,s:'Mission 2',c:'#7c4dff',b:HW.huntHtml||`Play with Mum or Dad: find <b>5 things</b> at home with the <b>${D.sound}</b> sound. Who can find the most?<div class="hint">${J.homehunt.map(w=>`<img src="${GI}${IMAP[w]||w+'.svg'}">`).join('')}</div>`},
+ {e:'💬',t:'Word of the day',s:'Mission 3',c:'#3a9d3a',b:`At dinner, tell someone at home <b>one new word</b> you learnt today, and what it means!`}];
+const $=id=>document.getElementById(id);
+$('cards').innerHTML=M.map(m=>`<button class="card"><div class="inner"><div class="face front" style="background:${m.c}"><small>${m.s}</small><div class="e">${m.e}</div>${m.t}<small>tap to open</small></div><div class="face back"><div>${m.b}</div><div class="done">tap to flip back</div></div></div></button>`).join('');
+document.querySelectorAll('.card').forEach(c=>c.onclick=()=>c.classList.toggle('flip'));
+function note(w){const W=D.words.join(', ');let L=[`Homework (${D.sound}), week ${w}. Please complete this within the week:`];
+ if(w==1)L.push(`Write each word 3 times, then use it in a sentence: ${W}.`,`E.g. ${D.words[0]}, ${D.words[0]}, ${D.words[0]}. "${D.sent[0]}"`);
+ if(w==2){L.push('Fill in the missing word in each sentence:');D.sent.forEach((s,i)=>L.push(`${i+1}. ${s.replace(new RegExp('\\b'+D.words[i]+'\\b','i'),'____')}`));L.push(`Word bank: ${W}`)}
+ if(w==3&&HW.week3)L.push(HW.week3);else if(w==3)L.push(`Word hunt: look around your house or in a book and find 10 words with the ${D.sound} sound. Write them in your book, then underline the letter that makes the ${D.sound} sound.`);
+ L.push('',HW.bonus||`Bonus missions: practice activities on the Hub, a ${D.sound} hunt at home, and tell someone one new word you learnt (and what it means).`);return L.join('\n')}
+let wk=1;$('note').value=note(1);
+document.querySelectorAll('.weeks button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.weeks button').forEach(x=>x.classList.remove('on'));b.classList.add('on');wk=+b.dataset.w;$('note').value=note(wk)});
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('note').value)}catch(e){$('note').select();document.execCommand('copy')}$('ok').style.opacity=1;setTimeout(()=>$('ok').style.opacity=0,2000)};
+
+});
+</script>
+</body>
+</html>
