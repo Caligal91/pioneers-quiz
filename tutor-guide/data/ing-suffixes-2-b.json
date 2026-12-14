@@ -517,5 +517,23 @@
   "wrapping": "🎁",
   "ball": "⚽"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-ing-suffixes-2-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-ing-suffixes-2-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-ing-suffixes-2-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-ing-suffixes-2-b-choose1"
+  ]
+ ]
 }

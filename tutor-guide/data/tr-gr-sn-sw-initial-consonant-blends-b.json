@@ -491,5 +491,15 @@
   "swing": "🛝",
   "grab": "🤏"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Initial 's' blend hangman",
+   "bf48d4362a5240539b28054fddc4222d-spell"
+  ],
+  [
+   "'dr' 'gr' or 'fr' quiz",
+   "1c8ca6cbbe244468b1b105c8af1a38c1-choose"
+  ]
+ ]
 }

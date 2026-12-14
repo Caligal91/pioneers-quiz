@@ -492,5 +492,23 @@
   "book": "📓",
   "pin": "📌"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'igh' memory game",
+   "1d040d475a1540f1b260e6f2f8ae570a-hear"
+  ],
+  [
+   "'igh' anagram",
+   "3748212967324978bba7f03c7fbe5bea-spell"
+  ],
+  [
+   "'igh' word search",
+   "196b10a92a0b4196ad5dea5c46211c92-spell"
+  ],
+  [
+   "'igh' gameshow",
+   "98a0df42aef448c889c7b04d1aac2c16-choose"
+  ]
+ ]
 }

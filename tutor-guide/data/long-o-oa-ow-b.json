@@ -494,5 +494,23 @@
   "bowl": "🥣",
   "oats": "🌾"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "hangman",
+   "f24c0120855541af82589c5dd4fe1d4a-spell"
+  ],
+  [
+   "gameshow quiz",
+   "24ee6f9ef6e54d08afad162d18d4ce30-choose"
+  ],
+  [
+   "word search",
+   "57de8dd6aea44e71aed146a31230bdab-spell"
+  ],
+  [
+   "matching pairs",
+   "feb0ad8ecfb84d18acee7e9df1107503-hear"
+  ]
+ ]
 }

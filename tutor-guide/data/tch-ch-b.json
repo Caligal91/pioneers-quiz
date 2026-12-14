@@ -498,5 +498,39 @@
   "lunch": "🥪",
   "cheese": "🧀"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Hangman",
+   "1a5259d78b3c4a78848dc5db637ebe60-spell"
+  ],
+  [
+   "Quiz show",
+   "e727b052e4c040e591a4673a36916afb-choose"
+  ],
+  [
+   "balloon pop",
+   "448ce8cea692432da6f03aec287ad38b-hear"
+  ],
+  [
+   "Quiz",
+   "851f7e19242c48348211988fca9c74ac-choose"
+  ],
+  [
+   "maze",
+   "cd7ed5781ee3429d88ab9012c4f06e95-choose"
+  ],
+  [
+   "Matching pairs",
+   "6ed1e49ed90b4acaada51d0209a3480f-hear"
+  ],
+  [
+   "Find the match",
+   "0aafb83d3b09427e9da0beba7f82fba6-hear"
+  ],
+  [
+   "Wordsearch",
+   "6a56e3bf93e44ceea36337cca534ba1c-spell"
+  ]
+ ]
 }

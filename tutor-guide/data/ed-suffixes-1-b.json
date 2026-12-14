@@ -513,5 +513,23 @@
   "tapped": "👆",
   "trapped": "🪤"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-ed-suffixes-1-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-ed-suffixes-1-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-ed-suffixes-1-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-ed-suffixes-1-b-choose1"
+  ]
+ ]
 }

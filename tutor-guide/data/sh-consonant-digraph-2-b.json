@@ -517,5 +517,23 @@
  "contrastTitle": null,
  "graphemes": [
   "sh"
+ ],
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-sh-consonant-digraph-2-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-sh-consonant-digraph-2-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-sh-consonant-digraph-2-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-sh-consonant-digraph-2-b-choose1"
+  ]
  ]
 }

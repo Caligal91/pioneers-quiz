@@ -494,5 +494,27 @@
   "bread": "🍞",
   "book": "📓"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "quiz",
+   "a2bad2bb6dc6461f85bfcbddc60e89af-choose"
+  ],
+  [
+   "hangman",
+   "62e6cb70290f4f198e855d61869ff24f-spell"
+  ],
+  [
+   "maze",
+   "45e42242e2634a65aad686695fd07d22-choose"
+  ],
+  [
+   "word search",
+   "6ab834fd51bf40d7a26985d621c32719-spell"
+  ],
+  [
+   "memory cards",
+   "848fbe99f93d4ec49748f4a0e9211217-hear"
+  ]
+ ]
 }

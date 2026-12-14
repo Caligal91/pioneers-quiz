@@ -507,5 +507,23 @@
   "rock": "🪨",
   "truck": "🚚"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-ck-final-consonant-sound-k-1-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-ck-final-consonant-sound-k-1-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-ck-final-consonant-sound-k-1-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-ck-final-consonant-sound-k-1-b-choose1"
+  ]
+ ]
 }

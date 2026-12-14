@@ -514,5 +514,23 @@
   "basket": "🧺",
   "sandwich": "🥪"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-c-final-consonant-sound-k-3-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-c-final-consonant-sound-k-3-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-c-final-consonant-sound-k-3-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-c-final-consonant-sound-k-3-b-choose1"
+  ]
+ ]
 }

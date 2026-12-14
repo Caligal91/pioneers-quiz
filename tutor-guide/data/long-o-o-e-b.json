@@ -506,5 +506,23 @@
   "tape": "📼",
   "vote": "🗳️"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'o_e' anagram",
+   "d02f8987003a45a48ef6d7fe2282e8d8-spell"
+  ],
+  [
+   "'o_e' maze chase",
+   "58d6f595086c4ac5bda768b872767018-choose"
+  ],
+  [
+   "'o_e' word search",
+   "9d7912bdc45a447abcd6b42ad577bf70-spell"
+  ],
+  [
+   "'o_e' matching pairs",
+   "fee19d9a898f4c04b5cb77c814ff81ad-hear"
+  ]
+ ]
 }

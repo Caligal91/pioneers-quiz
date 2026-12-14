@@ -507,5 +507,23 @@
   "view": "🏞️",
   "web": "🕸️"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'ew' anagram",
+   "09e69199a0054601a64f6d3c4cb90595-spell"
+  ],
+  [
+   "'ew' memory game",
+   "09e69199a0054601a64f6d3c4cb90595-defs"
+  ],
+  [
+   "'ew' + 'ue' word match",
+   "a47707356a3849108694445a392bdab5-hear"
+  ],
+  [
+   "'ew' word search",
+   "1460c00b837646dcbd9b5d9ee5cd5435-spell"
+  ]
+ ]
 }

@@ -524,5 +524,31 @@
   "cat": "🐱",
   "dog": "🐶"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-es-s-plurals-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-es-s-plurals-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-es-s-plurals-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-es-s-plurals-b-choose1"
+  ],
+  [
+   "One or more than one?",
+   "nb-es-s-plurals-b-choose2"
+  ],
+  [
+   "s or es?",
+   "nb-es-s-plurals-b-choose3"
+  ]
+ ]
 }

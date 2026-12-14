@@ -508,5 +508,19 @@
   "twirl": "💃",
   "vest": "🦺"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'ir' or 'er' hangman",
+   "61cc1b3b465f4923b2c6c09ec20f0bfc-choose"
+  ],
+  [
+   "'ir' memory game",
+   "4cc675f95af84413a0937b878fa308db-hear"
+  ],
+  [
+   "'ir' crossword",
+   "08b97fdedb30417b93e53c6415e32070-spell"
+  ]
+ ]
 }

@@ -490,5 +490,23 @@
   "crust": "🍞",
   "jump": "🦘"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-short-u-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-short-u-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-short-u-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-short-u-b-choose1"
+  ]
+ ]
 }

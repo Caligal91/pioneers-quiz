@@ -499,5 +499,39 @@
   "cage": "🐦",
   "page": "📄"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Hangman",
+   "cab071babc2b479d8324135e7ba2f61b-spell"
+  ],
+  [
+   "Quiz show",
+   "777774ac8e0f4262b45d2735f1f5a246-choose"
+  ],
+  [
+   "balloon pop",
+   "700b49d0f8594f5fae0918c00bb002b9-defs"
+  ],
+  [
+   "Quiz",
+   "583954312568481aa606983599c3a515-choose"
+  ],
+  [
+   "maze",
+   "4f86287f481c46708885bce21ff3c1aa-choose"
+  ],
+  [
+   "Matching pairs",
+   "c2d0a6d359114f6aac68031d839971de-hear"
+  ],
+  [
+   "Quiz show 2",
+   "fc29612fd877488dba3d0d045824384c-choose"
+  ],
+  [
+   "Wordsearch",
+   "54481fac528442008130a85b67118f73-spell"
+  ]
+ ]
 }

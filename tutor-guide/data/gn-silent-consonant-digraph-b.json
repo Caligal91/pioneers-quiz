@@ -515,5 +515,19 @@
   "thumb": "👍",
   "worm": "🪱"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'kn' 'wr' and 'gn' word sort",
+   "25132bb84ddf48c391a85e2e37fdfede-choose"
+  ],
+  [
+   "'gn' 'kn' and 'wr' picture match",
+   "95e63f8879db4b68ad73b3926917ca53-hear"
+  ],
+  [
+   "'kn' 'gn' and 'wr' hangman",
+   "e6894fb1d09f49c5a50c1a921bcca4c1-spell"
+  ]
+ ]
 }

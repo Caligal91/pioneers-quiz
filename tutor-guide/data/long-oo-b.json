@@ -507,5 +507,23 @@
   "tooth": "🦷",
   "zoo": "🦁"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-long-oo-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-long-oo-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-long-oo-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-long-oo-b-choose1"
+  ]
+ ]
 }

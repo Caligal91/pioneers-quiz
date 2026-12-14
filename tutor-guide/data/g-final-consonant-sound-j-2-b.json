@@ -517,5 +517,23 @@
   "bottle": "🍼",
   "helmet": "⛑️"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-g-final-consonant-sound-j-2-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-g-final-consonant-sound-j-2-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-g-final-consonant-sound-j-2-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-g-final-consonant-sound-j-2-b-choose1"
+  ]
+ ]
 }

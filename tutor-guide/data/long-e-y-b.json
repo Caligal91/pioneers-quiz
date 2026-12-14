@@ -512,5 +512,23 @@
   "try": "💪",
   "tummy": "😋"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'y' memory game",
+   "4e673caee9b14858b529545e26ee513f-hear"
+  ],
+  [
+   "'y' hangman",
+   "99bfb1b6af3b445e991e69b451d30f3e-spell"
+  ],
+  [
+   "'y' word search",
+   "8ff4767452f44826951a34b2f7a60d4f-spell"
+  ],
+  [
+   "'y' airplane",
+   "8b703051d7124f7fbe14122259b4d35c-choose"
+  ]
+ ]
 }

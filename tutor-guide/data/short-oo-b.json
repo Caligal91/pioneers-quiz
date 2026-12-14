@@ -483,5 +483,23 @@
   "football": "🏈",
   "notebook": "📓"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-short-oo-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-short-oo-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-short-oo-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-short-oo-b-choose1"
+  ]
+ ]
 }

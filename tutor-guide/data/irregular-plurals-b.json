@@ -360,7 +360,7 @@
   "maps",
   "boxes"
  ],
- "warmNote": "plural words from the last lesson",
+ "warmNote": "regular plurals from the last lesson (add s or es). Say: today some words break the rule",
  "wotd": "children",
  "purpose": {
   "mission": "Learn the tricky plurals!",
@@ -632,5 +632,31 @@
   "nw": 15,
   "step3": "Says the word for one and the word for more than one",
   "hunt3": "Word hunt. Find 10 things at home or in a book that are more than one, such as feet, teeth or children. Write them. Circle the ones that change."
- }
+ },
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-irregular-plurals-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-irregular-plurals-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-irregular-plurals-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-irregular-plurals-b-choose1"
+  ],
+  [
+   "Just one or more than one?",
+   "nb-irregular-plurals-b-choose2"
+  ],
+  [
+   "Pick the plural",
+   "nb-irregular-plurals-b-choose3"
+  ]
+ ]
 }

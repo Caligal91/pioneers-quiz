@@ -511,5 +511,31 @@
   "strange": "🤔",
   "sun": "☀️"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Hangman",
+   "d3ed3a8592df4b59b1451e8fa49bf01d-spell"
+  ],
+  [
+   "Quiz show",
+   "9d3b25956404481295c4cc5263dae30e-choose"
+  ],
+  [
+   "word search",
+   "58e1faeee39445e291a8a1979c983b37-spell"
+  ],
+  [
+   "Anagram",
+   "818f449e6c9f4d9b9d2cd5b8deb57010-spell"
+  ],
+  [
+   "maze",
+   "ab19d58f9603464082885b5d595a226b-choose"
+  ],
+  [
+   "Matching pairs",
+   "a527e3c400c04e5f99ce6ff384be077c-hear"
+  ]
+ ]
 }

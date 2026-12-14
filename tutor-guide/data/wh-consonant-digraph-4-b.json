@@ -519,5 +519,23 @@
  "contrastTitle": null,
  "graphemes": [
   "wh"
+ ],
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-wh-consonant-digraph-4-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-wh-consonant-digraph-4-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-wh-consonant-digraph-4-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-wh-consonant-digraph-4-b-choose1"
+  ]
  ]
 }

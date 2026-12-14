@@ -517,5 +517,11 @@
   "wrong": "❌",
   "wrote": "📝"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'wr' hangman",
+   "97e60abd73e54672a4cf87661e57f288-spell"
+  ]
+ ]
 }

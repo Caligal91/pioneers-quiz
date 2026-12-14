@@ -508,5 +508,27 @@
   "broom": "🧹",
   "stool": "🪑"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-oo-mixed-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-oo-mixed-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-oo-mixed-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-oo-mixed-b-choose1"
+  ],
+  [
+   "Long oo or short oo?",
+   "nb-oo-mixed-b-choose2"
+  ]
+ ]
 }

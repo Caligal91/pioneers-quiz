@@ -499,5 +499,27 @@
   "pouch": "👝",
   "trout": "🐟"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'ou' hangman",
+   "09972882eee8495b95a7023d33b760bd-spell"
+  ],
+  [
+   "'ou' quiz",
+   "3595171e85ff4afc8c8ea21397485c89-choose"
+  ],
+  [
+   "'ou' word search",
+   "c9b734baa786498dbc0833f29e4e00c8-spell"
+  ],
+  [
+   "'ou' crossword",
+   "9081e82a7e9f43deb0f578d06c15a0b9-spell"
+  ],
+  [
+   "'ou' matching pairs",
+   "75c13ac09d824bd3822705134f4a52a4-hear"
+  ]
+ ]
 }

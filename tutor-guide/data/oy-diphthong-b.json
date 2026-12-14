@@ -499,5 +499,27 @@
   "doll": "🪆",
   "teddy": "🧸"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'oy' Hangman",
+   "8f0c9895a5be4e54bcc167a79f79b120-spell"
+  ],
+  [
+   "'oy' gameshow quiz",
+   "1d02e72c207a48a3a87251e5027e4079-choose"
+  ],
+  [
+   "'oy' Crossword",
+   "5c000e0e9d3147229e84cb05031f07d5-spell"
+  ],
+  [
+   "'oy' Wordsearch",
+   "efeec30aa23d4b1a86fbc3ddfd0a13f3-spell"
+  ],
+  [
+   "'oy' Matching pairs",
+   "39c40f7a624744b6a676bacebdbe5e83-hear"
+  ]
+ ]
 }

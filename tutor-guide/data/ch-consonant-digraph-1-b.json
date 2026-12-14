@@ -517,5 +517,23 @@
  "contrastTitle": null,
  "graphemes": [
   "ch"
+ ],
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-ch-consonant-digraph-1-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-ch-consonant-digraph-1-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-ch-consonant-digraph-1-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-ch-consonant-digraph-1-b-choose1"
+  ]
  ]
 }

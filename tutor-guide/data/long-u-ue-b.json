@@ -506,5 +506,27 @@
   "tube": "🧪",
   "value": "💎"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'ue' Quiz",
+   "7b989f3e7372447f8fd1d2e7def17f3f-choose"
+  ],
+  [
+   "'ue' Anagram",
+   "36521e0056584771af58341582928ea9-spell"
+  ],
+  [
+   "ue definition match up",
+   "9bcf10c9c25a451a9590faeef3a512a2-defs"
+  ],
+  [
+   "ue wordsearch",
+   "70a1928783f44d9289881ae987e5fecf-spell"
+  ],
+  [
+   "ue matching pairs",
+   "e67b2c4b78f24eef90522de804c10313-hear"
+  ]
+ ]
 }

@@ -500,5 +500,35 @@
   "pie": "🥧",
   "spoon": "🥄"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'aw' & 'au' word match",
+   "567283166b05470c8159acc50e5b8cdf-hear"
+  ],
+  [
+   "'aw' & 'au' memory game",
+   "bf94b4f48b4e4d65b1f0d6d343e01637-hear"
+  ],
+  [
+   "'aw' or 'au' quiz",
+   "bed1333174bc4119aa59c414979d8828-choose"
+  ],
+  [
+   "Hangman",
+   "e9585d69ef6b48018b4514e96a9ca92b-spell"
+  ],
+  [
+   "gameshow quiz",
+   "135995c7379245e2b0a9b50d9db66169-choose"
+  ],
+  [
+   "Crossword",
+   "4f1695a0d742437d85c3862fd4294c0d-spell"
+  ],
+  [
+   "Wordsearch",
+   "ad0bc1052e844ee7861af7b2dc96f3e7-spell"
+  ]
+ ]
 }

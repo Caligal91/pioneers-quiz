@@ -521,5 +521,15 @@
  "contrastTitle": null,
  "graphemes": [
   "ng"
+ ],
+ "duo": [
+  [
+   "'ng' word match",
+   "7516cfe7853042959c4c787368210036-hear"
+  ],
+  [
+   "'ng' hangman",
+   "47887238f5ff48cc80b39f9208735917-spell"
+  ]
  ]
 }

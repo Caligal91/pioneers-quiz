@@ -486,5 +486,23 @@
   "not": "🚫",
   "spot": "🔴"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-short-o-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-short-o-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-short-o-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-short-o-b-choose1"
+  ]
+ ]
 }

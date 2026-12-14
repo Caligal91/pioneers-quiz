@@ -489,5 +489,23 @@
   "spray": "💦",
   "crayon": "🖍️"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-long-a-ay-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-long-a-ay-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-long-a-ay-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-long-a-ay-b-choose1"
+  ]
+ ]
 }

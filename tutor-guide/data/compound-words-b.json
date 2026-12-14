@@ -642,5 +642,31 @@
   "nw": 10,
   "step3": "Says the two little words inside the compound word",
   "hunt3": "Word hunt. Find 10 compound words at home or in a book. Write them. Draw a line between the two little words."
- }
+ },
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-compound-words-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-compound-words-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-compound-words-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-compound-words-b-choose1"
+  ],
+  [
+   "Is it a compound word?",
+   "nb-compound-words-b-choose2"
+  ],
+  [
+   "Find the first little word",
+   "nb-compound-words-b-choose3"
+  ]
+ ]
 }

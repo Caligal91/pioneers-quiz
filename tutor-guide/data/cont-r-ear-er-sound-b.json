@@ -526,5 +526,23 @@
  "contrastTitle": null,
  "graphemes": [
   "ear"
+ ],
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-cont-r-ear-er-sound-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-cont-r-ear-er-sound-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-cont-r-ear-er-sound-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-cont-r-ear-er-sound-b-choose1"
+  ]
  ]
 }

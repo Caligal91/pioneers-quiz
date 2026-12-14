@@ -520,5 +520,27 @@
   "grew": "🌱",
   "few": "🤏"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-long-u-mixed-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-long-u-mixed-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-long-u-mixed-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-long-u-mixed-b-choose1"
+  ],
+  [
+   "Which long u spelling?",
+   "nb-long-u-mixed-b-choose2"
+  ]
+ ]
 }

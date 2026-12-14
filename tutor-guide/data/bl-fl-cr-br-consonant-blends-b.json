@@ -492,5 +492,15 @@
   "fly": "🪰",
   "block": "🧱"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'bl' 'cl' 'fl' quiz",
+   "7bc9d630e97d4b4d8da5c138002dd783-choose"
+  ],
+  [
+   "'br' or 'cr' quiz",
+   "f5e55ecbef9645b295d30a37dae02793-choose"
+  ]
+ ]
 }

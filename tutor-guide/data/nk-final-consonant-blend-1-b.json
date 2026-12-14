@@ -518,5 +518,15 @@
  "contrastTitle": null,
  "graphemes": [
   "nk"
+ ],
+ "duo": [
+  [
+   "'nk' words hangman",
+   "1b6afa5797f94f8880f4d00749142e11-spell"
+  ],
+  [
+   "'nk' word sort",
+   "3a83f0e7fa8f4c778c2bcbfbdbd757d4-choose"
+  ]
  ]
 }

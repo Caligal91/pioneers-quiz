@@ -504,5 +504,31 @@
   "us": "👫",
   "use": "🔧"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Short vs Long 'u' match",
+   "a1d438cbb399477d9726d17d1304fbdb-choose"
+  ],
+  [
+   "'u_e' Word Match",
+   "7035df7d77c94d51a1b1ae4e27eed78b-choose"
+  ],
+  [
+   "Anagram",
+   "4f719e18963c43ddb5184457df6d743e-spell"
+  ],
+  [
+   "matching pairs",
+   "ff41986ab7d941e6b1aaba515ab40098-hear"
+  ],
+  [
+   "quiz",
+   "570f9239ebc44a489be30e06dfd56fe3-choose"
+  ],
+  [
+   "word search",
+   "7d793e00f7ea4131abadca1d22409e93-spell"
+  ]
+ ]
 }

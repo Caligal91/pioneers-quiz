@@ -490,5 +490,23 @@
   "trick": "🎩",
   "chips": "🍟"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-short-i-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-short-i-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-short-i-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-short-i-b-choose1"
+  ]
+ ]
 }

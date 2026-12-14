@@ -486,5 +486,23 @@
   "glass": "🥛",
   "mask": "🎭"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-a-ar-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-a-ar-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-a-ar-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-a-ar-b-choose1"
+  ]
+ ]
 }

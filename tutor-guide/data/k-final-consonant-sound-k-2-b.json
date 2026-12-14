@@ -514,5 +514,23 @@
   "week": "📅",
   "shark": "🦈"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-k-final-consonant-sound-k-2-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-k-final-consonant-sound-k-2-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-k-final-consonant-sound-k-2-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-k-final-consonant-sound-k-2-b-choose1"
+  ]
+ ]
 }

@@ -506,5 +506,23 @@
   "rake": "🍂",
   "bulb": "🧅"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-oi-diphthong-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-oi-diphthong-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-oi-diphthong-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-oi-diphthong-b-choose1"
+  ]
+ ]
 }

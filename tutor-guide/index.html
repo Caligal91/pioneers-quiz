@@ -123,6 +123,7 @@ const j=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
  const chips=a=>'<span class="chips">'+a.map(w=>`<span>${w}</span>`).join('')+'</span>';
  const list=(a,c)=>`<ul class="${c||'ck'}">`+(Array.isArray(a)?a:[a]).map(x=>`<li>${x}</li>`).join('')+'</ul>';
  const gameIdx=(lv,title)=>{const l=G&&G.levels.find(x=>x.id===lv);return l?l.games.findIndex(x=>x.title===title):-1};
+ const DUO=(!G&&Array.isArray(L.duo)?L.duo:[]).filter(x=>x&&x[1]);let dc=0;const dlk=x=>`<a class="go" href="https://caligal91.github.io/pioneers-quiz/levelb/duo/duo.html?id=${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`;
  const gm=lv=>G?G.levels.find(x=>x.id===lv).games.map((x,i)=>lk(x.title,`../games/?s=${ID}&l=${lv}&g=${i}`)).join(''):'';
  const bk=lv=>L.books.filter(b=>b[3].toLowerCase()===lv).map(b=>lk(`Book ${b[0]}: ${b[2]}`,`../reader/?b=${b[1]}`,1)).join('');
  const spellUrl=`../spelling/?t=${encodeURIComponent(cap(snd))}&w=${encodeURIComponent(L.words.map(cap).join(','))}&s=${encodeURIComponent(L.sentences.join('|'))}`;
@@ -141,7 +142,7 @@ const j=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
    case 'homework':return lk('Homework',`../homework/?l=${ID}`,1);
    case 'wrap':return lk('Wrap',`../wrap/?l=${ID}`,1);
    case 'section':return lk('Reading section',`../reader/section?l=${ID}`);
-   case 'g':{const i=gameIdx(a,b);return i<0?'':lk(b,`../games/?s=${ID}&l=${a}&g=${i}`)}
+   case 'g':{if(DUO.length)return dlk(DUO[dc++%DUO.length]);const i=gameIdx(a,b);return i<0?'':lk(b,`../games/?s=${ID}&l=${a}&g=${i}`)}
    case 'book':{const x=L.books.find(y=>y[0]===a);return x?lk(`Book ${x[0]}: ${x[2]}`,`../reader/?b=${x[1]}`,1):''}
   }return ''};
  const icons=['📝','🔊','📖','✏️','🏆','🔁'];
@@ -200,6 +201,7 @@ ${sessions}
 <section id="ladder"><h2>Levels</h2>
 <p class="big"><b>Not sure where to start?</b> The training on the Pioneers Hub can help guide you.<br>Otherwise <b>always start at Level 1</b>. Move up if the child finds it easy.</p>
 <p>The readers come in 3 levels, 2 books each. A child can be on different levels for different sounds. A child can move levels inside the same lesson.</p>
+${DUO.length?`<div class="say"><b class="h">Games for this lesson</b>Pick the ones that fit the child. Tap a game to open it.<p>${DUO.map(dlk).join('')}</p></div>`:''}
 <div class="lv">
 <div class="e"><h3>Level 1: Emerging <span class="tag">start here</span></h3><p>Books A and B.</p><p>You help. Short words, picture clues, the vowel printed in red.</p>
 <p>${gm('emerging')}</p><p>${bk('emerging')}</p>
@@ -281,7 +283,7 @@ ${letter?`<div class="say"><b class="h">🆕 New sound (I do, we do, you do)</b>
 <div class="card"><h3>Week 2</h3><p>Write out sentences. Fill in the blanks using the ${g.nw||6} words.</p></div>
 <div class="card"><h3>Week 3 (if needed)</h3><p>${g.hunt3||'Word hunt. Find 10 words with the sound at home or in a book. Write them. Underline the sound.'}</p></div>
 </div>
-<p class="small">Other ideas: definition match-up, or a Wordwall set as an assignment with the leaderboard on.</p>
+<p class="small">Other ideas: definition match-up, or the child plays one of this lesson's games again at home.</p>
 <p>${lk('Homework page',`../homework/?l=${ID}`)} Put it in your session notes.</p>
 <div class="say"><b class="h">Say to parents</b>"Wait three seconds, then say 'sound it out'. If they're still stuck, tell them the word. Praise the try."</div>
 </section>

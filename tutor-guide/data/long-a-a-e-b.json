@@ -485,5 +485,31 @@
   "vase": "💐",
   "grapes": "🍇"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'a_e' Hangman",
+   "d4a070fbc3284b6abff560a3b080cf0b-spell"
+  ],
+  [
+   "'a_e' Memory Cards",
+   "851522cd52fb4cb0b850ee39066964b7-hear"
+  ],
+  [
+   "'a_e' spin the wheel",
+   "0bb0443aff7243de97406f6ac66b58c9-choose"
+  ],
+  [
+   "'a_e' word search",
+   "cea9da66053d4f1cac26b1cd0eb6b0ec-spell"
+  ],
+  [
+   "'a_e' gameshow quiz",
+   "af9ea65760874899b2a2c233b20996e2-choose"
+  ],
+  [
+   "'a_e' find the match",
+   "efd2f99afe1d4e438bf0e7a5043e4ecf-hear"
+  ]
+ ]
 }

@@ -491,5 +491,27 @@
   "jug": "🫗",
   "deep": "🌊"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'ee' hangman",
+   "942d1313a298497bb47d72ba9d2ba956-spell"
+  ],
+  [
+   "quiz show",
+   "4bd3919130914871b3adb6d4b2c4ead8-choose"
+  ],
+  [
+   "word search",
+   "b0715196a9aa499d8ba1a9168a0f468b-spell"
+  ],
+  [
+   "matching pairs",
+   "25f96551649c4a0ba34341a39a9f26af-hear"
+  ],
+  [
+   "Airplane",
+   "375832eaebd74d38b4c86551a389477c-choose"
+  ]
+ ]
 }

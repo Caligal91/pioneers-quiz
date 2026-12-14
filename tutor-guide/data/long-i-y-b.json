@@ -495,5 +495,23 @@
   "box": "📦",
   "book": "📓"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'y makes i sound' quiz",
+   "3fb57f1528f54f1c9200010dbb0306c3-choose"
+  ],
+  [
+   "'y' memory game",
+   "e5ac05dc727343c1b8049a454333036e-hear"
+  ],
+  [
+   "'y' word sort",
+   "89b3646b58fb4c6b87229a9cb1626369-choose"
+  ],
+  [
+   "'y' hangman",
+   "e45cb6499a87480ba923e80d63bd633a-spell"
+  ]
+ ]
 }

@@ -511,5 +511,31 @@
   "have": "🎒",
   "cannot": "🚫"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-contractions-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-contractions-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-contractions-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-contractions-b-choose1"
+  ],
+  [
+   "Which contraction?",
+   "nb-contractions-b-choose2"
+  ],
+  [
+   "Which two words?",
+   "nb-contractions-b-choose3"
+  ]
+ ]
 }

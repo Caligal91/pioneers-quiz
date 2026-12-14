@@ -515,5 +515,19 @@
   "wrist": "⌚",
   "wrong": "❌"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'kn' hangman",
+   "45d3eaf1cf96485c989325b1233fcf7f-spell"
+  ],
+  [
+   "'kn' anagram",
+   "8e81eb5ac43c4118b6683f591f408633-spell"
+  ],
+  [
+   "'kn' word match",
+   "5980a192d67f4b31b859323a7a123863-hear"
+  ]
+ ]
 }

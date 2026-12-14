@@ -508,5 +508,23 @@
   "sweet": "🍬",
   "fancy": "👗"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-c-consonant-sound-s-2-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-c-consonant-sound-s-2-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-c-consonant-sound-s-2-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-c-consonant-sound-s-2-b-choose1"
+  ]
+ ]
 }

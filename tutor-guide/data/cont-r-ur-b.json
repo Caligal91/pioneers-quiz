@@ -508,5 +508,23 @@
   "umbrella": "☂️",
   "church": "⛪"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-cont-r-ur-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-cont-r-ur-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-cont-r-ur-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-cont-r-ur-b-choose1"
+  ]
+ ]
 }

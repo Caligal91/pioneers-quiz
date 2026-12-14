@@ -473,5 +473,23 @@
    ]
   ]
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'ai' memory game",
+   "8cf347873da043db9ead29219301fe5d-hear"
+  ],
+  [
+   "'ai' anagram",
+   "2c6ba014be634641af6819f94617d17c-spell"
+  ],
+  [
+   "'ai' Picture/Word Match",
+   "2fbc923643144c0d84c3f0d272cd539e-hear"
+  ],
+  [
+   "'ai' Hangman",
+   "27918de2e8914222a5e58cf4a13b28e6-spell"
+  ]
+ ]
 }

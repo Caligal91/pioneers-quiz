@@ -509,5 +509,15 @@
   "sweet": "🍬",
   "winning": "🏆"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'s' memory game",
+   "a18019f739b540de8ba385e14c22c7e1-hear"
+  ],
+  [
+   "'s' words group sort",
+   "400564b7a94a4e19b83a27dcb60fb4eb-choose"
+  ]
+ ]
 }

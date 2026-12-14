@@ -513,5 +513,23 @@
  "contrastTitle": null,
  "graphemes": [
   "le"
+ ],
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-schwa-l-final-le-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-schwa-l-final-le-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-schwa-l-final-le-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-schwa-l-final-le-b-choose1"
+  ]
  ]
 }

@@ -488,5 +488,23 @@
   "left": "⬅️",
   "end": "🏁"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-short-e-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-short-e-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-short-e-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-short-e-b-choose1"
+  ]
+ ]
 }

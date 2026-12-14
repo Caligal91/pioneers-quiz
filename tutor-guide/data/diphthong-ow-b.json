@@ -498,5 +498,27 @@
   "towel": "🧺",
   "tower": "🏰"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'ow' hangman",
+   "9c9535ac458e4f36b7353fb45b47d7af-spell"
+  ],
+  [
+   "'ow' quiz",
+   "d68c39d5aeee4ff4bc1506113e3d1794-choose"
+  ],
+  [
+   "'ow' word search",
+   "a9cae0b3ea1649da962804825f29ad65-spell"
+  ],
+  [
+   "'ow' crossword",
+   "57166e602c0f454391a195d710fa9e6c-spell"
+  ],
+  [
+   "'ow' matching pairs",
+   "58b60f386dac428d9a77f5c763528398-hear"
+  ]
+ ]
 }

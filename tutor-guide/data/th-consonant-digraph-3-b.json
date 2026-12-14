@@ -523,5 +523,23 @@
  "contrastTitle": null,
  "graphemes": [
   "th"
+ ],
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-th-consonant-digraph-3-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-th-consonant-digraph-3-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-th-consonant-digraph-3-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-th-consonant-digraph-3-b-choose1"
+  ]
  ]
 }

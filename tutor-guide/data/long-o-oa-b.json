@@ -502,5 +502,27 @@
   "toad": "🐸",
   "toast": "🍞"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "'oa' anagram",
+   "aacebd0c11c64209b8947f1bd1783e00-spell"
+  ],
+  [
+   "'oa' memory game",
+   "67e5a499d573475691dcb319ee25085f-hear"
+  ],
+  [
+   "'oa' picture match",
+   "7e6f65c9fab14d69842e9eb2f460f0c2-hear"
+  ],
+  [
+   "'oa' hangman",
+   "a1782c13c72d48d2bca6fb13b2ac02ab-spell"
+  ],
+  [
+   "'oa' flying fruit",
+   "0cb0f6ba6c3d43d1b1c56e310bcb9dbd-choose"
+  ]
+ ]
 }

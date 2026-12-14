@@ -502,5 +502,27 @@
   "dairy": "🥛",
   "airport": "✈️"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-cont-r-air-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-cont-r-air-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-cont-r-air-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-cont-r-air-b-choose1"
+  ],
+  [
+   "air or ar?",
+   "nb-cont-r-air-b-choose2"
+  ]
+ ]
 }

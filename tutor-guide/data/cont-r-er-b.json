@@ -506,5 +506,23 @@
   "verb": "🏃",
   "herb": "🌱"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Listen and pick the spelling",
+   "nb-cont-r-er-b-hear"
+  ],
+  [
+   "Build the word",
+   "nb-cont-r-er-b-spell"
+  ],
+  [
+   "Match the meaning",
+   "nb-cont-r-er-b-defs"
+  ],
+  [
+   "Fill the gap",
+   "nb-cont-r-er-b-choose1"
+  ]
+ ]
 }

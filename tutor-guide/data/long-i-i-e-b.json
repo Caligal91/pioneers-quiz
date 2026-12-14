@@ -488,5 +488,27 @@
   "bottle": "🍼",
   "pie": "🥧"
  },
- "contrastTitle": null
+ "contrastTitle": null,
+ "duo": [
+  [
+   "Short vs Long 'i'",
+   "61f5d63b3fc645879dc49e882b54cf7b-choose"
+  ],
+  [
+   "Anagram",
+   "c1908ad0276149ae97d6ec25d3383fd0-spell"
+  ],
+  [
+   "word search",
+   "6d8436225a524765aed92f8fb2135c96-spell"
+  ],
+  [
+   "matching pairs",
+   "be29b702c1d14f2ead871948fafc86ea-hear"
+  ],
+  [
+   "definition match up",
+   "f33851b8541543db98c2e70d69704116-defs"
+  ]
+ ]
 }
