@@ -2,7 +2,7 @@
    while the page itself (copied from Vercel) loads everything else from Vercel. */
 (function(){
 var GH='https://caligal91.github.io/pioneers-quiz/';
-var FIX={dice:1,bite:1,fin:1,hid:1,map:1,mime:1,hive:1,chime:1,pony:1};
+var FIX={pip:1,dice:1,bite:1,fin:1,hid:1,map:1,mime:1,hive:1,chime:1,pony:1};
 function fix(u){
   try{
     var s=String(u); var a=new URL(s,document.baseURI).href;

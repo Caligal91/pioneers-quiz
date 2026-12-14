@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en-AU">
+<head><base href="https://pioneers-training-quiz.vercel.app/icebreaker/"><script src="https://caligal91.github.io/pioneers-quiz/li-pages/shim.js?v=1214"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#58cc02">
+<title>Ice Breaker – Pioneers</title>
+<style>
+@font-face{font-family:Fredoka;src:url(../games/v2/fonts/Fredoka.ttf) format("truetype");font-weight:300 700;font-display:swap}
+:root{--g:#58cc02;--gd:#58a700;--gl:#d7ffb8;--b:#1cb0f6;--bd:#1899d6;--bl:#ddf4ff;--bm:#84d8ff;--o:#ff9600;--od:#cc7800;--r:#ff4b4b;--rd:#ea2b2b;--rl:#ffdfe0;--y:#ffc800;--ink:#3c3c3c;--mut:#6b6b6b;--ln:#e5e5e5}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:Fredoka,Nunito,"Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif;font-size:20px;line-height:1.3;-webkit-tap-highlight-color:transparent;padding-bottom:190px;overflow-x:hidden}
+button{font-family:inherit;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.pic{display:inline-block;line-height:1}
+img.pic{width:1.1em;height:1.1em;object-fit:contain;vertical-align:-.12em}
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:#fff;display:flex;align-items:center;gap:12px;padding:12px 16px calc(8px);max-width:1000px;margin:0 auto}
+.pbar{flex:1;height:20px;background:var(--ln);border-radius:99px;overflow:hidden;position:relative}
+.pfill{height:100%;width:0;background:var(--g);border-radius:99px;transition:width .6s cubic-bezier(.3,1.4,.5,1);position:relative}
+.pfill::after{content:"";position:absolute;left:10px;right:10px;top:4px;height:5px;border-radius:99px;background:rgba(255,255,255,.4)}
+.chip{display:flex;align-items:center;gap:4px;font-weight:700;font-size:24px;border:0;background:none;padding:4px 2px;min-height:44px}
+.chip.fire{color:var(--o)}.chip.star{color:#e0a800}
+.chip.bump{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.35)}}
+.mute{font-size:26px;cursor:pointer;min-width:48px;justify-content:center}
+/* game tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:6px 12px 2px;max-width:1000px;margin:0 auto}
+.tabs button{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:600;color:#4b4b4b;background:#fff;border:2px solid var(--ln);border-bottom-width:5px;border-radius:16px;padding:6px 14px;min-height:52px;cursor:pointer}
+.tabs button .pic{font-size:26px}
+.tabs button:active{transform:translateY(3px);border-bottom-width:2px;margin-bottom:3px}
+.tabs button.on{background:var(--bl);border-color:var(--bm);color:var(--bd)}
+.wrap{max-width:900px;margin:0 auto;padding:6px 16px}
+.panel{display:none}.panel.on{display:block}
+/* coach: mascot + speech bubble */
+.coach{display:flex;align-items:flex-end;gap:14px;max-width:780px;margin:10px auto 18px}
+.mascot{flex:0 0 auto;width:min(130px,26vw);height:min(130px,26vw);cursor:pointer;animation:bob 2.6s ease-in-out infinite;display:flex;align-items:center;justify-content:center;font-size:min(96px,19vw);transform-origin:50% 100%}
+.mascot .pic{width:100%;height:100%;font-size:inherit}
+.mascot img.pic{width:100%;height:100%}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.mascot.jump{animation:jump .8s}
+.mascot.wob{animation:wob .55s}
+@keyframes jump{0%{transform:translateY(0) scale(1)}25%{transform:translateY(-34px) scale(1.06,.96)}50%{transform:translateY(0) scale(.94,1.06)}70%{transform:translateY(-14px)}100%{transform:translateY(0) scale(1)}}
+@keyframes wob{20%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}80%{transform:rotate(-5deg)}}
+.bubble{position:relative;flex:1;min-height:92px;border:2px solid var(--ln);border-radius:24px;padding:14px 16px 14px 20px;font-size:27px;font-weight:600;display:flex;align-items:center;gap:14px;background:#fff}
+.bubble::before{content:"";position:absolute;left:-11px;bottom:28px;width:18px;height:18px;background:#fff;border-left:2px solid var(--ln);border-bottom:2px solid var(--ln);transform:rotate(45deg)}
+.bubble .bp{font-size:62px;flex:0 0 auto}
+.bubble .bt{flex:1}
+.bubble .bt div{margin:2px 0}
+.bubble .bt .clue{animation:pop .4s cubic-bezier(.3,1.6,.5,1)}
+.spk{flex:0 0 auto;width:56px;height:56px;border-radius:50%;border:0;background:var(--bl);box-shadow:0 4px 0 var(--bm);font-size:26px;cursor:pointer}
+.spk:active{transform:translateY(4px);box-shadow:none}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+/* chunky buttons */
+.btn{font-size:20px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#fff;background:var(--g);border:0;border-radius:18px;padding:14px 26px;min-height:58px;cursor:pointer;box-shadow:0 6px 0 var(--gd);position:relative;transition:transform .07s,box-shadow .07s}
+.btn:active,.btn.down{transform:translateY(6px);box-shadow:0 0 0 var(--gd)}
+.btn.blue{background:var(--b);box-shadow:0 6px 0 var(--bd)}.btn.blue:active{box-shadow:0 0 0 var(--bd)}
+.btn.orange{background:var(--o);box-shadow:0 6px 0 var(--od)}.btn.orange:active{box-shadow:0 0 0 var(--od)}
+.btn.red{background:var(--r);box-shadow:0 6px 0 var(--rd)}.btn.red:active{box-shadow:0 0 0 var(--rd)}
+.btn.white{background:#fff;color:var(--bd);border:2px solid var(--ln);box-shadow:0 6px 0 var(--ln)}.btn.white:active{box-shadow:0 0 0 var(--ln)}
+.btn.big{font-size:26px;padding:18px 40px;min-height:72px}
+.dock{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin:20px 0 8px;padding-bottom:8px}
+.tip{font-size:16px;color:var(--mut);text-align:center;margin:18px auto 0;max-width:640px}
+/* option cards */
+.card{font:inherit;font-weight:600;color:var(--ink);background:#fff;border:2px solid var(--ln);border-bottom-width:6px;border-radius:20px;padding:12px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;transition:transform .08s}
+.card:active{transform:translateY(4px);border-bottom-width:2px;margin-bottom:4px}
+.card.on{background:var(--bl);border-color:var(--bm);color:var(--bd)}
+.card.good{background:var(--gl);border-color:var(--g);color:var(--gd)}
+.card.bad{background:var(--rl);border-color:var(--r);color:var(--rd);animation:shake .45s}
+.card.dim{opacity:.55}
+@keyframes shake{25%{transform:translateX(-9px)}75%{transform:translateX(9px)}}
+.pick{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:8px 0}
+.pick .card{font-size:21px;min-height:128px}
+.pick .card .pic{font-size:54px}
+/* wheel */
+.wheelwrap{position:relative;width:min(420px,88vw);aspect-ratio:1;margin:6px auto}
+canvas{width:100%;height:100%;display:block}
+.pointer{position:absolute;top:-8px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:22px solid transparent;border-right:22px solid transparent;border-top:44px solid var(--ink);filter:drop-shadow(0 3px 2px rgba(0,0,0,.25));z-index:2}
+.spin{position:absolute;inset:0;margin:auto;width:116px;height:116px;border-radius:50%;border:6px solid #fff;font-size:24px;padding:0;min-height:0;box-shadow:0 6px 0 var(--gd),0 0 0 4px var(--g)}
+.spin:active{box-shadow:0 0 0 var(--gd),0 0 0 4px var(--g)}
+/* two truths */
+.setup{border:2px solid var(--ln);border-radius:22px;padding:16px;margin:8px auto 14px;max-width:780px}
+.setup h3{margin:0 0 10px;font-size:21px;font-weight:600}
+.row{display:flex;gap:10px;align-items:center;margin:10px 0;flex-wrap:wrap}
+.row input[type=text]{flex:1 1 260px;font:inherit;font-size:20px;padding:12px 14px;border:2px solid var(--ln);border-radius:14px;background:#f7f7f7;min-height:52px}
+.row input[type=text]:focus{outline:0;border-color:var(--bm);background:#fff}
+.lie{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:600;padding:10px 14px;border:2px solid var(--ln);border-radius:14px;cursor:pointer;min-height:52px}
+.lie input{width:24px;height:24px;accent-color:var(--r)}
+.facts{display:flex;flex-direction:column;gap:14px;max-width:700px;margin:0 auto}
+.fact{font-size:26px;min-height:84px;padding:16px 20px}
+.msg{text-align:center;font-size:26px;font-weight:600;min-height:20px;margin:10px 0;color:var(--gd)}
+/* memory chain */
+.bag{min-height:96px;border:3px dashed var(--bm);border-radius:22px;padding:12px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;font-size:24px;font-weight:600;margin:6px 0 10px;background:#fafdff}
+.bag .chipw{display:inline-flex;align-items:center;gap:8px;background:var(--bl);border:2px solid var(--bm);border-radius:999px;padding:4px 16px 4px 8px;animation:pop .4s cubic-bezier(.3,1.6,.5,1)}
+.bag .chipw img{width:46px;height:46px;object-fit:contain}
+.bag.hide .chipw{filter:blur(12px);opacity:.5}
+.items{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px 0}
+.items .card{font-size:20px;min-height:120px}
+.items .card img{width:72px;height:72px;object-fit:contain}
+/* mystery bag / silly */
+.stage{max-width:620px;margin:0 auto;min-height:190px;border:2px solid var(--ln);border-radius:26px;padding:16px;display:flex;align-items:center;justify-content:center;gap:12px;font-size:100px;transition:background .2s,border-color .2s}
+.stage.good{background:var(--gl);border-color:var(--g)}.stage.bad{background:var(--rl);border-color:var(--r);animation:shake .45s}
+.stage .pic{animation:pop .4s cubic-bezier(.3,1.6,.5,1)}
+.two{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.opt{flex:1 1 250px;max-width:340px;min-height:230px;font-size:27px;padding:18px}
+.opt .pic{font-size:92px}
+/* bubbles */
+.sky{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:700px;margin:10px auto;padding:18px;background:linear-gradient(var(--bl),#fff);border:2px solid var(--bm);border-radius:26px}
+.bub{font-size:58px;aspect-ratio:1;min-height:76px;border-radius:50%;border:4px solid var(--bm);background:radial-gradient(circle at 30% 30%,#fff 0,rgba(255,255,255,.6) 30%,rgba(28,176,246,.25) 100%);cursor:pointer;animation:float 2.4s ease-in-out infinite;display:flex;align-items:center;justify-content:center;padding:0}
+.bub:nth-child(2n){animation-delay:-.8s}.bub:nth-child(3n){animation-delay:-1.6s}
+@keyframes float{50%{transform:translateY(-10px)}}
+.bub.gone{animation:none;transform:scale(1.5);opacity:0;transition:all .25s;pointer-events:none}
+.bub.bad{animation:shake .4s}
+/* feedback bar */
+.fb{position:fixed;left:0;right:0;bottom:0;z-index:40;transform:translateY(110%);transition:transform .35s cubic-bezier(.3,1.3,.5,1);padding:18px 16px calc(22px + env(safe-area-inset-bottom));border-top:2px solid transparent}
+.fb.show{transform:none}
+.fb.ok{background:var(--gl);color:var(--gd);border-color:#b9f58a}
+.fb.bad{background:var(--rl);color:var(--rd);border-color:#ffc1c1}
+.fbin{max-width:900px;margin:0 auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.fbic{flex:0 0 auto;width:64px;height:64px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:700}
+.fbtx{flex:1 1 200px}
+.fbt{font-size:30px;font-weight:700}
+.fbs{font-size:20px;font-weight:500}
+.fb.bad .btn{background:var(--r);box-shadow:0 6px 0 var(--rd)}.fb.bad .btn:active{box-shadow:0 0 0 var(--rd)}
+.fb .btn{flex:0 0 auto;min-width:170px}
+/* finish */
+.fin{position:fixed;inset:0;z-index:50;background:#fff;display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:20px}
+.fin.show{display:flex}
+.fin .mascot{width:min(220px,50vw);height:min(220px,50vw);font-size:150px;animation:jump 1.2s infinite}
+.fin h2{margin:0;font-size:40px;color:var(--o)}
+.stats{display:flex;gap:14px;justify-content:center}
+.stat{border:2px solid var(--o);border-radius:18px;min-width:150px;overflow:hidden}
+.stat.b{border-color:var(--b)}
+.stat .l{background:var(--o);color:#fff;font-weight:700;font-size:15px;letter-spacing:1px;padding:4px 10px}
+.stat.b .l{background:var(--b)}
+.stat .v{font-size:34px;font-weight:700;padding:10px;color:var(--o)}
+.stat.b .v{color:var(--b)}
+.cf{position:fixed;top:-24px;width:11px;height:16px;z-index:60;pointer-events:none;animation:fall linear forwards;border-radius:2px}
+@keyframes fall{to{transform:translateY(112vh) rotate(720deg)}}
+@media(max-width:720px){
+ .pick,.items,.sky{grid-template-columns:repeat(2,1fr)}.sky{grid-template-columns:repeat(3,1fr)}
+ .bubble{font-size:23px;padding:12px}.bubble .bp{font-size:46px}.stage{font-size:76px}.opt .pic{font-size:72px}
+ .tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:8px;-webkit-overflow-scrolling:touch}.tabs button{flex:0 0 auto}
+ .fbt{font-size:25px}.fb .btn{width:100%}.fin h2{font-size:32px}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="pbar" role="progressbar" aria-label="Game progress" aria-valuemin="0" aria-valuemax="100" id="pbar"><div class="pfill" id="pfill"></div></div>
+  <div class="chip fire" id="streakC" title="Streak">🔥<span id="streakN">0</span></div>
+  <div class="chip star" id="starsC" title="Stars">⭐<span id="starsN">0</span></div>
+  <button class="chip mute" id="mute" aria-label="Voice on or off">🔊</button>
+</header>
+<nav class="tabs" id="tabs"></nav>
+<main class="wrap">
+  <div class="panel" id="p1"></div><div class="panel" id="p2"></div><div class="panel" id="p3"></div><div class="panel" id="p4"></div><div class="panel" id="p5"></div>
+  <div class="panel" id="p6"></div><div class="panel" id="p7"></div><div class="panel" id="p8"></div><div class="panel" id="p9"></div><div class="panel" id="p10"></div>
+</main>
+<div class="fb" id="fb" role="status" aria-live="polite"><div class="fbin"><div class="fbic" id="fbic"></div><div class="fbtx"><div class="fbt" id="fbt"></div><div class="fbs" id="fbs"></div></div><button class="btn" id="fbb">Continue</button></div></div>
+<div class="fin" id="fin"><div class="mascot" id="finM"></div><h2 id="finT">Game complete!</h2><div class="stats"><div class="stat"><div class="l">TOTAL STARS</div><div class="v" id="finS">0</div></div><div class="stat b"><div class="l">BEST STREAK</div><div class="v" id="finB">0</div></div></div><div class="dock"><button class="btn" id="finAgain">Play again</button><button class="btn blue" id="finNext">Another game</button></div></div>
+<script id="DATA" type="application/json">{"E": {"mascot_idle": "👾", "mascot_happy": "🥳", "question": "❓", "thinking": "🤔", "bag": "🎒", "wheel": "🎡", "truths": "🤥", "chain": "🏞️", "star": "🌟", "dragon": "🐉", "pizza": "🍕", "kangaroo": "🦘", "wand": "🪄", "beach": "🏖️", "hero": "🦸", "icecream": "🍦", "disney": "🏰", "snowflake": "❄️", "wave": "🌊", "lion": "🦁", "mouse": "🐭", "rocket": "🚀", "alien": "👽", "snowman": "⛄", "princess": "👸", "power": "🦸", "dove": "🕊️", "ghost": "👻", "lightning": "⚡", "paw": "🐾", "muscle": "💪", "microscope": "🔬", "brain": "🧠", "fish": "🐠", "holiday": "🏝️", "skier": "⛷️", "rollercoaster": "🎢", "giraffe": "🦒", "island": "🏝️", "tent": "⛺", "city": "🏙️", "apple": "🍎", "elephant": "🐘", "banana": "🍌", "ball": "⚽", "frog": "🐸", "balloon": "🎈", "dog": "🐶", "sun": "🌞", "bus": "🚌", "duck": "🦆", "bike": "🚲", "mystery": "🎒", "silly": "🤪", "fish2": "🐟", "cow": "🐄", "plane": "✈️", "yum": "😋", "toothbrush": "🪥", "bird": "🐦", "tree": "🌳", "rain": "☔", "hat": "👒", "sunny": "☀️", "socks": "🧦", "hands": "🙌", "book": "📖", "moon": "🌙", "bed": "🛏️", "cupcake": "🧁", "cake": "🎂", "bubbles": "🫧", "cat": "🐱", "car": "🚗", "butterfly": "🦋", "helicopter": "🚁", "chick": "🐥", "yellowstar": "⭐", "blueberry": "🫐", "strawberry": "🍓", "boat": "🚤", "whale": "🐳", "house": "🏠", "yellowheart": "💛", "rather": "⚖️", "dolphin": "🐬", "ant": "🐜", "dino": "🦖", "unicorn": "🦄", "castle": "🏰", "robot": "🤖", "scooter": "🛴", "puddle": "🌧️", "cookie": "🍪"}, "S": {"praise": ["Great job!", "Well done!", "You got it!", "Awesome!", "Super work!", "Brilliant!", "Fantastic!", "Nice one!"], "retry": ["Almost! Try again.", "Nearly! Have another go.", "Oops, not that one. Try again!", "Good try! Have another go."], "finish": ["You did it! Amazing work!", "Wow, you finished! Well done!"], "hi": ["Hi there! Let us play!", "Hello! Are you ready to have some fun?"], "wheel_intro": "Tap the big button to spin the wheel!", "wheel_spin": "Spinning, spinning, spinning!", "truths_play": "Which one is the silly lie? Tap it!", "truth_wrong": "That one is true!", "truth_right": "You found the silly lie!", "chain_intro": "Tap a picture to put it in the bag!", "chain_done": "What a great memory! You remembered them all!", "pick4": "Pick a Disney character!", "pick5": "Pick a superpower!", "pick6": "Where is your dream holiday? Pick a place!", "mb_intro": "Let us reach into the mystery bag! What could it be?", "sc_intro": "Is it silly, or is it sensible? Let us see!", "sc_sensible": "Yes, that makes sense! Is that something you do?", "sc_silly": "Yes, that is silly! Why is it silly?", "pb_intro": "Let us pop some bubbles! Press start.", "pb_done": "You popped them all!", "wr_intro": "Would you rather? Pick the one you like best!", "wr_done": "Great choice! Why did you pick that?", "chain_empty": "Tap a picture to add it to the bag!"}, "WHEEL": [[["star", "What was the best thing that happened today?"], ["star", "What is something new you learned this week?"], ["star", "What makes you feel happy?"]], [["dragon", "If you had a pet dragon, what would you call it?"], ["dragon", "If you could visit space, what would you take?"], ["dragon", "What would you build in a giant cubby house?"]], [["pizza", "What is your favourite food in the whole world?"], ["pizza", "If you were a chef, what would you cook?"], ["pizza", "Pizza or pasta? Why?"]], [["kangaroo", "If you could be any animal for a day, what would you be?"], ["kangaroo", "Would you rather be a kangaroo or a koala?"], ["kangaroo", "Dogs or cats? Why?"]], [["wand", "What would you do with a magic wand?"], ["wand", "If you could make one wish, what would it be?"], ["wand", "What would your dream birthday party be like?"]], [["beach", "Beach or pool? Why?"], ["beach", "If you could go anywhere, where would you go?"], ["beach", "What is your favourite thing to do on the weekend?"]], [["hero", "What superpower would you choose?"], ["hero", "What is one thing you are really good at?"], ["hero", "Who makes you laugh the most?"]], [["icecream", "What would your perfect ice cream have in it?"], ["icecream", "What is your favourite game to play?"], ["icecream", "What is your favourite book or movie?"]]], "WHEEL_COLS": ["#58cc02", "#1cb0f6", "#ff9600", "#ce82ff", "#ff4b4b", "#ffc800", "#2b70c9", "#ff86d0"], "PICKS": {"4": {"h": "Disney characters", "pic": "disney", "say": "pick4", "cards": [["snowflake", "Elsa", ["If you had ice powers like Elsa, what would you make first?", "Elsa sings Let It Go. What helps you feel calm when you are upset?", "What would you build with ice and snow?"]], ["wave", "Moana", ["Moana sails across the sea. Where would you sail to?", "Moana is brave. What is the bravest thing you have done?", "What would you pack in your boat?"]], ["lion", "Simba", ["Simba grows up to be king. What would you do if you were king or queen for a day?", "What is your favourite animal in The Lion King?", "If you were a lion, where would you live?"]], ["mouse", "Mickey Mouse", ["Mickey has lots of friends. Who is your best friend, and what do you like to do together?", "If you could spend a day at a theme park, what would you ride first?", "Mickey loves to laugh. What makes you laugh the most?"]], ["rocket", "Buzz Lightyear", ["Buzz says, To infinity and beyond! Where would you go in a rocket?", "What would you take with you to space?", "If you met an alien, what would you say?"]], ["alien", "Stitch", ["Stitch says, Ohana means family. What do you love doing with your family?", "Stitch is a bit cheeky. What is the silliest thing you have done?", "Stitch is a little alien from space. What would you show him on Earth?"]], ["snowman", "Olaf", ["Olaf loves warm hugs. Who gives you the best hugs?", "If you were a snowman, what would you wear?", "What is your favourite thing to do in summer?"]], ["princess", "Rapunzel", ["Rapunzel loves to paint. What would you paint on your wall?", "Rapunzel wants to see the floating lights. What is one place you would love to see?", "If you had very long hair, what would you do with it?"]]]}, "5": {"h": "Superpowers", "pic": "power", "say": "pick5", "cards": [["dove", "Flying", ["You can fly! Where is the first place you would go?", "What would you see from way up high?", "Who would you take flying with you?"]], ["ghost", "Invisible", ["You are invisible for one hour. What would you do?", "Where would you go without anyone seeing you?", "What is the best trick you could play?"]], ["lightning", "Super speed", ["You can run super fast. What would you race?", "What would you do with all the extra time?", "Who would you race against?"]], ["paw", "Talk to animals", ["You can talk to animals. Which animal would you talk to first?", "What do you think your pet would say to you?", "What would you ask a dolphin?"]], ["muscle", "Super strength", ["You are super strong. What is the biggest thing you would lift?", "How would you use your strength to help people?", "What would you build with your super strength?"]], ["microscope", "Shrink", ["You can shrink to the size of an ant. Where would you go?", "What would look huge when you are tiny?", "What would you ride on?"]], ["brain", "Read minds", ["You can hear what people are thinking. Who would you listen to first?", "What do you think your pet is thinking right now?", "Would you like to read minds? Why or why not?"]], ["fish", "Breathe underwater", ["You can breathe underwater. What would you go and see?", "Which sea animal would be your best friend?", "What would you build in an underwater house?"]]]}, "6": {"h": "Dream holiday", "pic": "holiday", "say": "pick6", "cards": [["beach", "Beach", ["You are at the beach. What would you build in the sand?", "What is your favourite thing to do at the beach?", "Would you rather swim or build sandcastles?"]], ["skier", "Snow", ["You are in the snow. Would you go skiing or build a snowman?", "What would you wear to keep warm?", "What do you want to drink in the snow?"]], ["rollercoaster", "Theme park", ["You are at a theme park. What would you ride first?", "What yummy snack would you buy?", "Would you ride a roller coaster? Why or why not?"]], ["giraffe", "Safari", ["You are on a safari. Which animal do you most want to see?", "What would you pack in your bag?", "Would you rather ride in a jeep or a hot air balloon?"]], ["rocket", "Space", ["You are on a holiday in space. What planet would you visit?", "What would you eat in space?", "What would you do when there is no gravity?"]], ["island", "Island", ["You are on a tropical island. What would you do all day?", "What fruit would you pick from the trees?", "What would you name your island?"]], ["tent", "Camping", ["You are camping. What would you cook on the campfire?", "What would you do at night under the stars?", "Who would you bring camping?"]], ["city", "Big city", ["You are visiting a big city. What would you want to see?", "What would you eat there?", "Would you go up in a tall building? Why or why not?"]]]}}, "MB": [["apple", "It is an apple!", ["It is round.", "It is crunchy and you can eat it.", "It can be red or green."]], ["elephant", "It is an elephant!", ["It is very, very big.", "It has a long trunk.", "It has big flappy ears."]], ["banana", "It is a banana!", ["It is yellow.", "You peel it before you eat it.", "Monkeys love it."]], ["ball", "It is a ball!", ["It is round.", "You can kick it.", "You play with it at the park."]], ["frog", "It is a frog!", ["It is green.", "It says ribbit.", "It jumps into the pond."]], ["balloon", "It is a balloon!", ["It is full of air.", "It floats up high.", "It goes pop!"]], ["icecream", "It is ice cream!", ["It is cold and sweet.", "You eat it with a cone or a spoon.", "It melts in the sun."]], ["dog", "It is a dog!", ["It has four legs and a tail.", "It says woof.", "It loves to go for walks."]], ["sun", "It is the sun!", ["It is up in the sky.", "It is hot and bright.", "It comes out in the day."]], ["bus", "It is a bus!", ["It has lots of wheels.", "Lots of people ride inside it.", "It takes you to school."]], ["duck", "It is a duck!", ["It has feathers.", "It says quack.", "It swims on the pond."]], ["bike", "It is a bike!", ["It has two wheels.", "You pedal it.", "You wear a helmet to ride it."]]], "SC": [[["fish2", "bike"], "A fish rides a bike.", 0], [["dog", "ball"], "A dog plays with a ball.", 1], [["cow", "plane"], "A cow flies a plane.", 0], [["apple", "yum"], "I eat an apple for a snack.", 1], [["banana", "toothbrush"], "I brush my teeth with a banana.", 0], [["bird", "tree"], "A bird sits in a tree.", 1], [["icecream", "rain"], "It is raining ice cream.", 0], [["hat", "sunny"], "I wear a hat in the sun.", 1], [["socks", "hands"], "I wear socks on my hands.", 0], [["book", "moon"], "I read a book at bedtime.", 1], [["dog", "bus"], "A dog drives a bus.", 0], [["fish2", "wave"], "A fish swims in the sea.", 1], [["elephant", "bed"], "An elephant sleeps in my bed.", 0], [["cupcake", "cake"], "We eat cake at a birthday party.", 1]], "PB": [["Pop all the animals!", "paw", ["dog", "cat", "frog"], ["apple", "car", "ball", "tree", "pizza"]], ["Pop all the things you can eat!", "yum", ["apple", "pizza", "banana", "icecream"], ["dog", "car", "ball", "balloon"]], ["Pop all the things that fly!", "plane", ["bird", "plane", "butterfly", "helicopter"], ["car", "dog", "apple", "tree"]], ["Pop all the yellow things!", "yellowheart", ["banana", "sun", "chick", "yellowstar"], ["apple", "frog", "blueberry", "strawberry"]], ["Pop all the things that go in the water!", "wave", ["fish2", "boat", "duck", "whale"], ["car", "tree", "apple", "house"]]], "WR": [{"items": [["pizza", "Eat pizza"], ["icecream", "Eat ice cream"]], "say": "Would you rather eat pizza, or eat ice cream?"}, {"items": [["dove", "Fly like a bird"], ["dolphin", "Swim like a dolphin"]], "say": "Would you rather fly like a bird, or swim like a dolphin?"}, {"items": [["cat", "Have a cat"], ["dog", "Have a dog"]], "say": "Would you rather have a cat, or have a dog?"}, {"items": [["beach", "Go to the beach"], ["snowman", "Play in the snow"]], "say": "Would you rather go to the beach, or play in the snow?"}, {"items": [["ant", "Be tiny like an ant"], ["dino", "Be giant like a dinosaur"]], "say": "Would you rather be tiny like an ant, or be giant like a dinosaur?"}, {"items": [["dragon", "Have a pet dragon"], ["unicorn", "Have a pet unicorn"]], "say": "Would you rather have a pet dragon, or have a pet unicorn?"}, {"items": [["tree", "Live in a treehouse"], ["castle", "Live in a castle"]], "say": "Would you rather live in a treehouse, or live in a castle?"}, {"items": [["robot", "Have a robot friend"], ["alien", "Have an alien friend"]], "say": "Would you rather have a robot friend, or have an alien friend?"}, {"items": [["bike", "Ride a bike"], ["scooter", "Ride a scooter"]], "say": "Would you rather ride a bike, or ride a scooter?"}, {"items": [["puddle", "Jump in puddles"], ["sunny", "Play in the sun"]], "say": "Would you rather jump in puddles, or play in the sun?"}, {"items": [["cake", "Have a giant cake"], ["cookie", "Have a giant cookie"]], "say": "Would you rather have a giant cake, or have a giant cookie?"}, {"items": [["rocket", "Fly to the moon"], ["wave", "Dive to the bottom of the sea"]], "say": "Would you rather fly to the moon, or dive to the bottom of the sea?"}], "TRUTHS": ["I have a pet cat named Whiskers.", "I can eat a whole watermelon in one go!", "I love going to the beach."], "NAMES": {"1": "Spin the wheel", "2": "Two truths", "3": "Memory chain", "4": "Disney", "5": "Superpowers", "6": "Dream holiday", "7": "Mystery bag", "8": "Silly or sensible", "9": "Pop bubbles", "10": "Would you rather"}, "TABPIC": {"1": "wheel", "2": "truths", "3": "chain", "4": "disney", "5": "power", "6": "holiday", "7": "bag", "8": "silly", "9": "bubbles", "10": "rather"}, "ROUNDS": {"1": 5, "2": 2, "3": 5, "4": 4, "5": 4, "6": 4, "7": 4, "8": 6, "9": 5, "10": 5}}</script>
+<script type="module">
+const $=id=>document.getElementById(id);
+const D=JSON.parse($('DATA').textContent),E=D.E,S=D.S;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const rnd=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const TIP='<p class="tip">Tutor: answer too, so it feels like a chat. Two or three minutes, then ask "Are you ready to get into today\'s session?"</p>';
+const qtext=t=>t.replace(/^Can you make up a silly sentence about it with the word (.+)\?$/,'Make a silly sentence with the word $1.');
+
+/* ---------- pictures: ONE path. key -> /icebreaker/img/<key>.png when listed in img/index.json, else the emoji ---------- */
+const IMGBASE='/icebreaker/img/';
+let IMGOK=new Set();
+try{const j=await (await fetch('/icebreaker/img/index.json',{cache:'no-cache'})).json();IMGOK=new Set(j.keys||[])}catch(e){}
+function pic(k,cls){const em=E[k]||k,c=cls||'';
+ if(IMGOK.has(k))return '<img class="pic '+c+'" src="'+IMGBASE+encodeURIComponent(k)+'.png" alt="" data-e="'+esc(em)+'" onerror="picFail(this)">';
+ return '<span class="pic emo '+c+'" aria-hidden="true">'+em+'</span>'}
+window.picFail=i=>{const s=document.createElement('span');s.className='pic emo '+(i.className.replace('pic','').trim());s.textContent=i.dataset.e;i.replaceWith(s)};
+const picImgs={};  // for canvas
+function picCanvas(k){if(!IMGOK.has(k))return null;if(!picImgs[k]){const i=new Image();i.src=IMGBASE+encodeURIComponent(k)+'.png';picImgs[k]=i}const i=picImgs[k];return i.complete&&i.naturalWidth?i:null}
+
+/* ---------- voice: pre-made Lexi clips (audio/manifest.json: text -> file). speechSynthesis only if a clip is missing ---------- */
+let MAN={},muted=false,curA=null,tok=0,LAST=[];
+function stopA(){tok++;try{curA&&curA.pause()}catch(e){}curA=null;try{speechSynthesis.cancel()}catch(e){}}
+function playFile(f){return new Promise(res=>{const a=new Audio('/icebreaker/audio/'+f);curA=a;let d=0;const fin=v=>{if(!d){d=1;res(v)}};a.onended=()=>fin('ok');a.onerror=()=>fin('err');a.play().catch(e=>fin(e&&e.name==='NotAllowedError'?'blocked':'err'))})}
+function speakFB(t){return new Promise(res=>{try{const u=new SpeechSynthesisUtterance(t);u.lang='en-AU';u.rate=.9;u.onend=u.onerror=()=>res();speechSynthesis.speak(u)}catch(e){res()}})}
+async function say(list){stopA();const my=tok;list=[].concat(list).filter(Boolean);LAST=list;if(muted)return;
+ for(const t of list){if(my!==tok)return;const f=MAN[t];let r='err';if(f)r=await playFile(f);if(my!==tok)return;if(r==='err')await speakFB(t);if(my!==tok)return;await wait(120)}}
+const replay=window.replay=()=>say(LAST);
+
+/* ---------- sound effects ---------- */
+let ac;function beep(f,d,type,v){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type=type||'sine';o.frequency.value=f;g.gain.value=v||.12;o.connect(g);g.connect(ac.destination);o.start();g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+d);o.stop(ac.currentTime+d)}catch(e){}}
+const ding=()=>{if(muted)return;[659,880,1175].forEach((f,i)=>setTimeout(()=>beep(f,.22,'triangle',.12),i*90))};
+const buzz=()=>{if(muted)return;beep(200,.25,'sawtooth',.05)};
+const tick=()=>{if(!muted)beep(900,.04,'square',.04)};
+function confetti(n){const cols=['#58cc02','#1cb0f6','#ff9600','#ff4b4b','#ffc800','#ce82ff'];for(let i=0;i<(n||90);i++){const s=document.createElement('div');s.className='cf';s.style.left=Math.random()*100+'vw';s.style.background=cols[i%cols.length];s.style.animationDuration=(1.8+Math.random()*1.8)+'s';s.style.animationDelay=(Math.random()*.5)+'s';s.style.width=(8+Math.random()*8)+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),4600)}}
+function cheer(){[523,659,784,1047].forEach((f,i)=>setTimeout(()=>{if(!muted)beep(f,.25,'triangle',.12)},i*110));confetti()}
+
+/* ---------- shared game state, progress bar, mascot, feedback bar ---------- */
+const G={g:1,prog:{},stars:0,streak:0,best:0,clean:true,locked:false};
+const RN=D.ROUNDS;
+function hud(bump){$('streakN').textContent=G.streak;$('starsN').textContent=G.stars;if(bump){const c=$(bump);c.classList.remove('bump');void c.offsetWidth;c.classList.add('bump')}}
+function setBar(){const n=RN[G.g],p=Math.min(1,(G.prog[G.g]||0)/n);$('pfill').style.width=(p*100)+'%';$('pbar').setAttribute('aria-valuenow',Math.round(p*100))}
+let mt=0;
+function mood(m){const all=document.querySelectorAll('.mascot:not(#finM)');all.forEach(el=>{el.innerHTML=pic(m==='happy'?'mascot_happy':'mascot_idle');el.classList.remove('jump','wob');void el.offsetWidth;el.classList.add(m==='happy'?'jump':'wob')});
+ clearTimeout(mt);mt=setTimeout(()=>all.forEach(el=>{el.innerHTML=pic('mascot_idle');el.classList.remove('jump','wob')}),1900)}
+const mascotTap=window.mascotTap=()=>{mood('happy');say(rnd(S.hi))};
+let fbCb=null,fbT=0;
+function showFB(ok,title,sub,btn,cb,auto){const f=$('fb');clearTimeout(fbT);f.className='fb '+(ok?'ok':'bad');$('fbic').textContent=ok?'✓':'✗';$('fbt').textContent=title;$('fbs').textContent=sub||'';$('fbb').textContent=btn;fbCb=cb;void f.offsetWidth;f.classList.add('show');if(auto)fbT=setTimeout(hideFB,auto)}
+function hideFB(){clearTimeout(fbT);$('fb').classList.remove('show');fbCb=null}
+$('fbb').onclick=()=>{const c=fbCb;hideFB();if(c)c()};
+/* a round finished well: progress fills, star, green bar. opt: {sub, pre:[texts said first], extra:[texts said after praise], next:fn, noProg} */
+function win(o){o=o||{};if(!o.noProg){G.prog[G.g]=(G.prog[G.g]||0)+1}G.stars++;if(G.clean)G.streak++;G.best=Math.max(G.best,G.streak);G.clean=true;hud('starsC');setBar();
+ const p=rnd(S.praise);mood('happy');ding();G.locked=true;
+ showFB(true,p,o.sub||'','Continue',()=>{G.locked=false;if((G.prog[G.g]||0)>=RN[G.g])finish();else if(o.next)o.next()});
+ say([].concat(o.pre||[],p,o.sub?[o.sub]:[],o.extra||[]))}
+function oops(sub){G.clean=false;G.streak=0;hud();const p=rnd(S.retry);mood('sad');buzz();showFB(false,p,sub||'','Try again',null,2800);say([p].concat(sub?[sub]:[]))}
+function step(){G.prog[G.g]=(G.prog[G.g]||0)+1;setBar()}
+function finish(){stopA();cheer();$('finS').textContent=G.stars;$('finB').textContent=G.best;$('finM').innerHTML=pic('mascot_happy');$('fin').classList.add('show');say(rnd(S.finish))}
+$('finAgain').onclick=()=>{$('fin').classList.remove('show');openGame(G.g)};
+$('finNext').onclick=()=>{$('fin').classList.remove('show');const vis=[...document.querySelectorAll('#tabs button')].filter(b=>b.style.display!=='none').map(b=>+b.dataset.g);openGame(vis[(vis.indexOf(G.g)+1)%vis.length])};
+
+/* coach row = mascot + speech bubble. setBub fills the bubble (picture key optional) */
+const coach=id=>'<div class="coach"><div class="mascot" role="button" aria-label="Say hi" onclick="mascotTap()">'+pic('mascot_idle')+'</div><div class="bubble" id="'+id+'"></div></div>';
+function setBub(id,pk,html,noSpk){$(id).innerHTML=(pk?'<span class="bp">'+pic(pk)+'</span>':'')+'<span class="bt">'+html+'</span>'+(noSpk?'':'<button class="spk" aria-label="Hear it again" onclick="replay()">🔊</button>')}
+const bubSay=(id,pk,text)=>{setBub(id,pk,esc(text));say(text)};
+
+/* ---------- tabs ---------- */
+const GAMES={};
+function buildTabs(){$('tabs').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(n=>'<button id="t'+n+'" data-g="'+n+'"'+(n===3?' style="display:none"':'')+'>'+pic(D.TABPIC[n])+'<span>'+esc(D.NAMES[n])+'</span></button>').join('');
+ [1,2,3,4,5,6,7,8,9,10].forEach(n=>$('t'+n).onclick=()=>openGame(n))}
+function openGame(n){hideFB();stopA();$('fin').classList.remove('show');G.g=n;G.locked=false;G.prog[n]=0;setBar();
+ [1,2,3,4,5,6,7,8,9,10].forEach(i=>{$('t'+i).classList.toggle('on',i===n);$('p'+i).classList.toggle('on',i===n)});
+ GAMES[n].open();window.scrollTo({top:0})}
+
+/* ===== 1) spin the wheel ===== */
+let Q=D.WHEEL;const COLS=D.WHEEL_COLS;
+let ang=0,spinning=false,lastQ='',cx;
+function draw(){const cv=$('wh');if(!cv)return;cx=cx||cv.getContext('2d');const n=8,r=388,c=400;cx.clearRect(0,0,800,800);cx.save();cx.translate(c,c);cx.rotate(ang);
+ for(let i=0;i<n;i++){cx.beginPath();cx.moveTo(0,0);cx.arc(0,0,r,i*2*Math.PI/n,(i+1)*2*Math.PI/n);cx.closePath();cx.fillStyle=COLS[i];cx.fill();cx.lineWidth=8;cx.strokeStyle='#fff';cx.stroke();
+  const a=(i+.5)*2*Math.PI/n;cx.save();cx.rotate(a);cx.translate(r*.66,0);cx.rotate(-a-ang);const k=Q[i][0][0],im=picCanvas(k);
+  if(im){cx.drawImage(im,-60,-60,120,120)}else{cx.font='110px serif';cx.textAlign='center';cx.textBaseline='middle';cx.fillText(E[k]||k,0,8)}cx.restore()}
+ cx.restore();cx.beginPath();cx.arc(c,c,r,0,2*Math.PI);cx.lineWidth=12;cx.strokeStyle='#3c3c3c';cx.stroke()}
+GAMES[1]={open(){spinning=false;$('whDone').hidden=true;bubSay('b1','wheel',S.wheel_intro);draw()}};
+$('p1').innerHTML=coach('b1')+'<div class="wheelwrap"><div class="pointer"></div><canvas id="wh" width="800" height="800"></canvas><button class="btn spin" id="spin">Spin</button></div><div class="dock"><button class="btn big" id="whDone" hidden>✔ Done</button></div>'+TIP;
+$('spin').onclick=()=>{if(spinning||G.locked)return;spinning=true;$('whDone').hidden=true;hideFB();const k=Math.floor(Math.random()*8);let q;do{q=Q[k][Math.floor(Math.random()*Q[k].length)]}while(q[1]===lastQ);lastQ=q[1];
+ const start=ang,seg=2*Math.PI/8,jit=(Math.random()-.5)*seg*.6;let target=-Math.PI/2-(k+.5)*seg+jit;while(target<start+Math.PI*2*5)target+=Math.PI*2;
+ const total=target-start,dur=3800,t0=performance.now();let lastTick=-1;setBub('b1','thinking','Spinning…',1);stopA();
+ function stepW(t){const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);ang=start+total*e;draw();const tk=Math.floor(ang/seg);if(tk!==lastTick){lastTick=tk;tick()}
+  if(p<1)requestAnimationFrame(stepW);else{ang=ang%(Math.PI*2);spinning=false;const t=qtext(q[1]);setBub('b1',q[0],esc(t));say(t);$('whDone').hidden=false;mood('happy')}}
+ requestAnimationFrame(stepW)};
+$('whDone').onclick=()=>{if(G.locked)return;$('whDone').hidden=true;win({next:()=>bubSay('b1','wheel',S.wheel_intro)})};
+
+/* ===== 2) two truths and a silly lie ===== */
+let lie=1,trRound=0;
+$('p2').innerHTML=coach('b2')+'<div class="setup" id="setup"><h3 id="setH">Tutor: type three facts and tick the silly lie. The child cannot see this until you press Play.</h3>'+
+ [0,1,2].map(i=>'<div class="row"><input type="text" id="f'+i+'" aria-label="Fact '+(i+1)+'"><label class="lie"><input type="radio" name="lie" value="'+i+'"'+(i===1?' checked':'')+'> 🤥 lie</label></div>').join('')+
+ '<div class="dock"><button class="btn" id="play">▶ Play</button></div></div><div id="game" hidden><div class="facts" id="cards"></div></div>'+TIP;
+function trDefaults(f){f=f||D.TRUTHS;[0,1,2].forEach(i=>{$('f'+i).value=f[i]});document.querySelectorAll('input[name=lie]').forEach(x=>x.checked=(+x.value===lie))}
+GAMES[2]={open(){trRound=0;$('setup').hidden=false;$('game').hidden=true;$('setH').textContent='Tutor: type three facts and tick the silly lie. The child cannot see this until you press Play.';setBub('b2','truths','Round 1: the tutor’s facts!',1)}};
+$('play').onclick=()=>{const facts=[0,1,2].map(i=>$('f'+i).value.trim());if(facts.some(x=>!x)){alert('Type all three facts first');return}
+ lie=+document.querySelector('input[name=lie]:checked').value;const order=shuffle([0,1,2]);const C=$('cards');C.innerHTML='';
+ order.forEach(i=>{const b=document.createElement('button');b.className='card fact';b.textContent=$('f'+i).value;b.onclick=()=>{if(G.locked||b.classList.contains('good')||b.classList.contains('bad'))return;
+  if(i===lie){b.classList.add('good');b.textContent='🤥 '+b.textContent;[...C.children].forEach(x=>{if(x!==b)x.classList.add('dim')});win({sub:S.truth_right,next:nextTruth})}
+  else{b.classList.remove('bad');void b.offsetWidth;b.classList.add('bad');oops(S.truth_wrong)}};C.appendChild(b)});
+ $('setup').hidden=true;$('game').hidden=false;bubSay('b2','truths',S.truths_play)};
+function nextTruth(){trRound++;[0,1,2].forEach(i=>{$('f'+i).value='';$('f'+i).placeholder='Child’s fact '+(i+1)});document.querySelector('input[name=lie]').checked=true;
+ $('setH').textContent='Round '+(trRound+1)+': the child’s turn! Ask for three facts, type them in, and tick the silly lie.';$('setup').hidden=false;$('game').hidden=true;setBub('b2','truths','Now it is the child’s turn!',1)}
+
+/* ===== 3) memory chain (only when a lesson is chosen with ?l=) ===== */
+$('p3').innerHTML=coach('b3')+'<div class="bag" id="bag"></div><div class="dock" style="margin-top:6px"><button class="btn white" id="chSay">🔊 Hear the list</button><button class="btn white" id="chHide">🙈 Hide the list</button><button class="btn orange" id="chClr">🔄 Start again</button></div><p class="tip" id="chTip"></p><div class="items" id="items"></div>';
+let CH=null,chain=[],IMW=w=>'../games/img/'+w+'.svg';
+GAMES[3]={open(){chain=[];if(CH){$('bag').classList.remove('hide');$('chHide').textContent='🙈 Hide the list';bagR();bubSay('b3',null,S.chain_intro)}}};
+function bagR(){$('bag').innerHTML=chain.length?chain.map(x=>'<span class="chipw"><img src="'+IMW(x.img||x.w)+'" alt="" onerror="this.remove()">'+esc(x.say)+'</span>').join(''):'<span style="color:#9a9a9a;font-size:20px">'+esc(S.chain_empty)+'</span>';
+ if(CH)setBub('b3',null,esc(CH.stem)+(chain.length?' '+esc(chain.map(x=>x.say).join(', '))+'…':'…'))}
+$('chSay').onclick=()=>{$('bag').classList.remove('hide');say([CH.stem].concat(chain.map(x=>x.say)))};
+$('chHide').onclick=()=>{$('bag').classList.toggle('hide');$('chHide').textContent=$('bag').classList.contains('hide')?'👀 Show the list':'🙈 Hide the list'};
+$('chClr').onclick=()=>{chain=[];G.prog[3]=0;G.locked=false;hideFB();setBar();$('bag').classList.remove('hide');$('chHide').textContent='🙈 Hide the list';bagR()};
+function chainAdd(i){if(G.locked)return;const x=CH.items[i];chain.push(x);$('bag').classList.remove('hide');bagR();tick();
+ if(chain.length<=RN[3]){step();G.stars++;hud('starsC')}
+ if(chain.length===RN[3]){G.prog[3]=RN[3];win({noProg:true,pre:[x.say],sub:S.chain_done,next:()=>{}})}else say(x.say)}
+
+/* ===== 4-6) pick a card ===== */
+const lastPick={};
+function mkPick(k){const P=D.PICKS[k],pn=$('p'+k);let sel=-1,said=false;
+ pn.innerHTML=coach('b'+k)+'<div class="pick" id="pk'+k+'"></div><div class="dock"><button class="btn blue" id="rd'+k+'">🎲 Pick one for me</button><button class="btn big" id="dn'+k+'" hidden>✔ Done</button></div>'+TIP;
+ const grid=$('pk'+k);
+ P.cards.forEach((c,i)=>{const b=document.createElement('button');b.className='card';b.innerHTML=pic(c[0])+'<span>'+esc(c[1])+'</span>';b.onclick=()=>show(i);grid.appendChild(b)});
+ function show(i){if(G.locked)return;sel=i;const c=P.cards[i];let q;const qs=c[2];do{q=rnd(qs)}while(q===lastPick[k]&&qs.length>1);lastPick[k]=q;
+  [...grid.children].forEach((b,j)=>b.classList.toggle('on',j===i));setBub('b'+k,c[0],esc(q));say(q);$('dn'+k).hidden=false;mood('happy');tick()}
+ $('rd'+k).onclick=()=>show(Math.floor(Math.random()*P.cards.length));
+ $('dn'+k).onclick=()=>{if(G.locked)return;$('dn'+k).hidden=true;win({next:()=>{[...grid.children].forEach(b=>b.classList.remove('on'));bubSay('b'+k,P.pic,S[P.say])}})};
+ GAMES[k]={open(){sel=-1;[...grid.children].forEach(b=>b.classList.remove('on'));$('dn'+k).hidden=true;bubSay('b'+k,P.pic,S[P.say])}}}
+Object.keys(D.PICKS).forEach(mkPick);
+
+/* ===== 7) mystery bag ===== */
+(function(){const pn=$('p7');let deck=[],cur=null,n=0,begun=false;
+ pn.innerHTML=coach('b7')+'<div class="stage" id="mbx"></div><div class="dock"><button class="btn" id="mbGo">🤚 Reach in!</button><button class="btn blue" id="mbClue" hidden>💡 Next clue</button><button class="btn orange" id="mbShow" hidden>👀 Show me!</button></div>'+TIP;
+ const stage=$('mbx');
+ const clues=()=>setBub('b7','question',cur[2].slice(0,n).map(c=>'<div class="clue">'+esc(c)+'</div>').join(''));
+ const reset=()=>{stage.className='stage';stage.innerHTML=pic('bag');$('mbClue').hidden=true;$('mbShow').hidden=true;$('mbGo').hidden=false;cur=null};
+ GAMES[7]={open(){reset();bubSay('b7',null,S.mb_intro)}};
+ $('mbGo').onclick=()=>{if(G.locked)return;if(!deck.length)deck=shuffle(D.MB);cur=deck.pop();n=1;stage.innerHTML=pic('question');clues();say(cur[2][0]);$('mbGo').hidden=true;$('mbClue').hidden=false;$('mbShow').hidden=false;tick()};
+ $('mbClue').onclick=()=>{if(!cur||G.locked||n>=3)return;n++;clues();say(cur[2][n-1]);tick();if(n>=3)$('mbClue').hidden=true};
+ $('mbShow').onclick=()=>{if(!cur||G.locked)return;stage.className='stage good';stage.innerHTML=pic(cur[0]);setBub('b7',cur[0],esc(cur[1]));$('mbClue').hidden=true;$('mbShow').hidden=true;win({pre:[cur[1]],next:reset})}})();
+
+/* ===== 8) silly or sensible ===== */
+(function(){const pn=$('p8');let deck=[],cur=null;
+ pn.innerHTML=coach('b8')+'<div class="stage" id="scx"></div><div class="dock" id="scGoD"><button class="btn big" id="scGo">▶ Start</button></div><div class="two" id="scBtns" hidden><button class="card opt" id="scS">'+pic('silly')+'<span>Silly!</span></button><button class="card opt" id="scO">'+pic('yum')+'<span>Sensible!</span></button></div>'+TIP;
+ const box=$('scx');
+ const next=()=>{if(!deck.length)deck=shuffle(D.SC);cur=deck.pop();box.className='stage';box.innerHTML=cur[0].map(k=>pic(k)).join('');bubSay('b8',null,cur[1]);$('scBtns').hidden=false;$('scGoD').hidden=true};
+ GAMES[8]={open(){box.className='stage';box.innerHTML=pic('thinking');$('scBtns').hidden=true;$('scGoD').hidden=false;bubSay('b8',null,S.sc_intro)}};
+ $('scGo').onclick=next;
+ const ans=a=>{if(G.locked||!cur)return;if(a===cur[2]){box.className='stage good';win({sub:cur[3]||(cur[2]?S.sc_sensible:S.sc_silly),next:next})}else{box.classList.remove('bad');void box.offsetWidth;box.classList.add('bad');oops();setTimeout(()=>{if(!G.locked)box.className='stage'},600)}};
+ $('scS').onclick=()=>ans(0);$('scO').onclick=()=>ans(1)})();
+
+/* ===== 9) pop the bubbles ===== */
+(function(){const pn=$('p9');let r=-1,R=null,left=0;
+ pn.innerHTML=coach('b9')+'<div class="sky" id="pbS"></div><div class="dock"><button class="btn big" id="pbGo">▶ Start</button></div>'+TIP;
+ const sky=$('pbS');
+ const round=()=>{r=(r+1)%D.PB.length;R=D.PB[r];left=R[2].length;bubSay('b9',R[1],R[0]);$('pbGo').parentNode.hidden=true;
+  sky.innerHTML='';shuffle(R[2].map(k=>[k,1]).concat(R[3].slice(0,8-R[2].length).map(k=>[k,0]))).forEach(([k,t])=>{const b=document.createElement('button');b.className='bub';b.setAttribute('aria-label','bubble');b.innerHTML=pic(k);
+   b.onclick=()=>{if(G.locked||b.classList.contains('gone'))return;if(t){b.classList.add('gone');beep(880,.12,'triangle',.1);left--;if(!left)win({sub:S.pb_done,next:round})}else{b.classList.remove('bad');void b.offsetWidth;b.classList.add('bad');oops()}};sky.appendChild(b)})};
+ GAMES[9]={open(){r=-1;sky.innerHTML='';$('pbGo').parentNode.hidden=false;setBub('b9','bubbles',esc(S.pb_intro));say(S.pb_intro)}};
+ $('pbGo').onclick=round})();
+
+/* ===== 10) would you rather ===== */
+(function(){const pn=$('p10');let deck=[];
+ pn.innerHTML=coach('b10')+'<div class="two" id="wrT"></div><div class="dock"><button class="btn big" id="wrGo">▶ Start</button></div>'+TIP;
+ const go=()=>{if(!deck.length)deck=shuffle(D.WR);const p=deck.pop();$('wrGo').parentNode.hidden=true;let chosen=false;
+  $('wrT').innerHTML=p.items.map((o,i)=>'<button class="card opt" data-i="'+i+'">'+pic(o[0])+'<span>'+esc(o[1])+'</span></button>').join('');
+  bubSay('b10','rather',p.say);
+  $('wrT').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(G.locked||chosen)return;chosen=true;b.classList.add('on');win({sub:S.wr_done,next:go})})};
+ GAMES[10]={open(){$('wrT').innerHTML='';$('wrGo').parentNode.hidden=false;bubSay('b10','rather',S.wr_intro)}};
+ $('wrGo').onclick=go})();
+
+/* ---------- mute ---------- */
+$('mute').onclick=()=>{muted=!muted;$('mute').textContent=muted?'🔇':'🔊';if(muted)stopA()};
+
+/* ---------- per-lesson ice breaker (?l=<lesson id>): memory chain + themed wheel/truths ---------- */
+const LQ=new URLSearchParams(location.search).get('l');
+async function lesson(){if(!LQ)return;
+ try{const J=await (await fetch('../lessons/'+encodeURIComponent(LQ)+'.json',{cache:'no-store'})).json();const I=J.icebreaker;if(!I)return;
+  if(I.s)Object.assign(S,I.s);if(I.rounds)Object.assign(RN,I.rounds);
+  if(I.names||I.tabpic){Object.assign(D.NAMES,I.names||{});Object.assign(D.TABPIC,I.tabpic||{});buildTabs()}
+  if(I.picks)Object.keys(I.picks).forEach(k=>{D.PICKS[k]=I.picks[k];mkPick(k)});
+  if(I.mb)D.MB=I.mb;if(I.sc)D.SC=I.sc;if(I.pb)D.PB=I.pb;if(I.wr)D.WR=I.wr;
+  if(I.scLabels){$('scS').innerHTML=pic(I.scLabels[0][0])+'<span>'+esc(I.scLabels[0][1])+'</span>';$('scO').innerHTML=pic(I.scLabels[1][0])+'<span>'+esc(I.scLabels[1][1])+'</span>'}
+  if(I.tabs)[1,2,3,4,5,6,7,8,9,10].forEach(n=>{$('t'+n).style.display=I.tabs.includes(n)?'':'none'});
+  if(I.wheel){Q=I.wheel;draw()}
+  if(I.truths){D.TRUTHS=I.truths;lie=I.lie;trDefaults()}
+  if(I.chain){CH=I.chain;try{const M=await (await fetch('../games/img/map.json')).json();let CHM=new Set();try{CHM=new Set((await (await fetch('/icebreaker/chain/index.json',{cache:'no-cache'})).json()).keys||[])}catch(e){}IMW=w=>CHM.has(w)?'/icebreaker/chain/'+encodeURIComponent(w)+'.jpg':'../games/img/'+(M[w]||w+'.svg')}catch(e){}
+   $('t3').style.display='';$('chTip').textContent=CH.tip;
+   $('items').innerHTML=CH.items.map((x,i)=>'<button class="card" data-i="'+i+'"><img src="'+IMW(x.img||x.w)+'" alt="" onerror="this.remove()"><span>'+esc(x.say)+'</span></button>').join('');
+   $('items').querySelectorAll('.card').forEach(b=>b.onclick=()=>chainAdd(+b.dataset.i));
+   openGame(3)}}catch(e){}}
+
+/* ---------- start ---------- */
+(async function init(){
+ try{MAN=await (await fetch('/icebreaker/audio/manifest.json',{cache:'no-cache'})).json()}catch(e){}
+ buildTabs();trDefaults();hud();
+ document.querySelectorAll('.mascot').forEach(el=>el.innerHTML=pic('mascot_idle'));
+ await lesson();
+ if(!LQ||!CH){G.g=1;$('t1').classList.add('on');$('p1').classList.add('on');setBar();GAMES[1].open();stopA()}
+})();
+</script>
+</body>
+</html>
